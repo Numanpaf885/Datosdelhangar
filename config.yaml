@@ -1,0 +1,57 @@
+# Datos del Hangar — settings for the whole pipeline.
+# Secrets (API keys, tokens, phone numbers) never go here: they live in GitHub → Settings → Secrets.
+
+channel:
+  name: "Datos del Hangar"
+  handle: "@datosdelhangar"
+  language: "es"            # neutral Spanish for every Spanish-speaking country
+  target_seconds: 55        # aim for 45–60 s videos
+
+writer:
+  model: "claude-sonnet-5-5"
+  max_tokens: 16000
+  fact_check: true
+  web_search_max_uses: 4    # $10 per 1,000 searches
+  revise_rounds: 1
+
+voice:
+  engine: "chatterbox"      # chatterbox | kokoro | elevenlabs | azure
+  chatterbox:
+    model: "v2"             # v2 = voice "A" you picked; v3 = newer model (voice "D")
+    exaggeration: 0.5
+    cfg_weight: 0.5
+    temperature: 0.8
+    voice_prompt: ""        # optional path to a 10 s clip to clone (only voices you have the rights to)
+  kokoro:
+    voice: "em_alex"
+    speed: 1.0
+  elevenlabs:
+    voice_id: ""            # copy from your ElevenLabs voice library
+    model_id: "eleven_multilingual_v2"
+  azure:
+    voice: "es-MX-JorgeNeural"
+    region: "westeurope"
+  verify: true              # transcribe every line and re-record it if words are wrong
+  verify_min_score: 0.82
+  max_attempts: 3
+  gap_seconds: 0.22
+
+video:
+  music_volume: 0.10        # drop royalty-free .mp3 files in assets/music/ to add background music
+
+whatsapp:
+  graph_version: "v23.0"
+
+publish:
+  mode: "slots"             # slots = publish approved videos at the scheduled times; immediate = right after ✅
+  youtube:
+    enabled: true
+    privacy: "private"      # change to "public" after YouTube approves your API audit
+    category_id: "27"       # Education
+    synthetic_media: false
+  instagram:
+    enabled: true
+    graph_version: "v23.0"
+    share_to_feed: true
+  tiktok:
+    mode: "manual"          # manual = the bot sends you the file + caption to post yourself

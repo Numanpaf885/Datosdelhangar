@@ -1,0 +1,10 @@
+# Producing videos (GitHub Actions "Produce video" job).
+# Install CPU torch first:  pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+anthropic>=0.40
+chatterbox-tts @ git+https://github.com/resemble-ai/chatterbox@ab55923c27757c90cfcc407baa57dc25a7d25217
+faster-whisper>=1.0
+skia-python>=87.6
+num2words>=0.5.13
+pyyaml>=6
+requests>=2.31
+# kokoro-onnx>=0.4   # only if you switch voice.engine to "kokoro"

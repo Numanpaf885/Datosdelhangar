@@ -1,0 +1,68 @@
+name: Approve and publish
+
+on:
+  # Your ✅ / ❌ taps on WhatsApp arrive here through the Vercel webhook
+  repository_dispatch:
+    types: [approve, skip]
+  schedule:
+    # Publishing slots (UTC): 18:07 = evening in Spain, 00:07 = evening in Latin America
+    - cron: "7 18 * * *"
+    - cron: "7 0 * * *"
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "approve, skip, publish (publish now) or publish_next"
+        required: true
+        default: publish_next
+      episode:
+        description: "Episode id, e.g. ep-20261207-0537 (empty = oldest approved)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hangar-publish
+  cancel-in-progress: false
+
+jobs:
+  run:
+    # Scheduled runs only start once you create the repository variable HANGAR_ENABLED = true
+    if: github.event_name != 'schedule' || vars.HANGAR_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      WA_TOKEN: ${{ secrets.WA_TOKEN }}
+      WA_PHONE_NUMBER_ID: ${{ secrets.WA_PHONE_NUMBER_ID }}
+      WA_TO: ${{ secrets.WA_TO }}
+      WA_TEMPLATE: ${{ secrets.WA_TEMPLATE }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      GH_PAT: ${{ secrets.GH_PAT }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: pip install -q -r requirements-publish.txt
+
+      - name: Handle event
+        run: python -m hangar event
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "hangar-bot"
+          git config user.email "hangar-bot@users.noreply.github.com"
+          git add episodes
+          git commit -m "Publish state" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

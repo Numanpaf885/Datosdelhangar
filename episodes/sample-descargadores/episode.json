@@ -1,0 +1,215 @@
+{
+ "id": "sample-descargadores",
+ "format": "apto_no_apto",
+ "topic": "Descargadores de estática: ¿puede volar si falta uno?",
+ "title": "Le falta esta varilla al avión. ¿Despega? ✈️",
+ "lines": [
+  {
+   "text": "A este avión le falta una de estas varillas.",
+   "scene": "s1"
+  },
+  {
+   "text": "¿Despega o se queda en tierra?",
+   "scene": "s1"
+  },
+  {
+   "text": "Se llaman descargadores de estática.",
+   "scene": "s2"
+  },
+  {
+   "text": "Al volar entre lluvia, nieve o nubes, el avión se carga de electricidad.",
+   "scene": "s3"
+  },
+  {
+   "text": "Esa carga busca escapar por las puntas y los bordes.",
+   "scene": "s3"
+  },
+  {
+   "text": "Y cuando escapa sola, mete ruido en la radio.",
+   "scene": "s4"
+  },
+  {
+   "text": "Estas varillas le dan una salida suave, lejos de las antenas.",
+   "scene": "s5"
+  },
+  {
+   "text": "Por eso están en los bordes de salida: alas, timón y estabilizadores.",
+   "scene": "s5"
+  },
+  {
+   "text": "En el hangar se revisan a simple vista: ni rotos, ni sueltos.",
+   "scene": "s6"
+  },
+  {
+   "text": "Con un megóhmetro se comprueba su resistencia.",
+   "say": "Con un megómetro se comprueba su resistencia.",
+   "scene": "s6"
+  },
+  {
+   "text": "Y que la base haga buen contacto con la estructura.",
+   "scene": "s6"
+  },
+  {
+   "text": "¿Y si falta uno? Hay una lista que dice cuántos pueden faltar.",
+   "scene": "s7"
+  },
+  {
+   "text": "Si quedan los suficientes, vuela, y se anota.",
+   "scene": "s7"
+  },
+  {
+   "text": "Si no, se reponen antes de salir.",
+   "scene": "s7"
+  },
+  {
+   "text": "Así que este avión puede despegar, si cumple esa lista.",
+   "scene": "s8"
+  },
+  {
+   "text": "¿Los habías visto alguna vez? Escríbelo en los comentarios.",
+   "scene": "s9"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Le falta una de estas varillas. ¿Despega?",
+   "plane": {
+    "wicks": true,
+    "zone": "rudder"
+   },
+   "badge": "?"
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "wick",
+   "title": "Descargador de estática",
+   "marks": [
+    {
+     "x": 630,
+     "y": 425,
+     "r": 80,
+     "label": "Base",
+     "at": 0
+    },
+    {
+     "x": 935,
+     "y": 522,
+     "r": 65,
+     "label": "Puntas",
+     "at": "1.2s"
+    }
+   ]
+  },
+  "s3": {
+   "type": "svg",
+   "svg": "charge",
+   "title": "Electricidad estática",
+   "marks": [
+    {
+     "x": 560,
+     "y": 620,
+     "r": 190,
+     "label": "Carga",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 110,
+     "y": 640,
+     "r": 70,
+     "label": "Escapa por los bordes",
+     "at": 1
+    }
+   ]
+  },
+  "s4": {
+   "type": "svg",
+   "svg": "radio",
+   "title": "Ruido en la radio",
+   "zoom": {
+    "x": 500,
+    "y": 560,
+    "scale": 1.12
+   }
+  },
+  "s5": {
+   "type": "plane",
+   "title": "En los bordes de salida",
+   "zone": "rudder",
+   "label": "Timón",
+   "wicks": true,
+   "marks": [
+    {
+     "zone": "wingtip",
+     "label": "Alas",
+     "at": 1
+    },
+    {
+     "zone": "elevator",
+     "at": 1
+    }
+   ]
+  },
+  "s6": {
+   "type": "steps",
+   "title": "En el hangar",
+   "items": [
+    "Revisión visual: ni rotos ni sueltos",
+    "Resistencia con megóhmetro",
+    "Buen contacto con la estructura"
+   ]
+  },
+  "s7": {
+   "type": "rule",
+   "title": "¿Y si falta uno?",
+   "rows": [
+    {
+     "left": "Lista de desviaciones (CDL) del avión",
+     "right": "MANDA",
+     "tone": "info"
+    },
+    {
+     "left": "Quedan los suficientes",
+     "right": "VUELA",
+     "tone": "ok"
+    },
+    {
+     "left": "No quedan suficientes",
+     "right": "SE REPONE",
+     "tone": "bad"
+    }
+   ]
+  },
+  "s8": {
+   "type": "verdict",
+   "result": "APTO",
+   "reason": "Si la lista del avión lo permite y queda anotado.",
+   "svg": "wick"
+  },
+  "s9": {
+   "type": "question",
+   "text": "¿Los habías visto alguna vez?"
+  }
+ },
+ "svgs": {
+  "wick": "<svg viewBox=\"0 0 1000 1000\">\n<polygon points=\"40,250 560,250 640,620 40,620\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<line x1=\"40\" y1=\"330\" x2=\"577\" y2=\"330\" stroke=\"#9DBEE3\" stroke-width=\"4\" stroke-dasharray=\"4 26\" stroke-linecap=\"round\"/>\n<line x1=\"40\" y1=\"540\" x2=\"622\" y2=\"540\" stroke=\"#9DBEE3\" stroke-width=\"4\" stroke-dasharray=\"4 26\" stroke-linecap=\"round\"/>\n<line x1=\"300\" y1=\"250\" x2=\"300\" y2=\"620\" stroke=\"#9DBEE3\" stroke-width=\"3\" opacity=\"0.6\"/>\n<polygon points=\"585,398 664,382 677,446 598,462\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n<circle cx=\"610\" cy=\"420\" r=\"9\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"4\"/>\n<circle cx=\"650\" cy=\"413\" r=\"9\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"4\"/>\n<line x1=\"660\" y1=\"430\" x2=\"915\" y2=\"522\" stroke=\"#E6F1FF\" stroke-width=\"18\" stroke-linecap=\"round\"/>\n<line x1=\"672\" y1=\"430\" x2=\"905\" y2=\"514\" stroke=\"#9DBEE3\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<g stroke=\"#FF8C1A\" stroke-width=\"5\" stroke-linecap=\"round\">\n<line x1=\"915\" y1=\"522\" x2=\"962\" y2=\"490\"/><line x1=\"915\" y1=\"522\" x2=\"970\" y2=\"510\"/>\n<line x1=\"915\" y1=\"522\" x2=\"970\" y2=\"532\"/><line x1=\"915\" y1=\"522\" x2=\"960\" y2=\"553\"/>\n<line x1=\"915\" y1=\"522\" x2=\"948\" y2=\"570\"/></g></svg>",
+  "charge": "<svg viewBox=\"0 0 1000 1000\">\n<g fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"7\"><circle cx=\"330\" cy=\"200\" r=\"90\"/><circle cx=\"450\" cy=\"160\" r=\"110\"/><circle cx=\"580\" cy=\"200\" r=\"95\"/><circle cx=\"690\" cy=\"230\" r=\"70\"/><rect x=\"250\" y=\"200\" width=\"500\" height=\"100\" rx=\"50\"/></g>\n<rect x=\"258\" y=\"196\" width=\"484\" height=\"98\" rx=\"46\" fill=\"#1D4F8C\"/>\n<g stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\"><line x1=\"300\" y1=\"330\" x2=\"280\" y2=\"390\"/><line x1=\"380\" y1=\"340\" x2=\"360\" y2=\"400\"/><line x1=\"460\" y1=\"330\" x2=\"440\" y2=\"390\"/><line x1=\"540\" y1=\"340\" x2=\"520\" y2=\"400\"/><line x1=\"620\" y1=\"330\" x2=\"600\" y2=\"390\"/><line x1=\"700\" y1=\"320\" x2=\"680\" y2=\"380\"/><line x1=\"340\" y1=\"430\" x2=\"322\" y2=\"480\"/><line x1=\"580\" y1=\"430\" x2=\"562\" y2=\"480\"/></g>\n<path d=\"M870,630 C870,575 760,545 600,545 C430,545 260,585 150,640 C260,668 430,690 600,690 C760,690 870,675 870,630 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<g stroke=\"#FF8C1A\" stroke-width=\"9\" stroke-linecap=\"round\">\n<line x1=\"430\" y1=\"610\" x2=\"470\" y2=\"610\"/><line x1=\"450\" y1=\"590\" x2=\"450\" y2=\"630\"/>\n<line x1=\"560\" y1=\"600\" x2=\"600\" y2=\"600\"/><line x1=\"580\" y1=\"580\" x2=\"580\" y2=\"620\"/>\n<line x1=\"690\" y1=\"615\" x2=\"730\" y2=\"615\"/><line x1=\"710\" y1=\"595\" x2=\"710\" y2=\"635\"/>\n<line x1=\"330\" y1=\"635\" x2=\"370\" y2=\"635\"/><line x1=\"350\" y1=\"615\" x2=\"350\" y2=\"655\"/>\n<line x1=\"500\" y1=\"660\" x2=\"540\" y2=\"660\"/><line x1=\"520\" y1=\"640\" x2=\"520\" y2=\"680\"/></g>\n<polyline points=\"150,640 110,612 128,650 80,628 102,676 52,660\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "radio": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M300,560 C300,330 700,330 700,560\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"26\" stroke-linecap=\"round\"/>\n<rect x=\"235\" y=\"500\" width=\"120\" height=\"210\" rx=\"45\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"9\"/>\n<rect x=\"645\" y=\"500\" width=\"120\" height=\"210\" rx=\"45\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"9\"/>\n<path d=\"M300,640 C300,780 420,820 500,820\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"510\" cy=\"820\" r=\"22\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"7\"/>\n<polyline points=\"40,600 80,560 110,640 150,540 180,660 215,600\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<polyline points=\"785,600 820,540 850,660 890,560 920,640 960,600\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<polyline points=\"470,300 500,240 520,290 550,220\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ "captions": {
+  "youtube_title": "Le falta esta varilla al avión. ¿Despega? ✈️",
+  "description": "Esas varillas en el borde de las alas son descargadores de estática: dan a la electricidad estática una salida controlada, lejos de las antenas, para que no meta ruido en la radio. ¿Y si falta uno? La lista de desviaciones de configuración (CDL) de cada avión dice cuántos pueden faltar.\n\nSimplificado para el vídeo: los límites y las pruebas salen siempre del manual del fabricante.\nFuente: Aviation Pros, «Precipitation static: Combating noise and other effects» (2004).",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#tma",
+   "#aviones"
+  ]
+ },
+ "sources": [
+  "Aviation Pros, Precipitation static: Combating noise and other effects (2004)"
+ ],
+ "flags": []
+}

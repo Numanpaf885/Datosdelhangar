@@ -1,0 +1,13 @@
+# Big generated files live in GitHub Releases, not in git
+episodes/*/*.mp4
+episodes/*/*.wav
+episodes/*/*.png
+__pycache__/
+*.pyc
+.venv/
+client_secret*.json
+token*.json
+.env
+.vercel
+node_modules/
+episodes/*/lines/

@@ -1,0 +1,8 @@
+{
+  "name": "datosdelhangar-webhook",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
