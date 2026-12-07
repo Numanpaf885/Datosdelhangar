@@ -161,11 +161,12 @@ def cmd_add(args):
     topic = next((r for r in rows if r["id"] == args.topic_id), None)
     if args.topic_id != "manual" and topic is None:
         raise SystemExit(f"unknown topic id {args.topic_id}")
-    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M")
-    eid, k = f"ep-{stamp}", 1
+    # Ids keep the ep-YYYYmmdd-HHMM shape the WhatsApp webhook accepts: a clash moves to the next minute.
+    t = dt.datetime.now(dt.timezone.utc)
+    eid = "ep-" + t.strftime("%Y%m%d-%H%M")
     while os.path.exists(ep_dir(eid)):
-        k += 1
-        eid = f"ep-{stamp}-{k}"
+        t += dt.timedelta(minutes=1)
+        eid = "ep-" + t.strftime("%Y%m%d-%H%M")
     os.makedirs(ep_dir(eid))
     ep["id"] = eid
     ep.setdefault("flags", [])

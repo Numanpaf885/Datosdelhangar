@@ -80,13 +80,14 @@ To check it: start one run by hand (from the task's page, or ask Claude in a cha
 3. OAuth consent screen → External → app name, your email → add scope `youtube.upload` → **Publish app** (status *In production*, otherwise the login expires every 7 days).
 4. Credentials → Create credentials → OAuth client ID → **Desktop app** → download the JSON.
 5. On your computer: `pip install google-auth-oauthlib` then `python setup/youtube_auth.py client_secret.json`, log in with the channel account, and save the three printed values as secrets **`YT_CLIENT_ID`**, **`YT_CLIENT_SECRET`**, **`YT_REFRESH_TOKEN`**.
+   - **Chromebook / no Python:** make a **Web application** client instead, with the authorized redirect URI `https://developers.google.com/oauthplayground`. Open that page → ⚙ → *Use your own OAuth credentials* (paste the client ID and secret) → scope `https://www.googleapis.com/auth/youtube.upload` → *Authorize APIs* → log in → *Exchange authorization code for tokens* → copy the refresh token. Then remove the playground redirect URI from the client.
 6. **Audit:** until YouTube approves your project, API uploads stay *private*. Fill in Google's **YouTube API Services Audit and Quota Extension Form** (search for that name; it's free). While you wait, uploads stay private (`publish.youtube.privacy: private`); after approval set it to `public` in `config.yaml`.
 
 ### 4. Instagram
 1. The account must be **Professional → Creator** (you already have it).
 2. In the same Meta app: Add product **Instagram** → *API setup with Instagram login*.
 3. *Generate access tokens* → Add account → log in with @datosdelhangar → copy the token → secret **`IG_TOKEN`**.
-4. `IG_TOKEN=... python setup/instagram_check.py` prints your **`IG_USER_ID`** → save it as a secret.
+4. Actions → **Check keys** → Run workflow prints your **`IG_USER_ID`** → save it as a secret. (Or on a computer: `IG_TOKEN=... python setup/instagram_check.py`.)
 5. Optional, so the token renews itself forever: create a fine-grained GitHub token for this repo with **Secrets: Read and write** and save it as **`GH_PAT`**. Without it, generate a new Instagram token every ~60 days.
 
 Because the app only posts to your own account, it doesn't need Meta App Review.
@@ -137,6 +138,7 @@ python -m hangar status
 ```
 
 ## Troubleshooting
+- **Not sure a key is right:** Actions → **Check keys** → Run workflow. It tests WhatsApp, YouTube and Instagram and never prints a key.
 - **No new videos today:** open the Claude scheduled task and read its last run. If it stopped for an approval, turn on automatic approval or start a run by hand and approve it. If it ran, check Actions → *Produce video*.
 - **No WhatsApp message:** Actions → the run → "Ask for approval" step. Error 131047 means the 24 h window is closed and the template isn't approved yet.
 - **Taps do nothing:** Vercel → project → Logs. Check `GH_TOKEN` permissions and that the webhook is subscribed to `messages`.

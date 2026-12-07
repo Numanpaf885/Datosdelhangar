@@ -1,0 +1,111 @@
+name: Check keys
+
+# Run this by hand (Actions → Check keys → Run workflow) after adding secrets.
+# It tests each key and prints only non-secret facts: your Instagram account id (IG_USER_ID),
+# the WhatsApp test number's name, and whether the YouTube login works. No key is ever printed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      WA_TOKEN: ${{ secrets.WA_TOKEN }}
+      WA_PHONE_NUMBER_ID: ${{ secrets.WA_PHONE_NUMBER_ID }}
+      WA_TO: ${{ secrets.WA_TO }}
+      WA_TEMPLATE: ${{ secrets.WA_TEMPLATE }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check every key
+        shell: python
+        run: |
+          import os, json, urllib.parse, urllib.request, urllib.error
+
+          def call(url, data=None, headers=None):
+              body = urllib.parse.urlencode(data).encode() if data else None
+              req = urllib.request.Request(url, data=body, headers=headers or {})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return r.status, json.load(r)
+              except urllib.error.HTTPError as e:
+                  try:
+                      return e.code, json.load(e)
+                  except Exception:
+                      return e.code, {}
+
+          def err(j):
+              e = j.get("error", j)
+              if isinstance(e, dict):
+                  return e.get("message") or e.get("error_description") or e.get("error") or str(e)[:200]
+              return str(e)[:200]
+
+          env = os.environ.get
+          ok = True
+          print("\n=== WhatsApp ===")
+          if not (env("WA_TOKEN") and env("WA_PHONE_NUMBER_ID")):
+              print("WA_TOKEN or WA_PHONE_NUMBER_ID missing")
+          else:
+              code, j = call(f"https://graph.facebook.com/v23.0/{env('WA_PHONE_NUMBER_ID')}"
+                             "?fields=display_phone_number,verified_name",
+                             headers={"Authorization": "Bearer " + env("WA_TOKEN")})
+              if code == 200:
+                  print(f"OK: token works, sending from {j.get('verified_name')} ({j.get('display_phone_number')})")
+              else:
+                  ok = False
+                  print(f"PROBLEM ({code}): {err(j)}")
+          for name in ("WA_TO", "WA_TEMPLATE"):
+              print(f"{name}: {'set' if env(name) else 'MISSING'}")
+          if env("WA_TO") and not env("WA_TO").isdigit():
+              ok = False
+              print("PROBLEM: WA_TO must be digits only, with country code, no + or spaces")
+
+          print("\n=== YouTube ===")
+          if not (env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("YT_REFRESH_TOKEN")):
+              print("one of YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN missing")
+          else:
+              code, j = call("https://oauth2.googleapis.com/token", data={
+                  "client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
+                  "refresh_token": env("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"})
+              if code == 200:
+                  scopes = j.get("scope", "")
+                  print("OK: login works" + ("" if "youtube.upload" in scopes else
+                        " but WITHOUT the youtube.upload scope: redo the token with that scope"))
+                  if "refresh_token_expires_in" in j:
+                      print(f"WARNING: this login expires in {int(j['refresh_token_expires_in']) // 86400} days."
+                            " The login screen is still in Testing: publish it (Google Auth Platform → Audience),"
+                            " then make a new refresh token.")
+              else:
+                  ok = False
+                  print(f"PROBLEM ({code}): {err(j)}")
+
+          print("\n=== Instagram ===")
+          if not env("IG_TOKEN"):
+              print("IG_TOKEN missing")
+          else:
+              code, j = call("https://graph.instagram.com/v23.0/me?fields=user_id,username,account_type",
+                             headers={"Authorization": "Bearer " + env("IG_TOKEN")})
+              if code == 200:
+                  print(f"OK: token works for @{j.get('username')} ({j.get('account_type')})")
+                  print(f"IG_USER_ID = {j.get('user_id')}   <- save this number as the IG_USER_ID secret")
+                  if env("IG_USER_ID") and env("IG_USER_ID") != str(j.get("user_id")):
+                      ok = False
+                      print("PROBLEM: the IG_USER_ID secret doesn't match this number")
+                  if j.get("account_type") not in ("BUSINESS", "MEDIA_CREATOR"):
+                      ok = False
+                      print("PROBLEM: switch the account to Professional (Creator) in the Instagram app")
+              else:
+                  ok = False
+                  print(f"PROBLEM ({code}): {err(j)}")
+
+          print("\nNo problems in the keys that are set." if ok else "\nSome keys need fixing (see PROBLEM lines above).")
+          raise SystemExit(0 if ok else 1)
