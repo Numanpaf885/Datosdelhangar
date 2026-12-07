@@ -3,30 +3,33 @@
 Every day this repository makes **two 45–60 s vertical videos** in neutral Spanish about aircraft maintenance, sends them to your **WhatsApp** for approval, and publishes the ones you approve on **YouTube Shorts** and **Instagram Reels**. TikTok is posted by you from your phone: the bot sends you the file and the caption.
 
 ```
- 05:37 / 12:37 UTC          WhatsApp                 18:07 / 00:07 UTC
-┌──────────────────┐   ┌──────────────────┐   ┌──────────────────────────┐
-│ Produce video    │──▶│ preview +        │──▶│ Approve and publish      │
-│ 1. Claude writes │   │ ✅ Publicar      │   │ YouTube + Instagram      │
-│ 2. fact-check    │   │ ❌ Saltar        │   │ + TikTok file to you     │
-│ 3. voice + check │   └──────────────────┘   └──────────────────────────┘
-│ 4. animation     │          │ tap
-└──────────────────┘          ▼
-                     Vercel webhook → GitHub
+ 10:31 Madrid               ~11:00–12:00            WhatsApp               20:07 / 02:07 Madrid*
+┌───────────────────┐   ┌──────────────────┐   ┌──────────────┐   ┌──────────────────────────┐
+│ Claude scheduled  │──▶│ GitHub Actions   │──▶│ preview +    │──▶│ Approve and publish      │
+│ task (your plan)  │   │ "Produce video"  │   │ ✅ Publicar  │   │ YouTube + Instagram      │
+│ 1. picks 2 topics │   │ 3. voice + check │   │ ❌ Saltar    │   │ + TikTok file to you     │
+│ 2. writes + fact- │   │ 4. animation     │   └──────────────┘   └──────────────────────────┘
+│    checks, pushes │   │ 5. release       │          │ tap
+└───────────────────┘   └──────────────────┘          ▼
+                                             Vercel webhook → GitHub     * 18:07 / 00:07 UTC
 ```
 
-- **Script:** Claude (`claude-sonnet-5-5`) picks the next topic in `topics.csv` and writes the lines, the scenes and the illustrations (as SVG). A second Claude pass checks every fact with web search and fixes or flags problems.
+- **Script:** a **Claude scheduled task** on your Claude Pro plan runs once a day. It follows `prompts/daily-task.md`: takes the next two topics in `topics.csv`, writes the lines, scenes and SVG illustrations following `prompts/writer.md`, checks every fact on the web following `prompts/factcheck.md`, queues them with `python -m hangar add`, and pushes. No API key needed.
 - **Voice:** Chatterbox Multilingual (free, open source, MIT licence), Spanish default voice = the "A" voice you chose. Every line is transcribed with Whisper and re-recorded if words come out wrong.
 - **Animation:** drawn by code in the "blueprint" style (`hangar/render`), 1080×1920, 30 fps, word-by-word subtitles.
 - **Approval:** WhatsApp message with the video and two buttons. Approved videos go out at the next publishing slot (18:07 UTC for Spain, 00:07 UTC for Latin America).
+
+The push of new `episodes/*/episode.json` files is what starts the **Produce video** workflow, so voice, render and the WhatsApp message happen on GitHub's free machines.
 
 ## Monthly cost (2 videos a day)
 
 | Part | Cost |
 |---|---|
-| Claude API (writing, fact-check with web search, fixes) | about $10–18 |
+| Writing and fact-checking (Claude scheduled task) | included in your Claude Pro plan |
 | Voice, animation, GitHub Actions, Vercel, WhatsApp test number | $0 |
+| Claude API (only if you add `ANTHROPIC_API_KEY` for manual one-off topics) | optional, pay per use |
 
-GitHub Actions: a private repo has 2,000 free minutes a month and each video takes about 20–25 minutes, so 2 a day fits but only just. If you run out, make the repo public (unlimited minutes) or set the produce schedule to once a day.
+GitHub Actions: a private repo has 2,000 free minutes a month and each video takes about 20–25 minutes, so 2 a day fits but only just. If you run out, make the repo public (unlimited minutes) or write one script a day instead of two.
 
 ---
 
@@ -34,9 +37,15 @@ GitHub Actions: a private repo has 2,000 free minutes a month and each video tak
 
 Never paste keys or tokens into chats or into files in this repo. They all go into **GitHub → your repo → Settings → Secrets and variables → Actions → New repository secret** (or Vercel environment variables for the webhook).
 
-### 1. Claude API
-1. Go to https://console.anthropic.com → create an account → add $5 credit (Billing).
-2. API Keys → Create key → save it as the secret **`ANTHROPIC_API_KEY`**.
+### 1. Claude (writes the scripts)
+The daily Claude scheduled task is created from a Claude chat (claude.ai → it appears in your scheduled tasks). It needs:
+- your Claude Pro plan and GitHub connected to Claude with access to this repo (it pushes the scripts);
+- runs that can go ahead on their own: open the task's settings and turn on **Automatically approve** if your account allows it, otherwise a run stops and waits the first time it needs your OK;
+- nothing else: no API key.
+
+To check it: start one run by hand (from the task's page, or ask Claude in a chat to run it now). After a few minutes you should see a commit "Guiones: …" in this repo and, under Actions, a **Produce video** run.
+
+`ANTHROPIC_API_KEY` is now optional. Add it only if you want **Actions → Produce video → Run workflow → topic** to write a script without waiting for the daily task (console.anthropic.com → Billing → add credit → API Keys → Create key).
 
 ### 2. WhatsApp approvals (free test number)
 1. https://developers.facebook.com → My Apps → Create app → type **Business** (or "Other → Business").
@@ -63,7 +72,7 @@ Never paste keys or tokens into chats or into files in this repo. They all go in
       - `GH_TOKEN` = GitHub → Settings → Developer settings → Fine-grained tokens → only this repo → **Contents: Read and write**
    3. Redeploy. Your webhook URL is `https://<your-project>.vercel.app/api/whatsapp`.
    4. Meta app → WhatsApp → Configuration → Webhook → Edit: paste the URL and your `WA_VERIFY_TOKEN` → Verify → then **Subscribe** to `messages`.
-8. Test: GitHub → Actions → **Produce video** → Run workflow. You should get the video on WhatsApp in about 25 minutes.
+8. Test: start the Claude scheduled task once by hand. About 25–50 minutes later both videos should arrive on WhatsApp.
 
 ### 3. YouTube
 1. https://console.cloud.google.com with the **channel's Gmail** → new project "Datos del Hangar".
@@ -83,7 +92,7 @@ Never paste keys or tokens into chats or into files in this repo. They all go in
 Because the app only posts to your own account, it doesn't need Meta App Review.
 
 ### 5. Switch on the daily schedule
-When steps 1–4 work with manual runs, go to **Settings → Secrets and variables → Actions → Variables → New repository variable**: name `HANGAR_ENABLED`, value `true`. Until then the scheduled runs are skipped (manual runs always work).
+When steps 1–4 work, go to **Settings → Secrets and variables → Actions → Variables → New repository variable**: name `HANGAR_ENABLED`, value `true`. Until then the scheduled **publishing** runs are skipped (manual runs always work). The daily scripts and the WhatsApp previews run regardless; to pause everything, pause the Claude scheduled task.
 
 ### 6. TikTok
 Nothing to set up. After publishing, the bot sends you the full-quality video as a WhatsApp document plus the caption. Save it and post it from the TikTok app, with the "AI-generated content" label on.
@@ -93,7 +102,7 @@ Nothing to set up. After publishing, the bot sends you the full-quality video as
 ## Daily use
 - **WhatsApp:** tap ✅ to approve or ❌ to skip. Approved videos go out at the next slot; you can approve several in advance.
 - **Publish right now:** Actions → *Approve and publish* → Run workflow → action `publish`, episode id (or set `publish.mode: immediate` in `config.yaml`).
-- **Make one about a specific topic:** Actions → *Produce video* → Run workflow → write the topic.
+- **Make one about a specific topic:** add it as the next `todo` row in `topics.csv` (the daily task takes rows in order), or ask Claude in a chat to write it following `prompts/daily-task.md` for that topic. With `ANTHROPIC_API_KEY` you can also use Actions → *Produce video* → Run workflow → topic.
 - **Topics:** edit `topics.csv` (status `todo` = waiting). Keep 20+ waiting. You can ask Claude to add rows in the same format.
 - **Music:** drop royalty-free `.mp3` files in `assets/music/` (for example from the YouTube Audio Library). One is picked per video at low volume.
 - **Change the voice:** `config.yaml → voice` (`chatterbox` v2/v3, `kokoro` em_alex, `elevenlabs`, `azure`).
@@ -102,7 +111,7 @@ Nothing to set up. After publishing, the bot sends you the full-quality video as
 ```
 config.yaml              all settings
 topics.csv               topic list (status: todo / used)
-prompts/                 instructions for the writer and the fact-checker
+prompts/                 daily-task.md (the scheduled task), writer and fact-checker instructions
 hangar/script.py         topic → Claude → fact-check → episode.json
 hangar/voice.py          narration + automatic re-recording
 hangar/render/           scenes, illustrations, subtitles, video
@@ -117,14 +126,18 @@ episodes/<id>/           episode.json, meta.json, timing.json (videos are in Git
 python -m venv .venv && source .venv/bin/activate
 pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt -r requirements-publish.txt
-export ANTHROPIC_API_KEY=...
-python -m hangar produce                 # new episode in episodes/ep-.../
+python -m hangar topics 2                # next two topics
+python -m hangar add script.json --topic-id t005   # queue a script written by Claude
+python -m hangar queued                  # scripts waiting to be built
+python -m hangar build <id>              # voice + render one queued script
+python -m hangar produce                 # all-in-one with the Claude API (needs ANTHROPIC_API_KEY)
 python -m hangar stills sample-descargadores 2 10 30   # check frames without rendering everything
 python -m hangar render sample-descargadores
 python -m hangar status
 ```
 
 ## Troubleshooting
+- **No new videos today:** open the Claude scheduled task and read its last run. If it stopped for an approval, turn on automatic approval or start a run by hand and approve it. If it ran, check Actions → *Produce video*.
 - **No WhatsApp message:** Actions → the run → "Ask for approval" step. Error 131047 means the 24 h window is closed and the template isn't approved yet.
 - **Taps do nothing:** Vercel → project → Logs. Check `GH_TOKEN` permissions and that the webhook is subscribed to `messages`.
 - **YouTube video is private:** normal until the audit is approved.

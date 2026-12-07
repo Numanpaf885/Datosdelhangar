@@ -1,6 +1,10 @@
 """Command line for the whole pipeline.
 
-  python -m hangar produce [--topic "..."]   write + voice + render a new episode
+  python -m hangar topics [N]                show the next N topics waiting in topics.csv
+  python -m hangar add draft.json --topic-id t005   check a finished script and queue it
+  python -m hangar queued                    list queued scripts that still need voice + video
+  python -m hangar build <id>                voice + render one queued script
+  python -m hangar produce [--topic "..."]   write (Claude API) + voice + render a new episode
   python -m hangar notify <id>               send the WhatsApp approval message
   python -m hangar event                     handle a GitHub Actions event (approve/skip/schedule)
   python -m hangar publish <id>              publish one approved episode now
@@ -61,9 +65,33 @@ def gh_output(**kv):
 
 # ------------------------------------------------------------------ produce
 
-def cmd_produce(args):
-    from . import script, voice
+def build(eid, log=log):
+    """Voice + render an episode whose episode.json already exists. Returns meta."""
+    from . import voice
     from .render import video
+    cfg = config.load()
+    d = ep_dir(eid)
+    ep = load_json(os.path.join(d, "episode.json"))
+    m = meta(eid)
+    m.update(status="building", build_started=now())
+    save_meta(eid, m)
+    log(f"[{eid}] voice")
+    flags = ep.get("flags", []) + voice.make_narration(ep, d, cfg, log=log)
+    log(f"[{eid}] render")
+    seconds = video.render_episode(d, log=log)
+    m.update(status="pending", title=ep.get("title", ""), format=ep.get("format", ""), flags=flags,
+             seconds=round(seconds, 1), rendered=now())
+    save_meta(eid, m)
+    with open(os.path.join(d, "notes.md"), "w", encoding="utf-8") as f:
+        f.write(f"**{ep.get('title', '')}**\n\n{ep.get('captions', {}).get('description', '')}\n\n")
+        if flags:
+            f.write("Avisos:\n" + "\n".join(f"- {x}" for x in flags) + "\n")
+    log(f"[{eid}] done: {seconds:.1f} s, {len(flags)} flag(s)")
+    return m
+
+
+def cmd_produce(args):
+    from . import script
     cfg = config.load()
     topic, rows = script.next_topic(args.topic)
     if topic is None:
@@ -78,25 +106,94 @@ def cmd_produce(args):
         ep = script.write_episode(topic, cfg, log=log)
         ep["id"] = eid
         save_json(os.path.join(d, "episode.json"), ep)
-        log(f"[{eid}] voice")
-        flags = ep.get("flags", []) + voice.make_narration(ep, d, cfg, log=log)
-        log(f"[{eid}] render")
-        seconds = video.render_episode(d, log=log)
-        m.update(status="pending", title=ep.get("title", ""), format=ep.get("format", ""), flags=flags,
-                 seconds=round(seconds, 1), rendered=now())
-        save_meta(eid, m)
-        with open(os.path.join(d, "notes.md"), "w", encoding="utf-8") as f:
-            f.write(f"**{ep.get('title', '')}**\n\n{ep.get('captions', {}).get('description', '')}\n\n")
-            if flags:
-                f.write("Avisos:\n" + "\n".join(f"- {x}" for x in flags) + "\n")
+        build(eid)
         if topic["id"] != "manual":
             script.mark_topic(rows, topic["id"], "used", eid)
         gh_output(id=eid)
-        log(f"[{eid}] done: {seconds:.1f} s, {len(flags)} flag(s)")
     except Exception as e:  # keep a record of the failure in the repo
+        m = meta(eid)
         m.update(status="failed", error=str(e)[:2000])
         save_meta(eid, m)
         gh_output(id=eid)
+        traceback.print_exc()
+        raise SystemExit(1)
+
+
+REQUIRED = ["format", "topic", "title", "lines", "scenes", "svgs", "captions", "claims", "sources", "fact_check"]
+
+
+def check_episode(ep):
+    from . import script
+    out = [f"missing field '{k}'" for k in REQUIRED if k not in ep]
+    cap = ep.get("captions") or {}
+    for k in ("youtube_title", "description", "instagram", "tiktok", "hashtags"):
+        if k not in cap:
+            out.append(f"captions.{k} missing")
+    if len(cap.get("youtube_title", "")) > 100:
+        out.append("captions.youtube_title longer than 100 characters")
+    fc = ep.get("fact_check") or {}
+    if fc and fc.get("verdict") not in ("ok", "fix"):
+        out.append("fact_check.verdict must be 'ok' (or 'fix' with the remaining issues listed)")
+    if fc and not fc.get("sources"):
+        out.append("fact_check.sources is empty: list the pages you checked")
+    return out + script.problems(ep)
+
+
+def cmd_topics(args):
+    from . import script
+    rows = [r for r in script.read_topics() if r["status"] == "todo"]
+    log(json.dumps({"waiting": len(rows), "next": rows[:args.n]}, ensure_ascii=False, indent=1))
+
+
+def cmd_add(args):
+    """Queue a script written outside the API (e.g. by a Claude scheduled task)."""
+    from . import script
+    ep = load_json(args.path)
+    if ep is None:
+        raise SystemExit(f"cannot read {args.path}")
+    probs = check_episode(ep)
+    if probs:
+        log("NOT QUEUED. Fix these and run the command again:")
+        for p_ in probs:
+            log(" - " + p_)
+        raise SystemExit(1)
+    rows = script.read_topics()
+    topic = next((r for r in rows if r["id"] == args.topic_id), None)
+    if args.topic_id != "manual" and topic is None:
+        raise SystemExit(f"unknown topic id {args.topic_id}")
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M")
+    eid, k = f"ep-{stamp}", 1
+    while os.path.exists(ep_dir(eid)):
+        k += 1
+        eid = f"ep-{stamp}-{k}"
+    os.makedirs(ep_dir(eid))
+    ep["id"] = eid
+    ep.setdefault("flags", [])
+    fc = ep.get("fact_check") or {}
+    if fc.get("verdict") == "fix":
+        ep["flags"] += [f"{i.get('where', '')}: {i.get('problem', '')}" for i in fc.get("issues", [])]
+    save_json(os.path.join(ep_dir(eid), "episode.json"), ep)
+    save_meta(eid, {"id": eid, "status": "scripted", "created": now(), "written_by": args.by,
+                    "topic_id": args.topic_id, "topic": (topic or {}).get("topic", ep.get("topic", "")),
+                    "title": ep.get("title", "")})
+    if topic is not None:
+        script.mark_topic(rows, args.topic_id, "used", eid)
+    log(eid)
+
+
+def cmd_queued(args):
+    ids = [eid for eid in sorted(os.listdir(EP))
+           if os.path.isdir(ep_dir(eid)) and meta(eid).get("status") == "scripted"]
+    print(" ".join(ids))
+
+
+def cmd_build(args):
+    try:
+        build(args.id)
+    except Exception as e:  # noqa: BLE001
+        m = meta(args.id)
+        m.update(status="failed", error=str(e)[:2000])
+        save_meta(args.id, m)
         traceback.print_exc()
         raise SystemExit(1)
 
@@ -273,7 +370,16 @@ def main(argv=None):
     s = sub.add_parser("produce")
     s.add_argument("--topic", default=None)
     s.set_defaults(f=cmd_produce)
-    for name, f in [("notify", cmd_notify), ("publish", cmd_publish), ("render", cmd_render)]:
+    s = sub.add_parser("topics")
+    s.add_argument("n", nargs="?", type=int, default=2)
+    s.set_defaults(f=cmd_topics)
+    s = sub.add_parser("add", help="check a finished script (JSON) and queue it for voice + video")
+    s.add_argument("path")
+    s.add_argument("--topic-id", required=True)
+    s.add_argument("--by", default="claude-scheduled-task")
+    s.set_defaults(f=cmd_add)
+    sub.add_parser("queued").set_defaults(f=cmd_queued)
+    for name, f in [("notify", cmd_notify), ("publish", cmd_publish), ("render", cmd_render), ("build", cmd_build)]:
         s = sub.add_parser(name)
         s.add_argument("id")
         s.set_defaults(f=f)

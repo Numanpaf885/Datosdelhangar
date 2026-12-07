@@ -1,14 +1,17 @@
 name: Produce video
 
+# The scripts are written by a Claude scheduled task on your Claude plan (see prompts/daily-task.md).
+# When it pushes new episodes/*/episode.json files, this workflow records the voice, renders each
+# video, stores it in a release and sends it to you on WhatsApp for approval.
 on:
-  schedule:
-    # Two new videos a day, ready for you to approve (times are UTC)
-    - cron: "37 5 * * *"
-    - cron: "37 12 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "episodes/*/episode.json"
   workflow_dispatch:
     inputs:
       topic:
-        description: "Optional: a topic in Spanish (otherwise the next one in topics.csv)"
+        description: "Optional, only with an ANTHROPIC_API_KEY secret: write a new script about this topic (Spanish) with the Claude API"
         required: false
         default: ""
 
@@ -21,10 +24,8 @@ concurrency:
 
 jobs:
   produce:
-    # Scheduled runs only start once you create the repository variable HANGAR_ENABLED = true
-    if: github.event_name != 'schedule' || vars.HANGAR_ENABLED == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       WA_TOKEN: ${{ secrets.WA_TOKEN }}
@@ -45,52 +46,85 @@ jobs:
           python-version: "3.11"
           cache: pip
 
+      - name: What to build
+        id: plan
+        env:
+          TOPIC: ${{ inputs.topic }}
+        run: |
+          pip install -q pyyaml
+          QUEUED="$(python -m hangar queued)"
+          echo "queued=$QUEUED" >> "$GITHUB_OUTPUT"
+          WRITE=no
+          if [ -n "$TOPIC" ] && [ -n "$ANTHROPIC_API_KEY" ]; then WRITE=yes; fi
+          if [ -n "$TOPIC" ] && [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::warning::A topic was given but there is no ANTHROPIC_API_KEY secret, so no new script is written."
+          fi
+          echo "write=$WRITE" >> "$GITHUB_OUTPUT"
+          if [ -z "$QUEUED" ] && [ "$WRITE" = no ]; then echo "Nothing to build."; fi
+
       - name: System packages
+        if: steps.plan.outputs.queued != '' || steps.plan.outputs.write == 'yes'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
 
       - name: Cache voice and speech-check models
+        if: steps.plan.outputs.queued != '' || steps.plan.outputs.write == 'yes'
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: hf-models-v1
 
       - name: Install
+        if: steps.plan.outputs.queued != '' || steps.plan.outputs.write == 'yes'
         run: |
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
 
-      - name: Write, voice and render
+      - name: Voice and render the queued scripts
+        id: build
+        if: steps.plan.outputs.queued != ''
+        run: |
+          FAILED=""
+          for ID in ${{ steps.plan.outputs.queued }}; do
+            if python -m hangar build "$ID"; then
+              gh release create "$ID" "episodes/$ID/final.mp4" "episodes/$ID/preview.mp4" \
+                --title "$ID" --notes-file "episodes/$ID/notes.md" --prerelease
+              python -m hangar notify "$ID" || echo "::warning::WhatsApp message for $ID not sent"
+            else
+              FAILED="$FAILED $ID"
+            fi
+          done
+          echo "failed=$FAILED" >> "$GITHUB_OUTPUT"
+          if [ -n "$FAILED" ]; then echo "::error::Failed:$FAILED"; exit 1; fi
+
+      - name: Write, voice and render with the Claude API (manual runs only)
         id: produce
+        if: steps.plan.outputs.write == 'yes'
         env:
           TOPIC: ${{ inputs.topic }}
-        run: python -m hangar produce --topic "$TOPIC"
+        run: |
+          python -m hangar produce --topic "$TOPIC"
 
-      - name: Store the video in a release
+      - name: Store and send the API-written video
         if: steps.produce.outputs.id != ''
+        continue-on-error: true
         run: |
           ID=${{ steps.produce.outputs.id }}
           if [ -f "episodes/$ID/final.mp4" ]; then
             gh release create "$ID" "episodes/$ID/final.mp4" "episodes/$ID/preview.mp4" \
               --title "$ID" --notes-file "episodes/$ID/notes.md" --prerelease
+            python -m hangar notify "$ID"
           fi
-
-      - name: Ask for approval on WhatsApp
-        if: steps.produce.outputs.id != ''
-        continue-on-error: true
-        run: |
-          ID=${{ steps.produce.outputs.id }}
-          if [ -f "episodes/$ID/preview.mp4" ]; then python -m hangar notify "$ID"; fi
 
       - name: Tell me on WhatsApp if something failed
         if: failure()
         continue-on-error: true
-        run: python -m hangar alert "La producción falló (${{ steps.produce.outputs.id }}). Mira GitHub → Actions."
+        run: python -m hangar alert "La producción falló (${{ steps.build.outputs.failed }}${{ steps.produce.outputs.id }}). Mira GitHub → Actions."
 
       - name: Save state
-        if: always() && steps.produce.outputs.id != ''
+        if: always() && (steps.plan.outputs.queued != '' || steps.produce.outputs.id != '')
         run: |
           git config user.name "hangar-bot"
           git config user.email "hangar-bot@users.noreply.github.com"
           git add episodes topics.csv
-          git commit -m "Episode ${{ steps.produce.outputs.id }}" || exit 0
+          git commit -m "Built: ${{ steps.plan.outputs.queued }}${{ steps.produce.outputs.id }}" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
