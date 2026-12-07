@@ -3,7 +3,7 @@
 Every day this repository makes **two 45–60 s vertical videos** in neutral Spanish about aircraft maintenance, sends them to your **WhatsApp** for approval, and publishes the ones you approve on **YouTube Shorts** and **Instagram Reels**. TikTok is posted by you from your phone: the bot sends you the file and the caption.
 
 ```
- 10:31 Madrid               ~11:00–12:00            WhatsApp               20:07 / 02:07 Madrid*
+ 10:55 Madrid               ~11:30–12:30            WhatsApp               18:07 / 00:07 UTC
 ┌───────────────────┐   ┌──────────────────┐   ┌──────────────┐   ┌──────────────────────────┐
 │ Claude scheduled  │──▶│ GitHub Actions   │──▶│ preview +    │──▶│ Approve and publish      │
 │ task (your plan)  │   │ "Produce video"  │   │ ✅ Publicar  │   │ YouTube + Instagram      │
@@ -11,10 +11,10 @@ Every day this repository makes **two 45–60 s vertical videos** in neutral Spa
 │ 2. writes + fact- │   │ 4. animation     │   └──────────────┘   └──────────────────────────┘
 │    checks, pushes │   │ 5. release       │          │ tap
 └───────────────────┘   └──────────────────┘          ▼
-                                             Vercel webhook → GitHub     * 18:07 / 00:07 UTC
+                                             Vercel webhook → GitHub
 ```
 
-- **Script:** a **Claude scheduled task** on your Claude Pro plan runs once a day. It follows `prompts/daily-task.md`: takes the next two topics in `topics.csv`, writes the lines, scenes and SVG illustrations following `prompts/writer.md`, checks every fact on the web following `prompts/factcheck.md`, queues them with `python -m hangar add`, and pushes. No API key needed.
+- **Script:** a **Claude scheduled task** on your Claude Pro plan runs once a day at 10:55 Madrid time. It follows `prompts/daily-task.md`: takes the next two topics in `topics.csv`, writes the lines, scenes and SVG illustrations following `prompts/writer.md`, checks every fact on the web following `prompts/factcheck.md`, queues them with `python -m hangar add`, and pushes. No API key needed.
 - **Voice:** Chatterbox Multilingual (free, open source, MIT licence), Spanish default voice = the "A" voice you chose. Every line is transcribed with Whisper and re-recorded if words come out wrong.
 - **Animation:** drawn by code in the "blueprint" style (`hangar/render`), 1080×1920, 30 fps, word-by-word subtitles.
 - **Approval:** WhatsApp message with the video and two buttons. Approved videos go out at the next publishing slot (18:07 UTC for Spain, 00:07 UTC for Latin America).
