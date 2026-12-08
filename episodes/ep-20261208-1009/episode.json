@@ -1,0 +1,298 @@
+{
+ "format": "por_que",
+ "topic": "¿Por qué los neumáticos de los aviones se inflan con nitrógeno?",
+ "title": "¿Por qué las ruedas de un avión no llevan aire? ✈️",
+ "lines": [
+  {
+   "text": "Los neumáticos de un avión grande no llevan aire.",
+   "scene": "s1"
+  },
+  {
+   "text": "Llevan nitrógeno seco. ¿Por qué tanto cuidado?",
+   "scene": "s1"
+  },
+  {
+   "text": "Todo empieza en los frenos: en una frenada fuerte, se calientan muchísimo.",
+   "scene": "s2"
+  },
+  {
+   "text": "Con ese calor, el forro interior puede soltar gases.",
+   "scene": "s3"
+  },
+  {
+   "text": "Si dentro hay aire, hay oxígeno para que ardan.",
+   "scene": "s3"
+  },
+  {
+   "text": "Esa mezcla puede reaccionar y hacer estallar el neumático.",
+   "scene": "s4"
+  },
+  {
+   "text": "El nitrógeno es inerte: no alimenta el fuego.",
+   "scene": "s4"
+  },
+  {
+   "text": "La norma lo exige en aviones de más de 34 toneladas.",
+   "say": "La norma lo exige en aviones de más de treinta y cuatro toneladas.",
+   "scene": "s5"
+  },
+  {
+   "text": "En ruedas con freno, con un 5 % de oxígeno como máximo.",
+   "say": "En ruedas con freno, con un cinco por ciento de oxígeno como máximo.",
+   "scene": "s5"
+  },
+  {
+   "text": "Bonus: el forro se oxida menos y la rueda se corroe menos.",
+   "scene": "s6"
+  },
+  {
+   "text": "Ojo: aun con nitrógeno, la presión cambia con la temperatura.",
+   "scene": "s7"
+  },
+  {
+   "text": "Más o menos un 1 % por cada 3 °C.",
+   "say": "Más o menos un uno por ciento por cada tres grados.",
+   "scene": "s7"
+  },
+  {
+   "text": "Por eso se mide a diario, en frío y con manómetro calibrado.",
+   "scene": "s8"
+  },
+  {
+   "text": "Y la presión correcta la dice el manual del avión.",
+   "scene": "s8"
+  },
+  {
+   "text": "¿Sabías que no llevaban aire? Escríbelo en los comentarios.",
+   "scene": "s9"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Estas ruedas no llevan aire. ¿Por qué?",
+   "plane": {
+    "zone": "main_gear"
+   },
+   "badge": "?"
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "brake",
+   "title": "Frenos al rojo",
+   "marks": [
+    {
+     "x": 500,
+     "y": 560,
+     "r": 160,
+     "label": "Frenos",
+     "at": 0
+    },
+    {
+     "x": 900,
+     "y": 545,
+     "r": 90,
+     "label": "Calor",
+     "at": "1.8s",
+     "tone": "bad"
+    }
+   ]
+  },
+  "s3": {
+   "type": "svg",
+   "svg": "tire_air",
+   "title": "Dentro del neumático",
+   "marks": [
+    {
+     "x": 500,
+     "y": 285,
+     "r": 70,
+     "label": "Forro interior",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 560,
+     "y": 470,
+     "r": 95,
+     "label": "Oxígeno",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s4": {
+   "type": "split",
+   "title": "Aire o nitrógeno",
+   "left": {
+    "title": "Aire",
+    "text": "Con oxígeno: puede arder",
+    "svg": "tire_air",
+    "tone": "bad"
+   },
+   "right": {
+    "title": "Nitrógeno",
+    "text": "Inerte: no arde",
+    "svg": "tire_n2",
+    "tone": "ok"
+   }
+  },
+  "s5": {
+   "type": "rule",
+   "title": "Lo que exige la norma",
+   "rows": [
+    {
+     "left": "Aviones de más de 75 000 lb (34 t)",
+     "right": "APLICA",
+     "tone": "info"
+    },
+    {
+     "left": "Ruedas con freno",
+     "right": "NITRÓGENO",
+     "tone": "ok"
+    },
+    {
+     "left": "Oxígeno dentro",
+     "right": "MÁX. 5 %",
+     "tone": "warn"
+    }
+   ]
+  },
+  "s6": {
+   "type": "svg",
+   "svg": "tire_n2",
+   "title": "Bonus del nitrógeno",
+   "marks": [
+    {
+     "x": 500,
+     "y": 285,
+     "r": 70,
+     "label": "Menos oxidación",
+     "at": 0,
+     "tone": "ok"
+    },
+    {
+     "x": 500,
+     "y": 795,
+     "r": 80,
+     "label": "Menos corrosión",
+     "at": "1.6s",
+     "tone": "ok"
+    }
+   ]
+  },
+  "s7": {
+   "type": "number",
+   "title": "Ojo con la temperatura",
+   "value": 1,
+   "unit": "%",
+   "label": "de presión por cada 3 °C",
+   "decimals": 0,
+   "prefix": "≈"
+  },
+  "s8": {
+   "type": "steps",
+   "title": "Cómo se revisa",
+   "items": [
+    "A diario, con la rueda fría",
+    "Manómetro calibrado",
+    "Presión del manual del avión"
+   ]
+  },
+  "s9": {
+   "type": "question",
+   "text": "¿Sabías que no llevaban aire?",
+   "options": [
+    "Sí",
+    "Ni idea"
+   ]
+  }
+ },
+ "svgs": {
+  "brake": "<svg viewBox=\"0 0 1000 1000\">\n<circle cx=\"500\" cy=\"560\" r=\"330\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<circle cx=\"500\" cy=\"560\" r=\"292\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"30 22\" stroke-linecap=\"round\"/>\n<circle cx=\"500\" cy=\"560\" r=\"200\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"500\" cy=\"560\" r=\"150\" fill=\"#163E70\" stroke=\"#FF8C1A\" stroke-width=\"14\"/>\n<circle cx=\"500\" cy=\"560\" r=\"118\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\"/>\n<circle cx=\"500\" cy=\"560\" r=\"86\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"8\"/>\n<circle cx=\"500\" cy=\"560\" r=\"52\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"500\" cy=\"560\" r=\"14\" fill=\"#E6F1FF\"/>\n<g fill=\"#E6F1FF\">\n<circle cx=\"500\" cy=\"384\" r=\"10\"/><circle cx=\"652\" cy=\"472\" r=\"10\"/><circle cx=\"652\" cy=\"648\" r=\"10\"/>\n<circle cx=\"500\" cy=\"736\" r=\"10\"/><circle cx=\"348\" cy=\"648\" r=\"10\"/><circle cx=\"348\" cy=\"472\" r=\"10\"/>\n</g>\n<g fill=\"none\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M 110 640 Q 85 600 110 560 Q 135 520 110 480\" stroke=\"#FF8C1A\"/>\n<path d=\"M 890 640 Q 865 600 890 560 Q 915 520 890 480\" stroke=\"#FF8C1A\"/>\n<path d=\"M 925 600 Q 905 560 925 520 Q 940 490 925 455\" stroke=\"#EF4444\"/>\n<path d=\"M 75 600 Q 95 560 75 520 Q 60 490 75 455\" stroke=\"#EF4444\"/>\n</g>\n<line x1=\"500\" y1=\"890\" x2=\"500\" y2=\"940\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"380\" y1=\"940\" x2=\"620\" y2=\"940\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n</svg>",
+  "tire_air": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M 230 760 C 175 600 170 330 300 250 C 400 190 600 190 700 250 C 830 330 825 600 770 760 L 700 760 C 740 600 740 380 650 320 C 570 270 430 270 350 320 C 260 380 260 600 300 760 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<g stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"><line x1=\"380\" y1=\"214\" x2=\"380\" y2=\"196\"/><line x1=\"460\" y1=\"204\" x2=\"460\" y2=\"186\"/><line x1=\"540\" y1=\"204\" x2=\"540\" y2=\"186\"/><line x1=\"620\" y1=\"214\" x2=\"620\" y2=\"196\"/></g>\n<path d=\"M 300 760 C 260 600 260 380 350 320 C 430 270 570 270 650 320 C 740 380 740 600 700 760\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n<rect x=\"190\" y=\"760\" width=\"620\" height=\"70\" rx=\"14\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<polygon points=\"190,830 190,700 240,720 262,760 262,830\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<polygon points=\"810,830 810,700 760,720 738,760 738,830\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<line x1=\"500\" y1=\"830\" x2=\"500\" y2=\"900\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<line x1=\"330\" y1=\"900\" x2=\"670\" y2=\"900\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"420\" cy=\"380\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"500\" cy=\"360\" r=\"20\" fill=\"#EF4444\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"580\" cy=\"380\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"380\" cy=\"480\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"470\" cy=\"460\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"560\" cy=\"470\" r=\"20\" fill=\"#EF4444\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"630\" cy=\"500\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"400\" cy=\"590\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"500\" cy=\"560\" r=\"20\" fill=\"#EF4444\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"600\" cy=\"600\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"430\" cy=\"690\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"540\" cy=\"680\" r=\"20\" fill=\"#EF4444\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"630\" cy=\"700\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<path d=\"M 335 420 Q 355 400 345 380\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<path d=\"M 665 420 Q 645 400 655 380\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<path d=\"M 470 300 Q 490 320 480 340\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n</svg>",
+  "tire_n2": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M 230 760 C 175 600 170 330 300 250 C 400 190 600 190 700 250 C 830 330 825 600 770 760 L 700 760 C 740 600 740 380 650 320 C 570 270 430 270 350 320 C 260 380 260 600 300 760 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<g stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"><line x1=\"380\" y1=\"214\" x2=\"380\" y2=\"196\"/><line x1=\"460\" y1=\"204\" x2=\"460\" y2=\"186\"/><line x1=\"540\" y1=\"204\" x2=\"540\" y2=\"186\"/><line x1=\"620\" y1=\"214\" x2=\"620\" y2=\"196\"/></g>\n<path d=\"M 300 760 C 260 600 260 380 350 320 C 430 270 570 270 650 320 C 740 380 740 600 700 760\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n<rect x=\"190\" y=\"760\" width=\"620\" height=\"70\" rx=\"14\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<polygon points=\"190,830 190,700 240,720 262,760 262,830\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<polygon points=\"810,830 810,700 760,720 738,760 738,830\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<line x1=\"500\" y1=\"830\" x2=\"500\" y2=\"900\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<line x1=\"330\" y1=\"900\" x2=\"670\" y2=\"900\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"420\" cy=\"380\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"500\" cy=\"360\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"580\" cy=\"380\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"380\" cy=\"480\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"470\" cy=\"460\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"560\" cy=\"470\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"630\" cy=\"500\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"400\" cy=\"590\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"500\" cy=\"560\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"600\" cy=\"600\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"430\" cy=\"690\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"540\" cy=\"680\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"630\" cy=\"700\" r=\"20\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "¿Por qué las ruedas de un avión no llevan aire? ✈️",
+  "description": "En una frenada fuerte, los frenos calientan tanto la rueda que el forro interior del neumático puede soltar gases; con el oxígeno del aire, esa mezcla puede reaccionar y hacer estallar el neumático. Por eso, en aviones de transporte de más de 75 000 lb (unas 34 t), las ruedas con freno se inflan con nitrógeno seco u otro gas inerte, con un máximo del 5 % de oxígeno (14 CFR 25.733 y CS 25.733). Ojo: la presión sigue cambiando con la temperatura (cerca de un 1 % por cada 3 °C), por eso se mide en frío.\n\nSimplificado para el video: la norma tiene excepciones y cada avión tiene su procedimiento; la presión, el gas y los intervalos salen siempre del manual del avión y del fabricante del neumático.\nFuentes: 14 CFR 25.733(e); FAA AC 20-97B; FAA AD 87-08-09 (citada en la AC 20-97B); Michelin Aircraft Tire Care and Service Manual (2021); Bridgestone Aircraft Tire Care & Maintenance.",
+  "instagram": "Las ruedas de un avión grande no llevan aire. ✈️\n\n🔥 En una frenada fuerte, frenos y rueda se calientan muchísimo\n💨 El forro interior puede soltar gases\n⚠️ Con el oxígeno del aire, la mezcla puede reaccionar y estallar\n🧪 El nitrógeno es inerte: no alimenta el fuego\n📏 Norma: máximo 5 % de oxígeno en ruedas con freno (aviones de más de 34 t)\n🌡️ Aun así, la presión cambia ~1 % cada 3 °C: se mide en frío\n\n¿Sabías que no llevaban aire? 👇\n\nSimplificado para el video: manda siempre el manual del avión.\nFuentes: 14 CFR 25.733(e), FAA AC 20-97B, Michelin y Bridgestone (manuales de neumáticos).\n\n#aviacion #mantenimientoaeronautico #avgeek #part66 #tma",
+  "tiktok": "Las ruedas de un avión grande no llevan aire: llevan nitrógeno. ¿Por qué? 🔥 #aviacion #avgeek #mantenimientoaeronautico #tma",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#part66",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En aviones de más de 75 000 lb de peso máximo de despegue, los neumáticos de ruedas con freno deben inflarse con nitrógeno seco u otro gas inerte, con no más de un 5 % de oxígeno en volumen (con excepciones si el forro no produce gas volátil o hay medios para limitar la temperatura).",
+   "source": "14 CFR 25.733(e); Michelin CSM 2021 p.50 (cita FAR y CS 25.733)"
+  },
+  {
+   "claim": "El forro del neumático puede producir gases volátiles al calentarse; con el oxígeno del aire puede haber una reacción química explosiva.",
+   "source": "14 CFR 25.733(e); FAA AC 20-97B §3d (AD 87-08-09: 'potential explosive chemical reactions in tires caused by the mixture of atmospheric oxygen and volatile gases')"
+  },
+  {
+   "claim": "El nitrógeno es inerte y no mantiene la combustión.",
+   "source": "Aviation Pros, 'Pressure: A critical factor in tire life' (2003)"
+  },
+  {
+   "claim": "El nitrógeno reduce la oxidación del forro interior y ayuda contra la corrosión de la rueda.",
+   "source": "Bridgestone Aircraft Tire Care & Maintenance §4A; Aviation Pros (2003)"
+  },
+  {
+   "claim": "Un cambio de temperatura de ±5 °F (unos 3 °C) altera la presión cerca de un 1 %.",
+   "source": "FAA AC 20-97B §5a(3)(c); Aviation Pros (2003)"
+  },
+  {
+   "claim": "La presión se revisa a diario, con manómetro calibrado y con el conjunto en frío; la presión de servicio sale del manual del avión.",
+   "source": "FAA AC 20-97B §5b(1)-(2); Michelin CSM 2021 p.60"
+  }
+ ],
+ "sources": [
+  "14 CFR 25.733 Tires (eCFR / Cornell LII)",
+  "FAA Advisory Circular 20-97B, Aircraft Tire Maintenance and Operational Practices",
+  "Michelin Aircraft Tire Care and Service Manual MAT-CSM 32-45-01 (2021)",
+  "Bridgestone Aircraft Tire Care & Maintenance",
+  "Aviation Pros, Pressure: A critical factor in tire life (2003)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "14 CFR § 25.733 Tires (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.733"
+   },
+   {
+    "title": "FAA AC 20-97B Aircraft Tire Maintenance and Operational Practices",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC20-97B.pdf"
+   },
+   {
+    "title": "Michelin Aircraft Tire Care and Service Manual (2021)",
+    "url": "https://www.faasafety.gov/files/gslac/courses/content/269/1100/Michelin%20ALC-269%20CSM%202021.pdf"
+   },
+   {
+    "title": "Bridgestone Aircraft Tire Care & Maintenance",
+    "url": "https://bridgestone.com/products/aircraft/candm/care_win02.html"
+   },
+   {
+    "title": "Bridgestone Aircraft Tire Care & Maintenance manual 2022 (pp. 39-53)",
+    "url": "https://bridgestone.com/products/aircraft/candm/pdf/BS_AC_Manual_2022_P.39-53.pdf"
+   },
+   {
+    "title": "Aviation Pros: Pressure, a critical factor in tire life (2003)",
+    "url": "https://www.aviationpros.com/home/article/10387224/pressure-a-critical-factor-in-tire-life"
+   },
+   {
+    "title": "Goodyear Aviation Tire Care (2024)",
+    "url": "https://goodyearaviation.com/resources/pdf/aviation-tire-care-2024.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261208-1009",
+ "flags": []
+}

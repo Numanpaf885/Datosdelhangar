@@ -1,7 +1,7 @@
 id,format,topic,angle,status,episode
 t001,apto_no_apto,Falta un descargador de estática en el borde de salida,"Para qué sirven, cómo se revisan y qué dice la lista de desviaciones",used,sample-descargadores
-t002,por_que,¿Por qué los neumáticos de los aviones se inflan con nitrógeno?,"No arde, no lleva humedad y su presión cambia menos con el frío y el calor",todo,
-t003,caso_real,Aeroperú 603 (1996): cinta adhesiva olvidada en los puertos estáticos,"Lavado del avión, instrumentos que mienten, por qué hoy se usan tapas con cinta roja",todo,
+t002,por_que,¿Por qué los neumáticos de los aviones se inflan con nitrógeno?,"No arde, no lleva humedad y su presión cambia menos con el frío y el calor",used,ep-20261208-1009
+t003,caso_real,Aeroperú 603 (1996): cinta adhesiva olvidada en los puertos estáticos,"Lavado del avión, instrumentos que mienten, por qué hoy se usan tapas con cinta roja",used,ep-20261208-1010
 t004,asi_se_hace,Cómo se lava un motor a reacción por dentro,"Suciedad en el compresor, consumo y temperatura de escape",todo,
 t005,pieza_pequena,Los generadores de vórtices: las aletitas encima del ala,"Qué hacen con el aire y qué pasa si falta alguno",todo,
 t006,apto_no_apto,Una abolladura en el borde de ataque de un álabe del fan,"Límites del manual del motor, pulido (blending) y cuándo se cambia",todo,

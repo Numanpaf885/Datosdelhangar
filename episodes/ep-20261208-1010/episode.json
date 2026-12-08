@@ -1,0 +1,271 @@
+{
+ "format": "caso_real",
+ "topic": "Aeroperú 603 (1996): cinta adhesiva olvidada en los puertos estáticos",
+ "title": "Una cinta olvidada dejó a ciegas a un Boeing 757",
+ "lines": [
+  {
+   "text": "Una cinta olvidada dejó a ciegas a un Boeing 757.",
+   "say": "Una cinta olvidada dejó a ciegas a un Boeing siete cinco siete.",
+   "scene": "s1"
+  },
+  {
+   "text": "Vuelo 603 de Aeroperú, de Lima a Santiago, octubre de 1996.",
+   "say": "Vuelo seiscientos tres de Aeroperú, de Lima a Santiago, octubre de mil novecientos noventa y seis.",
+   "scene": "s2"
+  },
+  {
+   "text": "Estos agujeritos son los puertos estáticos.",
+   "scene": "s3"
+  },
+  {
+   "text": "Miden la presión del aire, base de altitud y velocidad.",
+   "scene": "s3"
+  },
+  {
+   "text": "Para pulir el avión, taparon esos puertos con cinta.",
+   "scene": "s4"
+  },
+  {
+   "text": "Nadie la quitó, y en el prevuelo nadie la vio.",
+   "scene": "s4"
+  },
+  {
+   "text": "Ya volando, de noche y sobre el mar, empezó la confusión.",
+   "scene": "s5"
+  },
+  {
+   "text": "Velocidad y altitud no cuadraban.",
+   "scene": "s5"
+  },
+  {
+   "text": "Sonaban a la vez alarmas de exceso de velocidad y de pérdida.",
+   "scene": "s5"
+  },
+  {
+   "text": "Los pilotos creían volar a unos 9700 pies.",
+   "say": "Los pilotos creían volar a unos nueve mil setecientos pies.",
+   "scene": "s6"
+  },
+  {
+   "text": "El controlador, por radar, les confirmaba esa altitud.",
+   "scene": "s6"
+  },
+  {
+   "text": "Iban mucho más bajo. A la media hora, cayeron al mar.",
+   "scene": "s6"
+  },
+  {
+   "text": "Según el informe: mantenimiento no retiró la cinta y la tripulación no la detectó.",
+   "scene": "s7"
+  },
+  {
+   "text": "Pidió tapas llamativas; la NTSB, banderolas bien visibles.",
+   "scene": "s7"
+  },
+  {
+   "text": "Y prevuelos que nombren los puertos estáticos.",
+   "scene": "s7"
+  },
+  {
+   "text": "¿Cómo controlan las tapas en tu hangar? Cuéntalo abajo.",
+   "scene": "s8"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Una cinta olvidada dejó a ciegas a un 757",
+   "plane": {
+    "zone": "static_port"
+   },
+   "badge": "!"
+  },
+  "s2": {
+   "type": "case",
+   "date": "2 oct. 1996",
+   "place": "Frente a Lima, Perú",
+   "aircraft": "Boeing 757-200 · Aeroperú 603",
+   "detail": "70 a bordo, sin sobrevivientes",
+   "ref": "Informe final, DGTA del Perú (1996)"
+  },
+  "s3": {
+   "type": "plane",
+   "title": "Puertos estáticos",
+   "zone": "static_port",
+   "label": "Puerto estático",
+   "zoom": 1.8
+  },
+  "s4": {
+   "type": "svg",
+   "svg": "ports",
+   "title": "Tapados con cinta",
+   "marks": [
+    {
+     "x": 300,
+     "y": 500,
+     "r": 120,
+     "label": "Cinta adhesiva",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 700,
+     "y": 500,
+     "r": 120,
+     "label": "Nadie la quitó",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s5": {
+   "type": "svg",
+   "svg": "gauges",
+   "title": "Instrumentos que mienten",
+   "marks": [
+    {
+     "x": 280,
+     "y": 560,
+     "r": 210,
+     "label": "Velocidad",
+     "at": 1,
+     "tone": "warn"
+    },
+    {
+     "x": 720,
+     "y": 560,
+     "r": 210,
+     "label": "Altitud",
+     "at": 1,
+     "tone": "warn"
+    },
+    {
+     "x": 500,
+     "y": 890,
+     "r": 80,
+     "label": "Alarmas",
+     "at": 2,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s6": {
+   "type": "number",
+   "title": "Lo que creían",
+   "value": 9700,
+   "unit": "pies",
+   "label": "altitud que marcaban los instrumentos",
+   "decimals": 0
+  },
+  "s7": {
+   "type": "steps",
+   "title": "Lo que dijo el informe",
+   "items": [
+    "Cinta sin retirar ni detectar",
+    "Tapas llamativas, con banderola",
+    "Prevuelo: revisar puertos estáticos"
+   ]
+  },
+  "s8": {
+   "type": "question",
+   "text": "¿Cómo controlan las tapas en tu hangar?"
+  }
+ },
+ "svgs": {
+  "ports": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"80\" y=\"230\" width=\"840\" height=\"540\" rx=\"30\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<line x1=\"80\" y1=\"320\" x2=\"920\" y2=\"320\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-dasharray=\"2 30\" stroke-linecap=\"round\"/>\n<line x1=\"80\" y1=\"680\" x2=\"920\" y2=\"680\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-dasharray=\"2 30\" stroke-linecap=\"round\"/>\n<line x1=\"180\" y1=\"230\" x2=\"180\" y2=\"770\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<line x1=\"820\" y1=\"230\" x2=\"820\" y2=\"770\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<circle cx=\"300\" cy=\"500\" r=\"92\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"500\" cy=\"500\" r=\"92\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"700\" cy=\"500\" r=\"92\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<g fill=\"#0B1F3A\" stroke=\"#9DBEE3\" stroke-width=\"5\">\n<circle cx=\"300\" cy=\"500\" r=\"12\"/><circle cx=\"270\" cy=\"470\" r=\"12\"/><circle cx=\"330\" cy=\"470\" r=\"12\"/><circle cx=\"270\" cy=\"530\" r=\"12\"/><circle cx=\"330\" cy=\"530\" r=\"12\"/>\n<circle cx=\"500\" cy=\"500\" r=\"12\"/><circle cx=\"470\" cy=\"470\" r=\"12\"/><circle cx=\"530\" cy=\"470\" r=\"12\"/><circle cx=\"470\" cy=\"530\" r=\"12\"/><circle cx=\"530\" cy=\"530\" r=\"12\"/>\n<circle cx=\"700\" cy=\"500\" r=\"12\"/><circle cx=\"670\" cy=\"470\" r=\"12\"/><circle cx=\"730\" cy=\"470\" r=\"12\"/><circle cx=\"670\" cy=\"530\" r=\"12\"/><circle cx=\"730\" cy=\"530\" r=\"12\"/>\n</g>\n<g fill=\"#FF8C1A\" fill-opacity=\"0.82\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\">\n<polygon points=\"190,452 402,414 412,546 200,584\"/>\n<polygon points=\"390,452 602,414 612,546 400,584\"/>\n<polygon points=\"590,452 802,414 812,546 600,584\"/>\n</g>\n</svg>",
+  "gauges": "<svg viewBox=\"0 0 1000 1000\">\n<circle cx=\"280\" cy=\"560\" r=\"200\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<circle cx=\"720\" cy=\"560\" r=\"200\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<g stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\">\n<line x1=\"280\" y1=\"385\" x2=\"280\" y2=\"415\"/><line x1=\"404\" y1=\"436\" x2=\"383\" y2=\"457\"/><line x1=\"455\" y1=\"560\" x2=\"425\" y2=\"560\"/>\n<line x1=\"404\" y1=\"684\" x2=\"383\" y2=\"663\"/><line x1=\"280\" y1=\"735\" x2=\"280\" y2=\"705\"/><line x1=\"156\" y1=\"684\" x2=\"177\" y2=\"663\"/>\n<line x1=\"105\" y1=\"560\" x2=\"135\" y2=\"560\"/><line x1=\"156\" y1=\"436\" x2=\"177\" y2=\"457\"/>\n<line x1=\"720\" y1=\"385\" x2=\"720\" y2=\"415\"/><line x1=\"844\" y1=\"436\" x2=\"823\" y2=\"457\"/><line x1=\"895\" y1=\"560\" x2=\"865\" y2=\"560\"/>\n<line x1=\"844\" y1=\"684\" x2=\"823\" y2=\"663\"/><line x1=\"720\" y1=\"735\" x2=\"720\" y2=\"705\"/><line x1=\"596\" y1=\"684\" x2=\"617\" y2=\"663\"/>\n<line x1=\"545\" y1=\"560\" x2=\"575\" y2=\"560\"/><line x1=\"596\" y1=\"436\" x2=\"617\" y2=\"457\"/>\n</g>\n<path d=\"M 280 390 A 170 170 0 0 1 427 475\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n<line x1=\"280\" y1=\"560\" x2=\"400\" y2=\"450\" stroke=\"#FF8C1A\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n<line x1=\"720\" y1=\"560\" x2=\"650\" y2=\"410\" stroke=\"#FF8C1A\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n<line x1=\"720\" y1=\"560\" x2=\"790\" y2=\"480\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"280\" cy=\"560\" r=\"22\" fill=\"#E6F1FF\"/>\n<circle cx=\"720\" cy=\"560\" r=\"22\" fill=\"#E6F1FF\"/>\n<rect x=\"300\" y=\"850\" width=\"180\" height=\"80\" rx=\"18\" fill=\"#EF4444\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<rect x=\"520\" y=\"850\" width=\"180\" height=\"80\" rx=\"18\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "Una cinta olvidada dejó a ciegas a un Boeing 757 | Aeroperú 603",
+  "description": "El 2 de octubre de 1996, el Boeing 757 del vuelo 603 de Aeroperú despegó de Lima rumbo a Santiago de Chile con los tres puertos estáticos del lado izquierdo tapados con cinta adhesiva, puesta para protegerlos durante el pulido. Sin presión estática real, altitud y velocidad eran falsas y las alarmas se contradecían; unos 29 minutos después, el avión cayó al Pacífico y murieron las 70 personas a bordo. El informe pidió tapas llamativas para estos trabajos y revisiones prevuelo que mencionen los puertos estáticos.\n\nSimplificado para el video: el informe señala como causa principal el error de mantenimiento, junto con errores de la tripulación; aquí resumimos solo la parte de mantenimiento.\nFuentes: Informe final del accidente del Boeing 757-200 de Aeroperú (Dirección General de Transporte Aéreo, Perú, diciembre de 1996; traducción en SKYbrary); NTSB, recomendación sobre tapas de puertos estáticos (Flight International, 1996); FAA Pilot's Handbook of Aeronautical Knowledge, cap. 8.",
+  "instagram": "Una cinta olvidada dejó a ciegas a un Boeing 757.\n\n🗓️ 2 de octubre de 1996, Aeroperú 603, Lima → Santiago\n🩹 Los puertos estáticos quedaron tapados con cinta tras el pulido\n📉 Altitud y velocidad falsas, alarmas contradictorias\n🌊 Cerca de media hora después, el avión cayó al mar: 70 víctimas\n🚩 Lección: tapas llamativas, con banderola, y prevuelo que revise los puertos\n\n¿Cómo controlan las tapas en tu hangar? 👇\n\nSimplificado para el video: el informe también señala errores de la tripulación.\nFuentes: Informe final (DGTA Perú, 1996), NTSB, FAA PHAK cap. 8.\n\n#aviacion #mantenimientoaeronautico #avgeek #seguridadaerea #tma",
+  "tiktok": "Una cinta olvidada en los puertos estáticos dejó a ciegas a un Boeing 757. Aeroperú 603 🩹 #aviacion #avgeek #tma #mantenimientoaeronautico",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#seguridadaerea",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 2 de octubre de 1996, el Boeing 757-200 del vuelo 603 de Aeroperú despegó de Lima a las 00:42 hora local (05:42 UTC) rumbo a Santiago de Chile.",
+   "source": "Informe final DGTA Perú (trad. SKYbrary); Aviation Safety Network"
+  },
+  {
+   "claim": "Había 70 personas a bordo (61 pasajeros y 9 tripulantes) y ninguna sobrevivió.",
+   "source": "Informe final DGTA Perú, secciones 1, 2 y 10"
+  },
+  {
+   "claim": "Los tres puertos estáticos del lado izquierdo aparecieron cubiertos con cinta adhesiva (masking tape), colocada para protegerlos durante el pulido.",
+   "source": "Informe final DGTA Perú, 16.b y 19.a.1"
+  },
+  {
+   "claim": "La cinta no se detectó en la liberación del avión ni en la inspección prevuelo de la tripulación.",
+   "source": "Informe final DGTA Perú, III.1.a.4 y III.3.a"
+  },
+  {
+   "claim": "El altímetro, el variómetro y el anemómetro usan la presión estática; un bloqueo de los puertos estáticos causa errores en ellos.",
+   "source": "FAA Pilot's Handbook of Aeronautical Knowledge, cap. 8"
+  },
+  {
+   "claim": "Sonaron las alarmas de exceso de velocidad y el vibrador de palanca (pérdida) en el mismo periodo; la tripulación recibió además avisos de 'rudder ratio' y 'mach speed trim'.",
+   "source": "Informe final DGTA Perú, 21 b.4, b.9, b.10 y b.13"
+  },
+  {
+   "claim": "La tripulación creía volar a 9700 pies y el control de aproximación, por el radar, confirmó esa altitud.",
+   "source": "Informe final DGTA Perú, sección 13 (u) y (v)"
+  },
+  {
+   "claim": "El impacto final con el mar fue a las 06:11:38 UTC, unos 29 minutos después del despegue.",
+   "source": "Informe final DGTA Perú"
+  },
+  {
+   "claim": "Causa probable: error del personal de mantenimiento, que no retiró la cinta protectora de los puertos estáticos, junto con errores de la tripulación.",
+   "source": "Informe final DGTA Perú, III.3.a"
+  },
+  {
+   "claim": "El informe recomendó tapas llamativas para proteger los puertos estáticos en trabajos de mantenimiento y pulido, y revisiones prevuelo mejor documentadas que mencionen los puertos estáticos.",
+   "source": "Informe final DGTA Perú, IV.1.c y IV.2.b"
+  },
+  {
+   "claim": "La NTSB recomendó que las tapas de los puertos estáticos usadas en mantenimiento lleven banderolas de aviso bien visibles.",
+   "source": "Flight International / FlightGlobal, 'Aero Peru crash prompts NTSB action' (1996)"
+  }
+ ],
+ "sources": [
+  "Informe final: Accident of the Boeing 757-200 aircraft operated by Aeroperú, DGTA Perú, diciembre de 1996 (traducción, SKYbrary)",
+  "FlightGlobal: Aero Peru crash prompts NTSB action (1996)",
+  "FAA Pilot's Handbook of Aeronautical Knowledge, cap. 8 Flight Instruments",
+  "Aviation Safety Network, Boeing 757-23A N52AW, 2 Oct 1996"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "Informe final Aeroperú 603 (DGTA Perú, 1996), traducción en SKYbrary",
+    "url": "https://skybrary.aero/sites/default/files/bookshelf/1719.pdf"
+   },
+   {
+    "title": "FlightGlobal: Aero Peru crash prompts NTSB action",
+    "url": "https://flightglobal.com/aero-peru-crash-prompts-ntsb-action/4614.article"
+   },
+   {
+    "title": "FAA PHAK cap. 8 Flight Instruments",
+    "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+   },
+   {
+    "title": "Aviation Safety Network: Boeing 757-23A N52AW",
+    "url": "https://aviation-safety.net/wikibase/324365"
+   },
+   {
+    "title": "Wikipedia: Aeroperú Flight 603",
+    "url": "https://en.wikipedia.org/wiki/Aeroper%C3%BA_Flight_603"
+   }
+  ]
+ },
+ "id": "ep-20261208-1010",
+ "flags": []
+}
