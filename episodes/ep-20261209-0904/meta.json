@@ -1,6 +1,6 @@
 {
  "id": "ep-20261209-0904",
- "status": "pending",
+ "status": "published",
  "created": "2026-12-09T09:03:27Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t005",
@@ -20,6 +20,11 @@
    "url": "",
    "privacy": "private",
    "note": "Subido a YouTube el 9 dic. 2026 (prueba); el id no se guardó: está en YouTube Studio."
+  },
+  "instagram": {
+   "id": "18156062566524997",
+   "url": "https://www.instagram.com/reel/DgvU2MgKmpc/"
   }
- }
+ },
+ "published_at": "2026-12-09T19:26:33Z"
 }
