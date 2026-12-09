@@ -5,6 +5,11 @@ name: Check keys
 # the WhatsApp test number's name, and whether the YouTube login works. No key is ever printed.
 on:
   workflow_dispatch:
+    inputs:
+      waba_id:
+        description: "Optional: WhatsApp Business Account ID (Meta app -> WhatsApp -> API Setup) to check the webhook link"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -17,7 +22,7 @@ jobs:
       WA_PHONE_NUMBER_ID: ${{ secrets.WA_PHONE_NUMBER_ID }}
       WA_TO: ${{ secrets.WA_TO }}
       WA_TEMPLATE: ${{ secrets.WA_TEMPLATE }}
-      WA_WABA_ID: ${{ secrets.WA_WABA_ID }}   # optional: only if the token can't tell which WhatsApp account it has
+      WA_WABA_ID: ${{ inputs.waba_id || secrets.WA_WABA_ID }}   # optional: when the token can't tell its WhatsApp account
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -99,8 +104,8 @@ jobs:
               if not wabas:
                   ok = False
                   print("Webhook: PROBLEM, could not find the WhatsApp Business Account of the token. "
-                        "Copy the 'WhatsApp Business Account ID' from Meta app -> WhatsApp -> API Setup, "
-                        "save it as the secret WA_WABA_ID and run this again.")
+                        "Copy the 'WhatsApp Business Account ID' from Meta app -> WhatsApp -> API Setup and run this "
+                        "again with it in the waba_id box (or save it as the secret WA_WABA_ID).")
               for w in wabas:
                   url = f"https://graph.facebook.com/v23.0/{w}/subscribed_apps"
                   code, j = call(url, headers=auth)
