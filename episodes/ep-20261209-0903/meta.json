@@ -1,9 +1,17 @@
 {
  "id": "ep-20261209-0903",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-09T09:03:27Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t004",
  "topic": "Cómo se lava un motor a reacción por dentro",
- "title": "Así se lava un motor a reacción… por dentro"
+ "title": "Así se lava un motor a reacción… por dentro",
+ "build_started": "2026-12-09T09:05:05Z",
+ "format": "asi_se_hace",
+ "flags": [
+  "Voz línea 5: se oye «Un álabel limpio y ya viene el aire.» (esperado «Un álabe limpio guía bien el aire.»)"
+ ],
+ "seconds": 52.2,
+ "rendered": "2026-12-09T09:17:07Z",
+ "notified": "2026-12-09T09:17:15Z"
 }

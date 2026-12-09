@@ -1,9 +1,17 @@
 {
  "id": "ep-20261209-0904",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-09T09:03:27Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t005",
  "topic": "Los generadores de vórtices: las aletitas encima del ala",
- "title": "¿Para qué sirven estas aletitas encima del ala?"
+ "title": "¿Para qué sirven estas aletitas encima del ala?",
+ "build_started": "2026-12-09T09:17:15Z",
+ "format": "pieza_pequena",
+ "flags": [
+  "Voz línea 3: se oye «pegada a la la viaja una capa de aire lento, la capa límite.» (esperado «Pegada al ala viaja una capa de aire lento: la capa límite.»)"
+ ],
+ "seconds": 49.3,
+ "rendered": "2026-12-09T09:25:48Z",
+ "notified": "2026-12-09T09:25:56Z"
 }
