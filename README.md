@@ -1,5 +1,9 @@
 # Datos del Hangar — automatic aviation-maintenance Shorts
 
+> **Privacy Policy:** [PRIVACY.md](PRIVACY.md) · **Terms of Service:** [TERMS.md](TERMS.md)
+>
+> This tool uses **YouTube API Services** (`videos.insert` only, scope `youtube.upload`) to upload approved videos to its owner's channel, [Datos del Hangar](https://www.youtube.com/@datosdelhangar). By using it you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms); see also the [Google Privacy Policy](http://www.google.com/policies/privacy). Revoke access at any time at [Google security settings](https://security.google.com/settings/security/permissions). The upload code is in [`hangar/publish/youtube.py`](hangar/publish/youtube.py).
+
 Every day this repository makes **two 45–60 s vertical videos** in neutral Spanish about aircraft maintenance, sends them to your **WhatsApp** for approval, and publishes the ones you approve on **YouTube Shorts** and **Instagram Reels**. TikTok is posted by you from your phone: the bot sends you the file and the caption.
 
 ```

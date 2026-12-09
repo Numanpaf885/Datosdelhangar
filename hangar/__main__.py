@@ -219,6 +219,28 @@ def fetch_video(eid):
     return path
 
 
+def purge_api_data(days=30):
+    """YouTube API Services policy: stored API data is kept at most 30 days.
+    The only API data this tool keeps is the id/link of each video it uploaded; drop it after `days`."""
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+    for eid in sorted(os.listdir(EP)) if os.path.isdir(EP) else []:
+        m = meta(eid)
+        yt = m.get("published", {}).get("youtube")
+        when = m.get("published_at")
+        if not yt or yt.get("removed") or not when:
+            continue
+        try:
+            published = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=dt.timezone.utc)
+        if published < cutoff:
+            m["published"]["youtube"] = {"removed": True, "removed_at": now()}
+            save_meta(eid, m)
+            log(f"{eid}: YouTube video id removed after {days} days")
+
+
 def publish(eid):
     from .publish import instagram, youtube
     cfg = config.load()
@@ -296,6 +318,7 @@ def cmd_event(args):
     elif name == "schedule":
         action = "publish_next"
     log(f"event={name} action={action} episode={eid}")
+    purge_api_data()
 
     if action in ("approve", "skip"):
         if not eid or not os.path.isdir(ep_dir(eid)):
