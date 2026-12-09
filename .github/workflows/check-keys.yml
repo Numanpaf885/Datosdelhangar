@@ -81,12 +81,26 @@ jobs:
               app_id, app_name = d.get("app_id"), d.get("application") or "your app"
               wabas = sorted({t for s in d.get("granular_scopes", []) if s.get("scope", "").startswith("whatsapp_business")
                               for t in s.get("target_ids", [])})
+              print(f"Token app: {app_name}; permissions: "
+                    + (", ".join(sorted(s.get('scope', '?') + ('' if s.get('target_ids') else ' (all assets)')
+                                        for s in d.get('granular_scopes', []))) or "none listed"))
+              if not wabas:  # find it through the business that owns the token: the WABA whose numbers include ours
+                  code, b = call("https://graph.facebook.com/v23.0/me/businesses?fields=id", headers=auth)
+                  for biz in b.get("data", []) if code == 200 else []:
+                      for edge in ("owned_whatsapp_business_accounts", "client_whatsapp_business_accounts"):
+                          c2, wl = call(f"https://graph.facebook.com/v23.0/{biz['id']}/{edge}?fields=id", headers=auth)
+                          for w in wl.get("data", []) if c2 == 200 else []:
+                              c3, pn = call(f"https://graph.facebook.com/v23.0/{w['id']}/phone_numbers?fields=id",
+                                            headers=auth)
+                              if any(p.get("id") == env("WA_PHONE_NUMBER_ID") for p in pn.get("data", [])):
+                                  wabas.append(w["id"])
               if env("WA_WABA_ID"):
                   wabas = [env("WA_WABA_ID")]
               if not wabas:
                   ok = False
-                  print(f"Webhook: PROBLEM, could not find the WhatsApp Business Account of the token ({code}: {err(j)}). "
-                        "Add its id as the secret WA_WABA_ID (Meta app -> WhatsApp -> API Setup) and run this again.")
+                  print("Webhook: PROBLEM, could not find the WhatsApp Business Account of the token. "
+                        "Copy the 'WhatsApp Business Account ID' from Meta app -> WhatsApp -> API Setup, "
+                        "save it as the secret WA_WABA_ID and run this again.")
               for w in wabas:
                   url = f"https://graph.facebook.com/v23.0/{w}/subscribed_apps"
                   code, j = call(url, headers=auth)
