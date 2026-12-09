@@ -13,5 +13,13 @@
  ],
  "seconds": 49.3,
  "rendered": "2026-12-09T09:25:48Z",
- "notified": "2026-12-09T09:25:56Z"
+ "notified": "2026-12-09T09:25:56Z",
+ "published": {
+  "youtube": {
+   "id": "",
+   "url": "",
+   "privacy": "private",
+   "note": "Subido a YouTube el 9 dic. 2026 (prueba); el id no se guardó: está en YouTube Studio."
+  }
+ }
 }

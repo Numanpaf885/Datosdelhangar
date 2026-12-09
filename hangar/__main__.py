@@ -252,12 +252,13 @@ def publish(eid):
     if cfg["publish"]["youtube"].get("enabled") and "youtube" not in res:
         try:
             res["youtube"] = youtube.upload(path, ep, cfg, log)
-        except Exception as e:  # noqa: BLE001
+        # SystemExit too (a missing secret raises it): otherwise a finished upload is never recorded
+        except (Exception, SystemExit) as e:  # noqa: BLE001
             errors.append(f"YouTube: {e}")
     if cfg["publish"]["instagram"].get("enabled") and "instagram" not in res:
         try:
             res["instagram"] = instagram.upload(path, ep, cfg, log)
-        except Exception as e:  # noqa: BLE001
+        except (Exception, SystemExit) as e:  # noqa: BLE001
             errors.append(f"Instagram: {e}")
     m["published"] = res
     m["status"] = "published" if not errors else ("partial" if res else "failed")

@@ -11,5 +11,13 @@
  "flags": [],
  "seconds": 47.2,
  "rendered": "2026-12-09T10:36:43Z",
- "notified": "2026-12-09T10:36:51Z"
+ "notified": "2026-12-09T10:36:51Z",
+ "published": {
+  "youtube": {
+   "id": "",
+   "url": "",
+   "privacy": "private",
+   "note": "Subido a YouTube el 9 dic. 2026 (prueba); el id no se guardó: está en YouTube Studio."
+  }
+ }
 }
