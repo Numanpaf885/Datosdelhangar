@@ -1,0 +1,7 @@
+**¿Por qué no hay ventanillas cuadradas en los aviones?**
+
+Cada vuelo presuriza y despresuriza el fuselaje, y ese ciclo repetido fatiga el metal; las esquinas cerradas concentran la tensión y por ahí empiezan las grietas. En 1954 se perdieron dos de Havilland Comet, el primer reactor de pasajeros, y en el ensayo en tanque de agua de otro Comet el fuselaje se rompió tras unos 3000 ciclos por la esquina de una escotilla de emergencia. Por eso las aberturas del fuselaje se hacen con curvas amplias, y el manual del técnico de la FAA pide que los recortes de reparación sean circulares u ovalados o, si son rectangulares, con esquinas de al menos media pulgada (unos 13 mm) de radio.
+
+Simplificado para el video: en el accidente de Elba la rotura empezó junto a la abertura de una antena del techo (ADF) y el origen del de Nápoles nunca se encontró; las ventanillas del Comet ya tenían las esquinas algo redondeadas, y en los ensayos posteriores las grietas nacieron en agujeros de remaches junto a ellas. El agujero de parada no es una reparación por sí solo: el método, la broca y los límites salen siempre del manual de reparaciones estructurales (SRM) del avión.
+Fuentes: FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, cap. 1 y 4; FAA Lessons Learned, de Havilland Comet 1; informe del Tribunal de Investigación (Reino Unido, 1955); Ministry of Aviation R&M 3248 (fatiga del fuselaje del Comet 1).
+

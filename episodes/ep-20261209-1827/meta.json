@@ -1,9 +1,18 @@
 {
  "id": "ep-20261209-1827",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-09T18:26:29Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t009",
  "topic": "Aloha 243 (1988): el techo que se abrió en pleno vuelo",
- "title": "Perdió el techo a 24 000 pies y aterrizó"
+ "title": "Perdió el techo a 24 000 pies y aterrizó",
+ "build_started": "2026-12-09T18:36:10Z",
+ "format": "caso_real",
+ "flags": [
+  "Voz línea 5: se oye «El Boeing 737 tenía 19 años y 89.680 ciclos.» (esperado «El Boeing siete tres siete tenía diecinueve años y ochenta y nueve mil seiscientos ochenta ciclos.»)",
+  "Voz línea 13: se oye «Así nació el programa de aviones envejecidos de la FAA.» (esperado «Así nació el programa de aviones envejecidos de la efe a a.»)"
+ ],
+ "seconds": 55.1,
+ "rendered": "2026-12-09T18:44:26Z",
+ "notified": "2026-12-09T18:44:33Z"
 }

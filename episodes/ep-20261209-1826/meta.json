@@ -1,9 +1,15 @@
 {
  "id": "ep-20261209-1826",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-09T18:26:25Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t008",
  "topic": "¿Por qué las ventanillas de los aviones tienen las esquinas redondeadas?",
- "title": "¿Por qué no hay ventanillas cuadradas en los aviones?"
+ "title": "¿Por qué no hay ventanillas cuadradas en los aviones?",
+ "build_started": "2026-12-09T18:29:41Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 50.7,
+ "rendered": "2026-12-09T18:35:59Z",
+ "notified": "2026-12-09T18:36:10Z"
 }
