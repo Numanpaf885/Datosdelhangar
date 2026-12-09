@@ -166,6 +166,10 @@ def pick_music(seed):
     return tracks[h % len(tracks)]
 
 
+# Instagram Reels spec: moov atom at the front of the file and no edit lists (audio AAC, 128 kbps)
+IG_SAFE = ["-movflags", "+faststart", "-use_editlist", "0"]
+
+
 def mux(video_path, voice_path, out_path, seed, music_volume=0.10):
     music = pick_music(seed)
     tmp = out_path + ".tmp.mp4"
@@ -174,12 +178,12 @@ def mux(video_path, voice_path, out_path, seed, music_volume=0.10):
                "-filter_complex",
                f"[2:a]volume={music_volume}[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,"
                "apad,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-               "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
-               "-shortest", tmp]
+               "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
+               "-shortest", *IG_SAFE, tmp]
     else:
         cmd = ["ffmpeg", "-v", "error", "-y", "-i", video_path, "-i", voice_path, "-filter_complex",
                "[1:a]apad,loudnorm=I=-14:TP=-1.5:LRA=11[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
-               "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", tmp]
+               "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-shortest", *IG_SAFE, tmp]
     subprocess.run(cmd, check=True)
     os.replace(tmp, out_path)
 

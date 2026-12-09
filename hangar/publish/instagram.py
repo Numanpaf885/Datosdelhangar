@@ -5,11 +5,41 @@ professional account id (run Actions -> Check keys to find it). The video file i
 with a resumable upload session on rupload.facebook.com, so no public hosting is needed.
 """
 import os
+import shutil
+import subprocess
 import time
 
 import requests
 
 from ..config import env
+
+
+def _ffmpeg():
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def instagram_ready(video_path, log=print):
+    """Copy that meets Meta's Reels container spec: moov atom at the front, no edit lists, AAC at 128 kbps.
+    The picture is copied as is; only the audio track is re-encoded. Falls back to the original file."""
+    exe = _ffmpeg()
+    if not exe:
+        log("  instagram: ffmpeg not found, uploading the file as it is")
+        return video_path
+    out = os.path.splitext(video_path)[0] + ".ig.mp4"
+    r = subprocess.run([exe, "-v", "error", "-y", "-i", video_path, "-map", "0:v:0", "-map", "0:a:0?",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
+                        "-movflags", "+faststart", "-use_editlist", "0", out], capture_output=True, text=True)
+    if r.returncode != 0 or not os.path.exists(out):
+        log(f"  instagram: remux failed ({r.stderr.strip()[:200]}), uploading the file as it is")
+        return video_path
+    return out
 
 
 def _base(cfg):
@@ -40,7 +70,8 @@ def upload(video_path, ep, cfg, log=print):
     container = j["id"]
     uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{base.rsplit('/', 1)[-1]}/{container}"
 
-    # 2. send the bytes
+    # 2. send the bytes (an Instagram-ready copy: the rendered file has its moov atom at the end)
+    video_path = instagram_ready(video_path, log)
     size = os.path.getsize(video_path)
     with open(video_path, "rb") as f:
         _check(requests.post(uri, data=f, timeout=600, headers={

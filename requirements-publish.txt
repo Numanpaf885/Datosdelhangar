@@ -3,3 +3,4 @@ pyyaml>=6
 requests>=2.31
 google-api-python-client>=2.100
 google-auth>=2.20
+imageio-ffmpeg>=0.5    # ffmpeg binary for the Instagram-ready copy (moov atom first, no edit lists)
