@@ -17,6 +17,7 @@ jobs:
       WA_PHONE_NUMBER_ID: ${{ secrets.WA_PHONE_NUMBER_ID }}
       WA_TO: ${{ secrets.WA_TO }}
       WA_TEMPLATE: ${{ secrets.WA_TEMPLATE }}
+      WA_WABA_ID: ${{ secrets.WA_WABA_ID }}   # optional: only if the token can't tell which WhatsApp account it has
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -68,6 +69,43 @@ jobs:
           if env("WA_TO") and not env("WA_TO").isdigit():
               ok = False
               print("PROBLEM: WA_TO must be digits only, with country code, no + or spaces")
+
+          # Your taps (and delivery receipts) only reach the Vercel webhook if the WhatsApp Business Account
+          # is subscribed to the app. If it is not, subscribe the token's app (the documented setup step).
+          if env("WA_TOKEN"):
+              tok = env("WA_TOKEN")
+              auth = {"Authorization": "Bearer " + tok}
+              code, j = call("https://graph.facebook.com/v23.0/debug_token?input_token=" + urllib.parse.quote(tok),
+                             headers=auth)
+              d = j.get("data", {}) if code == 200 else {}
+              app_id, app_name = d.get("app_id"), d.get("application") or "your app"
+              wabas = sorted({t for s in d.get("granular_scopes", []) if s.get("scope", "").startswith("whatsapp_business")
+                              for t in s.get("target_ids", [])})
+              if env("WA_WABA_ID"):
+                  wabas = [env("WA_WABA_ID")]
+              if not wabas:
+                  ok = False
+                  print(f"Webhook: PROBLEM, could not find the WhatsApp Business Account of the token ({code}: {err(j)}). "
+                        "Add its id as the secret WA_WABA_ID (Meta app -> WhatsApp -> API Setup) and run this again.")
+              for w in wabas:
+                  url = f"https://graph.facebook.com/v23.0/{w}/subscribed_apps"
+                  code, j = call(url, headers=auth)
+                  apps = [a.get("whatsapp_business_api_data", {}) for a in j.get("data", [])] if code == 200 else []
+                  names = ", ".join(a.get("name", "?") for a in apps) or "none"
+                  if code != 200:
+                      ok = False
+                      print(f"Webhook: PROBLEM reading the subscribed apps ({code}): {err(j)}")
+                  elif app_id and any(a.get("id") == app_id for a in apps):
+                      print(f"Webhook: OK, WhatsApp account ...{w[-4:]} sends your taps to {app_name} (subscribed: {names})")
+                  else:
+                      print(f"Webhook: WhatsApp account ...{w[-4:]} is not subscribed to {app_name} (subscribed: {names}). "
+                            "That is why taps never reach the webhook. Subscribing it now...")
+                      code, j = call(url, data={"access_token": tok})
+                      if code == 200 and j.get("success"):
+                          print("Webhook: FIXED, subscribed. Tap a button on WhatsApp and check Vercel -> Logs.")
+                      else:
+                          ok = False
+                          print(f"Webhook: PROBLEM subscribing ({code}): {err(j)}")
 
           print("\n=== YouTube ===")
           if not (env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("YT_REFRESH_TOKEN")):

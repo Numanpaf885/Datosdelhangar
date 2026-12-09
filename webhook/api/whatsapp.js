@@ -51,19 +51,42 @@ export function extractActions(body, owner) {
   return actions;
 }
 
+// One log line per call (counts and episode ids only, never phone numbers), so Vercel → Logs shows what arrived.
+function summary(body, owner) {
+  let messages = 0, fromOwner = 0, statuses = 0;
+  for (const entry of body.entry || []) {
+    for (const change of entry.changes || []) {
+      const v = change.value || {};
+      statuses += (v.statuses || []).length;
+      for (const msg of v.messages || []) {
+        messages += 1;
+        if (!owner || msg.from === owner) fromOwner += 1;
+      }
+    }
+  }
+  return { messages, fromOwner, statuses };
+}
+
 export async function POST(request) {
   const raw = await request.text();
   if (!validSignature(raw, request.headers.get("x-hub-signature-256"), process.env.META_APP_SECRET)) {
+    console.warn("webhook: rejected, bad signature (META_APP_SECRET must be the secret of the app that owns this webhook)");
     return new Response("bad signature", { status: 401 });
   }
   let body;
   try {
     body = JSON.parse(raw);
   } catch {
+    console.warn("webhook: body is not JSON");
     return new Response("ok", { status: 200 });
   }
   const owner = (process.env.OWNER_PHONE || "").replace(/\D/g, "");
-  for (const a of extractActions(body, owner)) {
+  const actions = extractActions(body, owner);
+  const s = summary(body, owner);
+  console.log(`webhook: object=${body.object || "?"} messages=${s.messages} from_owner=${s.fromOwner} ` +
+              `statuses=${s.statuses} actions=${actions.map((a) => `${a.action}:${a.episode}`).join(",") || "none"}`);
+  if (s.messages > s.fromOwner) console.warn("webhook: ignored a message from a number that is not OWNER_PHONE");
+  for (const a of actions) {
     const r = await fetch(`https://api.github.com/repos/${process.env.GH_REPO}/dispatches`, {
       method: "POST",
       headers: {
@@ -75,6 +98,7 @@ export async function POST(request) {
       body: JSON.stringify({ event_type: a.action, client_payload: { episode: a.episode } }),
     });
     if (!r.ok) console.error("GitHub dispatch failed", r.status, await r.text());
+    else console.log(`webhook: dispatched ${a.action} ${a.episode} to GitHub`);
   }
   // Always answer 200 quickly, otherwise Meta retries the same message.
   return new Response("ok", { status: 200 });
