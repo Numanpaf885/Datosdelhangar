@@ -102,7 +102,7 @@ jobs:
                   if not env("IG_TOKEN").startswith("EAA"):
                       print("PROBLEM: IG_TOKEN should be the System-User token that starts with EAA")
               else:
-                  print(f"OK: token works for system user {j.get('name')}")
+                  print("OK: token works" + (f" for {j['name']}" if j.get('name') else ""))
                   found = []                       # (instagram account id, username)
                   code, j = call(f"{G}/me/assigned_instagram_accounts?fields=id,username", headers=auth)
                   if code == 200:
