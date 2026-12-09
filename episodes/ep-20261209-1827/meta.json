@@ -27,8 +27,5 @@
    "url": "https://www.instagram.com/reel/DgvT2kjo9vr/"
   }
  },
- "published_at": "2026-12-09T19:18:03Z",
- "errors": [
-  "Instagram: Instagram upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
- ]
+ "published_at": "2026-12-09T19:18:03Z"
 }

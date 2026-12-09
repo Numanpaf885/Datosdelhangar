@@ -265,6 +265,8 @@ def publish(eid):
     m["published_at"] = now()
     if errors:
         m["errors"] = errors
+    else:
+        m.pop("errors", None)  # a retry that worked clears the old failure
     save_meta(eid, m)
     try:
         report(eid, ep, m, errors, path, cfg)
