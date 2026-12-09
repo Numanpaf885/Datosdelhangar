@@ -1,0 +1,284 @@
+{
+ "format": "asi_se_hace",
+ "topic": "Cómo se lava un motor a reacción por dentro",
+ "title": "Así se lava un motor a reacción… por dentro",
+ "lines": [
+  {
+   "text": "Los motores a reacción también se lavan. Por dentro.",
+   "scene": "s1"
+  },
+  {
+   "text": "Y no es por estética: un motor sucio gasta más.",
+   "scene": "s1"
+  },
+  {
+   "text": "El aire trae polvo, hollín, aceite y, cerca del mar, sal.",
+   "scene": "s2"
+  },
+  {
+   "text": "Todo eso se pega a los álabes, las aspas del compresor.",
+   "scene": "s2"
+  },
+  {
+   "text": "Un álabe limpio guía bien el aire.",
+   "scene": "s3"
+  },
+  {
+   "text": "Uno sucio lo guía peor, como un ala con hielo.",
+   "scene": "s3"
+  },
+  {
+   "text": "Para dar el mismo empuje, el motor quema más combustible.",
+   "scene": "s4"
+  },
+  {
+   "text": "Y los gases de escape salen más calientes.",
+   "scene": "s4"
+  },
+  {
+   "text": "Uno: dejar enfriar el motor y tapar sondas y respiraderos.",
+   "scene": "s5"
+  },
+  {
+   "text": "Dos: el arrancador lo hace girar, sin encenderlo.",
+   "scene": "s5"
+  },
+  {
+   "text": "Tres: mientras gira, se rocía un limpiador aprobado por la entrada.",
+   "scene": "s5"
+  },
+  {
+   "text": "Cuatro: aclarado con agua destilada o desmineralizada.",
+   "scene": "s5"
+  },
+  {
+   "text": "Al final, se arranca el motor un rato para secarlo.",
+   "scene": "s6"
+  },
+  {
+   "text": "Resultado: recupera rendimiento, gasta menos y trabaja más frío.",
+   "scene": "s6"
+  },
+  {
+   "text": "Pero cada motor tiene su procedimiento: manda su manual.",
+   "scene": "s7"
+  },
+  {
+   "text": "¿Has visto lavar un motor? Cuéntalo en los comentarios.",
+   "scene": "s8"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Los motores también se lavan. Por dentro.",
+   "plane": {
+    "zone": "engine"
+   },
+   "badge": "!"
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "engine_dirty",
+   "title": "Lo que traga el motor",
+   "marks": [
+    {
+     "x": 95,
+     "y": 545,
+     "r": 110,
+     "label": "Polvo y sal",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 452,
+     "y": 500,
+     "r": 150,
+     "label": "Álabes sucios",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s3": {
+   "type": "split",
+   "title": "Álabe limpio o sucio",
+   "left": {
+    "title": "Limpio",
+    "text": "El aire fluye pegado",
+    "svg": "blade_clean",
+    "tone": "ok"
+   },
+   "right": {
+    "title": "Sucio",
+    "text": "Como un ala con hielo",
+    "svg": "blade_dirty",
+    "tone": "bad"
+   }
+  },
+  "s4": {
+   "type": "rule",
+   "title": "Con el compresor sucio",
+   "rows": [
+    {
+     "left": "Mismo empuje",
+     "right": "MÁS COMBUSTIBLE",
+     "tone": "warn"
+    },
+    {
+     "left": "Gases de escape",
+     "right": "MÁS CALIENTES",
+     "tone": "bad"
+    }
+   ]
+  },
+  "s5": {
+   "type": "steps",
+   "title": "Así se lava",
+   "items": [
+    "Enfriar y tapar sondas",
+    "Girar con el arrancador, sin encender",
+    "Rociar limpiador por la entrada",
+    "Aclarar con agua destilada"
+   ]
+  },
+  "s6": {
+   "type": "svg",
+   "svg": "engine_clean",
+   "title": "Secado y resultado",
+   "marks": [
+    {
+     "x": 900,
+     "y": 500,
+     "r": 90,
+     "label": "Secado",
+     "at": 0,
+     "tone": "info"
+    },
+    {
+     "x": 452,
+     "y": 500,
+     "r": 150,
+     "label": "Álabes limpios",
+     "at": 1,
+     "tone": "ok"
+    }
+   ]
+  },
+  "s7": {
+   "type": "plane",
+   "title": "Manda el manual",
+   "zone": "engine",
+   "label": "Su propio manual",
+   "zoom": 1.8
+  },
+  "s8": {
+   "type": "question",
+   "text": "¿Has visto lavar un motor?",
+   "options": [
+    "Sí, en el hangar",
+    "Nunca"
+   ]
+  }
+ },
+ "svgs": {
+  "engine_dirty": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"66\" y1=\"330\" x2=\"126\" y2=\"330\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"66\" y1=\"420\" x2=\"126\" y2=\"420\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"66\" y1=\"580\" x2=\"126\" y2=\"580\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"66\" y1=\"670\" x2=\"126\" y2=\"670\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"84\" cy=\"375\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"108\" cy=\"465\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"78\" cy=\"535\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"112\" cy=\"625\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"92\" cy=\"715\" r=\"9\" fill=\"#FF8C1A\"/>\n<path d=\"M 110 270 C 110 235 140 215 190 212 L 640 228 C 700 232 735 260 760 300 L 700 300 C 680 275 660 262 630 260 L 190 252 C 160 252 140 258 130 272 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 110 730 C 110 765 140 785 190 788 L 640 772 C 700 768 735 740 760 700 L 700 700 C 680 725 660 738 630 740 L 190 748 C 160 748 140 742 130 728 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"232\" cy=\"500\" rx=\"20\" ry=\"232\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"220\" y1=\"310\" x2=\"244\" y2=\"334\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"380\" x2=\"244\" y2=\"404\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"450\" x2=\"244\" y2=\"474\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"550\" x2=\"244\" y2=\"574\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"620\" x2=\"244\" y2=\"644\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"690\" x2=\"244\" y2=\"714\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 150 500 C 150 465 175 440 215 432 L 215 568 C 175 560 150 535 150 500 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 300 410 L 330 385 L 700 385 L 785 425 L 785 575 L 700 615 L 330 615 L 300 590 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"250\" y1=\"500\" x2=\"790\" y2=\"500\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"343\" y=\"400\" width=\"18\" height=\"200\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"348\" cy=\"436\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"357\" cy=\"510\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"357\" cy=\"572\" r=\"9\" fill=\"#FF8C1A\"/>\n<rect x=\"383\" y=\"407\" width=\"18\" height=\"186\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"388\" cy=\"440\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"397\" cy=\"509\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"397\" cy=\"567\" r=\"9\" fill=\"#FF8C1A\"/>\n<rect x=\"423\" y=\"414\" width=\"18\" height=\"172\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"428\" cy=\"445\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"437\" cy=\"509\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"437\" cy=\"562\" r=\"9\" fill=\"#FF8C1A\"/>\n<rect x=\"463\" y=\"421\" width=\"18\" height=\"158\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"468\" cy=\"449\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"477\" cy=\"508\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"477\" cy=\"557\" r=\"9\" fill=\"#FF8C1A\"/>\n<rect x=\"503\" y=\"428\" width=\"18\" height=\"144\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"508\" cy=\"454\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"517\" cy=\"507\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"517\" cy=\"552\" r=\"9\" fill=\"#FF8C1A\"/>\n<rect x=\"543\" y=\"435\" width=\"18\" height=\"130\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"548\" cy=\"458\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"557\" cy=\"506\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"557\" cy=\"547\" r=\"9\" fill=\"#FF8C1A\"/>\n<ellipse cx=\"622\" cy=\"440\" rx=\"30\" ry=\"24\" fill=\"#163E70\" stroke=\"#FF8C1A\" stroke-width=\"8\"/>\n<ellipse cx=\"622\" cy=\"560\" rx=\"30\" ry=\"24\" fill=\"#163E70\" stroke=\"#FF8C1A\" stroke-width=\"8\"/>\n<rect x=\"676\" y=\"425\" width=\"16\" height=\"150\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"708\" y=\"417\" width=\"16\" height=\"166\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"740\" y=\"409\" width=\"16\" height=\"182\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<polygon points=\"770,458 880,500 770,542\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "engine_clean": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"66\" y1=\"330\" x2=\"126\" y2=\"330\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"66\" y1=\"420\" x2=\"126\" y2=\"420\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"66\" y1=\"580\" x2=\"126\" y2=\"580\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"66\" y1=\"670\" x2=\"126\" y2=\"670\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 110 270 C 110 235 140 215 190 212 L 640 228 C 700 232 735 260 760 300 L 700 300 C 680 275 660 262 630 260 L 190 252 C 160 252 140 258 130 272 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 110 730 C 110 765 140 785 190 788 L 640 772 C 700 768 735 740 760 700 L 700 700 C 680 725 660 738 630 740 L 190 748 C 160 748 140 742 130 728 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"232\" cy=\"500\" rx=\"20\" ry=\"232\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"220\" y1=\"310\" x2=\"244\" y2=\"334\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"380\" x2=\"244\" y2=\"404\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"450\" x2=\"244\" y2=\"474\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"550\" x2=\"244\" y2=\"574\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"620\" x2=\"244\" y2=\"644\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"220\" y1=\"690\" x2=\"244\" y2=\"714\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 150 500 C 150 465 175 440 215 432 L 215 568 C 175 560 150 535 150 500 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 300 410 L 330 385 L 700 385 L 785 425 L 785 575 L 700 615 L 330 615 L 300 590 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"250\" y1=\"500\" x2=\"790\" y2=\"500\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"343\" y=\"400\" width=\"18\" height=\"200\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#22C55E\" stroke-width=\"6\"/>\n<rect x=\"383\" y=\"407\" width=\"18\" height=\"186\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#22C55E\" stroke-width=\"6\"/>\n<rect x=\"423\" y=\"414\" width=\"18\" height=\"172\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#22C55E\" stroke-width=\"6\"/>\n<rect x=\"463\" y=\"421\" width=\"18\" height=\"158\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#22C55E\" stroke-width=\"6\"/>\n<rect x=\"503\" y=\"428\" width=\"18\" height=\"144\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#22C55E\" stroke-width=\"6\"/>\n<rect x=\"543\" y=\"435\" width=\"18\" height=\"130\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#22C55E\" stroke-width=\"6\"/>\n<ellipse cx=\"622\" cy=\"440\" rx=\"30\" ry=\"24\" fill=\"#163E70\" stroke=\"#FF8C1A\" stroke-width=\"8\"/>\n<ellipse cx=\"622\" cy=\"560\" rx=\"30\" ry=\"24\" fill=\"#163E70\" stroke=\"#FF8C1A\" stroke-width=\"8\"/>\n<rect x=\"676\" y=\"425\" width=\"16\" height=\"150\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"708\" y=\"417\" width=\"16\" height=\"166\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"740\" y=\"409\" width=\"16\" height=\"182\" rx=\"6\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<polygon points=\"770,458 880,500 770,542\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 905 366 Q 925 383 905 400 Q 885 417 905 434\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 905 466 Q 925 483 905 500 Q 885 517 905 534\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 905 566 Q 925 583 905 600 Q 885 617 905 634\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "blade_clean": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"70\" y1=\"330\" x2=\"170\" y2=\"370\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"70\" y1=\"450\" x2=\"170\" y2=\"490\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"70\" y1=\"570\" x2=\"170\" y2=\"610\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 200 620 C 250 470 450 380 820 360 C 840 360 845 372 825 380 C 560 430 400 520 300 660 C 270 700 190 680 200 620 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 120 500 C 260 380 480 300 900 300\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"877,313 900,300 877,287\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 160 700 C 300 600 520 450 900 410\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"879,425 900,410 876,399\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "blade_dirty": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"70\" y1=\"330\" x2=\"170\" y2=\"370\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"70\" y1=\"450\" x2=\"170\" y2=\"490\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"70\" y1=\"570\" x2=\"170\" y2=\"610\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 200 620 C 250 470 450 380 820 360 C 840 360 845 372 825 380 C 560 430 400 520 300 660 C 270 700 190 680 200 620 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"300\" cy=\"520\" r=\"13\" fill=\"#FF8C1A\"/>\n<circle cx=\"380\" cy=\"470\" r=\"13\" fill=\"#FF8C1A\"/>\n<circle cx=\"460\" cy=\"435\" r=\"13\" fill=\"#FF8C1A\"/>\n<circle cx=\"540\" cy=\"410\" r=\"13\" fill=\"#FF8C1A\"/>\n<circle cx=\"620\" cy=\"392\" r=\"13\" fill=\"#FF8C1A\"/>\n<circle cx=\"700\" cy=\"378\" r=\"13\" fill=\"#FF8C1A\"/>\n<circle cx=\"340\" cy=\"600\" r=\"13\" fill=\"#FF8C1A\"/>\n<circle cx=\"430\" cy=\"540\" r=\"13\" fill=\"#FF8C1A\"/>\n<path d=\"M 120 500 C 260 380 420 330 520 330\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"590\" cy=\"320\" r=\"34\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\"/>\n<circle cx=\"680\" cy=\"300\" r=\"40\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\"/>\n<circle cx=\"780\" cy=\"300\" r=\"34\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\"/>\n<path d=\"M 160 700 C 300 600 450 500 560 470 C 610 455 640 500 690 470 C 740 440 760 500 820 470\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "Así se lava un motor a reacción… por dentro 🧼",
+  "description": "El aire que entra en un motor a reacción trae polvo, hollín, aceite y, cerca del mar, sal. Esa suciedad forma una capa sobre los álabes del compresor y les quita eficiencia, igual que el hielo a un ala: el motor acelera peor, quema más combustible y sus gases de escape salen más calientes. En el lavado del compresor, el arrancador hace girar el motor sin encenderlo mientras se rocía un limpiador aprobado por la entrada; luego se aclara con agua destilada o desmineralizada y una marcha en tierra lo seca para evitar la corrosión.\n\nSimplificado para el video: hay lavados solo con agua para quitar la sal (algunos fabricantes permiten hacerlos con el motor aún caliente), lavados con espuma y otros métodos. El tipo de lavado, el producto, las protecciones, los tiempos y la frecuencia salen siempre del manual del fabricante del motor.\nFuentes: FAA-H-8083-32B, Aviation Maintenance Technician Handbook – Powerplant, cap. 10 (p. 10-45); AOPA Pilot, «Clean Cores» (2017); Aircraft Maintenance Technology, «Compressor Washes» (2007); Pratt & Whitney, «The What, When and Why of Helicopter Engine Washes» (2019); GE Aerospace, «Wash and Go» (2021).",
+  "instagram": "Los motores a reacción también se lavan. Por dentro. 🧼\n\n🌫️ Polvo, hollín, aceite y sal se pegan a los álabes del compresor\n🧊 El manual de la FAA lo compara con un ala con hielo\n⛽ El motor quema más combustible y se calienta más\n🔄 Se lava girando con el arrancador, sin encenderlo\n💧 Aclarado con agua destilada y marcha en tierra para secarlo\n\n¿Has visto lavar un motor? 👇\n\nSimplificado para el video: cada motor tiene su procedimiento y manda su manual.\nFuentes: FAA-H-8083-32B (cap. 10), AOPA, AMT Magazine, Pratt & Whitney, GE Aerospace.\n\n#aviacion #mantenimientoaeronautico #avgeek #part66 #tma",
+  "tiktok": "Los motores a reacción también se lavan por dentro. ¿Por qué y cómo? 🧼 #aviacion #avgeek #mantenimientoaeronautico #tma",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#part66",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El aire cerca del suelo lleva partículas de suciedad, aceite y hollín que forman una capa sobre la carcasa, los álabes fijos y los álabes del compresor.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 (Compressor Section)"
+  },
+  {
+   "claim": "Cerca del mar, la sal también contamina el motor.",
+   "source": "Pratt & Whitney, Helicopter Engine Washes (2019): 'dirt, oil, sand and salt'; AMT, Compressor Washes (2007): 'high salt operating environments'"
+  },
+  {
+   "claim": "La suciedad reduce la eficiencia aerodinámica de los álabes, de forma parecida a un ala con hielo, y puede causar mala aceleración y alta temperatura de gases de escape.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45"
+  },
+  {
+   "claim": "Para compensar la pérdida de eficiencia del compresor, el motor necesita más combustible y funciona más caliente.",
+   "source": "Pratt & Whitney (2019); GE Aerospace, Wash and Go (2021): 'loss in fuel efficiency', 'EGT go up'"
+  },
+  {
+   "claim": "Antes de lavar se deja enfriar el motor el tiempo indicado y se tapan sondas, válvulas o respiraderos.",
+   "source": "AOPA Pilot, Clean Cores (2017)"
+  },
+  {
+   "claim": "El lavado se hace con el núcleo girando con el arrancador, sin arrancar el motor, mientras se inyecta agua o limpiador por la entrada.",
+   "source": "AOPA (2017): 'motoring the engine core (engaging the starter to turn the engine, but not start it)'; AMT (2007); GE (2021)"
+  },
+  {
+   "claim": "Después se aclara con agua destilada o desmineralizada.",
+   "source": "AOPA (2017): distilled water rinse; AMT (2007): 'de-ionized or de-mineralized water'; P&W (2019)"
+  },
+  {
+   "claim": "Al final se hace una marcha en tierra para secar el motor y evitar la corrosión.",
+   "source": "AOPA (2017): 'runup to dry the engine'; P&W (2019): 'drying ground run ... prevent corrosion'"
+  },
+  {
+   "claim": "Tras el lavado, el motor funciona más frío y recupera parte del rendimiento y del consumo perdidos.",
+   "source": "AOPA (2017): 'engines should run cooler, and even regain some lost power'; P&W (2019): restoring turbine temperature margins; GE (2021)"
+  },
+  {
+   "claim": "Los procedimientos cambian con cada motor; se siguen los del fabricante.",
+   "source": "FAA-H-8083-32B p. 10-45; AMT (2007): 'refer to the OEM procedures, because they are engine specific'"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-32B Aviation Maintenance Technician Handbook – Powerplant, chapter 10",
+  "AOPA Pilot, Clean Cores (Thomas A. Horne, May 2017)",
+  "Aircraft Maintenance Technology, Compressor Washes (Joe Escobar, 2007)",
+  "Pratt & Whitney Airtime, The What, When and Why of Helicopter Engine Washes (2019)",
+  "GE Aerospace, Wash and Go: GE's new way of cleaning jet engines (2021)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-32B Powerplant Handbook, ch. 10 Engine Maintenance and Operation (p. 10-45)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf"
+   },
+   {
+    "title": "AOPA Pilot: Clean Cores (turbine compressor washes), 2017",
+    "url": "https://www.aopa.org/news-and-media/all-news/2017/may/pilot/turbine-compressor-washes"
+   },
+   {
+    "title": "Aircraft Maintenance Technology: Compressor Washes, 2007",
+    "url": "https://www.aviationpros.com/aircraft-maintenance-technology/engines-parts/aircraft-engines/turbine-engine-maintenance/article/10381273/compressor-washes"
+   },
+   {
+    "title": "Pratt & Whitney: The What, When and Why of Helicopter Engine Washes, 2019",
+    "url": "https://www.rtx.com/prattwhitney/blogs/airtime/2019/03/31/the-what-when-and-why-of-helicopter-engine-washes"
+   },
+   {
+    "title": "GE Aerospace: Wash and Go, 2021",
+    "url": "https://www.ge.com/news/reports/wash-and-go-ges-new-way-of-cleaning-jet-engines-can-help-airlines-cut-emissions-and-improve"
+   },
+   {
+    "title": "ECT R-MC Compressor Wash datasheet (Boeing distribution) — vendor figures, not used in the video",
+    "url": "https://shop.boeing.com/medias/ECT-R-MC-Compressor-Wash-MAR22-FINAL.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261209-0903",
+ "flags": []
+}

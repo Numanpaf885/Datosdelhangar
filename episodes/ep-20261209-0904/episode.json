@@ -1,0 +1,320 @@
+{
+ "format": "pieza_pequena",
+ "topic": "Los generadores de vórtices: las aletitas encima del ala",
+ "title": "¿Para qué sirven estas aletitas encima del ala?",
+ "lines": [
+  {
+   "text": "¿Para qué sirven estas aletitas encima del ala?",
+   "scene": "s1"
+  },
+  {
+   "text": "Son generadores de vórtices: placas de pocos centímetros, en ángulo.",
+   "scene": "s2"
+  },
+  {
+   "text": "Pegada al ala viaja una capa de aire lento: la capa límite.",
+   "scene": "s3"
+  },
+  {
+   "text": "Si se despega, el ala pierde sustentación y los mandos, eficacia.",
+   "scene": "s3"
+  },
+  {
+   "text": "Cada aletita crea un pequeño remolino: un vórtice.",
+   "scene": "s4"
+  },
+  {
+   "text": "Ese remolino baja aire rápido, con energía, a la capa límite.",
+   "scene": "s4"
+  },
+  {
+   "text": "Con esa energía, el aire aguanta pegado más tiempo.",
+   "scene": "s4"
+  },
+  {
+   "text": "En avionetas con kit, puede bajar la velocidad de pérdida.",
+   "scene": "s5"
+  },
+  {
+   "text": "En reactores, pueden ayudar a que los alerones sigan mandando cerca de la pérdida.",
+   "scene": "s5"
+  },
+  {
+   "text": "¿Y si falta una?",
+   "scene": "s6"
+  },
+  {
+   "text": "Detrás del hueco no hay remolino: el aire puede despegarse antes.",
+   "scene": "s6"
+  },
+  {
+   "text": "Manda el manual de vuelo; en aviones de línea, su lista de desviaciones (CDL).",
+   "say": "Manda el manual de vuelo; en aviones de línea, su lista de desviaciones.",
+   "scene": "s7"
+  },
+  {
+   "text": "Dice si el avión puede volar así y con qué limitaciones.",
+   "scene": "s7"
+  },
+  {
+   "text": "Y para reponerla, manda el manual de mantenimiento.",
+   "scene": "s7"
+  },
+  {
+   "text": "¿Te habías fijado en estas aletitas? Cuéntalo abajo.",
+   "scene": "s8"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "¿Para qué sirven estas aletitas?",
+   "svg": "wing_vgs",
+   "badge": "?"
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "wing_vgs",
+   "title": "Generadores de vórtices",
+   "marks": [
+    {
+     "x": 505,
+     "y": 470,
+     "r": 70,
+     "label": "Placa en ángulo",
+     "at": 0
+    }
+   ],
+   "zoom": {
+    "x": 505,
+    "y": 470,
+    "scale": 1.25
+   }
+  },
+  "s3": {
+   "type": "svg",
+   "svg": "boundary",
+   "title": "La capa límite",
+   "marks": [
+    {
+     "x": 420,
+     "y": 390,
+     "r": 80,
+     "label": "Aire lento",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 790,
+     "y": 470,
+     "r": 120,
+     "label": "Se despega",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s4": {
+   "type": "svg",
+   "svg": "vortex",
+   "title": "Un remolino útil",
+   "marks": [
+    {
+     "x": 570,
+     "y": 600,
+     "r": 120,
+     "label": "Vórtice",
+     "at": 0
+    },
+    {
+     "x": 850,
+     "y": 668,
+     "r": 70,
+     "label": "Sigue pegado",
+     "at": 2,
+     "tone": "ok"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      380,
+      270
+     ],
+     "to": [
+      520,
+      560
+     ],
+     "label": "Aire rápido",
+     "at": 1
+    }
+   ]
+  },
+  "s5": {
+   "type": "split",
+   "title": "Para qué sirven",
+   "left": {
+    "title": "Avioneta",
+    "text": "Menor velocidad de pérdida",
+    "svg": "plane_light",
+    "tone": "ok"
+   },
+   "right": {
+    "title": "Reactor",
+    "text": "Alerones eficaces cerca de la pérdida",
+    "svg": "plane_jet",
+    "tone": "info"
+   }
+  },
+  "s6": {
+   "type": "svg",
+   "svg": "vg_missing",
+   "title": "Si falta una",
+   "marks": [
+    {
+     "x": 550,
+     "y": 320,
+     "r": 70,
+     "label": "Falta una",
+     "at": 0,
+     "tone": "bad"
+    },
+    {
+     "x": 550,
+     "y": 640,
+     "r": 110,
+     "label": "Flujo despegado",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s7": {
+   "type": "rule",
+   "title": "Qué dice el manual",
+   "rows": [
+    {
+     "left": "Manual de vuelo / CDL",
+     "right": "CONSULTAR",
+     "tone": "info"
+    },
+    {
+     "left": "¿Puede volar así?",
+     "right": "DEPENDE",
+     "tone": "warn"
+    },
+    {
+     "left": "Reponerla",
+     "right": "SEGÚN MANUAL",
+     "tone": "ok"
+    }
+   ]
+  },
+  "s8": {
+   "type": "question",
+   "text": "¿Te habías fijado en estas aletitas?",
+   "options": [
+    "Sí, siempre",
+    "Nunca"
+   ]
+  }
+ },
+ "svgs": {
+  "wing_vgs": "<svg viewBox=\"0 0 1000 1000\">\n<polygon points=\"80,560 920,330 940,470 110,840\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"80,560 920,330 924,362 86,610\" fill=\"#1D4F8C\" stroke=\"none\"/>\n<line x1=\"80\" y1=\"560\" x2=\"920\" y2=\"330\" stroke=\"#E6F1FF\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"102\" y1=\"770\" x2=\"935\" y2=\"435\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"520\" y1=\"610\" x2=\"527\" y2=\"663\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"259\" y1=\"419\" x2=\"297\" y2=\"749\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"18 16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"284,731 297,749 306,729\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"595\" y1=\"327\" x2=\"629\" y2=\"601\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"18 16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"616,583 629,601 638,581\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"143,579 129,622 129,578\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"193,559 214,600 214,556\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"277,537 263,581 263,537\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"327,518 348,559 348,515\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"411,496 398,540 398,496\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"461,477 482,518 482,474\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"545,455 532,499 532,455\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"595,435 616,477 616,433\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"679,413 666,457 666,413\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"729,394 750,435 750,391\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"814,372 800,416 800,372\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"863,353 884,394 884,350\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "boundary": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"90\" y1=\"140\" x2=\"880\" y2=\"140\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"857,153 880,140 857,127\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"90\" y1=\"205\" x2=\"880\" y2=\"205\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"857,218 880,205 857,192\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 900 560 C 760 470 520 405 340 415 C 200 423 110 470 110 540 C 110 585 180 600 300 598 C 500 595 760 580 900 560 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 190 430 C 260 400 330 388 420 386 C 520 386 600 400 660 425\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-dasharray=\"4 22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 660 425 C 720 380 820 370 920 400\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"720\" cy=\"455\" r=\"26\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"8\"/>\n<line x1=\"720\" y1=\"429\" x2=\"734\" y2=\"419\" stroke=\"#EF4444\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"790\" cy=\"480\" r=\"32\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"8\"/>\n<line x1=\"790\" y1=\"448\" x2=\"804\" y2=\"438\" stroke=\"#EF4444\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"860\" cy=\"515\" r=\"26\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"8\"/>\n<line x1=\"860\" y1=\"489\" x2=\"874\" y2=\"479\" stroke=\"#EF4444\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "vortex": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"80\" y1=\"240\" x2=\"900\" y2=\"240\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"877,253 900,240 877,227\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"80\" y1=\"310\" x2=\"900\" y2=\"310\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"877,323 900,310 877,297\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"80\" y=\"690\" width=\"840\" height=\"110\" rx=\"14\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<polygon points=\"170,690 320,690 320,520\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"390\" cy=\"600\" rx=\"26\" ry=\"78\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<ellipse cx=\"452\" cy=\"600\" rx=\"26\" ry=\"75\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<ellipse cx=\"514\" cy=\"600\" rx=\"26\" ry=\"72\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<ellipse cx=\"576\" cy=\"600\" rx=\"26\" ry=\"69\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<ellipse cx=\"638\" cy=\"600\" rx=\"26\" ry=\"66\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<ellipse cx=\"700\" cy=\"600\" rx=\"26\" ry=\"63\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<path d=\"M 330 540 C 480 522 640 526 760 545\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"14 14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"420\" y1=\"668\" x2=\"890\" y2=\"668\" stroke=\"#22C55E\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"867,681 890,668 867,655\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "vg_missing": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"80\" y=\"200\" width=\"840\" height=\"600\" rx=\"20\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<rect x=\"85\" y=\"205\" width=\"830\" height=\"55\" rx=\"16\" fill=\"#1D4F8C\"/>\n<line x1=\"200\" y1=\"90\" x2=\"200\" y2=\"170\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"187,147 200,170 213,147\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"500\" y1=\"90\" x2=\"500\" y2=\"170\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"487,147 500,170 513,147\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"800\" y1=\"90\" x2=\"800\" y2=\"170\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"787,147 800,170 813,147\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"156,285 173,293 144,355 127,347\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"150\" y1=\"385\" x2=\"150\" y2=\"750\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"140,743 150,760 160,743\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"227,293 244,285 273,347 256,355\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"250\" y1=\"385\" x2=\"250\" y2=\"750\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"240,743 250,760 260,743\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"356,285 373,293 344,355 327,347\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"350\" y1=\"385\" x2=\"350\" y2=\"750\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"340,743 350,760 360,743\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"427,293 444,285 473,347 456,355\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"450\" y1=\"385\" x2=\"450\" y2=\"750\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"440,743 450,760 460,743\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"556,285 573,293 544,355 527,347\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"6\" stroke-dasharray=\"10 10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 550 380 C 515 430 585 470 550 520 C 515 570 590 610 550 660 C 525 700 565 730 550 770\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"508\" cy=\"600\" r=\"20\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\"/>\n<circle cx=\"594\" cy=\"470\" r=\"20\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\"/>\n<circle cx=\"510\" cy=\"720\" r=\"20\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\"/>\n<polygon points=\"627,293 644,285 673,347 656,355\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"650\" y1=\"385\" x2=\"650\" y2=\"750\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"640,743 650,760 660,743\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"756,285 773,293 744,355 727,347\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"750\" y1=\"385\" x2=\"750\" y2=\"750\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"740,743 750,760 760,743\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"827,293 844,285 873,347 856,355\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"850\" y1=\"385\" x2=\"850\" y2=\"750\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"840,743 850,760 860,743\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "plane_light": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"90\" y=\"300\" width=\"820\" height=\"120\" rx=\"18\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<rect x=\"340\" y=\"760\" width=\"320\" height=\"60\" rx=\"14\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<path d=\"M 500 140 C 540 140 555 220 555 300 L 540 760 C 535 820 520 850 500 850 C 480 850 465 820 460 760 L 445 300 C 445 220 460 140 500 140 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"420\" y1=\"128\" x2=\"580\" y2=\"128\" stroke=\"#9DBEE3\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"120\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"156\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"192\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"228\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"264\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"300\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"336\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"372\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"408\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"580\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"616\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"652\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"688\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"724\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"760\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"796\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"832\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"868\" cy=\"326\" r=\"9\" fill=\"#FF8C1A\"/>\n</svg>",
+  "plane_jet": "<svg viewBox=\"0 0 1000 1000\">\n<polygon points=\"470,400 110,640 122,690 470,545\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"530,400 890,640 878,690 530,545\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"475,800 330,880 336,908 475,862\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"525,800 670,880 664,908 525,862\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"350\" cy=\"525\" rx=\"24\" ry=\"56\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<ellipse cx=\"650\" cy=\"525\" rx=\"24\" ry=\"56\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<path d=\"M 500 80 C 532 80 542 160 542 240 L 536 800 C 532 860 516 905 500 905 C 484 905 468 860 464 800 L 458 240 C 458 160 468 80 500 80 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"325\" cy=\"523\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"675\" cy=\"523\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"289\" cy=\"547\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"711\" cy=\"547\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"253\" cy=\"571\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"747\" cy=\"571\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"217\" cy=\"595\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"783\" cy=\"595\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"181\" cy=\"619\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"819\" cy=\"619\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"145\" cy=\"643\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"855\" cy=\"643\" r=\"9\" fill=\"#FF8C1A\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "¿Para qué sirven estas aletitas encima del ala? ✈️",
+  "description": "Los generadores de vórtices son pequeñas placas puestas en ángulo sobre el ala que asoman por encima de la capa límite, la capa de aire lento pegada a la piel. Cada una crea un pequeño remolino que baja aire con más energía hasta esa capa y la ayuda a seguir pegada: en avionetas con kit pueden bajar la velocidad de pérdida, y en reactores ayudan a conservar el control de alabeo cerca de la pérdida o retrasan la separación del flujo que provocan las ondas de choque a alta velocidad. Si falta alguno, manda el manual de vuelo: en aviones de línea, su lista de desviaciones de configuración (CDL) dice si el avión puede salir así y con qué limitaciones o correcciones de actuaciones.\n\nSimplificado para el video: el tamaño, la posición, el número y el efecto de los generadores cambian con cada avión; qué se permite si falta alguno y cómo se repone lo dicen la CDL, el manual de vuelo y el manual de mantenimiento de ese avión.\nFuentes: FAA AC 61-107B, par. 3-3a(5); FAA-H-8083-3C Airplane Flying Handbook, cap. 16; CASA (Australia), boletín de aeronavegabilidad sobre generadores de vórtices y configuración aerodinámica; SKYbrary, «Configuration Deviation List»; Micro AeroDynamics, Micro VG Spares Kit.",
+  "instagram": "¿Para qué sirven estas aletitas encima del ala? ✈️\n\n🌀 Se llaman generadores de vórtices\n🐢 Pegada al ala viaja una capa de aire lento: la capa límite\n💨 Cada aletita crea un remolino que baja aire con energía a esa capa\n🧲 Así el aire sigue pegado al ala más tiempo\n📋 ¿Falta una? Manda el manual de vuelo y, en aviones de línea, su CDL\n\n¿Te habías fijado en estas aletitas? 👇\n\nSimplificado para el video: cada avión es distinto y manda su manual.\nFuentes: FAA AC 61-107B, FAA Airplane Flying Handbook (cap. 16), CASA, SKYbrary.\n\n#aviacion #mantenimientoaeronautico #avgeek #aerodinamica #tma",
+  "tiktok": "Esas aletitas encima del ala tienen un trabajo enorme 🌀 ¿Sabes cuál? #aviacion #avgeek #aerodinamica #tma",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#aerodinamica",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Los generadores de vórtices son pequeñas placas (vanes) fijadas sobre el extradós del ala; en algunos reactores miden unos 2,5 a 5 cm (1 a 2 in) de alto y asoman por encima de la capa límite.",
+   "source": "FAA AC 61-107B, par. 3-3a(5): 'small vanes affixed to the upper wing surface, extending in height approximately 1 to 2 in'"
+  },
+  {
+   "claim": "Desvían aire de mayor energía hacia la capa límite y retrasan la separación del flujo.",
+   "source": "FAA AC 61-107B, par. 3-3a(5); CASA: 'direct high energy airflow into the stagnating boundary layer'"
+  },
+  {
+   "claim": "La separación del flujo hace perder sustentación (entrada en pérdida) y eficacia de los mandos (p. ej. 'aileron buzz' por separación tras la onda de choque).",
+   "source": "FAA AC 61-107B, par. 3-3a(5); FAA-H-8083-3C, cap. 16"
+  },
+  {
+   "claim": "En aviones ligeros con kits de generadores de vórtices se consiguen velocidades de pérdida más bajas.",
+   "source": "CASA, boletín de aeronavegabilidad sobre generadores de vórtices: 'reduced stall speeds'"
+  },
+  {
+   "claim": "En alas en flecha, los generadores de vórtices son una de las modificaciones (con la torsión y el cambio de perfil) que usan los fabricantes para que la pérdida no empiece en las puntas, lo que ayuda a conservar el control de alabeo; a alta velocidad retrasan la separación tras la onda de choque que causa el 'aileron buzz'.",
+   "source": "FAA-H-8083-3C Airplane Flying Handbook, cap. 16, p. 16-7; FAA AC 61-107B, par. 3-3a(5)"
+  },
+  {
+   "claim": "Una operación segura a baja velocidad depende de tener la configuración aerodinámica correcta.",
+   "source": "CASA, boletín de aeronavegabilidad sobre generadores de vórtices"
+  },
+  {
+   "claim": "La CDL, parte del manual de vuelo, indica qué piezas externas pueden faltar al iniciar un vuelo y con qué limitaciones operativas y correcciones de actuaciones.",
+   "source": "SKYbrary, Configuration Deviation List; FAA-H-8083-3C, cap. 16 (Configuration Deviation List)"
+  },
+  {
+   "claim": "Hay CDL con apartados propios para generadores de vórtices del ala (p. ej. Boeing 737 MAX, CDL 57-30-06 'Wing Vortex Generators').",
+   "source": "AviationHunt, Boeing 737 MAX CDL Items (lista de apartados; fuente secundaria)"
+  },
+  {
+   "claim": "Para reponer un generador que falta hay instrucciones del fabricante (p. ej. kit de repuestos con adhesivo e instrucciones para kits STC).",
+   "source": "Micro AeroDynamics, Micro VG Spares Kit"
+  }
+ ],
+ "sources": [
+  "FAA AC 61-107B, Aircraft Operations at Altitudes Above 25,000 Feet MSL and/or Mach Numbers Greater Than .75",
+  "FAA-H-8083-3C Airplane Flying Handbook, chapter 16 (Transition to Jet-Powered Airplanes)",
+  "CASA Airworthiness Bulletin: Vortex generators and aerodynamic configuration control",
+  "SKYbrary: Configuration Deviation List (CDL)",
+  "Micro AeroDynamics: Micro VG Spares Kit"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 61-107B (par. 3-3a(5) Vortex Generators and Boundary Layer Energizers)",
+    "url": "https://www.faa.gov/documentLibrary/media/advisory_circular/ac_61-107b.pdf"
+   },
+   {
+    "title": "FAA Airplane Flying Handbook (FAA-H-8083-3C), ch. 16",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/17_afh_ch16.pdf"
+   },
+   {
+    "title": "CASA Airworthiness Bulletin: Vortex generators and aerodynamic configuration control",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/vortex-generators-and-aerodynamic-configuration-control-small-single-and-twin-engined-aircraft"
+   },
+   {
+    "title": "SKYbrary: Configuration Deviation List (CDL)",
+    "url": "https://skybrary.aero/articles/configuration-deviation-list"
+   },
+   {
+    "title": "AviationHunt: Boeing 737 MAX CDL Items (secondary source)",
+    "url": "https://www.aviationhunt.com/boeing-737-cdl-items/"
+   },
+   {
+    "title": "Micro AeroDynamics: Micro VG Spares Kit",
+    "url": "https://microaero.com/micro-vg-spares-kit/"
+   }
+  ]
+ },
+ "id": "ep-20261209-0904",
+ "flags": []
+}
