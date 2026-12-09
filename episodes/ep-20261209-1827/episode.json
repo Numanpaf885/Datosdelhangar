@@ -1,0 +1,286 @@
+{
+ "format": "caso_real",
+ "topic": "Aloha 243 (1988): el techo que se abrió en pleno vuelo",
+ "title": "Perdió el techo a 24 000 pies y aterrizó",
+ "lines": [
+  {
+   "text": "A 24 000 pies, este avión perdió parte del techo.",
+   "say": "A veinticuatro mil pies, este avión perdió parte del techo.",
+   "scene": "s1"
+  },
+  {
+   "text": "Aloha 243, de Hilo a Honolulu, Hawái, 28 de abril de 1988.",
+   "say": "Aloha doscientos cuarenta y tres, de Hilo a Honolulu, Hawái, veintiocho de abril de mil novecientos ochenta y ocho.",
+   "scene": "s2"
+  },
+  {
+   "text": "Se arrancó un tramo de techo de unos 5,5 metros.",
+   "say": "Se arrancó un tramo de techo de unos cinco metros y medio.",
+   "scene": "s3"
+  },
+  {
+   "text": "Murió una auxiliar de vuelo. Los pilotos aterrizaron en Maui.",
+   "scene": "s3"
+  },
+  {
+   "text": "El Boeing 737 tenía 19 años y 89 680 ciclos.",
+   "say": "El Boeing siete tres siete tenía diecinueve años y ochenta y nueve mil seiscientos ochenta ciclos.",
+   "scene": "s4"
+  },
+  {
+   "text": "Cada vuelo corto entre islas suma un ciclo de presurización.",
+   "scene": "s4"
+  },
+  {
+   "text": "El punto débil: una junta solapada, chapa sobre chapa, pegada y remachada.",
+   "scene": "s5"
+  },
+  {
+   "text": "El pegado se soltó, entró humedad y llegó la corrosión.",
+   "scene": "s5"
+  },
+  {
+   "text": "Entonces la carga pasó a los remaches.",
+   "scene": "s5"
+  },
+  {
+   "text": "Junto a muchos remaches nacieron grietas diminutas.",
+   "scene": "s6"
+  },
+  {
+   "text": "De golpe, se unieron en una grieta larga, y el fuselaje cedió.",
+   "scene": "s6"
+  },
+  {
+   "text": "Según la NTSB, el mantenimiento no detectó la junta despegada ni la fatiga.",
+   "say": "Según la ene te ese be, el mantenimiento no detectó la junta despegada ni la fatiga.",
+   "scene": "s7"
+  },
+  {
+   "text": "Así nació el programa de aviones envejecidos de la FAA.",
+   "say": "Así nació el programa de aviones envejecidos de la efe a a.",
+   "scene": "s7"
+  },
+  {
+   "text": "Y programas obligatorios de control de corrosión.",
+   "scene": "s7"
+  },
+  {
+   "text": "¿Cuál es el avión con más ciclos que has visto?",
+   "scene": "s8"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Perdió el techo a 24 000 pies",
+   "plane": {
+    "zone": "fuselage"
+   },
+   "badge": "!"
+  },
+  "s2": {
+   "type": "case",
+   "date": "28 abr. 1988",
+   "place": "Entre Hilo y Honolulu, Hawái",
+   "aircraft": "Boeing 737-200 · Aloha 243",
+   "detail": "95 a bordo, una víctima mortal",
+   "ref": "Informe final NTSB/AAR-89/03"
+  },
+  "s3": {
+   "type": "plane",
+   "title": "Techo arrancado",
+   "zone": "fuselage",
+   "label": "Unos 5,5 m",
+   "zoom": 1.5
+  },
+  "s4": {
+   "type": "number",
+   "title": "Ciclos acumulados",
+   "value": 89680,
+   "unit": "ciclos",
+   "label": "en 19 años: cada vuelo, un ciclo de presurización",
+   "decimals": 0
+  },
+  "s5": {
+   "type": "svg",
+   "svg": "lapjoint",
+   "title": "La junta solapada",
+   "marks": [
+    {
+     "x": 500,
+     "y": 440,
+     "r": 190,
+     "label": "Junta solapada",
+     "at": 0
+    },
+    {
+     "x": 378,
+     "y": 441,
+     "r": 60,
+     "label": "Corrosión",
+     "at": 1,
+     "tone": "bad"
+    },
+    {
+     "x": 590,
+     "y": 450,
+     "r": 70,
+     "label": "Carga en remaches",
+     "at": 2,
+     "tone": "warn"
+    }
+   ]
+  },
+  "s6": {
+   "type": "svg",
+   "svg": "msd",
+   "title": "Grietas que se unen",
+   "marks": [
+    {
+     "x": 500,
+     "y": 440,
+     "r": 90,
+     "label": "Grietas diminutas",
+     "at": 0,
+     "tone": "warn"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      130,
+      440
+     ],
+     "to": [
+      870,
+      440
+     ],
+     "label": "Se unen",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s7": {
+   "type": "steps",
+   "title": "Causa y lecciones",
+   "items": [
+    "NTSB: daño no detectado",
+    "Programa de aviones envejecidos",
+    "Control de corrosión obligatorio"
+   ]
+  },
+  "s8": {
+   "type": "question",
+   "text": "¿Cuál es el avión con más ciclos que has visto?"
+  }
+ },
+ "svgs": {
+  "lapjoint": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"330\" y1=\"318\" x2=\"144\" y2=\"318\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"110,318 144,297 144,339\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"670\" y1=\"572\" x2=\"856\" y2=\"572\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"890,572 856,593 856,551\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"90\" y=\"370\" width=\"560\" height=\"70\" rx=\"8\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<rect x=\"350\" y=\"440\" width=\"560\" height=\"70\" rx=\"8\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"372\" y1=\"440\" x2=\"628\" y2=\"440\" stroke=\"#FF8C1A\" stroke-width=\"10\" stroke-dasharray=\"26 20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"374,372 446,372 423,408 397,408\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"397\" y=\"406\" width=\"26\" height=\"104\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<rect x=\"382\" y=\"508\" width=\"56\" height=\"26\" rx=\"10\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<polygon points=\"464,372 536,372 513,408 487,408\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"487\" y=\"406\" width=\"26\" height=\"104\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<rect x=\"472\" y=\"508\" width=\"56\" height=\"26\" rx=\"10\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<polygon points=\"554,372 626,372 603,408 577,408\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"577\" y=\"406\" width=\"26\" height=\"104\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<rect x=\"562\" y=\"508\" width=\"56\" height=\"26\" rx=\"10\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<ellipse cx=\"378\" cy=\"441\" rx=\"24\" ry=\"13\" fill=\"#EF4444\"/>\n<ellipse cx=\"545\" cy=\"441\" rx=\"18\" ry=\"11\" fill=\"#EF4444\"/>\n<ellipse cx=\"628\" cy=\"441\" rx=\"22\" ry=\"12\" fill=\"#EF4444\"/>\n</svg>",
+  "msd": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"80\" y=\"340\" width=\"840\" height=\"420\" rx=\"20\" fill=\"#163E70\"/>\n<rect x=\"80\" y=\"340\" width=\"840\" height=\"280\" rx=\"20\" fill=\"#1D4F8C\"/>\n<line x1=\"80\" y1=\"620\" x2=\"920\" y2=\"620\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"80\" y=\"340\" width=\"840\" height=\"420\" rx=\"20\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"170\" cy=\"440\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"280\" cy=\"440\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"390\" cy=\"440\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"500\" cy=\"440\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"610\" cy=\"440\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"720\" cy=\"440\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"830\" cy=\"440\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"170\" cy=\"510\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"280\" cy=\"510\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"390\" cy=\"510\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"500\" cy=\"510\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"610\" cy=\"510\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"720\" cy=\"510\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"830\" cy=\"510\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"170\" cy=\"580\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"280\" cy=\"580\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"390\" cy=\"580\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"500\" cy=\"580\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"610\" cy=\"580\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"720\" cy=\"580\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"830\" cy=\"580\" r=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<polyline points=\"132,436 142,445 152,440\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"188,440 198,435 208,444\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"242,436 252,445 262,440\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"298,440 308,435 318,444\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"352,436 362,445 372,440\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"408,440 418,435 428,444\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"462,436 472,445 482,440\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"518,440 528,435 538,444\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"572,436 582,445 592,440\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"628,440 638,435 648,444\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"682,436 692,445 702,440\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"738,440 748,435 758,444\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"792,436 802,445 812,440\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"848,440 858,435 868,444\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "Perdió el techo a 24 000 pies y aterrizó | Aloha 243",
+  "description": "El 28 de abril de 1988, el Boeing 737-200 del vuelo 243 de Aloha Airlines, de Hilo a Honolulu, perdió unos 5,5 m del fuselaje superior a 24 000 pies; murió una auxiliar de vuelo y la tripulación aterrizó en Kahului (Maui). El avión tenía 19 años y 89 680 ciclos: la flota de Aloha sumaba ciclos más rápido que la de cualquier otro operador, en un ambiente muy corrosivo. En la junta solapada del larguerillo S-10L, el pegado en frío se despegó, entró la corrosión, la carga pasó a los remaches y muchas grietas pequeñas se unieron de golpe. La NTSB dio como causa probable que el programa de mantenimiento de Aloha no detectó ese despegado ni el daño por fatiga, y como factores la supervisión de la aerolínea y la vigilancia de la FAA.\n\nSimplificado para el video: el informe también analiza el diseño de la junta pegada en frío de los primeros 737 y las directivas de aeronavegabilidad anteriores; aquí resumimos la parte de mantenimiento. Cada avión tiene su programa de inspecciones: manda el manual.\nFuentes: NTSB, informe AAR-89/03 y recomendaciones A-89-53 a A-89-69; FAA Lessons Learned, Boeing 737-200 N73711; GAO/T-RCED-89-67 (1989); Federal Register (12 de julio de 2005 y 3 de octubre de 2002).",
+  "instagram": "A 24 000 pies, este avión perdió parte del techo… y aterrizó.\n\n🗓️ 28 de abril de 1988, Aloha 243, Hilo → Honolulu\n✈️ Boeing 737-200 con 19 años y 89 680 ciclos\n🧩 Junta solapada: el pegado se soltó, entró la corrosión y la carga pasó a los remaches\n⚡ Muchas grietas diminutas se unieron de golpe\n📋 Después: programa de aviones envejecidos y control de corrosión obligatorio\n\n¿Cuál es el avión con más ciclos que has visto? 👇\n\nSimplificado para el video: el informe también analiza el diseño de la junta y la vigilancia de la FAA.\nFuentes: NTSB AAR-89/03, FAA Lessons Learned (N73711), GAO 1989, Federal Register 2002 y 2005.\n\n#aviacion #mantenimientoaeronautico #avgeek #seguridadaerea #part66",
+  "tiktok": "Perdió el techo a 24 000 pies y aterrizó: Aloha 243 y la fatiga de un 737 con 89 680 ciclos ✈️ #aviacion #avgeek #tma #mantenimientoaeronautico",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#seguridadaerea",
+   "#part66"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 28 de abril de 1988, el Boeing 737-200 N73711 de Aloha Airlines, vuelo 243 de Hilo a Honolulu, sufrió una rotura estructural a 24 000 ft y aterrizó en Kahului, Maui.",
+   "source": "NTSB, investigación DCA88MA054; FAA Lessons Learned N73711"
+  },
+  {
+   "claim": "Se separó un tramo de unos 18 ft (unos 5,5 m) del fuselaje superior.",
+   "source": "FAA Lessons Learned N73711; NTSB DCA88MA054"
+  },
+  {
+   "claim": "A bordo iban 89 pasajeros y 6 tripulantes; murió una auxiliar de vuelo.",
+   "source": "NTSB DCA88MA054; FAA Lessons Learned N73711"
+  },
+  {
+   "claim": "El avión tenía 89 680 ciclos y 35 496 horas de vuelo, y 19 años.",
+   "source": "FAA Lessons Learned N73711; Aviation Safety Network; GAO/T-RCED-89-67 ('19-year-old Boeing 737-200')"
+  },
+  {
+   "claim": "Aloha operaba vuelos inusualmente cortos y sus 737 acumulaban ciclos más rápido que los de cualquier otro operador, en un ambiente de corrosión severo.",
+   "source": "FAA Lessons Learned N73711; NTSB recomendaciones A-89-53 a A-89-69"
+  },
+  {
+   "claim": "En la junta solapada, la chapa superior se monta unas 3 in sobre la inferior con tres filas de remaches; en los primeros 737 la unión también iba pegada en frío.",
+   "source": "FAA Lessons Learned N73711"
+  },
+  {
+   "claim": "El pegado se despegó, la humedad causó corrosión y, al perderse la unión pegada, la carga pasó a los remaches.",
+   "source": "FAA Lessons Learned N73711"
+  },
+  {
+   "claim": "Daño en múltiples puntos: muchas grietas pequeñas y difíciles de detectar pueden unirse de golpe en una grieta larga y crítica; el fuselaje falló en la junta del larguerillo S-10L.",
+   "source": "FAA Lessons Learned N73711; NTSB recomendaciones A-89-53 a A-89-69"
+  },
+  {
+   "claim": "Causa probable: el programa de mantenimiento de Aloha Airlines no detectó un despegado significativo y daño por fatiga, que llevó a la rotura de la junta S-10L y a la separación del lóbulo superior del fuselaje.",
+   "source": "NTSB DCA88MA054 / AAR-89/03"
+  },
+  {
+   "claim": "La FAA desarrolló su programa de aviones envejecidos (Aging Airplane Program) en respuesta, entre otros, al accidente del B737 de Aloha de 1988.",
+   "source": "Federal Register, 12 de julio de 2005, Background"
+  },
+  {
+   "claim": "Tras el accidente, el grupo de trabajo de la industria y la FAA llevó a directivas de aeronavegabilidad que obligaron a programas de prevención y control de la corrosión en 11 modelos, entre ellos el 737.",
+   "source": "Federal Register, 3 de octubre de 2002, NPRM Corrosion Prevention and Control Program"
+  }
+ ],
+ "sources": [
+  "NTSB, Aircraft Accident Report AAR-89/03: Aloha Airlines Flight 243, Boeing 737-200, N73711 (1989)",
+  "NTSB, recomendaciones de seguridad A-89-53 a A-89-69 (1989)",
+  "FAA Lessons Learned: Boeing 737-200 N73711, Aloha Airlines 243",
+  "GAO/T-RCED-89-67: Aging aircraft (testimonio, 1989)",
+  "Federal Register, Aging Airplane Program update (2005) y NPRM Corrosion Prevention and Control Program (2002)",
+  "Aviation Safety Network: Boeing 737-297 N73711, 28 Apr 1988"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB: Aloha Airlines, Flight 243, Boeing 737-200, N73711 (DCA88MA054)",
+    "url": "https://www.ntsb.gov/investigations/pages/dca88ma054.aspx"
+   },
+   {
+    "title": "FAA Lessons Learned: Boeing 737-200 N73711",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N73711"
+   },
+   {
+    "title": "NTSB safety recommendations A-89-53 through A-89-69",
+    "url": "https://www.ntsb.gov/safety/safety-recs/Recletters/A89_53_69.pdf"
+   },
+   {
+    "title": "GAO/T-RCED-89-67, aging aircraft testimony (1989)",
+    "url": "https://www.gao.gov/assets/t-rced-89-67.pdf"
+   },
+   {
+    "title": "Federal Register 2005: Aging Airplane Program update",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2005-07-12/pdf/05-13669.pdf"
+   },
+   {
+    "title": "Federal Register 2002: Corrosion Prevention and Control Program NPRM",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2002-10-03/pdf/02-24932.pdf"
+   },
+   {
+    "title": "Aviation Safety Network: Boeing 737-297 N73711",
+    "url": "https://aviation-safety.net/wikibase/326559"
+   }
+  ]
+ },
+ "id": "ep-20261209-1827",
+ "flags": []
+}

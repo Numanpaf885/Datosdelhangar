@@ -1,0 +1,307 @@
+{
+ "format": "por_que",
+ "topic": "¿Por qué las ventanillas de los aviones tienen las esquinas redondeadas?",
+ "title": "¿Por qué no hay ventanillas cuadradas en los aviones?",
+ "lines": [
+  {
+   "text": "¿Por qué los aviones de pasajeros no tienen ventanillas cuadradas?",
+   "scene": "s1"
+  },
+  {
+   "text": "En cada vuelo, el fuselaje se infla como un globo.",
+   "scene": "s2"
+  },
+  {
+   "text": "Al bajar, se desinfla. Miles de ciclos fatigan el metal.",
+   "scene": "s2"
+  },
+  {
+   "text": "La tensión se amontona en las esquinas cerradas.",
+   "scene": "s3"
+  },
+  {
+   "text": "Una curva amplia, en cambio, la reparte mucho mejor.",
+   "scene": "s3"
+  },
+  {
+   "text": "La lección llegó con el Comet, el primer reactor de pasajeros.",
+   "scene": "s4"
+  },
+  {
+   "text": "En 1954, dos Comet cayeron al mar en plena subida.",
+   "say": "En mil novecientos cincuenta y cuatro, dos Comet cayeron al mar en plena subida.",
+   "scene": "s4"
+  },
+  {
+   "text": "En un tanque de agua, presurizaron otro Comet una y otra vez.",
+   "scene": "s5"
+  },
+  {
+   "text": "Tras unos 3000 ciclos, se rompió por la esquina de una escotilla de emergencia.",
+   "say": "Tras unos tres mil ciclos, se rompió por la esquina de una escotilla de emergencia.",
+   "scene": "s6"
+  },
+  {
+   "text": "En sus ventanillas casi cuadradas, las esquinas soportaban dos o tres veces más tensión.",
+   "scene": "s7"
+  },
+  {
+   "text": "Por eso hoy ventanillas y puertas tienen curvas amplias.",
+   "scene": "s8"
+  },
+  {
+   "text": "En el hangar, los recortes de reparación también llevan esquinas redondeadas.",
+   "scene": "s8"
+  },
+  {
+   "text": "Y una grieta se frena con un agujero en su punta, antes de repararla.",
+   "scene": "s8"
+  },
+  {
+   "text": "¿Te habías fijado en sus esquinas?",
+   "scene": "s9"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "¿Por qué no hay ventanillas cuadradas?",
+   "plane": {
+    "zone": "window"
+   },
+   "badge": "?"
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "pressure",
+   "title": "Se infla en cada vuelo",
+   "marks": [
+    {
+     "x": 500,
+     "y": 470,
+     "r": 140,
+     "label": "Presión interior",
+     "at": 0,
+     "tone": "accent"
+    },
+    {
+     "x": 500,
+     "y": 230,
+     "r": 70,
+     "label": "Fatiga",
+     "at": 1,
+     "tone": "warn"
+    }
+   ]
+  },
+  "s3": {
+   "type": "split",
+   "title": "Esquina o curva",
+   "left": {
+    "title": "Esquina cerrada",
+    "text": "Concentra la tensión",
+    "svg": "win_square",
+    "tone": "bad"
+   },
+   "right": {
+    "title": "Curva amplia",
+    "text": "La reparte mejor",
+    "svg": "win_round",
+    "tone": "ok"
+   }
+  },
+  "s4": {
+   "type": "case",
+   "date": "Enero y abril de 1954",
+   "place": "Cerca de Elba y de Nápoles, Italia",
+   "aircraft": "de Havilland Comet 1",
+   "detail": "Dos aviones perdidos, 56 víctimas",
+   "ref": "Tribunal de Investigación, Reino Unido (1955)"
+  },
+  "s5": {
+   "type": "svg",
+   "svg": "tank",
+   "title": "Prueba en tanque de agua",
+   "marks": [
+    {
+     "x": 480,
+     "y": 580,
+     "r": 200,
+     "label": "Comet completo",
+     "at": 0
+    },
+    {
+     "x": 855,
+     "y": 195,
+     "r": 80,
+     "label": "Presión repetida",
+     "at": "1.6s",
+     "tone": "warn"
+    }
+   ]
+  },
+  "s6": {
+   "type": "number",
+   "title": "Hasta romperse",
+   "value": 3000,
+   "prefix": "≈",
+   "unit": "ciclos",
+   "label": "presurizaciones en total, vuelos reales más tanque",
+   "decimals": 0
+  },
+  "s7": {
+   "type": "svg",
+   "svg": "win_square",
+   "title": "Esquinas del Comet",
+   "marks": [
+    {
+     "x": 698,
+     "y": 312,
+     "r": 80,
+     "label": "Esquina",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 302,
+     "y": 688,
+     "r": 80,
+     "label": "Tensión ×2–3",
+     "at": "1.8s",
+     "tone": "bad"
+    }
+   ]
+  },
+  "s8": {
+   "type": "rule",
+   "title": "La lección, hoy",
+   "rows": [
+    {
+     "left": "Ventanillas y puertas",
+     "right": "CURVAS AMPLIAS",
+     "tone": "ok"
+    },
+    {
+     "left": "Recorte de reparación",
+     "right": "ESQUINAS REDONDEADAS",
+     "tone": "ok"
+    },
+    {
+     "left": "Punta de una grieta",
+     "right": "AGUJERO DE PARADA",
+     "tone": "warn"
+    }
+   ]
+  },
+  "s9": {
+   "type": "question",
+   "text": "¿Te habías fijado en sus esquinas?",
+   "options": [
+    "Sí",
+    "Nunca"
+   ]
+  }
+ },
+ "svgs": {
+  "pressure": "<svg viewBox=\"0 0 1000 1000\">\n<circle cx=\"500\" cy=\"500\" r=\"335\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-dasharray=\"18 26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"500\" cy=\"500\" r=\"270\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"14\"/>\n<line x1=\"252\" y1=\"600\" x2=\"748\" y2=\"600\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"300\" y=\"320\" width=\"120\" height=\"62\" rx=\"16\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"7\"/>\n<rect x=\"580\" y=\"320\" width=\"120\" height=\"62\" rx=\"16\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"7\"/>\n<ellipse cx=\"246\" cy=\"470\" rx=\"13\" ry=\"32\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<ellipse cx=\"754\" cy=\"470\" rx=\"13\" ry=\"32\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<polyline points=\"335,505 335,592 407,592\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"465,505 465,592 537,592\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"595,505 595,592 667,592\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"500\" y1=\"295\" x2=\"500\" y2=\"174\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"500,140 521,174 479,174\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"645\" y1=\"355\" x2=\"731\" y2=\"269\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"755,245 745,284 716,255\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"705\" y1=\"500\" x2=\"826\" y2=\"500\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"860,500 826,521 826,479\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"645\" y1=\"645\" x2=\"731\" y2=\"731\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"755,755 716,745 745,716\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"500\" y1=\"705\" x2=\"500\" y2=\"826\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"500,860 479,826 521,826\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"355\" y1=\"645\" x2=\"269\" y2=\"731\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"245,755 255,716 284,745\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"295\" y1=\"500\" x2=\"174\" y2=\"500\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"140,500 174,479 174,521\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"355\" y1=\"355\" x2=\"269\" y2=\"269\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"245,245 284,255 255,284\" fill=\"#FF8C1A\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "win_square": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"110\" y=\"150\" width=\"780\" height=\"700\" rx=\"24\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<line x1=\"110\" y1=\"215\" x2=\"890\" y2=\"215\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"4 26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"110\" y1=\"785\" x2=\"890\" y2=\"785\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"4 26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"290\" y=\"300\" width=\"420\" height=\"400\" rx=\"34\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"14\"/>\n<rect x=\"335\" y=\"345\" width=\"330\" height=\"310\" rx=\"22\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<line x1=\"380\" y1=\"610\" x2=\"470\" y2=\"390\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"250\" cy=\"340\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"750\" cy=\"340\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"250\" cy=\"420\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"750\" cy=\"420\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"250\" cy=\"500\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"750\" cy=\"500\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"250\" cy=\"580\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"750\" cy=\"580\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"250\" cy=\"660\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"750\" cy=\"660\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"302\" cy=\"312\" r=\"44\" fill=\"#EF4444\" fill-opacity=\"0.55\"/>\n<circle cx=\"698\" cy=\"312\" r=\"44\" fill=\"#EF4444\" fill-opacity=\"0.55\"/>\n<circle cx=\"698\" cy=\"688\" r=\"44\" fill=\"#EF4444\" fill-opacity=\"0.55\"/>\n<circle cx=\"302\" cy=\"688\" r=\"44\" fill=\"#EF4444\" fill-opacity=\"0.55\"/>\n<polyline points=\"706,304 734,286 742,266 776,248\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"294,696 266,714 258,734 224,752\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "win_round": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"110\" y=\"150\" width=\"780\" height=\"700\" rx=\"24\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<line x1=\"110\" y1=\"215\" x2=\"890\" y2=\"215\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"4 26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"110\" y1=\"785\" x2=\"890\" y2=\"785\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"4 26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"320\" y=\"250\" width=\"360\" height=\"500\" rx=\"170\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"14\"/>\n<rect x=\"362\" y=\"292\" width=\"276\" height=\"416\" rx=\"132\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<line x1=\"420\" y1=\"620\" x2=\"500\" y2=\"380\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"722\" cy=\"500\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"692\" cy=\"650\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"611\" cy=\"760\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"500\" cy=\"800\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"389\" cy=\"760\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"308\" cy=\"650\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"278\" cy=\"500\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"308\" cy=\"350\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"389\" cy=\"240\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"500\" cy=\"200\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"611\" cy=\"240\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"692\" cy=\"350\" r=\"10\" fill=\"#9DBEE3\"/>\n<path d=\"M 250,330 Q 196,500 250,670\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 750,330 Q 804,500 750,670\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "tank": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"70\" y=\"330\" width=\"860\" height=\"470\" rx=\"26\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<path d=\"M 95,392 Q 120,372 145,392 Q 170,412 195,392 Q 220,372 245,392 Q 270,412 295,392 Q 320,372 345,392 Q 370,412 395,392 Q 420,372 445,392 Q 470,412 495,392 Q 520,372 545,392 Q 570,412 595,392 Q 620,372 645,392 Q 670,412 695,392 Q 720,372 745,392 Q 770,412 795,392 Q 820,372 845,392 Q 870,412 895,392\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"330\" y1=\"660\" x2=\"330\" y2=\"795\" stroke=\"#9DBEE3\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"610\" y1=\"660\" x2=\"610\" y2=\"795\" stroke=\"#9DBEE3\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"700,505 762,505 806,428 770,428\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"150\" y=\"500\" width=\"660\" height=\"160\" rx=\"80\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<rect x=\"212\" y=\"528\" width=\"44\" height=\"64\" rx=\"8\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"9\"/>\n<polyline points=\"256,528 274,512 268,500 288,486\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"790\" y=\"140\" width=\"130\" height=\"110\" rx=\"16\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"855\" cy=\"195\" r=\"34\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"7\"/>\n<line x1=\"855\" y1=\"195\" x2=\"878\" y2=\"174\" stroke=\"#FF8C1A\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"855,250 855,292 560,292 560,500\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"290\" y=\"552\" width=\"34\" height=\"30\" rx=\"10\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"360\" y=\"552\" width=\"34\" height=\"30\" rx=\"10\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"430\" y=\"552\" width=\"34\" height=\"30\" rx=\"10\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"500\" y=\"552\" width=\"34\" height=\"30\" rx=\"10\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"570\" y=\"552\" width=\"34\" height=\"30\" rx=\"10\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<rect x=\"640\" y=\"552\" width=\"34\" height=\"30\" rx=\"10\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "¿Por qué no hay ventanillas cuadradas en los aviones? ✈️",
+  "description": "Cada vuelo presuriza y despresuriza el fuselaje, y ese ciclo repetido fatiga el metal; las esquinas cerradas concentran la tensión y por ahí empiezan las grietas. En 1954 se perdieron dos de Havilland Comet, el primer reactor de pasajeros, y en el ensayo en tanque de agua de otro Comet el fuselaje se rompió tras unos 3000 ciclos por la esquina de una escotilla de emergencia. Por eso las aberturas del fuselaje se hacen con curvas amplias, y el manual del técnico de la FAA pide que los recortes de reparación sean circulares u ovalados o, si son rectangulares, con esquinas de al menos media pulgada (unos 13 mm) de radio.\n\nSimplificado para el video: en el accidente de Elba la rotura empezó junto a la abertura de una antena del techo (ADF) y el origen del de Nápoles nunca se encontró; las ventanillas del Comet ya tenían las esquinas algo redondeadas, y en los ensayos posteriores las grietas nacieron en agujeros de remaches junto a ellas. El agujero de parada no es una reparación por sí solo: el método, la broca y los límites salen siempre del manual de reparaciones estructurales (SRM) del avión.\nFuentes: FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, cap. 1 y 4; FAA Lessons Learned, de Havilland Comet 1; informe del Tribunal de Investigación (Reino Unido, 1955); Ministry of Aviation R&M 3248 (fatiga del fuselaje del Comet 1).",
+  "instagram": "¿Por qué los aviones de pasajeros no tienen ventanillas cuadradas?\n\n🎈 En cada vuelo el fuselaje se presuriza y se despresuriza: un ciclo\n🔁 Miles de ciclos fatigan el metal\n📐 Las esquinas cerradas concentran la tensión; las curvas amplias la reparten\n🌊 1954: dos Comet perdidos; en el ensayo en tanque, otro se rompió tras unos 3000 ciclos\n🔧 En el hangar: recortes con esquinas redondeadas y agujero de parada en las grietas\n\n¿Te habías fijado en sus esquinas? 👇\n\nSimplificado para el video: el origen exacto varió en cada caso y el método de reparación sale del SRM del avión.\nFuentes: FAA-H-8083-31B, FAA Lessons Learned (Comet 1), Tribunal de Investigación (1955), R&M 3248.\n\n#aviacion #mantenimientoaeronautico #avgeek #aviationmaintenance #tma",
+  "tiktok": "¿Por qué no hay ventanillas cuadradas en los aviones? La fatiga y la lección del Comet ✈️ #aviacion #avgeek #tma #mantenimientoaeronautico",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#aviationmaintenance",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Pasar de no presurizado a presurizado y volver en cada vuelo causa fatiga en el metal del fuselaje.",
+   "source": "FAA-H-8083-31B, cap. 1, pág. 1-9"
+  },
+  {
+   "claim": "Las aberturas de ventanillas y puertas redondeadas se desarrollaron para evitar zonas débiles donde pudieran formarse grietas.",
+   "source": "FAA-H-8083-31B, cap. 1, pág. 1-3"
+  },
+  {
+   "claim": "Para reducir la posibilidad de grietas en las esquinas de los recortes, se hacen circulares u ovalados; si son rectangulares, el radio de cada esquina no debe ser menor de 1/2 pulgada.",
+   "source": "FAA-H-8083-31B, cap. 4, 'Maintaining Original Strength', pág. 4-86"
+  },
+  {
+   "claim": "Al reparar grietas, se taladra un pequeño agujero en cada extremo antes de colocar el parche; estos agujeros alivian la tensión y evitan que la grieta avance.",
+   "source": "FAA-H-8083-31B, cap. 4, pág. 4-96 (y figura de parche: 'stop holes' de 3/32 in)"
+  },
+  {
+   "claim": "El Comet hizo el primer servicio de pasajeros de un avión a reacción el 2 de mayo de 1952 (BOAC, Londres–Johannesburgo).",
+   "source": "FlightGlobal, 'How Comet's debut service launched the passenger jet age' (2022)"
+  },
+  {
+   "claim": "El 10 de enero de 1954 el Comet G-ALYP cayó al mar cerca de Elba, subiendo hacia unos 27 000 ft tras salir de Roma; murieron las 35 personas a bordo.",
+   "source": "FAA Lessons Learned (Comet 1); Aviation Safety Network, G-ALYP"
+  },
+  {
+   "claim": "El 8 de abril de 1954 el Comet G-ALYY (vuelo 201 de South African Airways, avión de BOAC) cayó al mar cerca de Nápoles subiendo tras salir de Roma; murieron las 21 personas a bordo.",
+   "source": "FAA Lessons Learned (Comet 1); Aerossurance, 'Common Comet Misconceptions'"
+  },
+  {
+   "claim": "En el ensayo en tanque de agua del Comet G-ALYU (RAE Farnborough), el fuselaje falló tras unas 1230 presurizaciones en vuelo y 1830 en el tanque (unos 3060 ciclos), en la esquina de la ventanilla de una escotilla de emergencia delantera.",
+   "source": "FAA Lessons Learned (Comet 1); Aerossurance; R&M 3248, apartado 5.2"
+  },
+  {
+   "claim": "El tribunal concluyó que el accidente de Elba se debió a la rotura por fatiga de la cabina presurizada en la zona de la ventana de la antena ADF.",
+   "source": "FAA Lessons Learned (Comet 1), cita del informe del Ministerio; Aerossurance"
+  },
+  {
+   "claim": "Las ventanillas del Comet 1 eran rectangulares con esquinas de 3 in de radio ('relativamente cuadradas'); en las esquinas la tensión era de dos a tres veces la de otras zonas.",
+   "source": "Ministry of Aviation R&M 3248, apartado 2.2 y resultados; FAA Lessons Learned (Comet 1)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe (2023), cap. 1 y 4",
+  "FAA Lessons Learned: de Havilland DH-106 Comet 1",
+  "Report of the Court of Inquiry into the accidents to Comet G-ALYP and G-ALYY (Reino Unido, 1955), citado por la FAA",
+  "Ministry of Aviation R&M No. 3248: fatigue cracks in the Comet 1 fuselage (Atkinson, Winkworth, Norris)",
+  "Aerossurance: Common Comet Misconceptions (2017)",
+  "FlightGlobal: How Comet's debut service launched the passenger jet age (2022)",
+  "Aviation Safety Network: de Havilland Comet 1 G-ALYP, 10 Jan 1954"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe (2023), cap. 1 y 4",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf"
+   },
+   {
+    "title": "FAA Lessons Learned: de Havilland DH-106 Comet 1",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV"
+   },
+   {
+    "title": "Ministry of Aviation R&M 3248, fatiga del fuselaje del Comet 1 (copia de la FAA)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-10/G-ALYR_Report_0.pdf"
+   },
+   {
+    "title": "Aerossurance: Common Comet Misconceptions and Collaborative Contribution to Safety",
+    "url": "https://aerossurance.com/safety-management/comet-misconceptions/"
+   },
+   {
+    "title": "Aviation Safety Network: Comet 1 G-ALYP, 10 January 1954",
+    "url": "https://aviation-safety.net/wikibase/335195"
+   },
+   {
+    "title": "FlightGlobal: How Comet's debut service launched the passenger jet age",
+    "url": "https://flightglobal.com/flight-international/how-comets-debut-service-launched-the-passenger-jet-age/148341.article"
+   }
+  ]
+ },
+ "id": "ep-20261209-1826",
+ "flags": []
+}
