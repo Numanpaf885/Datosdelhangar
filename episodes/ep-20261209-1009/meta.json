@@ -1,9 +1,17 @@
 {
  "id": "ep-20261209-1009",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-09T10:09:47Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t006",
  "topic": "Una abolladura en el borde de ataque de un álabe del fan",
- "title": "Este álabe del fan tiene una abolladura. ¿Despega?"
+ "title": "Este álabe del fan tiene una abolladura. ¿Despega?",
+ "build_started": "2026-12-09T10:13:09Z",
+ "format": "apto_no_apto",
+ "flags": [
+  "Voz línea 1: se oye «este alave del fan tiene una bolladura. ¿Despega o no?» (esperado «Este álabe del fan tiene una abolladura. ¿Despega o no?»)"
+ ],
+ "seconds": 47.9,
+ "rendered": "2026-12-09T10:25:36Z",
+ "notified": "2026-12-09T10:25:47Z"
 }

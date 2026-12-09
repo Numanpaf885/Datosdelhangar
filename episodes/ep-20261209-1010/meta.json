@@ -1,9 +1,15 @@
 {
  "id": "ep-20261209-1010",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-09T10:10:49Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t007",
  "topic": "Cada cuánto se revisan los extintores de un avión",
- "title": "El extintor del motor se dispara con una carga explosiva"
+ "title": "El extintor del motor se dispara con una carga explosiva",
+ "build_started": "2026-12-09T10:25:48Z",
+ "format": "cada_cuanto",
+ "flags": [],
+ "seconds": 47.2,
+ "rendered": "2026-12-09T10:36:43Z",
+ "notified": "2026-12-09T10:36:51Z"
 }
