@@ -42,7 +42,6 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
-      GH_PAT: ${{ secrets.GH_PAT }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

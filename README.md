@@ -88,12 +88,13 @@ To check it: start one run by hand (from the task's page, or ask Claude in a cha
 6. **Audit:** until YouTube approves your project, API uploads stay *private*. Fill in Google's **YouTube API Services Audit and Quota Extension Form** (search for that name; it's free). While you wait, uploads stay private (`publish.youtube.privacy: private`); after approval set it to `public` in `config.yaml`.
 
 ### 4. Instagram
-1. The account must be **Professional → Creator** (you already have it).
-2. In the same Meta app: Add product **Instagram** → *API setup with Instagram login*.
-3. *Generate access tokens* → Add account → log in with @datosdelhangar → copy the token → secret **`IG_TOKEN`**.
-4. Actions → **Check keys** → Run workflow prints your **`IG_USER_ID`** → save it as a secret. (Or on a computer: `IG_TOKEN=... python setup/instagram_check.py`.)
-5. Optional, so the token renews itself forever: create a fine-grained GitHub token for this repo with **Secrets: Read and write** and save it as **`GH_PAT`**. Without it, generate a new Instagram token every ~60 days.
+The bot uses the **Instagram API with Facebook Login** on `graph.facebook.com` with a non-expiring **System-User token** (it starts with `EAA`).
+1. The account must be **Professional → Creator** (you already have it) and linked to a Facebook Page.
+2. Meta Business settings → **Users → System users** → your system user → **Assign assets**: the Instagram account (and its Facebook Page), full control.
+3. **Generate token** → your app → expiration **Never** → include the Instagram content-publishing permissions (and the Page ones Meta offers) → copy the `EAA…` token → secret **`IG_TOKEN`**.
+4. Actions → **Check keys** → Run workflow lists the Instagram accounts the token can publish to (`/me/assigned_instagram_accounts` and Page-linked accounts) and prints your **`IG_USER_ID`** → save it as a secret. (Or on a computer: `IG_TOKEN=... python setup/instagram_check.py`.)
 
+The token doesn't expire, so there is nothing to renew (`GH_PAT` is no longer needed).
 Because the app only posts to your own account, it doesn't need Meta App Review.
 
 ### 5. Switch on the daily schedule
@@ -147,5 +148,5 @@ python -m hangar status
 - **No WhatsApp message:** Actions → the run → "Ask for approval" step. Error 131047 means the 24 h window is closed and the template isn't approved yet.
 - **Taps do nothing:** Vercel → project → Logs. Check `GH_TOKEN` permissions and that the webhook is subscribed to `messages`.
 - **YouTube video is private:** normal until the audit is approved.
-- **Instagram error 190:** the token expired, so generate a new one (or add `GH_PAT`).
+- **Instagram error 190:** the System-User token was revoked or the system user lost access to the account: run **Check keys**, then generate a new token (step 4.3).
 - **A fact looks wrong:** reply ❌, then fix the topic or add detail in its "angle" column. The fact-check notes are in `episodes/<id>/episode.json → fact_check`.

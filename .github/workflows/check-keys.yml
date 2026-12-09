@@ -1,7 +1,7 @@
 name: Check keys
 
 # Run this by hand (Actions → Check keys → Run workflow) after adding secrets.
-# It tests each key and prints only non-secret facts: your Instagram account id (IG_USER_ID),
+# It tests each key and prints only non-secret facts: your Instagram account id (IG_USER_ID, via graph.facebook.com),
 # the WhatsApp test number's name, and whether the YouTube login works. No key is ever printed.
 on:
   workflow_dispatch:
@@ -89,23 +89,63 @@ jobs:
                   print(f"PROBLEM ({code}): {err(j)}")
 
           print("\n=== Instagram ===")
+          # Instagram API with Facebook Login: a non-expiring System-User token (EAA...) on graph.facebook.com
+          G = "https://graph.facebook.com/v23.0"
           if not env("IG_TOKEN"):
               print("IG_TOKEN missing")
           else:
-              code, j = call("https://graph.instagram.com/v23.0/me?fields=user_id,username,account_type",
-                             headers={"Authorization": "Bearer " + env("IG_TOKEN")})
-              if code == 200:
-                  print(f"OK: token works for @{j.get('username')} ({j.get('account_type')})")
-                  print(f"IG_USER_ID = {j.get('user_id')}   <- save this number as the IG_USER_ID secret")
-                  if env("IG_USER_ID") and env("IG_USER_ID") != str(j.get("user_id")):
-                      ok = False
-                      print("PROBLEM: the IG_USER_ID secret doesn't match this number")
-                  if j.get("account_type") not in ("BUSINESS", "MEDIA_CREATOR"):
-                      ok = False
-                      print("PROBLEM: switch the account to Professional (Creator) in the Instagram app")
-              else:
+              auth = {"Authorization": "Bearer " + env("IG_TOKEN")}
+              code, j = call(f"{G}/me?fields=id,name", headers=auth)
+              if code != 200:
                   ok = False
                   print(f"PROBLEM ({code}): {err(j)}")
+                  if not env("IG_TOKEN").startswith("EAA"):
+                      print("PROBLEM: IG_TOKEN should be the System-User token that starts with EAA")
+              else:
+                  print(f"OK: token works for system user {j.get('name')}")
+                  found = []                       # (instagram account id, username)
+                  code, j = call(f"{G}/me/assigned_instagram_accounts?fields=id,username", headers=auth)
+                  if code == 200:
+                      found += [(str(a.get("id")), a.get("username")) for a in j.get("data", []) if a.get("id")]
+                      print(f"assigned_instagram_accounts: {len(j.get('data', []))} account(s)")
+                  else:
+                      print(f"note: /me/assigned_instagram_accounts answered {code}: {err(j)}")
+                  # Page-linked professional accounts: this id is the one content publishing uses
+                  code, j = call(f"{G}/me/accounts?fields=name,instagram_business_account%7Bid,username%7D", headers=auth)
+                  if code == 200:
+                      for page in j.get("data", []):
+                          iba = page.get("instagram_business_account") or {}
+                          if iba.get("id"):
+                              found.append((str(iba["id"]), iba.get("username")))
+                  if env("IG_USER_ID"):
+                      found.append((env("IG_USER_ID"), None))
+                  usable, seen = [], set()
+                  for iid, name in found:
+                      if iid in seen:
+                          continue
+                      seen.add(iid)
+                      if not name:
+                          c2, u = call(f"{G}/{iid}?fields=username", headers=auth)
+                          name = u.get("username") if c2 == 200 else None
+                      code, q = call(f"{G}/{iid}/content_publishing_limit?fields=quota_usage", headers=auth)
+                      if code == 200:
+                          used = (q.get("data") or [{}])[0].get("quota_usage")
+                          print(f"OK: can publish to @{name} (id {iid}), posts used in the last 24 h: {used}")
+                          usable.append(iid)
+                      else:
+                          print(f"id {iid} (@{name}): cannot publish with this token ({code}): {err(q)}")
+                  if not usable:
+                      ok = False
+                      print("PROBLEM: this token can't publish to any Instagram account. In Business settings, assign the "
+                            "Instagram account (and its Facebook Page) to the system user, then generate the token again "
+                            "with the Instagram content-publishing permissions.")
+                  elif not env("IG_USER_ID"):
+                      print(f"IG_USER_ID = {usable[0]}   <- save this number as the IG_USER_ID secret")
+                  elif env("IG_USER_ID") not in usable:
+                      ok = False
+                      print(f"PROBLEM: the IG_USER_ID secret can't be used. Replace it with: {usable[0]}")
+                  else:
+                      print("OK: the IG_USER_ID secret is right")
 
           print("\nNo problems in the keys that are set." if ok else "\nSome keys need fixing (see PROBLEM lines above).")
           raise SystemExit(0 if ok else 1)
