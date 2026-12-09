@@ -1,0 +1,329 @@
+{
+ "format": "cada_cuanto",
+ "topic": "Cada cuánto se revisan los extintores de un avión",
+ "title": "El extintor del motor se dispara con una carga explosiva",
+ "lines": [
+  {
+   "text": "El extintor del motor se dispara con una carga explosiva.",
+   "scene": "s1"
+  },
+  {
+   "text": "Suele llevar halón y nitrógeno a presión.",
+   "scene": "s2"
+  },
+  {
+   "text": "Desde cabina, un cartucho explosivo rompe un disco y lo vacía.",
+   "scene": "s2"
+  },
+  {
+   "text": "¿Se vació? Muchos aviones lo avisan con discos en la piel.",
+   "scene": "s3"
+  },
+  {
+   "text": "Falta el rojo: se vació solo por exceso de calor.",
+   "scene": "s3"
+  },
+  {
+   "text": "Falta el amarillo: lo disparó la tripulación.",
+   "scene": "s3"
+  },
+  {
+   "text": "En ambos casos, se cambia antes de volar.",
+   "scene": "s3"
+  },
+  {
+   "text": "Su presión cambia con la temperatura: si sale de la tabla, se cambia.",
+   "scene": "s4"
+  },
+  {
+   "text": "El cartucho lleva fecha y dura años: los hay de 5 o más.",
+   "say": "El cartucho lleva fecha y dura años: los hay de cinco o más.",
+   "scene": "s5"
+  },
+  {
+   "text": "Al vencer, se cambia aunque nunca se haya disparado.",
+   "scene": "s5"
+  },
+  {
+   "text": "Los de mano, en cabina: aguja en rango y precinto intacto.",
+   "scene": "s6"
+  },
+  {
+   "text": "Y se pesan, para confirmar que están llenos.",
+   "scene": "s6"
+  },
+  {
+   "text": "¿Cada cuánto? Lo fijan el fabricante y el programa de mantenimiento.",
+   "scene": "s7"
+  },
+  {
+   "text": "Periódicamente, la botella fija va a taller y se prueba a presión.",
+   "scene": "s7"
+  },
+  {
+   "text": "¿Habías visto esos discos de colores? Cuéntalo abajo.",
+   "scene": "s8"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Se dispara con una carga explosiva",
+   "svg": "fire_bottle",
+   "badge": "!"
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "fire_bottle",
+   "title": "La botella del motor",
+   "marks": [
+    {
+     "x": 420,
+     "y": 540,
+     "r": 160,
+     "label": "Halón y nitrógeno",
+     "at": 0,
+     "tone": "info"
+    },
+    {
+     "x": 782,
+     "y": 425,
+     "r": 60,
+     "label": "Cartucho",
+     "at": 1,
+     "tone": "warn"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      900,
+      570
+     ],
+     "to": [
+      900,
+      715
+     ],
+     "label": "Al motor",
+     "at": 1
+    }
+   ]
+  },
+  "s3": {
+   "type": "svg",
+   "svg": "discs",
+   "title": "Discos de descarga",
+   "marks": [
+    {
+     "x": 500,
+     "y": 520,
+     "r": 230,
+     "label": "Indicadores",
+     "at": 0,
+     "tone": "accent"
+    },
+    {
+     "x": 330,
+     "y": 520,
+     "r": 100,
+     "label": "Rojo: calor",
+     "at": 1,
+     "tone": "bad"
+    },
+    {
+     "x": 670,
+     "y": 520,
+     "r": 100,
+     "label": "Amarillo: tripulación",
+     "at": 2,
+     "tone": "warn"
+    },
+    {
+     "x": 500,
+     "y": 180,
+     "r": 70,
+     "label": "Cambiar botella",
+     "at": 3,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s4": {
+   "type": "svg",
+   "svg": "pressure",
+   "title": "Presión y temperatura",
+   "marks": [
+    {
+     "x": 290,
+     "y": 500,
+     "r": 190,
+     "label": "Manómetro",
+     "at": 0,
+     "tone": "info"
+    },
+    {
+     "x": 745,
+     "y": 495,
+     "r": 60,
+     "label": "Dentro: vale",
+     "at": "1.8s",
+     "tone": "ok"
+    },
+    {
+     "x": 790,
+     "y": 300,
+     "r": 50,
+     "label": "Fuera: cambiar",
+     "at": "3.4s",
+     "tone": "bad"
+    }
+   ]
+  },
+  "s5": {
+   "type": "svg",
+   "svg": "cartridge",
+   "title": "El cartucho",
+   "marks": [
+    {
+     "x": 430,
+     "y": 500,
+     "r": 110,
+     "label": "Fecha",
+     "at": 0,
+     "tone": "accent"
+    },
+    {
+     "x": 475,
+     "y": 250,
+     "r": 90,
+     "label": "Vida en años",
+     "at": "2.2s",
+     "tone": "info"
+    },
+    {
+     "x": 500,
+     "y": 500,
+     "r": 200,
+     "label": "Se cambia",
+     "at": 1,
+     "tone": "warn"
+    }
+   ]
+  },
+  "s6": {
+   "type": "steps",
+   "title": "Extintores de mano",
+   "items": [
+    "Aguja en su rango",
+    "Precinto intacto",
+    "Peso: carga completa"
+   ]
+  },
+  "s7": {
+   "type": "rule",
+   "title": "¿Cada cuánto?",
+   "rows": [
+    {
+     "left": "Fabricante y programa de mantenimiento",
+     "right": "MANDAN",
+     "tone": "info"
+    },
+    {
+     "left": "Taller: vaciar y probar a presión",
+     "right": "PERIÓDICO",
+     "tone": "warn"
+    }
+   ]
+  },
+  "s8": {
+   "type": "question",
+   "text": "¿Habías visto estos discos?",
+   "options": [
+    "Sí",
+    "Nunca"
+   ]
+  }
+ },
+ "svgs": {
+  "fire_bottle": "<svg viewBox=\"0 0 1000 1000\">\n<polygon points=\"230,800 610,800 560,860 280,860\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<circle cx=\"420\" cy=\"540\" r=\"250\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<path d=\"M 180 610 A 250 250 0 0 0 660 610 Z\" fill=\"#163E70\" stroke=\"none\"/>\n<line x1=\"190\" y1=\"610\" x2=\"650\" y2=\"610\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<path d=\"M 270 400 A 200 200 0 0 1 460 335\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"330\" cy=\"470\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"420\" cy=\"430\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"510\" cy=\"480\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"360\" cy=\"540\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"470\" cy=\"545\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"560\" cy=\"420\" r=\"9\" fill=\"#9DBEE3\"/>\n<line x1=\"420\" y1=\"290\" x2=\"420\" y2=\"240\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<circle cx=\"420\" cy=\"195\" r=\"50\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"420\" y1=\"195\" x2=\"448\" y2=\"168\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<rect x=\"665\" y=\"500\" width=\"70\" height=\"80\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<rect x=\"735\" y=\"470\" width=\"95\" height=\"140\" rx=\"12\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"742\" y1=\"490\" x2=\"742\" y2=\"590\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<rect x=\"755\" y=\"380\" width=\"55\" height=\"90\" rx=\"8\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<polyline points=\"782,380 782,300 900,300\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"830,560 900,560 900,720\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "discs": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"110\" y=\"300\" width=\"780\" height=\"440\" rx=\"40\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<line x1=\"150\" y1=\"340\" x2=\"850\" y2=\"340\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-dasharray=\"1 34\" stroke-linecap=\"round\"/>\n<line x1=\"150\" y1=\"700\" x2=\"850\" y2=\"700\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-dasharray=\"1 34\" stroke-linecap=\"round\"/>\n<line x1=\"500\" y1=\"360\" x2=\"500\" y2=\"680\" stroke=\"#9DBEE3\" stroke-width=\"4\"/>\n<polyline points=\"330,425 330,200 450,200\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"7\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/>\n<polyline points=\"670,425 670,200 550,200\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"7\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/>\n<circle cx=\"500\" cy=\"180\" r=\"62\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"500\" y1=\"118\" x2=\"500\" y2=\"92\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"330\" cy=\"520\" r=\"95\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"330\" cy=\"520\" r=\"62\" fill=\"#EF4444\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"330\" cy=\"520\" r=\"14\" fill=\"#E6F1FF\"/>\n<circle cx=\"670\" cy=\"520\" r=\"95\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<circle cx=\"670\" cy=\"520\" r=\"62\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"670\" cy=\"520\" r=\"14\" fill=\"#E6F1FF\"/>\n</svg>",
+  "pressure": "<svg viewBox=\"0 0 1000 1000\">\n<circle cx=\"290\" cy=\"500\" r=\"175\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<line x1=\"180\" y1=\"610\" x2=\"205\" y2=\"585\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"135\" y1=\"500\" x2=\"170\" y2=\"500\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"180\" y1=\"390\" x2=\"205\" y2=\"415\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"290\" y1=\"345\" x2=\"290\" y2=\"380\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"400\" y1=\"390\" x2=\"375\" y2=\"415\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"445\" y1=\"500\" x2=\"410\" y2=\"500\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"400\" y1=\"610\" x2=\"375\" y2=\"585\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<path d=\"M 193 403 A 137 137 0 0 1 387 403\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n<line x1=\"290\" y1=\"500\" x2=\"320\" y2=\"389\" stroke=\"#FF8C1A\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"290\" cy=\"500\" r=\"20\" fill=\"#E6F1FF\"/>\n<polygon points=\"575,560 910,300 910,430 575,660\" fill=\"#22C55E\" fill-opacity=\"0.22\"/>\n<line x1=\"575\" y1=\"560\" x2=\"910\" y2=\"300\" stroke=\"#22C55E\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"575\" y1=\"660\" x2=\"910\" y2=\"430\" stroke=\"#22C55E\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<polyline points=\"560,240 560,720 930,720\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"745\" cy=\"495\" r=\"18\" fill=\"#22C55E\" stroke=\"#E6F1FF\" stroke-width=\"5\"/>\n<circle cx=\"790\" cy=\"300\" r=\"18\" fill=\"#EF4444\" stroke=\"#E6F1FF\" stroke-width=\"5\"/>\n<rect x=\"728\" y=\"765\" width=\"34\" height=\"95\" rx=\"17\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<circle cx=\"745\" cy=\"878\" r=\"28\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"6\"/>\n<line x1=\"745\" y1=\"790\" x2=\"745\" y2=\"860\" stroke=\"#FF8C1A\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n</svg>",
+  "cartridge": "<svg viewBox=\"0 0 1000 1000\">\n<line x1=\"70\" y1=\"478\" x2=\"125\" y2=\"478\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<line x1=\"70\" y1=\"522\" x2=\"125\" y2=\"522\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<rect x=\"120\" y=\"445\" width=\"100\" height=\"110\" rx=\"14\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<rect x=\"220\" y=\"420\" width=\"480\" height=\"160\" rx=\"30\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<polygon points=\"700,410 760,395 790,430 790,570 760,605 700,590\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<rect x=\"790\" y=\"445\" width=\"90\" height=\"110\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"812\" y1=\"452\" x2=\"812\" y2=\"548\" stroke=\"#9DBEE3\" stroke-width=\"5\"/>\n<line x1=\"836\" y1=\"452\" x2=\"836\" y2=\"548\" stroke=\"#9DBEE3\" stroke-width=\"5\"/>\n<line x1=\"860\" y1=\"452\" x2=\"860\" y2=\"548\" stroke=\"#9DBEE3\" stroke-width=\"5\"/>\n<rect x=\"300\" y=\"455\" width=\"260\" height=\"90\" rx=\"10\" fill=\"#163E70\" stroke=\"#FF8C1A\" stroke-width=\"7\"/>\n<line x1=\"325\" y1=\"482\" x2=\"470\" y2=\"482\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"325\" y1=\"518\" x2=\"535\" y2=\"518\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<rect x=\"390\" y=\"170\" width=\"170\" height=\"160\" rx=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<rect x=\"390\" y=\"170\" width=\"170\" height=\"44\" rx=\"16\" fill=\"#FF8C1A\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<line x1=\"430\" y1=\"150\" x2=\"430\" y2=\"190\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<line x1=\"520\" y1=\"150\" x2=\"520\" y2=\"190\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n<circle cx=\"425\" cy=\"250\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"425\" cy=\"295\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"475\" cy=\"250\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"475\" cy=\"295\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"525\" cy=\"250\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"525\" cy=\"295\" r=\"9\" fill=\"#9DBEE3\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "El extintor del motor se dispara con una carga explosiva 🧯",
+  "description": "Las botellas fijas que apagan un fuego de motor suelen llevar halón y nitrógeno a presión, y se descargan desde cabina con un cartucho explosivo que rompe un disco de cierre. En muchos aviones, un disco rojo en la piel avisa de que la botella se vació sola por exceso de calor, y uno amarillo, de que la disparó la tripulación: en ambos casos se cambia antes del siguiente vuelo. Además se comprueba la presión contra una tabla de temperaturas y la fecha del cartucho, y en los extintores de mano, la aguja, el precinto y el peso.\n\nSimplificado para el video: los intervalos, los límites de presión y de peso, la vida de los cartuchos y dónde están los indicadores cambian con cada avión y cada fabricante; manda el programa de mantenimiento y el manual de ese avión.\nFuentes: FAA-H-8083-32B Powerplant Handbook, cap. 9 (Engine Fire Protection Systems); FAA AC 20-42D (Hand Fire Extinguishers for Use in Aircraft); CASA (Australia), boletín de aeronavegabilidad AWB 26-003.",
+  "instagram": "El extintor del motor se dispara con una carga explosiva 🧯\n\n💥 Un cartucho explosivo rompe un disco y vacía la botella de halón\n🔴 Falta el disco rojo: se vació sola por exceso de calor\n🟡 Falta el amarillo: la disparó la tripulación\n🌡️ La presión se compara con una tabla de temperaturas\n📅 El cartucho tiene fecha y vida limitada\n⚖️ Los extintores de mano: aguja, precinto y peso\n\n¿Habías visto esos discos de colores? 👇\n\nSimplificado para el video: cada avión es distinto; manda su programa de mantenimiento.\nFuentes: FAA-H-8083-32B (cap. 9), FAA AC 20-42D, CASA AWB 26-003.\n\n#aviacion #mantenimientoaeronautico #avgeek #seguridadaerea #tma",
+  "tiktok": "El extintor del motor lleva una carga explosiva 💥 y dos discos de colores que delatan si se usó #aviacion #avgeek #tma",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#seguridadaerea",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Las botellas fijas de extinción de motor (HRD) guardan un agente halogenado líquido y un gas a presión, normalmente nitrógeno; el agente más común aún en uso es el Halon 1301.",
+   "source": "FAA-H-8083-32B, cap. 9, pp. 9-8/9-9 ('store a liquid halogenated extinguishing agent and pressurized gas (typically nitrogen)'; 'The most common extinguishing agent still used today is Halon 1301')"
+  },
+  {
+   "claim": "La descarga se hace con un cartucho (squib), un dispositivo explosivo de accionamiento eléctrico, que rompe un disco de cierre; se dispara con el mando de fuego de la cabina.",
+   "source": "FAA-H-8083-32B, cap. 9, pp. 9-9 y 9-16 ('A cartridge (squib) and frangible disc type valve'; 'The squib fires when the fire switch is pulled and turned to the DISCH 1 or DISCH 2 position' en el B777)"
+  },
+  {
+   "claim": "El indicador térmico expulsa un disco rojo cuando la botella se descargó por la borda por exceso de calor; si la tripulación activa el sistema, se expulsa un disco amarillo de la piel del fuselaje. En ambos casos la botella debe cambiarse antes del siguiente vuelo.",
+   "source": "FAA-H-8083-32B, cap. 9, p. 9-10 (Discharge Indicators)"
+  },
+  {
+   "claim": "La presión de las botellas se comprueba periódicamente entre un mínimo y un máximo que varían con la temperatura ambiente (gráfica presión-temperatura); si no cae dentro de los límites, la botella se reemplaza.",
+   "source": "FAA-H-8083-32B, cap. 9, p. 9-13 y fig. 9-18 'Fire extinguisher container pressure-temperature chart'"
+  },
+  {
+   "claim": "La vida de servicio del cartucho se calcula desde la fecha estampada por el fabricante, normalmente en años; hay cartuchos con vida de 5 años o más.",
+   "source": "FAA-H-8083-32B, cap. 9, p. 9-13 (Discharge Cartridges)"
+  },
+  {
+   "claim": "En los extintores portátiles se comprueba que el indicador de presión esté en su rango, que el precinto de seguridad esté intacto y se pesan para confirmar que están completamente cargados.",
+   "source": "CASA AWB 26-003 (Maintenance – Fire Extinguishing Systems)"
+  },
+  {
+   "claim": "Los extintores de mano se mantienen e inspeccionan según las instrucciones del fabricante y las normas NFPA/UL aplicables; los sistemas fijos, según el programa del fabricante del avión.",
+   "source": "FAA AC 20-42D, cap. 4, par. 6; CASA AWB 26-003"
+  },
+  {
+   "claim": "La revisión general (overhaul) de las botellas incluye vaciarlas, inspeccionarlas por dentro y la prueba hidrostática, según el calendario del fabricante.",
+   "source": "CASA AWB 26-003"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-32B Aviation Maintenance Technician Handbook – Powerplant, chapter 9 (Engine Fire Protection Systems)",
+  "FAA AC 20-42D, Hand Fire Extinguishers for Use in Aircraft",
+  "CASA Airworthiness Bulletin AWB 26-003, Maintenance – Fire Extinguishing Systems"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-32B Powerplant Handbook, ch. 9 Engine Fire Protection Systems",
+    "url": "https://www.faa.gov/sites/faa.gov/files/11_amtp_ch9.pdf"
+   },
+   {
+    "title": "FAA AC 20-42D, Hand Fire Extinguishers for Use in Aircraft",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-42D.pdf"
+   },
+   {
+    "title": "CASA AWB 26-003, Maintenance – Fire Extinguishing Systems",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/maintenance-fire-extinguishing-systems"
+   },
+   {
+    "title": "Aircraft Systems Tech: Fire extinguisher system maintenance (secondary, mirrors FAA text)",
+    "url": "https://www.aircraftsystemstech.com/2017/06/fire-extinguisher-system-maintenance.html"
+   }
+  ]
+ },
+ "id": "ep-20261209-1010",
+ "flags": []
+}

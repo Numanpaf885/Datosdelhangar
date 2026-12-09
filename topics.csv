@@ -4,8 +4,8 @@ t002,por_que,¿Por qué los neumáticos de los aviones se inflan con nitrógeno?
 t003,caso_real,Aeroperú 603 (1996): cinta adhesiva olvidada en los puertos estáticos,"Lavado del avión, instrumentos que mienten, por qué hoy se usan tapas con cinta roja",used,ep-20261208-1010
 t004,asi_se_hace,Cómo se lava un motor a reacción por dentro,"Suciedad en el compresor, consumo y temperatura de escape",used,ep-20261209-0903
 t005,pieza_pequena,Los generadores de vórtices: las aletitas encima del ala,"Qué hacen con el aire y qué pasa si falta alguno",used,ep-20261209-0904
-t006,apto_no_apto,Una abolladura en el borde de ataque de un álabe del fan,"Límites del manual del motor, pulido (blending) y cuándo se cambia",todo,
-t007,cada_cuanto,Cada cuánto se revisan los extintores de un avión,"Botellas de motor y portátiles: peso, presión y cartucho de disparo",todo,
+t006,apto_no_apto,Una abolladura en el borde de ataque de un álabe del fan,"Límites del manual del motor, pulido (blending) y cuándo se cambia",used,ep-20261209-1009
+t007,cada_cuanto,Cada cuánto se revisan los extintores de un avión,"Botellas de motor y portátiles: peso, presión y cartucho de disparo",used,ep-20261209-1010
 t008,por_que,¿Por qué las ventanillas de los aviones tienen las esquinas redondeadas?,"Concentración de tensiones y la lección del de Havilland Comet",todo,
 t009,caso_real,Aloha 243 (1988): el techo que se abrió en pleno vuelo,"Fatiga y corrosión en uniones remachadas, y el nacimiento de los programas de aviones envejecidos",todo,
 t010,asi_se_hace,Cómo se buscan grietas con líquidos penetrantes,"Limpiar, aplicar el tinte, retirar, revelador y leer la indicación",todo,

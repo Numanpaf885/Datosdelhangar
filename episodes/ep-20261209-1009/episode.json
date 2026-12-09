@@ -1,0 +1,302 @@
+{
+ "format": "apto_no_apto",
+ "topic": "Una abolladura en el borde de ataque de un álabe del fan",
+ "title": "Este álabe del fan tiene una abolladura. ¿Despega?",
+ "lines": [
+  {
+   "text": "Este álabe del fan tiene una abolladura. ¿Despega o no?",
+   "scene": "s1"
+  },
+  {
+   "text": "El fan es el gran ventilador de la entrada del motor.",
+   "scene": "s2"
+  },
+  {
+   "text": "El borde delantero del álabe se llama borde de ataque.",
+   "scene": "s3"
+  },
+  {
+   "text": "Ahí golpea lo que se traga el motor: tornillos, asfalto, hielo.",
+   "scene": "s3"
+  },
+  {
+   "text": "Primero se mide: cuánta profundidad tiene y en qué zona está.",
+   "scene": "s4"
+  },
+  {
+   "text": "Cerca de la punta suele tolerarse más que junto a la raíz.",
+   "scene": "s4"
+  },
+  {
+   "text": "Los límites exactos los da el manual del motor.",
+   "scene": "s5"
+  },
+  {
+   "text": "Si está dentro de límites, puede volar tal cual.",
+   "scene": "s5"
+  },
+  {
+   "text": "Si no, pero el manual permite repararlo, se pule.",
+   "scene": "s5"
+  },
+  {
+   "text": "Si es demasiado, o hay una grieta, el álabe se cambia.",
+   "scene": "s5"
+  },
+  {
+   "text": "Pulir (blending) es limar el golpe hasta dejar una curva suave.",
+   "say": "Pulir es limar el golpe hasta dejar una curva suave.",
+   "scene": "s6"
+  },
+  {
+   "text": "Así el esfuerzo se reparte y no se concentra tanto.",
+   "scene": "s6"
+  },
+  {
+   "text": "Después se inspecciona, por ejemplo con líquidos penetrantes.",
+   "scene": "s6"
+  },
+  {
+   "text": "¿Despega? Depende: lo decide la medida, contra el manual.",
+   "scene": "s7"
+  },
+  {
+   "text": "Y tú, ¿lo pulirías o lo cambiarías? Cuéntalo abajo.",
+   "scene": "s8"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Una abolladura en el fan. ¿Despega?",
+   "svg": "fan_front",
+   "badge": "?"
+  },
+  "s2": {
+   "type": "plane",
+   "title": "El fan",
+   "zone": "fan",
+   "label": "Fan",
+   "zoom": 1.8
+  },
+  "s3": {
+   "type": "svg",
+   "svg": "fan_front",
+   "title": "Borde de ataque",
+   "marks": [
+    {
+     "x": 603,
+     "y": 355,
+     "r": 60,
+     "label": "Borde de ataque",
+     "at": 0,
+     "tone": "accent"
+    },
+    {
+     "x": 676,
+     "y": 305,
+     "r": 50,
+     "label": "Golpe",
+     "at": 1,
+     "tone": "bad"
+    }
+   ],
+   "zoom": {
+    "x": 640,
+    "y": 330,
+    "scale": 1.2
+   }
+  },
+  "s4": {
+   "type": "svg",
+   "svg": "blade_zones",
+   "title": "Qué se mide",
+   "marks": [
+    {
+     "x": 358,
+     "y": 329,
+     "r": 55,
+     "label": "Profundidad",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 490,
+     "y": 200,
+     "r": 70,
+     "label": "Punta",
+     "at": 1,
+     "tone": "ok"
+    },
+    {
+     "x": 500,
+     "y": 740,
+     "r": 70,
+     "label": "Raíz",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s5": {
+   "type": "rule",
+   "title": "Según el manual",
+   "rows": [
+    {
+     "left": "Límites del manual del motor",
+     "right": "MANDA",
+     "tone": "info"
+    },
+    {
+     "left": "Dentro de límites",
+     "right": "VUELA",
+     "tone": "ok"
+    },
+    {
+     "left": "Reparable según manual",
+     "right": "SE PULE",
+     "tone": "warn"
+    },
+    {
+     "left": "Fuera de límites o grieta",
+     "right": "SE CAMBIA",
+     "tone": "bad"
+    }
+   ]
+  },
+  "s6": {
+   "type": "svg",
+   "svg": "blend",
+   "title": "El pulido",
+   "marks": [
+    {
+     "x": 730,
+     "y": 450,
+     "r": 70,
+     "label": "Curva suave",
+     "at": 0,
+     "tone": "ok"
+    },
+    {
+     "x": 285,
+     "y": 470,
+     "r": 60,
+     "label": "Esfuerzo concentrado",
+     "at": 1,
+     "tone": "bad"
+    },
+    {
+     "x": 730,
+     "y": 590,
+     "r": 150,
+     "label": "Inspección",
+     "at": 2,
+     "tone": "info"
+    }
+   ]
+  },
+  "s7": {
+   "type": "verdict",
+   "result": "DEPENDE",
+   "reason": "Lo decide la medida, comparada con los límites del manual del motor.",
+   "svg": "blade_zones"
+  },
+  "s8": {
+   "type": "question",
+   "text": "¿Lo pulirías o lo cambiarías?",
+   "options": [
+    "Lo pulo",
+    "Lo cambio"
+   ]
+  }
+ },
+ "svgs": {
+  "fan_front": "<svg viewBox=\"0 0 1000 1000\">\n<circle cx=\"500\" cy=\"500\" r=\"430\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<circle cx=\"500\" cy=\"500\" r=\"370\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<polygon points=\"488,401 481,138 581,147 512,401\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"522,403 606,154 697,196 545,411\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"580,440 804,303 846,394 592,461\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"596,471 853,419 862,519 600,495\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"600,505 859,544 833,641 596,529\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"592,539 823,664 765,747 580,560\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"573,568 747,765 664,823 554,584\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"545,589 641,833 544,859 522,597\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"512,599 519,862 419,853 488,599\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"478,597 394,846 303,804 455,589\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"446,584 282,789 211,718 427,568\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"420,560 196,697 154,606 408,539\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"404,529 147,581 138,481 400,505\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"400,495 141,456 167,359 404,471\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"408,461 177,336 235,253 420,440\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"427,432 253,235 336,177 446,416\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"455,411 359,167 456,141 478,403\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<polygon points=\"554,416 646,301 676,305 666,277 718,211 789,282 573,432\" fill=\"#1D4F8C\" stroke=\"#FF8C1A\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<polyline points=\"646,301 676,305 666,277\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"500\" cy=\"500\" r=\"100\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\"/>\n<path d=\"M 500 500 C 520 460, 560 460, 578 505\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<circle cx=\"500\" cy=\"500\" r=\"16\" fill=\"#E6F1FF\"/>\n</svg>",
+  "blade_zones": "<svg viewBox=\"0 0 1000 1000\">\n<polygon points=\"410,800 401,763 393,727 386,690 378,654 372,617 366,581 360,545 355,509 350,472 346,436 342,400 339,364 366,329 334,293 332,257 331,221 330,186 330,150 650,130 652,168 653,205 654,243 654,281 653,318 652,356 650,393 648,430 645,468 641,505 637,542 632,579 627,616 621,653 614,690 607,727 599,763 590,800\" fill=\"#1D4F8C\"/>\n<polygon points=\"410,800 401,763 393,727 386,690 378,654 372,617 366,581 360,545 355,509 350,472 350,470 645,470 641,505 637,542 632,579 627,616 621,653 614,690 607,727 599,763 590,800\" fill=\"#163E70\"/>\n<line x1=\"400\" y1=\"690\" x2=\"600\" y2=\"678\" stroke=\"#9DBEE3\" stroke-width=\"4\" stroke-opacity=\"0.45\" stroke-linecap=\"round\"/>\n<line x1=\"379\" y1=\"580\" x2=\"618\" y2=\"568\" stroke=\"#9DBEE3\" stroke-width=\"4\" stroke-opacity=\"0.45\" stroke-linecap=\"round\"/>\n<line x1=\"353\" y1=\"365\" x2=\"638\" y2=\"353\" stroke=\"#9DBEE3\" stroke-width=\"4\" stroke-opacity=\"0.45\" stroke-linecap=\"round\"/>\n<line x1=\"346\" y1=\"260\" x2=\"640\" y2=\"248\" stroke=\"#9DBEE3\" stroke-width=\"4\" stroke-opacity=\"0.45\" stroke-linecap=\"round\"/>\n<polygon points=\"410,800 401,763 393,727 386,690 378,654 372,617 366,581 360,545 355,509 350,472 346,436 342,400 339,364 366,329 334,293 332,257 331,221 330,186 330,150 650,130 652,168 653,205 654,243 654,281 653,318 652,356 650,393 648,430 645,468 641,505 637,542 632,579 627,616 621,653 614,690 607,727 599,763 590,800\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<line x1=\"358\" y1=\"470\" x2=\"637\" y2=\"470\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-dasharray=\"18 14\" stroke-linecap=\"round\"/>\n<polyline points=\"339,364 366,329 334,293\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"266\" y1=\"329\" x2=\"316\" y2=\"329\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"266\" y1=\"301\" x2=\"266\" y2=\"357\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<polygon points=\"350,800 650,800 650,836 350,836\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<polygon points=\"445,836 555,836 540,872 590,920 410,920 460,872\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<line x1=\"345\" y1=\"150\" x2=\"640\" y2=\"132\" stroke=\"#22C55E\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"720\" y1=\"140\" x2=\"720\" y2=\"455\" stroke=\"#22C55E\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"700\" y1=\"140\" x2=\"740\" y2=\"140\" stroke=\"#22C55E\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"700\" y1=\"455\" x2=\"740\" y2=\"455\" stroke=\"#22C55E\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"720\" y1=\"485\" x2=\"720\" y2=\"800\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"700\" y1=\"485\" x2=\"740\" y2=\"485\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line x1=\"700\" y1=\"800\" x2=\"740\" y2=\"800\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n</svg>",
+  "blend": "<svg viewBox=\"0 0 1000 1000\">\n<polygon points=\"90,380 235,380 285,462 335,380 450,380 450,700 90,700\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<polyline points=\"100,430 222,430 285,492 348,430 440,430\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"100,520 230,520 285,548 340,520 440,520\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"100\" y1=\"620\" x2=\"440\" y2=\"620\" stroke=\"#FF8C1A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<circle cx=\"285\" cy=\"474\" r=\"16\" fill=\"#EF4444\"/>\n<polyline points=\"485,500 520,540 485,580\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 550 380 L 625 380 C 675 380, 690 478, 730 478 C 770 478, 785 380, 835 380 L 910 380 L 910 700 L 550 700 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<polyline points=\"680,380 730,462 780,380\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"5\" stroke-dasharray=\"10 12\" stroke-linecap=\"round\"/>\n<path d=\"M 560 440 L 640 440 C 690 440, 700 530, 730 530 C 760 530, 770 440, 820 440 L 900 440\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<path d=\"M 560 540 L 650 540 C 700 540, 710 572, 730 572 C 750 572, 760 540, 810 540 L 900 540\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"560\" y1=\"630\" x2=\"900\" y2=\"630\" stroke=\"#22C55E\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<polygon points=\"640,330 850,215 870,250 660,365\" fill=\"#9DBEE3\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<line x1=\"700\" y1=\"305\" x2=\"712\" y2=\"327\" stroke=\"#163E70\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"745\" y1=\"280\" x2=\"757\" y2=\"302\" stroke=\"#163E70\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"790\" y1=\"255\" x2=\"802\" y2=\"277\" stroke=\"#163E70\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"868\" y1=\"226\" x2=\"925\" y2=\"195\" stroke=\"#FF8C1A\" stroke-width=\"24\" stroke-linecap=\"round\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "Este álabe del fan tiene una abolladura. ¿Despega? ✈️",
+  "description": "Los álabes del fan reciben golpes de lo que se traga el motor: tornillos, trozos de asfalto, hielo. El técnico mide el daño (su profundidad y en qué zona del álabe está) y lo compara con los límites del manual del motor: dentro de límites puede volar tal cual; si el manual permite repararlo, se pule (blending) hasta dejar una curva suave que no concentre esfuerzos y se vuelve a inspeccionar; si se pasa de los límites o hay una grieta, el álabe se cambia.\n\nSimplificado para el video: los límites, las zonas, el método de reparación y la inspección posterior cambian con cada motor y con el tipo de álabe (metálico o de material compuesto); manda siempre el manual del fabricante del motor.\nFuentes: FAA-H-8083-32B Powerplant Handbook, cap. 10 (inspección y reparación de álabes del compresor, fig. 10-59 «Fan blade damage»); FAA AC 150/5210-24 (FOD); NAVAIR, reparación por pulido con boroscopio.",
+  "instagram": "Este álabe del fan tiene una abolladura. ¿Despega? ✈️\n\n🔩 Tornillos, asfalto o hielo: el fan se lo traga todo\n📏 Se mide la profundidad y en qué zona del álabe está\n📘 Los límites los da el manual del motor\n✅ Dentro de límites: vuela tal cual\n🪚 Reparable: se pule hasta dejar una curva suave\n❌ Fuera de límites o con grieta: el álabe se cambia\n\nSi fueras el técnico, ¿lo pulirías o lo cambiarías? 👇\n\nSimplificado para el video: cada motor y cada tipo de álabe tiene sus límites; manda su manual.\nFuentes: FAA-H-8083-32B (cap. 10), FAA AC 150/5210-24.\n\n#aviacion #mantenimientoaeronautico #avgeek #part66 #tma",
+  "tiktok": "Una abolladura en el fan: ¿despega o se queda? Depende de una medida y del manual 📏 #aviacion #avgeek #tma #part66",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#part66",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Gran parte del daño en los álabes viene de objetos extraños que entran por la toma de aire (FOD); el manual de la FAA incluye una figura de daño en álabes del fan en su sección de compresores.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('Much of the damage to the blades arises from foreign matter being drawn into the turbine engine air intakes'), fig. 10-59 'Fan blade damage'"
+  },
+  {
+   "claim": "Entre los objetos extraños típicos hay tornillos y tuercas, trozos de asfalto y hormigón, herramientas y hielo; pueden ser ingeridos por los motores.",
+   "source": "FAA AC 150/5210-24, par. 2.2(a) ('being ingested into engines') y 2.2(c) (lista de FOD típico)"
+  },
+  {
+   "claim": "Los daños menores en álabes se pueden reparar solo si se eliminan sin superar los límites que fija el fabricante.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('may be repaired if the damage can be removed without exceeding the allowable limits established by the manufacturer')"
+  },
+  {
+   "claim": "Un daño redondeado en el borde de ataque o de salida, en la mitad exterior del álabe, suele ser aceptable sin retrabajo si no supera los valores del manual del fabricante; en la mitad interior hay que tratarlo con extrema precaución.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45"
+  },
+  {
+   "claim": "El pulido (blending) se hace con limas finas, piedras o tela abrasiva, quitando el mínimo de material y dejando superficies suaves con un radio amplio; su objetivo es minimizar las tensiones que se concentran en abolladuras, rayas o grietas.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('The purpose of this blending is to minimize stresses that concentrate at dents, scratches, or cracks')"
+  },
+  {
+   "claim": "Tras la reparación, los álabes se inspeccionan (por ejemplo, con líquidos penetrantes fluorescentes o partículas magnéticas) para asegurar que no queda rastro del daño.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45"
+  },
+  {
+   "claim": "No se toleran grietas de ningún tamaño en los álabes del compresor; si hay que quitar demasiado material, el álabe se rechaza.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('No cracks of any extent are tolerated in any area') y fig. 10-66"
+  },
+  {
+   "claim": "Hay técnicas para pulir álabes del fan dañados por FOD sin desmontar el motor (pulido con boroscopio).",
+   "source": "NAVAIR, 'New engine repair saves time and money' (Blendable Borescope, AV-8B)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-32B Aviation Maintenance Technician Handbook – Powerplant, chapter 10 (Engine Maintenance and Operation)",
+  "FAA AC 150/5210-24, Airport Foreign Object Debris (FOD) Management",
+  "NAVAIR: New engine repair saves time and money (Blendable Borescope)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-32B Powerplant Handbook, ch. 10 Engine Maintenance and Operation (pp. 10-45 to 10-52)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf"
+   },
+   {
+    "title": "FAA AC 150/5210-24, Airport Foreign Object Debris (FOD) Management",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5210_24.pdf"
+   },
+   {
+    "title": "FAA Airport Safety: Foreign Object Debris Program",
+    "url": "https://www.faa.gov/airports/airport_safety/fod"
+   },
+   {
+    "title": "NAVAIR: New engine repair saves time and money (Blendable Borescope)",
+    "url": "https://www.navair.navy.mil/node/2826"
+   },
+   {
+    "title": "TUM / MTU: FOD robustness and repair blend shapes on compressor blades",
+    "url": "https://www.asg.ed.tum.de/en/ltf/research-1/research-projects/fod-robustness"
+   },
+   {
+    "title": "AFI KLM E&M On-Wing Services (boroblending case)",
+    "url": "https://www.afiklmem.com/en/engines/on-wing-services"
+   }
+  ]
+ },
+ "id": "ep-20261209-1009",
+ "flags": []
+}
