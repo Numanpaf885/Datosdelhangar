@@ -1,6 +1,6 @@
 {
  "id": "ep-20261209-1826",
- "status": "approved",
+ "status": "partial",
  "created": "2026-12-09T18:26:25Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t008",
@@ -12,5 +12,16 @@
  "seconds": 50.7,
  "rendered": "2026-12-09T18:35:59Z",
  "notified": "2026-12-09T18:36:10Z",
- "approved_at": "2026-12-09T18:59:18Z"
+ "approved_at": "2026-12-09T18:59:18Z",
+ "published": {
+  "youtube": {
+   "id": "5Z72zxm9Kt0",
+   "url": "https://youtube.com/shorts/5Z72zxm9Kt0",
+   "privacy": "private"
+  }
+ },
+ "published_at": "2026-12-09T19:00:25Z",
+ "errors": [
+  "Instagram: Instagram upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+ ]
 }
