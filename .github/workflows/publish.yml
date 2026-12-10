@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "approve, skip, publish (publish now) or publish_next"
+        description: "approve, skip, publish (publish now), publish_next or notify (send the WhatsApp approval message again)"
         required: true
         default: publish_next
       episode:
