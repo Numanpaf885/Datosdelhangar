@@ -1,9 +1,15 @@
 {
  "id": "ep-20261210-1603",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-10T16:03:53Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t012",
  "topic": "La tuerca autoblocante con inserto de nailon",
- "title": "Esta tuerca esconde un anillo de nailon. ¿Para qué?"
+ "title": "Esta tuerca esconde un anillo de nailon. ¿Para qué?",
+ "build_started": "2026-12-10T16:07:49Z",
+ "format": "pieza_pequena",
+ "flags": [],
+ "seconds": 24.1,
+ "rendered": "2026-12-10T16:10:02Z",
+ "notified": "2026-12-10T16:10:08Z"
 }

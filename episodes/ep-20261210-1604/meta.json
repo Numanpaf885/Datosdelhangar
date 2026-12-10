@@ -1,9 +1,15 @@
 {
  "id": "ep-20261210-1604",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-10T16:03:58Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t013",
  "topic": "¿Por qué el líquido hidráulico de muchos aviones es morado?",
- "title": "¿Por qué el líquido hidráulico de muchos aviones es morado?"
+ "title": "¿Por qué el líquido hidráulico de muchos aviones es morado?",
+ "build_started": "2026-12-10T16:10:09Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 23.3,
+ "rendered": "2026-12-10T16:12:09Z",
+ "notified": "2026-12-10T16:12:15Z"
 }

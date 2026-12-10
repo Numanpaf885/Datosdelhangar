@@ -1,0 +1,473 @@
+{
+ "duration": 22.62,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "text": "el",
+   "line": 0,
+   "start": 0.32,
+   "end": 0.46
+  },
+  {
+   "text": "líquido",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.76
+  },
+  {
+   "text": "hidráulico",
+   "line": 0,
+   "start": 0.76,
+   "end": 1.24
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.38
+  },
+  {
+   "text": "muchos",
+   "line": 0,
+   "start": 1.38,
+   "end": 1.58
+  },
+  {
+   "text": "aviones",
+   "line": 0,
+   "start": 1.58,
+   "end": 2.0
+  },
+  {
+   "text": "es",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.24
+  },
+  {
+   "text": "morado?",
+   "line": 0,
+   "start": 2.24,
+   "end": 2.6
+  },
+  {
+   "text": "Porque",
+   "line": 1,
+   "start": 2.8,
+   "end": 3.02
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 3.02,
+   "end": 3.2
+  },
+  {
+   "text": "es",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.32
+  },
+  {
+   "text": "aceite",
+   "line": 1,
+   "start": 3.32,
+   "end": 3.54
+  },
+  {
+   "text": "mineral:",
+   "line": 1,
+   "start": 3.54,
+   "end": 3.96
+  },
+  {
+   "text": "es",
+   "line": 1,
+   "start": 4.38,
+   "end": 4.52
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 4.52,
+   "end": 4.64
+  },
+  {
+   "text": "éster",
+   "line": 1,
+   "start": 4.64,
+   "end": 4.86
+  },
+  {
+   "text": "fosfato.",
+   "line": 1,
+   "start": 4.86,
+   "end": 5.38
+  },
+  {
+   "text": "Resiste",
+   "line": 2,
+   "start": 5.64,
+   "end": 6.08
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 6.08,
+   "end": 6.2
+  },
+  {
+   "text": "fuego:",
+   "line": 2,
+   "start": 6.2,
+   "end": 6.48
+  },
+  {
+   "text": "le",
+   "line": 2,
+   "start": 6.84,
+   "end": 6.94
+  },
+  {
+   "text": "cuesta",
+   "line": 2,
+   "start": 6.94,
+   "end": 7.24
+  },
+  {
+   "text": "arder",
+   "line": 2,
+   "start": 7.24,
+   "end": 7.46
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 7.46,
+   "end": 7.56
+  },
+  {
+   "text": "no",
+   "line": 2,
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "text": "propaga",
+   "line": 2,
+   "start": 7.68,
+   "end": 8.04
+  },
+  {
+   "text": "las",
+   "line": 2,
+   "start": 8.04,
+   "end": 8.2
+  },
+  {
+   "text": "llamas.",
+   "line": 2,
+   "start": 8.2,
+   "end": 8.66
+  },
+  {
+   "text": "El",
+   "line": 3,
+   "start": 8.82,
+   "end": 8.96
+  },
+  {
+   "text": "aceite",
+   "line": 3,
+   "start": 8.96,
+   "end": 9.18
+  },
+  {
+   "text": "mineral",
+   "line": 3,
+   "start": 9.18,
+   "end": 9.6
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 9.6,
+   "end": 9.82
+  },
+  {
+   "text": "tiñe",
+   "line": 3,
+   "start": 9.82,
+   "end": 10.12
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 10.12,
+   "end": 10.2
+  },
+  {
+   "text": "rojo:",
+   "line": 3,
+   "start": 10.2,
+   "end": 10.58
+  },
+  {
+   "text": "así",
+   "line": 3,
+   "start": 10.84,
+   "end": 11.0
+  },
+  {
+   "text": "no",
+   "line": 3,
+   "start": 11.0,
+   "end": 11.18
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 11.18,
+   "end": 11.32
+  },
+  {
+   "text": "confunden.",
+   "line": 3,
+   "start": 11.32,
+   "end": 11.82
+  },
+  {
+   "text": "Con",
+   "line": 4,
+   "start": 12.12,
+   "end": 12.26
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 12.26,
+   "end": 12.4
+  },
+  {
+   "text": "fluido",
+   "line": 4,
+   "start": 12.4,
+   "end": 12.74
+  },
+  {
+   "text": "equivocado",
+   "line": 4,
+   "start": 12.74,
+   "end": 13.28
+  },
+  {
+   "text": "se",
+   "line": 4,
+   "start": 13.28,
+   "end": 13.46
+  },
+  {
+   "text": "dañan",
+   "line": 4,
+   "start": 13.46,
+   "end": 13.76
+  },
+  {
+   "text": "los",
+   "line": 4,
+   "start": 13.76,
+   "end": 13.88
+  },
+  {
+   "text": "sellos:",
+   "line": 4,
+   "start": 13.88,
+   "end": 14.34
+  },
+  {
+   "text": "hay",
+   "line": 4,
+   "start": 14.56,
+   "end": 14.7
+  },
+  {
+   "text": "que",
+   "line": 4,
+   "start": 14.7,
+   "end": 14.82
+  },
+  {
+   "text": "drenar",
+   "line": 4,
+   "start": 14.82,
+   "end": 15.18
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 15.18,
+   "end": 15.24
+  },
+  {
+   "text": "lavar.",
+   "line": 4,
+   "start": 15.24,
+   "end": 15.54
+  },
+  {
+   "text": "Y",
+   "line": 5,
+   "start": 15.76,
+   "end": 15.84
+  },
+  {
+   "text": "cuidado:",
+   "line": 5,
+   "start": 15.84,
+   "end": 16.16
+  },
+  {
+   "text": "irrita",
+   "line": 5,
+   "start": 16.56,
+   "end": 16.88
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 16.88,
+   "end": 16.98
+  },
+  {
+   "text": "piel",
+   "line": 5,
+   "start": 16.98,
+   "end": 17.22
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 17.22,
+   "end": 17.34
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 17.34,
+   "end": 17.42
+  },
+  {
+   "text": "los",
+   "line": 5,
+   "start": 17.42,
+   "end": 17.54
+  },
+  {
+   "text": "ojos",
+   "line": 5,
+   "start": 17.54,
+   "end": 17.76
+  },
+  {
+   "text": "duele.",
+   "line": 5,
+   "start": 17.76,
+   "end": 18.2
+  },
+  {
+   "text": "Gafas",
+   "line": 5,
+   "start": 18.38,
+   "end": 18.78
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 18.78,
+   "end": 18.9
+  },
+  {
+   "text": "guantes.",
+   "line": 5,
+   "start": 18.9,
+   "end": 19.26
+  },
+  {
+   "text": "Ese",
+   "line": 6,
+   "start": 19.58,
+   "end": 19.76
+  },
+  {
+   "text": "morado",
+   "line": 6,
+   "start": 19.76,
+   "end": 20.14
+  },
+  {
+   "text": "avisa",
+   "line": 6,
+   "start": 20.14,
+   "end": 20.46
+  },
+  {
+   "text": "qué",
+   "line": 6,
+   "start": 20.46,
+   "end": 20.6
+  },
+  {
+   "text": "fluido",
+   "line": 6,
+   "start": 20.6,
+   "end": 21.0
+  },
+  {
+   "text": "es,",
+   "line": 6,
+   "start": 21.0,
+   "end": 21.22
+  },
+  {
+   "text": "antes",
+   "line": 6,
+   "start": 21.42,
+   "end": 21.64
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 21.64,
+   "end": 21.8
+  },
+  {
+   "text": "que",
+   "line": 6,
+   "start": 21.8,
+   "end": 21.88
+  },
+  {
+   "text": "lo",
+   "line": 6,
+   "start": 21.88,
+   "end": 22.0
+  },
+  {
+   "text": "toques.",
+   "line": 6,
+   "start": 22.0,
+   "end": 22.3
+  }
+ ]
+}

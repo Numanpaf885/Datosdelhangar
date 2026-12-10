@@ -1,0 +1,497 @@
+{
+ "duration": 23.42,
+ "words": [
+  {
+   "text": "Esta",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "text": "tuerca",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "text": "esconde",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.96
+  },
+  {
+   "text": "un",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.08
+  },
+  {
+   "text": "anillo",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.34
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 1.34,
+   "end": 1.46
+  },
+  {
+   "text": "nailon.",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.9
+  },
+  {
+   "text": "¿Para",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.22
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 2.22,
+   "end": 2.36
+  },
+  {
+   "text": "sirve?",
+   "line": 0,
+   "start": 2.36,
+   "end": 2.72
+  },
+  {
+   "text": "El",
+   "line": 1,
+   "start": 2.92,
+   "end": 3.08
+  },
+  {
+   "text": "anillo",
+   "line": 1,
+   "start": 3.08,
+   "end": 3.38
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.56
+  },
+  {
+   "text": "tiene",
+   "line": 1,
+   "start": 3.56,
+   "end": 3.78
+  },
+  {
+   "text": "rosca",
+   "line": 1,
+   "start": 3.78,
+   "end": 4.22
+  },
+  {
+   "text": "y",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.38
+  },
+  {
+   "text": "es",
+   "line": 1,
+   "start": 4.38,
+   "end": 4.52
+  },
+  {
+   "text": "más",
+   "line": 1,
+   "start": 4.52,
+   "end": 4.64
+  },
+  {
+   "text": "estrecho",
+   "line": 1,
+   "start": 4.64,
+   "end": 5.16
+  },
+  {
+   "text": "que",
+   "line": 1,
+   "start": 5.16,
+   "end": 5.3
+  },
+  {
+   "text": "el",
+   "line": 1,
+   "start": 5.3,
+   "end": 5.42
+  },
+  {
+   "text": "perno.",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.78
+  },
+  {
+   "text": "Al",
+   "line": 2,
+   "start": 5.98,
+   "end": 6.08
+  },
+  {
+   "text": "apretar,",
+   "line": 2,
+   "start": 6.08,
+   "end": 6.58
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 6.76,
+   "end": 6.86
+  },
+  {
+   "text": "perno",
+   "line": 2,
+   "start": 6.86,
+   "end": 7.18
+  },
+  {
+   "text": "marca",
+   "line": 2,
+   "start": 7.18,
+   "end": 7.44
+  },
+  {
+   "text": "su",
+   "line": 2,
+   "start": 7.44,
+   "end": 7.66
+  },
+  {
+   "text": "rosca",
+   "line": 2,
+   "start": 7.66,
+   "end": 8.06
+  },
+  {
+   "text": "en",
+   "line": 2,
+   "start": 8.06,
+   "end": 8.16
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 8.16,
+   "end": 8.26
+  },
+  {
+   "text": "nailon.",
+   "line": 2,
+   "start": 8.26,
+   "end": 8.66
+  },
+  {
+   "text": "El",
+   "line": 3,
+   "start": 8.88,
+   "end": 9.02
+  },
+  {
+   "text": "nailon",
+   "line": 3,
+   "start": 9.02,
+   "end": 9.34
+  },
+  {
+   "text": "presiona",
+   "line": 3,
+   "start": 9.34,
+   "end": 9.72
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 9.72,
+   "end": 9.86
+  },
+  {
+   "text": "rosca",
+   "line": 3,
+   "start": 9.86,
+   "end": 10.28
+  },
+  {
+   "text": "y",
+   "line": 3,
+   "start": 10.28,
+   "end": 10.36
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 10.36,
+   "end": 10.46
+  },
+  {
+   "text": "frena",
+   "line": 3,
+   "start": 10.46,
+   "end": 10.74
+  },
+  {
+   "text": "por",
+   "line": 3,
+   "start": 10.74,
+   "end": 10.9
+  },
+  {
+   "text": "fricción.",
+   "line": 3,
+   "start": 10.9,
+   "end": 11.36
+  },
+  {
+   "text": "Por",
+   "line": 4,
+   "start": 11.64,
+   "end": 11.8
+  },
+  {
+   "text": "eso",
+   "line": 4,
+   "start": 11.8,
+   "end": 11.96
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 11.96,
+   "end": 12.08
+  },
+  {
+   "text": "vibración",
+   "line": 4,
+   "start": 12.08,
+   "end": 12.56
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 12.56,
+   "end": 12.76
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "text": "afloja.",
+   "line": 4,
+   "start": 12.88,
+   "end": 13.32
+  },
+  {
+   "text": "Pero",
+   "line": 5,
+   "start": 13.48,
+   "end": 13.66
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 13.66,
+   "end": 13.82
+  },
+  {
+   "text": "desgasta:",
+   "line": 5,
+   "start": 13.82,
+   "end": 14.34
+  },
+  {
+   "text": "si",
+   "line": 5,
+   "start": 14.6,
+   "end": 14.78
+  },
+  {
+   "text": "gira",
+   "line": 5,
+   "start": 14.78,
+   "end": 15.04
+  },
+  {
+   "text": "solo",
+   "line": 5,
+   "start": 15.04,
+   "end": 15.24
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 15.24,
+   "end": 15.46
+  },
+  {
+   "text": "los",
+   "line": 5,
+   "start": 15.46,
+   "end": 15.6
+  },
+  {
+   "text": "dedos,",
+   "line": 5,
+   "start": 15.6,
+   "end": 16.0
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 16.16,
+   "end": 16.36
+  },
+  {
+   "text": "cambia.",
+   "line": 5,
+   "start": 16.36,
+   "end": 16.82
+  },
+  {
+   "text": "Y",
+   "line": 6,
+   "start": 17.02,
+   "end": 17.14
+  },
+  {
+   "text": "no",
+   "line": 6,
+   "start": 17.14,
+   "end": 17.26
+  },
+  {
+   "text": "va",
+   "line": 6,
+   "start": 17.26,
+   "end": 17.36
+  },
+  {
+   "text": "donde",
+   "line": 6,
+   "start": 17.36,
+   "end": 17.56
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 17.56,
+   "end": 17.74
+  },
+  {
+   "text": "perno",
+   "line": 6,
+   "start": 17.74,
+   "end": 18.02
+  },
+  {
+   "text": "gira,",
+   "line": 6,
+   "start": 18.02,
+   "end": 18.34
+  },
+  {
+   "text": "ni",
+   "line": 6,
+   "start": 18.56,
+   "end": 18.78
+  },
+  {
+   "text": "donde",
+   "line": 6,
+   "start": 18.78,
+   "end": 18.92
+  },
+  {
+   "text": "hace",
+   "line": 6,
+   "start": 18.92,
+   "end": 19.18
+  },
+  {
+   "text": "mucho",
+   "line": 6,
+   "start": 19.18,
+   "end": 19.42
+  },
+  {
+   "text": "calor.",
+   "line": 6,
+   "start": 19.42,
+   "end": 19.7
+  },
+  {
+   "text": "¿Dudas?",
+   "line": 7,
+   "start": 20.0,
+   "end": 20.34
+  },
+  {
+   "text": "Tuerca",
+   "line": 7,
+   "start": 20.58,
+   "end": 20.92
+  },
+  {
+   "text": "nueva.",
+   "line": 7,
+   "start": 20.92,
+   "end": 21.1
+  },
+  {
+   "text": "Y",
+   "line": 7,
+   "start": 21.42,
+   "end": 21.54
+  },
+  {
+   "text": "siempre,",
+   "line": 7,
+   "start": 21.54,
+   "end": 21.86
+  },
+  {
+   "text": "lo",
+   "line": 7,
+   "start": 22.24,
+   "end": 22.36
+  },
+  {
+   "text": "que",
+   "line": 7,
+   "start": 22.36,
+   "end": 22.48
+  },
+  {
+   "text": "diga",
+   "line": 7,
+   "start": 22.48,
+   "end": 22.74
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 22.74,
+   "end": 22.78
+  },
+  {
+   "text": "manual.",
+   "line": 7,
+   "start": 22.78,
+   "end": 23.02
+  }
+ ]
+}
