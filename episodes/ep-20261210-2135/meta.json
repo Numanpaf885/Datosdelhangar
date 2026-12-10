@@ -1,6 +1,6 @@
 {
  "id": "ep-20261210-2135",
- "status": "pending",
+ "status": "approved",
  "created": "2026-12-10T21:34:22Z",
  "written_by": "owner-test",
  "topic": "Una abolladura en el borde de ataque de un álabe del fan",
@@ -10,5 +10,6 @@
  "seconds": 17.0,
  "rendered": "2026-12-10T21:34:22Z",
  "note": "Prueba: vídeo B5 sin música subido por Numan (b5/examples/despega).",
- "notified": "2026-12-10T21:39:36Z"
+ "notified": "2026-12-10T21:39:36Z",
+ "approved_at": "2026-12-10T21:40:49Z"
 }
