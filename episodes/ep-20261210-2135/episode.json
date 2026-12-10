@@ -1,0 +1,108 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "topic": "Una abolladura en el borde de ataque de un álabe del fan",
+ "title": "Este álabe del fan tiene una abolladura. ¿Despega?",
+ "lines": [
+  {
+   "text": "Este álabe del fan tiene una abolladura. ¿Despega?"
+  },
+  {
+   "text": "El técnico mide lo profunda que es y en qué zona está."
+  },
+  {
+   "text": "Luego lo compara con los límites del manual del motor."
+  },
+  {
+   "text": "¿Dentro de límites? Vuela tal cual."
+  },
+  {
+   "text": "¿Se puede reparar? Se pule hasta dejar una curva suave."
+  },
+  {
+   "text": "¿Una grieta o fuera de límites? Álabe nuevo."
+  }
+ ],
+ "captions": {
+  "youtube_title": "Este álabe del fan tiene una abolladura. ¿Despega? ✈️",
+  "description": "Los álabes del fan reciben golpes de lo que se traga el motor: tornillos, trozos de asfalto, hielo. El técnico mide el daño (su profundidad y en qué zona del álabe está) y lo compara con los límites del manual del motor: dentro de límites puede volar tal cual; si el manual permite repararlo, se pule (blending) hasta dejar una curva suave que no concentre esfuerzos y se vuelve a inspeccionar; si se pasa de los límites o hay una grieta, el álabe se cambia.\n\nSimplificado para el video: los límites, las zonas, el método de reparación y la inspección posterior cambian con cada motor y con el tipo de álabe (metálico o de material compuesto); manda siempre el manual del fabricante del motor.\nFuentes: FAA-H-8083-32B Powerplant Handbook, cap. 10 (inspección y reparación de álabes del compresor, fig. 10-59 «Fan blade damage»); FAA AC 150/5210-24 (FOD); NAVAIR, reparación por pulido con boroscopio.",
+  "instagram": "Este álabe del fan tiene una abolladura. ¿Despega? ✈️\n\n🔩 Tornillos, asfalto o hielo: el fan se lo traga todo\n📏 Se mide la profundidad y en qué zona del álabe está\n📘 Los límites los da el manual del motor\n✅ Dentro de límites: vuela tal cual\n🪚 Reparable: se pule hasta dejar una curva suave\n❌ Fuera de límites o con grieta: el álabe se cambia\n\nSi fueras el técnico, ¿lo pulirías o lo cambiarías? 👇\n\nSimplificado para el video: cada motor y cada tipo de álabe tiene sus límites; manda su manual.\nFuentes: FAA-H-8083-32B (cap. 10), FAA AC 150/5210-24.\n\n#aviacion #mantenimientoaeronautico #avgeek #part66 #tma",
+  "tiktok": "Una abolladura en el fan: ¿despega o se queda? Depende de una medida y del manual 📏 #aviacion #avgeek #tma #part66",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#part66",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Gran parte del daño en los álabes viene de objetos extraños que entran por la toma de aire (FOD); el manual de la FAA incluye una figura de daño en álabes del fan en su sección de compresores.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('Much of the damage to the blades arises from foreign matter being drawn into the turbine engine air intakes'), fig. 10-59 'Fan blade damage'"
+  },
+  {
+   "claim": "Entre los objetos extraños típicos hay tornillos y tuercas, trozos de asfalto y hormigón, herramientas y hielo; pueden ser ingeridos por los motores.",
+   "source": "FAA AC 150/5210-24, par. 2.2(a) ('being ingested into engines') y 2.2(c) (lista de FOD típico)"
+  },
+  {
+   "claim": "Los daños menores en álabes se pueden reparar solo si se eliminan sin superar los límites que fija el fabricante.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('may be repaired if the damage can be removed without exceeding the allowable limits established by the manufacturer')"
+  },
+  {
+   "claim": "Un daño redondeado en el borde de ataque o de salida, en la mitad exterior del álabe, suele ser aceptable sin retrabajo si no supera los valores del manual del fabricante; en la mitad interior hay que tratarlo con extrema precaución.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45"
+  },
+  {
+   "claim": "El pulido (blending) se hace con limas finas, piedras o tela abrasiva, quitando el mínimo de material y dejando superficies suaves con un radio amplio; su objetivo es minimizar las tensiones que se concentran en abolladuras, rayas o grietas.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('The purpose of this blending is to minimize stresses that concentrate at dents, scratches, or cracks')"
+  },
+  {
+   "claim": "Tras la reparación, los álabes se inspeccionan (por ejemplo, con líquidos penetrantes fluorescentes o partículas magnéticas) para asegurar que no queda rastro del daño.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45"
+  },
+  {
+   "claim": "No se toleran grietas de ningún tamaño en los álabes del compresor; si hay que quitar demasiado material, el álabe se rechaza.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45 ('No cracks of any extent are tolerated in any area') y fig. 10-66"
+  },
+  {
+   "claim": "Hay técnicas para pulir álabes del fan dañados por FOD sin desmontar el motor (pulido con boroscopio).",
+   "source": "NAVAIR, 'New engine repair saves time and money' (Blendable Borescope, AV-8B)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-32B Aviation Maintenance Technician Handbook – Powerplant, chapter 10 (Engine Maintenance and Operation)",
+  "FAA AC 150/5210-24, Airport Foreign Object Debris (FOD) Management",
+  "NAVAIR: New engine repair saves time and money (Blendable Borescope)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-32B Powerplant Handbook, ch. 10 Engine Maintenance and Operation (pp. 10-45 to 10-52)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf"
+   },
+   {
+    "title": "FAA AC 150/5210-24, Airport Foreign Object Debris (FOD) Management",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5210_24.pdf"
+   },
+   {
+    "title": "FAA Airport Safety: Foreign Object Debris Program",
+    "url": "https://www.faa.gov/airports/airport_safety/fod"
+   },
+   {
+    "title": "NAVAIR: New engine repair saves time and money (Blendable Borescope)",
+    "url": "https://www.navair.navy.mil/node/2826"
+   },
+   {
+    "title": "TUM / MTU: FOD robustness and repair blend shapes on compressor blades",
+    "url": "https://www.asg.ed.tum.de/en/ltf/research-1/research-projects/fod-robustness"
+   },
+   {
+    "title": "AFI KLM E&M On-Wing Services (boroblending case)",
+    "url": "https://www.afiklmem.com/en/engines/on-wing-services"
+   }
+  ]
+ }
+}
