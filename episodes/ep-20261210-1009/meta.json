@@ -1,9 +1,17 @@
 {
  "id": "ep-20261210-1009",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-10T10:09:53Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t010",
  "topic": "Cómo se buscan grietas con líquidos penetrantes",
- "title": "Una grieta invisible… hasta que le pones tinta roja"
+ "title": "Una grieta invisible… hasta que le pones tinta roja",
+ "build_started": "2026-12-10T10:12:53Z",
+ "format": "asi_se_hace",
+ "flags": [
+  "Voz línea 12: se oye «Rojo. Se mira cuando es blanca normal.» (esperado «Rojo: se mira con luz blanca normal.»)"
+ ],
+ "seconds": 52.8,
+ "rendered": "2026-12-10T10:20:21Z",
+ "notified": "2026-12-10T10:20:30Z"
 }
