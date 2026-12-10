@@ -75,6 +75,53 @@ jobs:
               ok = False
               print("PROBLEM: WA_TO must be digits only, with country code, no + or spaces")
 
+          # Which URL does Meta post your taps to, and does that URL reach the webhook function?
+          # (A Vercel deployment URL with "Vercel Authentication" on answers 401 to Meta, so taps are lost.)
+          if env("WA_TOKEN") and env("WA_PHONE_NUMBER_ID"):
+              code, j = call(f"https://graph.facebook.com/v23.0/{env('WA_PHONE_NUMBER_ID')}?fields=webhook_configuration",
+                             headers={"Authorization": "Bearer " + env("WA_TOKEN")})
+              wc = j.get("webhook_configuration") or {} if code == 200 else {}
+              if code != 200:
+                  print(f"Webhook URL: could not read it ({code}): {err(j)}")
+              for level in ("phone_number", "whatsapp_business_account", "application"):
+                  if wc.get(level):
+                      print(f"Webhook URL set at {level} level: {wc[level]}")
+              cb = wc.get("phone_number") or wc.get("whatsapp_business_account") or wc.get("application")
+              if code == 200 and not cb:
+                  ok = False
+                  print("Webhook: PROBLEM, Meta has no callback URL for this number (Meta app -> WhatsApp -> Configuration).")
+              if cb:
+                  class NoRedirect(urllib.request.HTTPRedirectHandler):
+                      def redirect_request(self, *a, **k):
+                          return None
+                  opener = urllib.request.build_opener(NoRedirect)
+                  def probe(method, url, data=None):
+                      req = urllib.request.Request(url, data=data, method=method,
+                                                   headers={"Content-Type": "application/json"} if data else {})
+                      try:
+                          with opener.open(req, timeout=30) as r:
+                              return r.status, r.read(300).decode("utf-8", "replace")
+                      except urllib.error.HTTPError as e:
+                          return e.code, e.read(300).decode("utf-8", "replace")
+                      except Exception as e:  # noqa: BLE001
+                          return 0, str(e)[:200]
+                  sep = "&" if "?" in cb else "?"
+                  g = probe("GET", cb + sep + "hub.mode=subscribe&hub.verify_token=check-keys-probe&hub.challenge=1")
+                  p = probe("POST", cb, b"{}")
+                  print(f"Probe GET -> {g[0]} {g[1][:60]!r}; unsigned POST -> {p[0]} {p[1][:60]!r}")
+                  if "Vercel Authentication" in g[1] + p[1] or "Protected deployment" in g[1] + p[1]:
+                      ok = False
+                      print("Webhook: PROBLEM, that URL is behind Vercel Authentication, so Meta's calls never reach the "
+                            "function. Use https://datosdelhangar-webhook.vercel.app/api/whatsapp as the callback URL "
+                            "(or turn off Deployment Protection in Vercel).")
+                  elif g == (403, "forbidden") and p[0] == 401 and "bad signature" in p[1]:
+                      print("Webhook: OK, the function answers at that URL and checks Meta's signature.")
+                  elif g == (403, "forbidden") and p[0] == 200:
+                      print("Webhook: function answers, but META_APP_SECRET is not set in Vercel (signature not checked).")
+                  else:
+                      ok = False
+                      print("Webhook: PROBLEM, that URL does not answer like the webhook function.")
+
           # Your taps (and delivery receipts) only reach the Vercel webhook if the WhatsApp Business Account
           # is subscribed to the app. If it is not, subscribe the token's app (the documented setup step).
           if env("WA_TOKEN"):
@@ -89,8 +136,21 @@ jobs:
               print(f"Token app: {app_name}; permissions: "
                     + (", ".join(sorted(s.get('scope', '?') + ('' if s.get('target_ids') else ' (all assets)')
                                         for s in d.get('granular_scopes', []))) or "none listed"))
+              def has_our_number(w):
+                  c3, pn = call(f"https://graph.facebook.com/v23.0/{w}/phone_numbers?fields=id", headers=auth)
+                  return any(p.get("id") == env("WA_PHONE_NUMBER_ID") for p in pn.get("data", [])) if c3 == 200 else False
+              if not wabas:  # system-user tokens: the WhatsApp accounts assigned to the token's user
+                  code, me = call("https://graph.facebook.com/v23.0/me?fields=id", headers=auth)
+                  if code == 200 and me.get("id"):
+                      c2, wl = call(f"https://graph.facebook.com/v23.0/{me['id']}/assigned_whatsapp_business_accounts"
+                                    "?fields=id", headers=auth)
+                      print(f"WhatsApp accounts assigned to the token's user: {len(wl.get('data', []))}" if c2 == 200
+                            else f"note: assigned_whatsapp_business_accounts answered {c2}: {err(wl)}")
+                      wabas += [w["id"] for w in wl.get("data", []) if c2 == 200 and has_our_number(w["id"])]
               if not wabas:  # find it through the business that owns the token: the WABA whose numbers include ours
                   code, b = call("https://graph.facebook.com/v23.0/me/businesses?fields=id", headers=auth)
+                  if code != 200:
+                      print(f"note: me/businesses answered {code}: {err(b)}")
                   for biz in b.get("data", []) if code == 200 else []:
                       for edge in ("owned_whatsapp_business_accounts", "client_whatsapp_business_accounts"):
                           c2, wl = call(f"https://graph.facebook.com/v23.0/{biz['id']}/{edge}?fields=id", headers=auth)

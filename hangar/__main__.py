@@ -391,6 +391,14 @@ def cmd_event(args):
                           else "❌ Descartado. No se publicará.")
             except (Exception, SystemExit) as e:  # noqa: BLE001
                 log(f"confirmation not sent: {e}")
+    elif action == "notify":  # send the WhatsApp approval message (video + ✅/❌) again
+        if not eid or not os.path.isdir(ep_dir(eid)):
+            raise SystemExit(f"unknown episode {eid}")
+        preview = os.path.join(ep_dir(eid), "preview.mp4")
+        if not os.path.exists(preview):
+            subprocess.run(["gh", "release", "download", eid, "-p", "preview.mp4", "-D", ep_dir(eid), "--clobber"],
+                           check=True)
+        cmd_notify(argparse.Namespace(id=eid))
     elif action == "publish":
         publish(eid or next_approved())
     elif action == "publish_next":
