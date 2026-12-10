@@ -51,7 +51,7 @@ publish:
   mode: "slots"             # slots = publish approved videos at the scheduled times; immediate = right after ✅
   youtube:
     enabled: true
-    privacy: "private"      # change to "public" after YouTube approves your API audit
+    privacy: "public"       # uploads are not locked (checked 10 Dec 2026), so videos go out public
     category_id: "27"       # Education
     synthetic_media: false
   instagram:

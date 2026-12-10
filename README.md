@@ -85,7 +85,7 @@ To check it: start one run by hand (from the task's page, or ask Claude in a cha
 4. Credentials → Create credentials → OAuth client ID → **Desktop app** → download the JSON.
 5. On your computer: `pip install google-auth-oauthlib` then `python setup/youtube_auth.py client_secret.json`, log in with the channel account, and save the three printed values as secrets **`YT_CLIENT_ID`**, **`YT_CLIENT_SECRET`**, **`YT_REFRESH_TOKEN`**.
    - **Chromebook / no Python:** make a **Web application** client instead, with the authorized redirect URI `https://developers.google.com/oauthplayground`. Open that page → ⚙ → *Use your own OAuth credentials* (paste the client ID and secret) → scope `https://www.googleapis.com/auth/youtube.upload` → *Authorize APIs* → log in → *Exchange authorization code for tokens* → copy the refresh token. Then remove the playground redirect URI from the client.
-6. **Audit:** until YouTube approves your project, API uploads stay *private*. Fill in Google's **YouTube API Services Audit and Quota Extension Form** (search for that name; it's free). While you wait, uploads stay private (`publish.youtube.privacy: private`); after approval set it to `public` in `config.yaml`.
+6. **Privacy:** uploads go out **public** (`publish.youtube.privacy` in `config.yaml`). YouTube no longer locks uploads from unverified API projects to private, so no audit is needed; each upload costs 1 unit of a separate 100-uploads-a-day quota.
 
 ### 4. Instagram
 The bot uses the **Instagram API with Facebook Login** on `graph.facebook.com` with a non-expiring **System-User token** (it starts with `EAA`).
@@ -157,6 +157,6 @@ python -m hangar status
 - **No new videos today:** open the Claude scheduled task and read its last run. If it stopped for an approval, turn on automatic approval or start a run by hand and approve it. If it ran, check Actions → *Produce video*.
 - **No WhatsApp message:** Actions → the run → "Ask for approval" step. Error 131047 means the 24 h window is closed and the template isn't approved yet.
 - **Taps do nothing:** Vercel → project → Logs. Check `GH_TOKEN` permissions and that the webhook is subscribed to `messages`.
-- **YouTube video is private:** normal until the audit is approved.
+- **YouTube video is private:** check `publish.youtube.privacy` in `config.yaml`. If Studio shows "Locked as private", use its Appeal option.
 - **Instagram error 190:** the System-User token was revoked or the system user lost access to the account: run **Check keys**, then generate a new token (step 4.3).
 - **A fact looks wrong:** reply ❌, then fix the topic or add detail in its "angle" column. The fact-check notes are in `episodes/<id>/episode.json → fact_check`.
