@@ -65,10 +65,36 @@ def gh_output(**kv):
 
 # ------------------------------------------------------------------ produce
 
-def build(eid, log=log):
+B5 = os.path.join(config.ROOT, "b5", "render.cjs")
+
+
+def is_b5(ep):
+    return ep.get("style") == "b5"
+
+
+def b5_render(d, cfg, extra=()):
+    """Run the B5 renderer (Node). Returns its JSON summary."""
+    vid = cfg.get("video", {})
+    music = ["--no-music"] if str(vid.get("music", "soft")).lower() in ("none", "off", "no") else \
+        ["--music-db", str(vid.get("music_db", -30))]
+    r = subprocess.run(["node", B5, d, *music, *extra], capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError((r.stderr or r.stdout).strip()[-2000:])
+    return json.loads(r.stdout.strip().splitlines()[-1])
+
+
+def make_preview(final_path, preview_path):
+    """Small copy for WhatsApp (must stay under 16 MB)."""
+    tmp = preview_path + ".tmp.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", final_path, "-vf", "scale=720:1280", "-c:v", "libx264",
+                    "-preset", "veryfast", "-crf", "30", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart",
+                    tmp], check=True)
+    os.replace(tmp, preview_path)
+
+
+def build(eid, log=log, voice_file=None):
     """Voice + render an episode whose episode.json already exists. Returns meta."""
     from . import voice
-    from .render import video
     cfg = config.load()
     d = ep_dir(eid)
     ep = load_json(os.path.join(d, "episode.json"))
@@ -76,9 +102,16 @@ def build(eid, log=log):
     m.update(status="building", build_started=now())
     save_meta(eid, m)
     log(f"[{eid}] voice")
-    flags = ep.get("flags", []) + voice.make_narration(ep, d, cfg, log=log)
-    log(f"[{eid}] render")
-    seconds = video.render_episode(d, log=log)
+    if is_b5(ep):
+        flags = ep.get("flags", []) + voice.make_narration_b5(ep, d, cfg, log=log, voice_file=voice_file)
+        log(f"[{eid}] render (B5)")
+        seconds = b5_render(d, cfg)["seconds"]
+        make_preview(os.path.join(d, "final.mp4"), os.path.join(d, "preview.mp4"))
+    else:
+        from .render import video
+        flags = ep.get("flags", []) + voice.make_narration(ep, d, cfg, log=log)
+        log(f"[{eid}] render")
+        seconds = video.render_episode(d, log=log)
     m.update(status="pending", title=ep.get("title", ""), format=ep.get("format", ""), flags=flags,
              seconds=round(seconds, 1), rendered=now())
     save_meta(eid, m)
@@ -120,11 +153,12 @@ def cmd_produce(args):
 
 
 REQUIRED = ["format", "topic", "title", "lines", "scenes", "svgs", "captions", "claims", "sources", "fact_check"]
+REQUIRED_B5 = ["style", "format", "topic", "title", "lines", "captions", "claims", "sources", "fact_check"]
 
 
 def check_episode(ep):
     from . import script
-    out = [f"missing field '{k}'" for k in REQUIRED if k not in ep]
+    out = [f"missing field '{k}'" for k in (REQUIRED_B5 if is_b5(ep) else REQUIRED) if k not in ep]
     cap = ep.get("captions") or {}
     for k in ("youtube_title", "description", "instagram", "tiktok", "hashtags"):
         if k not in cap:
@@ -152,6 +186,18 @@ def cmd_add(args):
     if ep is None:
         raise SystemExit(f"cannot read {args.path}")
     probs = check_episode(ep)
+    if is_b5(ep) and not args.stage:
+        probs.append("B5 episodes need their animation: --stage path/to/stage.cjs")
+    if is_b5(ep) and args.stage and not probs:
+        import shutil
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            save_json(os.path.join(tmp, "episode.json"), ep)
+            shutil.copy(args.stage, os.path.join(tmp, "stage.cjs"))
+            try:
+                b5_render(tmp, config.load(), ["--check"])
+            except Exception as e:  # noqa: BLE001
+                probs.append(f"stage.cjs: {e}")
     if probs:
         log("NOT QUEUED. Fix these and run the command again:")
         for p_ in probs:
@@ -174,6 +220,9 @@ def cmd_add(args):
     if fc.get("verdict") == "fix":
         ep["flags"] += [f"{i.get('where', '')}: {i.get('problem', '')}" for i in fc.get("issues", [])]
     save_json(os.path.join(ep_dir(eid), "episode.json"), ep)
+    if is_b5(ep):
+        import shutil
+        shutil.copy(args.stage, os.path.join(ep_dir(eid), "stage.cjs"))
     save_meta(eid, {"id": eid, "status": "scripted", "created": now(), "written_by": args.by,
                     "topic_id": args.topic_id, "topic": (topic or {}).get("topic", ep.get("topic", "")),
                     "title": ep.get("title", "")})
@@ -190,7 +239,7 @@ def cmd_queued(args):
 
 def cmd_build(args):
     try:
-        build(args.id)
+        build(args.id, voice_file=getattr(args, "voice_file", None))
     except Exception as e:  # noqa: BLE001
         m = meta(args.id)
         m.update(status="failed", error=str(e)[:2000])
@@ -372,8 +421,12 @@ def cmd_render(args):
 
 
 def cmd_stills(args):
+    d = ep_dir(args.id) if os.path.isdir(ep_dir(args.id)) else args.id
+    if is_b5(load_json(os.path.join(d, "episode.json"), {})):
+        log(json.dumps(b5_render(d, config.load(), ["--stills", ",".join(args.times)])))
+        return
     from .render import video
-    video.render_episode(ep_dir(args.id), log=log, stills=args.times)
+    video.render_episode(d, log=log, stills=args.times)
 
 
 def cmd_alert(args):
@@ -404,11 +457,14 @@ def main(argv=None):
     s.add_argument("path")
     s.add_argument("--topic-id", required=True)
     s.add_argument("--by", default="claude-scheduled-task")
+    s.add_argument("--stage", default=None, help="B5 episodes: the stage.cjs animation")
     s.set_defaults(f=cmd_add)
     sub.add_parser("queued").set_defaults(f=cmd_queued)
     for name, f in [("notify", cmd_notify), ("publish", cmd_publish), ("render", cmd_render), ("build", cmd_build)]:
         s = sub.add_parser(name)
         s.add_argument("id")
+        if name == "build":
+            s.add_argument("--voice-file", default=None, help="B5: use this audio (e.g. a TTSMaker MP3) instead of TTS")
         s.set_defaults(f=f)
     s = sub.add_parser("voice", help="record the narration (or only some lines: --lines 3,10)")
     s.add_argument("id")
