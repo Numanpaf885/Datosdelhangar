@@ -35,8 +35,8 @@ Each line: {"text": subtitle text, "say": text for the voice (optional)}.
 # Captions
 "captions": {
   "youtube_title": max 70 characters, the hook, at most 1 emoji,
-  "description": 2–4 sentences that add value, then "Simplificado para el video: …", then "Fuentes: …", then the music credit line: "Música: \"Getting it Done\" Kevin MacLeod (incompetech.com), CC BY 4.0.",
-  "instagram": hook line, a blank line, 3–6 short lines (emoji bullets are fine), a comment question with 👇, the simplification note and sources, the music credit, then 5 hashtags,
+  "description": 2–4 sentences that add value, then "Simplificado para el video: …", then "Fuentes: …",
+  "instagram": hook line, a blank line, 3–6 short lines (emoji bullets are fine), a comment question with 👇, the simplification note and sources, then 5 hashtags,
   "tiktok": max 150 characters including 3–5 hashtags,
   "hashtags": 5 hashtags mixing Spanish and English (#aviacion #mantenimientoaeronautico #avgeek #part66 #tma …)
 }
