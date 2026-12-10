@@ -1,0 +1,328 @@
+{
+ "format": "apto_no_apto",
+ "topic": "Hielo y escarcha sobre las alas antes de despegar",
+ "title": "Es solo escarcha sobre el ala. ¿Puede despegar?",
+ "lines": [
+  {
+   "text": "Es solo escarcha sobre el ala. ¿Puede despegar?",
+   "scene": "s1"
+  },
+  {
+   "text": "Escarcha, hielo o nieve vuelven rugosa el ala.",
+   "scene": "s2"
+  },
+  {
+   "text": "Y esa rugosidad altera cómo fluye el aire.",
+   "scene": "s2"
+  },
+  {
+   "text": "Si parece lija gruesa, puede quitar hasta un 30 % de sustentación.",
+   "say": "Si parece lija gruesa, puede quitar hasta un treinta por ciento de sustentación.",
+   "scene": "s3"
+  },
+  {
+   "text": "Y aumentar la resistencia al avance hasta un 40 %.",
+   "say": "Y aumentar la resistencia al avance hasta un cuarenta por ciento.",
+   "scene": "s3"
+  },
+  {
+   "text": "Sube la velocidad de pérdida, y esta puede llegar sin aviso.",
+   "scene": "s3"
+  },
+  {
+   "text": "Por eso existe el concepto de aeronave limpia.",
+   "scene": "s4"
+  },
+  {
+   "text": "No se despega con escarcha, hielo o nieve adheridos a superficies críticas.",
+   "scene": "s4"
+  },
+  {
+   "text": "Primero, deshielo: un fluido caliente quita lo acumulado.",
+   "scene": "s5"
+  },
+  {
+   "text": "Después, antihielo: normalmente un fluido espeso que protege por un tiempo.",
+   "scene": "s5"
+  },
+  {
+   "text": "Al despegar, el fluido escurre y se va del ala.",
+   "scene": "s6"
+  },
+  {
+   "text": "Si ese tiempo se agota, hay que revisar el ala o repetir.",
+   "scene": "s6"
+  },
+  {
+   "text": "¿Veredicto? Con escarcha adherida a superficies críticas: no apto.",
+   "scene": "s7"
+  },
+  {
+   "text": "Excepción: cierta escarcha bajo el ala, si manual y autoridad lo permiten.",
+   "scene": "s7"
+  },
+  {
+   "text": "¿Te subirías a un avión con escarcha en el ala?",
+   "scene": "s8"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Solo escarcha en el ala. ¿Puede despegar?",
+   "plane": {
+    "zone": "wing"
+   },
+   "badge": "?"
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "wing_frost",
+   "title": "Ala con escarcha",
+   "marks": [
+    {
+     "x": 190,
+     "y": 430,
+     "r": 95,
+     "label": "Superficie rugosa",
+     "at": 0,
+     "tone": "warn"
+    },
+    {
+     "x": 680,
+     "y": 300,
+     "r": 120,
+     "label": "Flujo alterado",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s3": {
+   "type": "rule",
+   "title": "Lo que puede costar",
+   "rows": [
+    {
+     "left": "Sustentación",
+     "right": "HASTA -30 %",
+     "tone": "bad"
+    },
+    {
+     "left": "Resistencia al avance",
+     "right": "HASTA +40 %",
+     "tone": "bad"
+    },
+    {
+     "left": "Velocidad de pérdida",
+     "right": "SUBE",
+     "tone": "warn"
+    }
+   ]
+  },
+  "s4": {
+   "type": "plane",
+   "title": "Aeronave limpia",
+   "zone": "wing",
+   "label": "Alas",
+   "zoom": 1.0,
+   "marks": [
+    {
+     "zone": "stabilizer",
+     "label": "Estabilizador",
+     "at": 1,
+     "tone": "warn"
+    },
+    {
+     "zone": "engine",
+     "label": "Tomas de motor",
+     "at": 1,
+     "tone": "warn"
+    }
+   ]
+  },
+  "s5": {
+   "type": "split",
+   "title": "Deshielo y antihielo",
+   "left": {
+    "title": "Deshielo",
+    "text": "Fluido caliente que limpia",
+    "svg": "deice",
+    "tone": "accent"
+   },
+   "right": {
+    "title": "Antihielo",
+    "text": "Protege por un tiempo",
+    "svg": "antiice",
+    "tone": "ok"
+   }
+  },
+  "s6": {
+   "type": "svg",
+   "svg": "wing_shear",
+   "title": "Al despegar",
+   "marks": [
+    {
+     "x": 905,
+     "y": 530,
+     "r": 70,
+     "label": "Fluido fuera",
+     "at": 0,
+     "tone": "info"
+    },
+    {
+     "x": 380,
+     "y": 402,
+     "r": 90,
+     "label": "Tiempo limitado",
+     "at": 1,
+     "tone": "warn"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      250
+     ],
+     "to": [
+      260,
+      250
+     ],
+     "label": "Velocidad",
+     "at": 0
+    }
+   ]
+  },
+  "s7": {
+   "type": "verdict",
+   "result": "NO APTO",
+   "reason": "Con escarcha, hielo o nieve adheridos a superficies críticas no se despega, salvo lo que permita el manual.",
+   "svg": "wing_frost"
+  },
+  "s8": {
+   "type": "question",
+   "text": "¿Te subirías con escarcha en el ala?",
+   "options": [
+    "Nunca",
+    "Tras deshielar"
+   ]
+  }
+ },
+ "svgs": {
+  "wing_frost": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M 60 300 C 300 240 650 250 940 300\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 60 640 C 300 660 650 620 940 560\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 60 420 C 150 340 320 330 470 345\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 470 345 C 540 352 560 290 610 320 C 660 352 690 280 740 312 C 790 344 820 282 875 310\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"640\" cy=\"255\" r=\"18\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"6\"/>\n<circle cx=\"800\" cy=\"262\" r=\"14\" fill=\"none\" stroke=\"#FF8C1A\" stroke-width=\"6\"/>\n<path d=\"M 120 520 C 120 455 220 420 380 420 C 560 420 760 480 880 520 C 760 530 560 565 380 575 C 220 582 120 570 120 520 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"113,520 85,505 117,499\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"126,481 112,452 141,465\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"165,450 162,418 185,441\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"224,429 228,397 245,425\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"301,417 310,386 323,416\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"396,414 408,384 418,415\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"468,418 482,390 490,421\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"540,427 556,399 562,431\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"611,440 628,413 633,444\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"680,455 697,429 701,461\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"744,472 763,446 765,478\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"804,489 823,464 825,496\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "deice": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M 120 520 C 120 455 220 420 380 420 C 560 420 760 480 880 520 C 760 530 560 565 380 575 C 220 582 120 570 120 520 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"114,510 89,490 121,489\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"153,457 148,425 172,446\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"241,425 247,394 263,422\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"768,479 787,453 789,485\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"825,496 844,471 846,502\" fill=\"#E6F1FF\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"930\" y1=\"90\" x2=\"760\" y2=\"200\" stroke=\"#9DBEE3\" stroke-width=\"24\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polygon points=\"735,190 785,215 760,255 712,232\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"728\" y1=\"252\" x2=\"560\" y2=\"405\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"740\" y1=\"258\" x2=\"640\" y2=\"420\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"752\" y1=\"262\" x2=\"720\" y2=\"440\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"716\" y1=\"246\" x2=\"480\" y2=\"400\" stroke=\"#FF8C1A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"600\" cy=\"340\" r=\"10\" fill=\"#FF8C1A\"/>\n<circle cx=\"680\" cy=\"360\" r=\"10\" fill=\"#FF8C1A\"/>\n<circle cx=\"540\" cy=\"370\" r=\"9\" fill=\"#FF8C1A\"/>\n<circle cx=\"700\" cy=\"300\" r=\"9\" fill=\"#FF8C1A\"/>\n<path d=\"M 470 330 C 450 300 490 280 470 250\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 560 300 C 540 270 580 250 560 220\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "antiice": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M 120 520 C 120 455 220 420 380 420 C 560 420 760 480 880 520 C 760 530 560 565 380 575 C 220 582 120 570 120 520 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 116 506 C 116 438 220 402 380 402 C 560 402 764 462 884 506\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"238\" y1=\"250\" x2=\"282\" y2=\"250\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"249\" y1=\"231\" x2=\"271\" y2=\"269\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"249\" y1=\"269\" x2=\"271\" y2=\"231\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"448\" y1=\"200\" x2=\"492\" y2=\"200\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"459\" y1=\"181\" x2=\"481\" y2=\"219\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"459\" y1=\"219\" x2=\"481\" y2=\"181\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"628\" y1=\"270\" x2=\"672\" y2=\"270\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"639\" y1=\"251\" x2=\"661\" y2=\"289\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"639\" y1=\"289\" x2=\"661\" y2=\"251\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"362\" y1=\"320\" x2=\"398\" y2=\"320\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"371\" y1=\"304\" x2=\"389\" y2=\"336\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"371\" y1=\"336\" x2=\"389\" y2=\"304\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"782\" y1=\"330\" x2=\"818\" y2=\"330\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"791\" y1=\"314\" x2=\"809\" y2=\"346\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"791\" y1=\"346\" x2=\"809\" y2=\"314\" stroke=\"#E6F1FF\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"300\" cy=\"395\" r=\"8\" fill=\"#E6F1FF\"/>\n<circle cx=\"560\" cy=\"392\" r=\"8\" fill=\"#E6F1FF\"/>\n<circle cx=\"720\" cy=\"425\" r=\"8\" fill=\"#E6F1FF\"/>\n</svg>",
+  "wing_shear": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M 120 520 C 120 455 220 420 380 420 C 560 420 760 480 880 520 C 760 530 560 565 380 575 C 220 582 120 570 120 520 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 116 506 C 116 438 220 402 380 402 C 470 402 540 406 600 414\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 600 414 C 700 428 800 470 878 505\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"905\" cy=\"518\" r=\"12\" fill=\"#22C55E\"/>\n<circle cx=\"932\" cy=\"536\" r=\"9\" fill=\"#22C55E\"/>\n<circle cx=\"900\" cy=\"552\" r=\"8\" fill=\"#22C55E\"/>\n<circle cx=\"928\" cy=\"500\" r=\"7\" fill=\"#22C55E\"/>\n<circle cx=\"922\" cy=\"566\" r=\"6\" fill=\"#22C55E\"/>\n<line x1=\"70\" y1=\"330\" x2=\"230\" y2=\"330\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"60\" y1=\"400\" x2=\"180\" y2=\"400\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"70\" y1=\"630\" x2=\"230\" y2=\"630\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"60\" y1=\"700\" x2=\"180\" y2=\"700\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"150\" y1=\"800\" x2=\"330\" y2=\"800\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"430\" y1=\"800\" x2=\"610\" y2=\"800\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"710\" y1=\"800\" x2=\"890\" y2=\"800\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "Es solo escarcha sobre el ala. ¿Puede despegar? ❄️",
+  "description": "La escarcha parece inofensiva, pero vuelve rugosa el ala. Según la FAA (AC 120-58), los ensayos indican que una capa con el espesor y la rugosidad de una lija media o gruesa en el borde de ataque y la parte superior del ala puede reducir la sustentación hasta un 30 % y aumentar la resistencia un 40 %, con una velocidad de pérdida mayor y, a veces, sin aviso previo. Por eso rige el concepto de aeronave limpia: no se despega con escarcha, hielo o nieve adheridos a alas, superficies de control, hélices, tomas de motor u otras superficies críticas. Primero se deshiela y después se aplica antihielo, que protege solo durante un tiempo máximo de efectividad (holdover time); si se agota, hay que volver a comprobar el avión o tratarlo de nuevo.\n\nSimplificado para el video: el tratamiento puede hacerse en uno o dos pasos, con distintos tipos de fluido (I, II, III y IV) y tablas de tiempos según el tiempo meteorológico. La excepción de escarcha bajo el ala, en la zona de los tanques de combustible, solo vale si la autoridad y el manual del avión lo permiten. Mandan el manual del avión y el programa de deshielo del operador; la decisión final es del comandante.\nFuentes: 14 CFR 121.629; EASA CAT.OP.MPA.250; FAA AC 120-58 y AC 20-117; FAA, guía de deshielo 2026-2027; NASA, A Pilot's Guide to Ground Icing.",
+  "instagram": "Es solo escarcha sobre el ala. ¿Puede despegar? ❄️\n\n🧊 Escarcha, hielo o nieve vuelven rugosa el ala\n📉 Como una lija: hasta -30 % de sustentación y +40 % de resistencia\n⚠️ Sube la velocidad de pérdida, a veces sin aviso\n🔥 Deshielo: fluido caliente que lo quita\n🛡️ Antihielo: protege solo durante un tiempo limitado\n❌ Veredicto: con escarcha adherida a superficies críticas, no apto\n\n¿Te subirías a un avión con escarcha en el ala? 👇\n\nSimplificado para el video: tipos de fluido, tiempos y excepciones dependen del avión y del operador; manda el manual.\nFuentes: 14 CFR 121.629, EASA CAT.OP.MPA.250, FAA AC 120-58.\n\n#aviacion #mantenimientoaeronautico #avgeek #deicing #tma",
+  "tiktok": "Una capa de escarcha como una lija puede quitar hasta un 30 % de sustentación ❄️ ¿Despega? #aviacion #avgeek #deicing #tma",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#deicing",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Nadie puede despegar con escarcha, hielo o nieve adheridos a las alas, superficies de control, hélices, tomas de motor u otras superficies críticas; la autoridad puede autorizar despegues con escarcha bajo el ala en la zona de los tanques de combustible.",
+   "source": "14 CFR 121.629(b)"
+  },
+  {
+   "claim": "En Europa, el comandante solo inicia el despegue si la aeronave está libre de depósitos que puedan afectar a sus actuaciones o a su controlabilidad, salvo lo permitido según los procedimientos del operador y el AFM.",
+   "source": "EASA Air OPS, CAT.OP.MPA.250(b)"
+  },
+  {
+   "claim": "Los ensayos indican que hielo, nieve o escarcha con el espesor y la rugosidad de una lija media o gruesa en el borde de ataque y la parte superior del ala pueden reducir la sustentación hasta un 30 % y aumentar la resistencia un 40 %.",
+   "source": "FAA AC 120-58, 'Clean aircraft concept'; FAA AC 20-117, par. 4a"
+  },
+  {
+   "claim": "Estos cambios aumentan de forma significativa la velocidad de pérdida, reducen la controlabilidad y la pérdida puede no ir precedida de ningún aviso aerodinámico.",
+   "source": "FAA AC 120-58, 'Clean aircraft concept'"
+  },
+  {
+   "claim": "La norma que prohíbe despegar con contaminación adherida es la base del concepto de aeronave limpia ('clean aircraft concept').",
+   "source": "FAA AC 120-58, Introduction; FAA AC 20-117, par. 4a y 5a; ANAC Argentina CA OPS 119-060 ('Concepto de aeronave limpia')"
+  },
+  {
+   "claim": "El deshielo elimina la contaminación ya acumulada; el antihielo protege las superficies durante un tiempo limitado, el tiempo máximo de efectividad (holdover time).",
+   "source": "SKYbrary, Aircraft Ground De/Anti-Icing; 14 CFR 121.629(c)(3); ANAC Argentina CA OPS 119-060, par. 6.1"
+  },
+  {
+   "claim": "Los fluidos Tipo I se aplican calientes y diluidos y se usan sobre todo para deshielar.",
+   "source": "NASA, A Pilot's Guide to Ground Icing, Module III ('Type I fluids are always applied heated and diluted'); FAA, Ground Deicing Program 2026-2027, 2.a"
+  },
+  {
+   "claim": "Los fluidos Tipo II y IV llevan espesantes, dan más tiempo de protección y están diseñados para desprenderse del ala durante la carrera de despegue.",
+   "source": "NASA, A Pilot's Guide to Ground Icing, Module III; FAA, Ground Deicing Program 2026-2027, 2.b(3) ('allows the fluid to flow off the critical wing surfaces prior to liftoff')"
+  },
+  {
+   "claim": "Si se supera el tiempo de protección, solo se puede despegar tras una verificación de contaminación pre-despegue que confirme que el avión está limpio (en los cinco minutos previos al despegue) o tras deshielar de nuevo.",
+   "source": "14 CFR 121.629(c)(4) y (d)"
+  },
+  {
+   "claim": "La decisión de despegar tras la verificación pre-despegue es del piloto al mando, que puede apoyarse en personal de tierra cualificado.",
+   "source": "FAA AC 120-58, pp. 8-9"
+  }
+ ],
+ "sources": [
+  "14 CFR 121.629, Operation in icing conditions",
+  "EASA Air OPS, CAT.OP.MPA.250 Ice and other contaminants – ground procedures",
+  "FAA AC 120-58, Pilot Guide: Large Aircraft Ground Deicing",
+  "FAA AC 20-117, Hazards Following Ground Deicing and Ground Operations in Conditions Conducive to Aircraft Icing",
+  "FAA, Ground Deicing Program, General Information Document 2026-2027",
+  "NASA Glenn, A Pilot's Guide to Ground Icing"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "14 CFR 121.629 Operation in icing conditions (eCFR mirror)",
+    "url": "https://ecfr.io/Title-14/Section-121.629"
+   },
+   {
+    "title": "FAA AC 120-58 Pilot Guide: Large Aircraft Ground Deicing",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-58.pdf"
+   },
+   {
+    "title": "FAA AC 20-117 Hazards Following Ground Deicing",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-117.pdf"
+   },
+   {
+    "title": "CAT.OP.MPA.250 Ice and other contaminants — ground procedures (UK CAA regulatory library copy)",
+    "url": "https://regulatorylibrary.caa.co.uk/air-operations-pre-30-october-2025/Content/Document%20Structure/04%20CAT/2%20Regs/07560_CATOPMPA250_Ice_and_other_contaminants_ground_procedures.htm"
+   },
+   {
+    "title": "FAA Ground Deicing Program 2026-2027 General Information Document",
+    "url": "https://www.faa.gov/other_visit/aviation_industry/airline_operators/airline_safety/deicing/26-27_FAA_General_Information_Document.pdf"
+   },
+   {
+    "title": "SKYbrary: Aircraft Ground De/Anti-Icing",
+    "url": "https://skybrary.aero/index.php/articles/aircraft-ground-deanti-icing"
+   },
+   {
+    "title": "EASA: Fighting the freeze – the hidden operations behind winter flights",
+    "url": "https://www.easa.europa.eu/en/light/topics/fighting-freeze-hidden-operations-behind-winter-flights"
+   },
+   {
+    "title": "NASA: A Pilot's Guide to Ground Icing – deicing/anti-icing fluids",
+    "url": "https://aircrafticing.grc.nasa.gov/2_3_3_1.html"
+   },
+   {
+    "title": "NASA: A Pilot's Guide to Ground Icing – fluids overview",
+    "url": "https://aircrafticing.grc.nasa.gov/2_3_2_1.html"
+   },
+   {
+    "title": "ANAC Argentina CA OPS 119-060 Programas antihielo-deshielo",
+    "url": "https://argentina.gob.ar/sites/default/files/programas_antihielo-deshielo.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261210-1010",
+ "flags": []
+}

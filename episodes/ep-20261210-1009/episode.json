@@ -1,0 +1,362 @@
+{
+ "format": "asi_se_hace",
+ "topic": "Cómo se buscan grietas con líquidos penetrantes",
+ "title": "Una grieta invisible… hasta que le pones tinta roja",
+ "lines": [
+  {
+   "text": "Una grieta invisible… hasta que le pones tinta roja.",
+   "scene": "s1"
+  },
+  {
+   "text": "Son los líquidos penetrantes, un ensayo que no daña la pieza.",
+   "scene": "s2"
+  },
+  {
+   "text": "Detecta grietas abiertas a la superficie, en materiales no porosos.",
+   "scene": "s2"
+  },
+  {
+   "text": "Uno: limpiar y secar. Lijar antes podría tapar la grieta.",
+   "scene": "s3"
+  },
+  {
+   "text": "Dos: aplicar el penetrante y esperar.",
+   "scene": "s3"
+  },
+  {
+   "text": "Tres: quitar el sobrante. Con disolvente, se usa un paño humedecido.",
+   "scene": "s3"
+  },
+  {
+   "text": "Cuatro: una capa fina de revelador blanco.",
+   "scene": "s3"
+  },
+  {
+   "text": "Al esperar, el tinte se cuela en la grieta por capilaridad.",
+   "scene": "s4"
+  },
+  {
+   "text": "Rociar limpiador encima la vaciaría: por eso, paño.",
+   "scene": "s5"
+  },
+  {
+   "text": "El revelador actúa como papel secante: saca el tinte a la superficie.",
+   "scene": "s6"
+  },
+  {
+   "text": "Si hay grieta, aparece una marca roja sobre el fondo blanco.",
+   "scene": "s6"
+  },
+  {
+   "text": "Rojo: se mira con luz blanca normal.",
+   "scene": "s7"
+  },
+  {
+   "text": "Fluorescente: brilla con luz ultravioleta.",
+   "scene": "s7"
+  },
+  {
+   "text": "Al final se limpia todo: los restos pueden dañar algunas aleaciones.",
+   "scene": "s8"
+  },
+  {
+   "text": "Productos, tiempos y límites: manda el manual.",
+   "scene": "s8"
+  },
+  {
+   "text": "¿Rojo o fluorescente? ¿Cuál has usado tú? Cuéntalo abajo.",
+   "scene": "s9"
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "type": "hook",
+   "text": "Grietas invisibles que la tinta roja delata",
+   "svg": "pt_part",
+   "badge": "!",
+   "marks": [
+    {
+     "x": 790,
+     "y": 490,
+     "r": 80
+    }
+   ]
+  },
+  "s2": {
+   "type": "svg",
+   "svg": "pt_section",
+   "title": "Solo grietas abiertas",
+   "marks": [
+    {
+     "x": 250,
+     "y": 600,
+     "r": 110,
+     "label": "Sin dañarla",
+     "at": 0,
+     "tone": "info"
+    },
+    {
+     "x": 442,
+     "y": 470,
+     "r": 70,
+     "label": "Abierta: se ve",
+     "at": 1,
+     "tone": "ok"
+    },
+    {
+     "x": 700,
+     "y": 620,
+     "r": 85,
+     "label": "Interna: no",
+     "at": 1,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s3": {
+   "type": "steps",
+   "title": "Así se hace",
+   "items": [
+    "Limpiar y secar, sin lijar",
+    "Penetrante y esperar",
+    "Quitar el sobrante",
+    "Revelador blanco"
+   ]
+  },
+  "s4": {
+   "type": "svg",
+   "svg": "pt_dwell",
+   "title": "Se cuela en la grieta",
+   "marks": [
+    {
+     "x": 444,
+     "y": 560,
+     "r": 95,
+     "label": "Tinte dentro",
+     "at": 0,
+     "tone": "bad"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      640,
+      250
+     ],
+     "to": [
+      470,
+      470
+     ],
+     "label": "Capilaridad",
+     "at": 0
+    }
+   ],
+   "zoom": {
+    "x": 444,
+    "y": 520,
+    "scale": 1.15
+   }
+  },
+  "s5": {
+   "type": "svg",
+   "svg": "pt_wipe",
+   "title": "Paño, no chorro",
+   "marks": [
+    {
+     "x": 265,
+     "y": 405,
+     "r": 100,
+     "label": "Paño",
+     "at": 0,
+     "tone": "ok"
+    },
+    {
+     "x": 720,
+     "y": 250,
+     "r": 150,
+     "label": "Sin rociar",
+     "at": 0,
+     "tone": "bad"
+    }
+   ]
+  },
+  "s6": {
+   "type": "svg",
+   "svg": "pt_develop",
+   "title": "El revelador",
+   "marks": [
+    {
+     "x": 220,
+     "y": 419,
+     "r": 70,
+     "label": "Revelador",
+     "at": 0,
+     "tone": "info"
+    },
+    {
+     "x": 444,
+     "y": 415,
+     "r": 95,
+     "label": "Indicación",
+     "at": 1,
+     "tone": "bad"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      444,
+      660
+     ],
+     "to": [
+      444,
+      450
+     ],
+     "at": 0
+    }
+   ]
+  },
+  "s7": {
+   "type": "split",
+   "title": "Dos versiones",
+   "left": {
+    "title": "Rojo",
+    "text": "Luz blanca normal",
+    "svg": "pt_red",
+    "tone": "accent"
+   },
+   "right": {
+    "title": "Fluorescente",
+    "text": "Luz ultravioleta",
+    "svg": "pt_uv",
+    "tone": "info"
+   }
+  },
+  "s8": {
+   "type": "rule",
+   "title": "Para terminar",
+   "rows": [
+    {
+     "left": "Restos de tinte y revelador",
+     "right": "SE LIMPIAN",
+     "tone": "warn"
+    },
+    {
+     "left": "Productos, tiempos y límites",
+     "right": "MANUAL",
+     "tone": "info"
+    }
+   ]
+  },
+  "s9": {
+   "type": "question",
+   "text": "¿Rojo o fluorescente: cuál has usado?",
+   "options": [
+    "Rojo",
+    "Fluorescente",
+    "Ninguno aún"
+   ]
+  }
+ },
+ "svgs": {
+  "pt_part": "<svg viewBox=\"0 0 1000 1000\">\n<path d=\"M 190 300 L 810 300 Q 860 300 860 350 L 860 700 Q 860 750 810 750 L 190 750 Q 140 750 140 700 L 140 350 Q 140 300 190 300 Z\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"330\" cy=\"525\" r=\"70\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<circle cx=\"650\" cy=\"525\" r=\"70\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"8\"/>\n<polyline points=\"720,512 748,500 766,508 792,488 818,486 840,470 860,466\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"230\" cy=\"360\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"770\" cy=\"690\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"230\" cy=\"690\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"770\" cy=\"360\" r=\"14\" fill=\"#9DBEE3\"/>\n<rect x=\"700\" y=\"70\" width=\"100\" height=\"170\" rx=\"22\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"725\" y=\"40\" width=\"50\" height=\"34\" rx=\"8\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"700\" y=\"120\" width=\"100\" height=\"50\" rx=\"4\" fill=\"#EF4444\"/>\n<circle cx=\"690\" cy=\"270\" r=\"10\" fill=\"#EF4444\"/>\n<circle cx=\"720\" cy=\"300\" r=\"11\" fill=\"#EF4444\"/>\n<circle cx=\"745\" cy=\"330\" r=\"10\" fill=\"#EF4444\"/>\n<circle cx=\"705\" cy=\"340\" r=\"9\" fill=\"#EF4444\"/>\n<circle cx=\"770\" cy=\"380\" r=\"11\" fill=\"#EF4444\"/>\n<circle cx=\"735\" cy=\"395\" r=\"9\" fill=\"#EF4444\"/>\n</svg>",
+  "pt_section": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"100\" y=\"440\" width=\"800\" height=\"300\" rx=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"130\" y1=\"715\" x2=\"208\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"210\" y1=\"715\" x2=\"288\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"290\" y1=\"715\" x2=\"368\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"520\" y1=\"715\" x2=\"598\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"790\" y1=\"715\" x2=\"868\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"610\" y1=\"715\" x2=\"640\" y2=\"655\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"670\" y1=\"715\" x2=\"700\" y2=\"655\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"730\" y1=\"715\" x2=\"760\" y2=\"655\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"440,440 452,492 436,542 450,592 442,640\" fill=\"none\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"700\" cy=\"620\" rx=\"58\" ry=\"24\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<line x1=\"100\" y1=\"440\" x2=\"900\" y2=\"440\" stroke=\"#E6F1FF\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"300\" cy=\"230\" r=\"95\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"12\"/>\n<path d=\"M 248 211 Q 252 178 286 173\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"368\" y1=\"298\" x2=\"438\" y2=\"368\" stroke=\"#E6F1FF\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "pt_dwell": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"100\" y=\"440\" width=\"800\" height=\"300\" rx=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"130\" y1=\"715\" x2=\"208\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"210\" y1=\"715\" x2=\"288\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"290\" y1=\"715\" x2=\"368\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"520\" y1=\"715\" x2=\"598\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"790\" y1=\"715\" x2=\"868\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"700\" cy=\"620\" rx=\"58\" ry=\"24\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<rect x=\"100\" y=\"410\" width=\"800\" height=\"34\" rx=\"14\" fill=\"#EF4444\"/>\n<polyline points=\"440,440 452,492 436,542 450,592 442,640\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"250\" cy=\"340\" r=\"16\" fill=\"#EF4444\"/>\n<circle cx=\"330\" cy=\"300\" r=\"13\" fill=\"#EF4444\"/>\n<circle cx=\"560\" cy=\"330\" r=\"16\" fill=\"#EF4444\"/>\n<circle cx=\"640\" cy=\"290\" r=\"13\" fill=\"#EF4444\"/>\n<circle cx=\"760\" cy=\"345\" r=\"15\" fill=\"#EF4444\"/>\n<circle cx=\"170\" cy=\"290\" r=\"12\" fill=\"#EF4444\"/>\n</svg>",
+  "pt_wipe": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"100\" y=\"440\" width=\"800\" height=\"300\" rx=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"130\" y1=\"715\" x2=\"208\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"210\" y1=\"715\" x2=\"288\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"290\" y1=\"715\" x2=\"368\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"520\" y1=\"715\" x2=\"598\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"790\" y1=\"715\" x2=\"868\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"700\" cy=\"620\" rx=\"58\" ry=\"24\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<line x1=\"100\" y1=\"440\" x2=\"900\" y2=\"440\" stroke=\"#E6F1FF\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"440,440 452,492 436,542 450,592 442,640\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 135 440 Q 130 398 185 390 L 355 384 Q 412 392 405 440 Z\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"190\" y1=\"412\" x2=\"360\" y2=\"406\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"240\" y1=\"428\" x2=\"330\" y2=\"425\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"110\" y1=\"380\" x2=\"60\" y2=\"380\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"120\" y1=\"410\" x2=\"70\" y2=\"410\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"170\" y=\"432\" width=\"120\" height=\"10\" rx=\"4\" fill=\"#EF4444\"/>\n<rect x=\"690\" y=\"150\" width=\"100\" height=\"200\" rx=\"22\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"715\" y=\"112\" width=\"50\" height=\"40\" rx=\"8\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<rect x=\"690\" y=\"215\" width=\"100\" height=\"55\" rx=\"4\" fill=\"#FF8C1A\"/>\n<circle cx=\"640\" cy=\"200\" r=\"9\" fill=\"#9DBEE3\"/>\n<circle cx=\"612\" cy=\"230\" r=\"10\" fill=\"#9DBEE3\"/>\n<circle cx=\"630\" cy=\"255\" r=\"8\" fill=\"#9DBEE3\"/>\n<circle cx=\"598\" cy=\"270\" r=\"9\" fill=\"#9DBEE3\"/>\n<line x1=\"600\" y1=\"120\" x2=\"840\" y2=\"380\" stroke=\"#EF4444\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"840\" y1=\"120\" x2=\"600\" y2=\"380\" stroke=\"#EF4444\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "pt_develop": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"100\" y=\"440\" width=\"800\" height=\"300\" rx=\"16\" fill=\"#163E70\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"130\" y1=\"715\" x2=\"208\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"210\" y1=\"715\" x2=\"288\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"290\" y1=\"715\" x2=\"368\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"520\" y1=\"715\" x2=\"598\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"790\" y1=\"715\" x2=\"868\" y2=\"465\" stroke=\"#1D4F8C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"700\" cy=\"620\" rx=\"58\" ry=\"24\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<rect x=\"100\" y=\"396\" width=\"800\" height=\"46\" rx=\"14\" fill=\"#E6F1FF\" stroke=\"#9DBEE3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"440,440 452,492 436,542 450,592 442,640\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"444\" cy=\"418\" rx=\"70\" ry=\"24\" fill=\"#EF4444\"/>\n<ellipse cx=\"444\" cy=\"408\" rx=\"34\" ry=\"12\" fill=\"#EF4444\"/>\n<circle cx=\"300\" cy=\"360\" r=\"10\" fill=\"#E6F1FF\"/>\n<circle cx=\"380\" cy=\"330\" r=\"8\" fill=\"#E6F1FF\"/>\n<circle cx=\"560\" cy=\"350\" r=\"10\" fill=\"#E6F1FF\"/>\n<circle cx=\"660\" cy=\"325\" r=\"8\" fill=\"#E6F1FF\"/>\n</svg>",
+  "pt_red": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"300\" y=\"80\" width=\"400\" height=\"70\" rx=\"16\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"360\" y1=\"175\" x2=\"300\" y2=\"260\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"450\" y1=\"175\" x2=\"430\" y2=\"260\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"550\" y1=\"175\" x2=\"570\" y2=\"260\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"640\" y1=\"175\" x2=\"700\" y2=\"260\" stroke=\"#E6F1FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 190 300 L 810 300 Q 860 300 860 350 L 860 700 Q 860 750 810 750 L 190 750 Q 140 750 140 700 L 140 350 Q 140 300 190 300 Z\" fill=\"#E6F1FF\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"330\" cy=\"525\" r=\"70\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<circle cx=\"650\" cy=\"525\" r=\"70\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<polyline points=\"720,512 748,500 766,508 792,488 818,486 840,470 860,466\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"210\" cy=\"360\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"790\" cy=\"360\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"210\" cy=\"690\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"790\" cy=\"690\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"330\" cy=\"525\" r=\"40\" fill=\"none\" stroke=\"#163E70\" stroke-width=\"6\"/>\n<circle cx=\"650\" cy=\"525\" r=\"40\" fill=\"none\" stroke=\"#163E70\" stroke-width=\"6\"/>\n<polyline points=\"720,512 748,500 766,508 792,488 818,486 840,470 860,466\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+  "pt_uv": "<svg viewBox=\"0 0 1000 1000\">\n<rect x=\"300\" y=\"80\" width=\"400\" height=\"70\" rx=\"16\" fill=\"#1D4F8C\" stroke=\"#E6F1FF\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"360\" y1=\"175\" x2=\"300\" y2=\"260\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"450\" y1=\"175\" x2=\"430\" y2=\"260\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"550\" y1=\"175\" x2=\"570\" y2=\"260\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<line x1=\"640\" y1=\"175\" x2=\"700\" y2=\"260\" stroke=\"#9DBEE3\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M 190 300 L 810 300 Q 860 300 860 350 L 860 700 Q 860 750 810 750 L 190 750 Q 140 750 140 700 L 140 350 Q 140 300 190 300 Z\" fill=\"#163E70\" stroke=\"#9DBEE3\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"330\" cy=\"525\" r=\"70\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<circle cx=\"650\" cy=\"525\" r=\"70\" fill=\"#1D4F8C\" stroke=\"#9DBEE3\" stroke-width=\"8\"/>\n<polyline points=\"720,512 748,500 766,508 792,488 818,486 840,470 860,466\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"210\" cy=\"360\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"790\" cy=\"360\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"210\" cy=\"690\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"790\" cy=\"690\" r=\"14\" fill=\"#9DBEE3\"/>\n<circle cx=\"330\" cy=\"525\" r=\"40\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<circle cx=\"650\" cy=\"525\" r=\"40\" fill=\"none\" stroke=\"#9DBEE3\" stroke-width=\"6\"/>\n<polyline points=\"720,512 748,500 766,508 792,488 818,486 840,470 860,466\" fill=\"none\" stroke=\"#22C55E\" stroke-opacity=\"0.3\" stroke-width=\"48\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"720,512 748,500 766,508 792,488 818,486 840,470 860,466\" fill=\"none\" stroke=\"#22C55E\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+ },
+ "captions": {
+  "youtube_title": "Una grieta invisible… hasta que le pones tinta roja 🔍",
+  "description": "La inspección por líquidos penetrantes es un ensayo no destructivo que revela grietas abiertas a la superficie en materiales no porosos; no ve defectos internos. Se limpia y se seca la pieza, se aplica el penetrante y se deja actuar, se retira el sobrante (en el método con disolvente, con un paño humedecido, sin rociar encima) y se aplica una capa fina de revelador, que actúa como papel secante y saca el tinte a la vista. Al terminar se limpian los restos, porque en algunas aleaciones pueden favorecer la corrosión.\n\nSimplificado para el video: hay varios métodos (lavables con agua o retirables con disolvente) y dos tipos de tinte, visible (rojo) o fluorescente; los productos, el tiempo de penetración, el revelado y los criterios de aceptación los fija el manual del fabricante. Hay organizaciones que restringen el tinte rojo: las fuerzas armadas de EE. UU., por ejemplo, solo lo admiten en aeronaves, motores y misiles para piezas con una aprobación de ingeniería específica.\nFuentes: FAA AC 43.13-1B, cap. 5, sección 5 (par. 5-60 a 5-63); USAF T.O. 33B-1-1, cap. 2 (Liquid Penetrant Inspection).",
+  "instagram": "Una grieta invisible… hasta que le pones tinta roja 🔍\n\n🧽 Limpiar y secar (lijar antes podría tapar la grieta)\n🔴 Aplicar el penetrante y esperar: entra por capilaridad\n🧻 Quitar el sobrante: con disolvente, paño humedecido, sin rociar encima\n⚪ Revelador blanco: saca el tinte y marca la grieta\n💡 Rojo con luz normal, fluorescente con luz ultravioleta\n\n¿Rojo o fluorescente: cuál has usado tú? 👇\n\nSimplificado para el video: productos, tiempos y criterios de aceptación los fija el manual del fabricante.\nFuentes: FAA AC 43.13-1B (cap. 5), USAF T.O. 33B-1-1 (cap. 2).\n\n#aviacion #mantenimientoaeronautico #avgeek #NDT #part66",
+  "tiktok": "Así se buscan grietas con tinta roja y revelador blanco 🔍 Lo que no se ve, aparece. #aviacion #avgeek #NDT #tma",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#NDT",
+   "#part66"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "La inspección por líquidos penetrantes se usa en componentes metálicos y no metálicos no porosos y solo detecta discontinuidades abiertas a la superficie; la rugosidad o porosidad limita su uso.",
+   "source": "FAA AC 43.13-1B, par. 5-60 y 5-60b ('can detect only those discontinuities that are open to the surface'); USAF T.O. 33B-1-1, par. 2.1.1 y 2.1.6"
+  },
+  {
+   "claim": "Las superficies deben estar limpias, secas y sin contaminantes, pintura ni recubrimientos que impidan que el penetrante entre en las discontinuidades.",
+   "source": "FAA AC 43.13-1B, par. 5-62"
+  },
+  {
+   "claim": "Operaciones mecánicas como lijar, granallar o chorrear abrasivo pueden aplastar o tapar la boca de una grieta y hacer que el penetrante no la detecte.",
+   "source": "USAF T.O. 33B-1-1, par. 2.1.4.2 (CAUTION: 'sanding will smear or peen the surface of metals and close or reduce the surface opening'); FAA AC 43.13-1B, tabla 5-5 (el chorreo 'may peen metal over defect')"
+  },
+  {
+   "claim": "El penetrante se aplica por pulverización, brocha o inmersión y se espera el tiempo recomendado para que entre en las discontinuidades.",
+   "source": "FAA AC 43.13-1B, par. 5-63h"
+  },
+  {
+   "claim": "El penetrante entra en la grieta por capilaridad.",
+   "source": "FAA AC 43.13-1B, par. 5-63i ('natural capillary action'); AviationPros, Good Practices in Fluorescent Penetrant Inspection"
+  },
+  {
+   "claim": "El sobrante puede retirarse limpiando con un paño humedecido en disolvente; rociar el limpiador directamente sobre la superficie arrastra el penetrante de las discontinuidades.",
+   "source": "FAA AC 43.13-1B, par. 5-63h(1) ('wiping the part clean with a solvent-moistened cloth'); PCC NDT, Penetrant Testing ('If you spray the cleaner directly on the surface, it will remove penetrant from the discontinuities')"
+  },
+  {
+   "claim": "El revelador se aplica en una capa fina y uniforme y actúa como papel secante que saca el penetrante de las discontinuidades.",
+   "source": "FAA AC 43.13-1B, par. 5-63i ('Developer acts like a blotter')"
+  },
+  {
+   "claim": "El penetrante visible suele ser rojo con revelador blanco y se inspecciona con luz blanca; el fluorescente se inspecciona con luz negra (ultravioleta).",
+   "source": "FAA AC 43.13-1B, par. 5-60 y 5-63j; PCC NDT, Penetrant Testing ('usually red and is used with a white background developer')"
+  },
+  {
+   "claim": "Al terminar se retiran los residuos: en algunas aleaciones podrían aumentar la susceptibilidad a fragilización por hidrógeno, corrosión intergranular y corrosión bajo tensión.",
+   "source": "FAA AC 43.13-1B, par. 5-63k"
+  },
+  {
+   "claim": "Para las instrucciones concretas de cada producto hay que consultar los manuales del fabricante del avión o del producto.",
+   "source": "FAA AC 43.13-1B, par. 5-1"
+  },
+  {
+   "claim": "El Departamento de Defensa de EE. UU. prohíbe el penetrante visible en aeronaves, motores y misiles salvo en piezas con aprobación de ingeniería específica.",
+   "source": "USAF T.O. 33B-1-1, par. 2.1.9.1.2.2 (CAUTION)"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B (con Change 1), Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair, cap. 5, sección 5 (Penetrant inspection)",
+  "USAF T.O. 33B-1-1 / NAVAIR 01-1A-16-1, Nondestructive Inspection Methods, cap. 2 (Liquid Penetrant Inspection Method)",
+  "AviationPros: Good Practices in Fluorescent Penetrant Inspection"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B ch. 5 Nondestructive Inspection (Section 5, Penetrant inspection, par. 5-60 to 5-64) – govdocs copy",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/530/530268.pdf"
+   },
+   {
+    "title": "FAA: AC 43.13-1B current (Active, includes Change 1)",
+    "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.current/documentNumber/43.13-1"
+   },
+   {
+    "title": "USAF T.O. 33B-1-1, ch. 2 Liquid Penetrant Inspection Method",
+    "url": "https://indico.fnal.gov/event/65693/contributions/297126/attachments/180306/247140/Dye-%20Penetrant-USAF-Tech-Manual-NR.pdf"
+   },
+   {
+    "title": "AviationPros: Good Practices in Fluorescent Penetrant Inspection",
+    "url": "https://www.aviationpros.com/home/article/10388665/good-practices-in-fluorescent-penetrant-inspection"
+   },
+   {
+    "title": "PCC NDT course: Penetrant Testing",
+    "url": "https://spot.pcc.edu/welding/NDTWEB/pt_section.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261210-1009",
+ "flags": []
+}
