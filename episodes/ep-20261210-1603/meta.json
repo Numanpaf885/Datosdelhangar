@@ -1,6 +1,6 @@
 {
  "id": "ep-20261210-1603",
- "status": "approved",
+ "status": "published",
  "created": "2026-12-10T16:03:53Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t012",
@@ -12,5 +12,17 @@
  "seconds": 24.1,
  "rendered": "2026-12-10T16:10:02Z",
  "notified": "2026-12-10T17:56:22Z",
- "approved_at": "2026-12-10T18:25:58Z"
+ "approved_at": "2026-12-10T18:25:58Z",
+ "published": {
+  "youtube": {
+   "id": "XF8x2xh2zTU",
+   "url": "https://youtube.com/shorts/XF8x2xh2zTU",
+   "privacy": "private"
+  },
+  "instagram": {
+   "id": "18184151560437439",
+   "url": "https://www.instagram.com/reel/Dgx0NtcCcHS/"
+  }
+ },
+ "published_at": "2026-12-10T18:38:58Z"
 }
