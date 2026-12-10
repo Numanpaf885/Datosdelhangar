@@ -136,8 +136,21 @@ jobs:
               print(f"Token app: {app_name}; permissions: "
                     + (", ".join(sorted(s.get('scope', '?') + ('' if s.get('target_ids') else ' (all assets)')
                                         for s in d.get('granular_scopes', []))) or "none listed"))
+              def has_our_number(w):
+                  c3, pn = call(f"https://graph.facebook.com/v23.0/{w}/phone_numbers?fields=id", headers=auth)
+                  return any(p.get("id") == env("WA_PHONE_NUMBER_ID") for p in pn.get("data", [])) if c3 == 200 else False
+              if not wabas:  # system-user tokens: the WhatsApp accounts assigned to the token's user
+                  code, me = call("https://graph.facebook.com/v23.0/me?fields=id", headers=auth)
+                  if code == 200 and me.get("id"):
+                      c2, wl = call(f"https://graph.facebook.com/v23.0/{me['id']}/assigned_whatsapp_business_accounts"
+                                    "?fields=id", headers=auth)
+                      print(f"WhatsApp accounts assigned to the token's user: {len(wl.get('data', []))}" if c2 == 200
+                            else f"note: assigned_whatsapp_business_accounts answered {c2}: {err(wl)}")
+                      wabas += [w["id"] for w in wl.get("data", []) if c2 == 200 and has_our_number(w["id"])]
               if not wabas:  # find it through the business that owns the token: the WABA whose numbers include ours
                   code, b = call("https://graph.facebook.com/v23.0/me/businesses?fields=id", headers=auth)
+                  if code != 200:
+                      print(f"note: me/businesses answered {code}: {err(b)}")
                   for biz in b.get("data", []) if code == 200 else []:
                       for edge in ("owned_whatsapp_business_accounts", "client_whatsapp_business_accounts"):
                           c2, wl = call(f"https://graph.facebook.com/v23.0/{biz['id']}/{edge}?fields=id", headers=auth)
