@@ -18,9 +18,9 @@ Every day this repository makes **two 45–60 s vertical videos** in neutral Spa
                                              Vercel webhook → GitHub
 ```
 
-- **Script:** a **Claude scheduled task** on your Claude Pro plan runs once a day at 10:55 Madrid time. It follows `prompts/daily-task.md`: takes the next two topics in `topics.csv`, writes the lines, scenes and SVG illustrations following `prompts/writer.md`, checks every fact on the web following `prompts/factcheck.md`, queues them with `python -m hangar add`, and pushes. No API key needed.
-- **Voice:** Chatterbox Multilingual (free, open source, MIT licence), Spanish default voice = the "A" voice you chose. Every line is transcribed with Whisper and re-recorded if words come out wrong.
-- **Animation:** drawn by code in the "blueprint" style (`hangar/render`), 1080×1920, 30 fps, word-by-word subtitles.
+- **Script:** a **Claude scheduled task** on your Claude Pro plan runs once a day at 10:55 Madrid time. It follows `prompts/daily-task.md`: takes the next two topics in `topics.csv`, writes a short script following `prompts/writer.md`, checks every fact on the web following `prompts/factcheck.md`, writes the video's animation (`stage.cjs`, following `prompts/b5-stage.md`) and checks it on stills, queues them with `python -m hangar add --stage`, and pushes. No API key needed.
+- **Voice:** Azure neural voice **es-ES-AlvaroNeural** (the same voice as TTSMaker's "alvaro – Spain male"), free tier (500,000 characters a month; you use ~5,000). The whole script is recorded in ONE take, pauses longer than 0.25 s are cut to ~0.18 s, and Whisper gives every word its time.
+- **Animation (B5 style):** `b5/render.cjs` draws a stickman explainer by code: El Técnico presents at the bottom right, the idea is acted out above him, word-by-word captions, camera punch-ins, sound effects and soft music. 1080×1920, 30 fps, about 20–30 s.
 - **Approval:** WhatsApp message with the video and two buttons. Approved videos go out at the next publishing slot (18:07 UTC for Spain, 00:07 UTC for Latin America).
 
 The push of new `episodes/*/episode.json` files is what starts the **Produce video** workflow, so voice, render and the WhatsApp message happen on GitHub's free machines.
@@ -33,7 +33,7 @@ The push of new `episodes/*/episode.json` files is what starts the **Produce vid
 | Voice, animation, GitHub Actions, Vercel, WhatsApp test number | $0 |
 | Claude API (only if you add `ANTHROPIC_API_KEY` for manual one-off topics) | optional, pay per use |
 
-GitHub Actions: a private repo has 2,000 free minutes a month and each video takes about 20–25 minutes, so 2 a day fits but only just. If you run out, make the repo public (unlimited minutes) or write one script a day instead of two.
+GitHub Actions: a B5 video takes about 3–5 minutes (voice + render), well inside the free minutes.
 
 ---
 
@@ -97,6 +97,14 @@ The bot uses the **Instagram API with Facebook Login** on `graph.facebook.com` w
 The token doesn't expire, so there is nothing to renew (`GH_PAT` is no longer needed).
 Because the app only posts to your own account, it doesn't need Meta App Review.
 
+### Voice: Azure Speech (free)
+1. Create a free Azure account at https://azure.microsoft.com/free (it asks for a card to verify identity; the F0 tier is not charged).
+2. In the Azure portal: **Create a resource → Speech** → pricing tier **Free F0**, region **West Europe** (any region works).
+3. Open the resource → **Keys and Endpoint**: copy **KEY 1** and the **Location/Region** (e.g. `westeurope`).
+4. GitHub → Settings → Secrets and variables → Actions → New repository secret: `AZURE_SPEECH_KEY` = the key, `AZURE_SPEECH_REGION` = the region.
+
+No key yet? Build one episode from your own audio: make it in TTSMaker (voice "alvaro – Spain male"), then `python -m hangar build <id> --voice-file voice.mp3` (same pause cutting and timing).
+
 ### 5. Switch on the daily schedule
 When steps 1–4 work, go to **Settings → Secrets and variables → Actions → Variables → New repository variable**: name `HANGAR_ENABLED`, value `true`. Until then the scheduled **publishing** runs are skipped (manual runs always work). The daily scripts and the WhatsApp previews run regardless; to pause everything, pause the Claude scheduled task.
 
@@ -110,16 +118,17 @@ Nothing to set up. After publishing, the bot sends you the full-quality video as
 - **Publish right now:** Actions → *Approve and publish* → Run workflow → action `publish`, episode id (or set `publish.mode: immediate` in `config.yaml`).
 - **Make one about a specific topic:** add it as the next `todo` row in `topics.csv` (the daily task takes rows in order), or ask Claude in a chat to write it following `prompts/daily-task.md` for that topic. With `ANTHROPIC_API_KEY` you can also use Actions → *Produce video* → Run workflow → topic.
 - **Topics:** edit `topics.csv` (status `todo` = waiting). Keep 20+ waiting. You can ask Claude to add rows in the same format.
-- **Music:** drop royalty-free `.mp3` files in `assets/music/` (for example from the YouTube Audio Library). One is picked per video at low volume.
-- **Change the voice:** `config.yaml → voice` (`chatterbox` v2/v3, `kokoro` em_alex, `elevenlabs`, `azure`).
+- **Music:** B5 videos use `b5/assets/music/` under the voice (`config.yaml → video.music: soft | none`, `music_db: -30`). Credit is already in the captions (see `b5/assets/CREDITS.md`).
+- **Change the voice:** `config.yaml → voice` (`azure` Alvaro by default; `chatterbox`, `kokoro`, `elevenlabs` also work).
 
 ## Files
 ```
 config.yaml              all settings
 topics.csv               topic list (status: todo / used)
-prompts/                 daily-task.md (the scheduled task), writer and fact-checker instructions
+prompts/                 daily-task.md (the scheduled task), writer, b5-stage (animation) and fact-checker instructions
 hangar/script.py         topic → Claude → fact-check → episode.json
-hangar/voice.py          narration + automatic re-recording
+hangar/voice.py          narration: B5 one take + pause cutting + word timings (Azure Alvaro)
+b5/                      B5 renderer (Node): engine/, assets/ (presenter, fonts, sfx, music), examples/despega
 hangar/render/           scenes, illustrations, subtitles, video
 hangar/whatsapp.py       approval and result messages
 hangar/publish/          YouTube and Instagram uploads
@@ -130,12 +139,13 @@ episodes/<id>/           episode.json, meta.json, timing.json (videos are in Git
 ## Run it on your computer
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt -r requirements-publish.txt
+npm ci --prefix b5                       # B5 renderer (Node 20+, ffmpeg)
 python -m hangar topics 2                # next two topics
-python -m hangar add script.json --topic-id t005   # queue a script written by Claude
+python -m hangar add ep/episode.json --stage ep/stage.cjs --topic-id t005   # queue a script + its animation
+node b5/render.cjs ep --stills 1,3,5,8,12   # preview an animation before queueing
 python -m hangar queued                  # scripts waiting to be built
-python -m hangar build <id>              # voice + render one queued script
+python -m hangar build <id> [--voice-file x.mp3]   # voice + render one queued script
 python -m hangar produce                 # all-in-one with the Claude API (needs ANTHROPIC_API_KEY)
 python -m hangar stills sample-descargadores 2 10 30   # check frames without rendering everything
 python -m hangar render sample-descargadores

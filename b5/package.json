@@ -1,0 +1,9 @@
+{
+  "name": "hangar-b5",
+  "private": true,
+  "description": "Datos del Hangar B5 renderer: code-drawn stickman explainer, 1080x1920",
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "sharp": "0.35.5"
+  }
+}

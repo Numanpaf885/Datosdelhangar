@@ -5,7 +5,7 @@ channel:
   name: "Datos del Hangar"
   handle: "@datosdelhangar"
   language: "es"            # neutral Spanish for every Spanish-speaking country
-  target_seconds: 55        # aim for 45–60 s videos
+  target_seconds: 25        # B5 videos: about 18–30 s
 
 writer:
   model: "claude-sonnet-5-5"
@@ -15,7 +15,7 @@ writer:
   revise_rounds: 1
 
 voice:
-  engine: "chatterbox"      # chatterbox | kokoro | elevenlabs | azure
+  engine: "azure"           # azure (Alvaro, free tier) | chatterbox | kokoro | elevenlabs
   chatterbox:
     model: "v2"             # v2 = voice "A" you picked; v3 = newer model (voice "D")
     exaggeration: 0.5
@@ -29,15 +29,20 @@ voice:
     voice_id: ""            # copy from your ElevenLabs voice library
     model_id: "eleven_multilingual_v2"
   azure:
-    voice: "es-MX-JorgeNeural"
-    region: "westeurope"
+    voice: "es-ES-AlvaroNeural"   # the same voice as TTSMaker's "alvaro – Spain male"
+    region: "westeurope"          # must match your Azure Speech resource (secret AZURE_SPEECH_REGION wins)
+  b5:                             # B5 videos: one take, then pauses longer than min_pause are cut to 2 × keep_pause
+    min_pause: 0.25
+    keep_pause: 0.09
   verify: true              # transcribe every line and re-record it if words are wrong
   verify_min_score: 0.82
   max_attempts: 3
   gap_seconds: 0.22
 
 video:
-  music_volume: 0.10        # drop royalty-free .mp3 files in assets/music/ to add background music
+  music_volume: 0.10        # blueprint videos only: royalty-free .mp3 files in assets/music/
+  music: "soft"             # B5 videos: "soft" = b5/assets/music under the voice, "none" = voice + effects only
+  music_db: -30             # B5 music level (−30 is quiet; −25 more present)
 
 whatsapp:
   graph_version: "v23.0"

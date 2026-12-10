@@ -1,8 +1,9 @@
 name: Produce video
 
-# The scripts are written by a Claude scheduled task on your Claude plan (see prompts/daily-task.md).
-# When it pushes new episodes/*/episode.json files, this workflow records the voice, renders each
-# video, stores it in a release and sends it to you on WhatsApp for approval.
+# The scripts and their B5 animations (stage.cjs) are written by a Claude scheduled task on your
+# Claude plan (see prompts/daily-task.md). When it pushes new episodes/*/episode.json files, this
+# workflow records the voice (Azure, Alvaro, one take), renders each video, stores it in a release
+# and sends it to you on WhatsApp for approval.
 on:
   push:
     branches: [main]
@@ -73,11 +74,22 @@ jobs:
           path: ~/.cache/huggingface
           key: hf-models-v1
 
+      - uses: actions/setup-node@v4
+        if: steps.plan.outputs.queued != '' || steps.plan.outputs.write == 'yes'
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: b5/package-lock.json
+
       - name: Install
         if: steps.plan.outputs.queued != '' || steps.plan.outputs.write == 'yes'
         run: |
-          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
+          if grep -qE '^\s*engine:\s*"chatterbox"' config.yaml; then
+            pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            pip install -q -r requirements-chatterbox.txt
+          fi
+          npm ci --prefix b5 --no-audit --no-fund
 
       - name: Voice and render the queued scripts
         id: build

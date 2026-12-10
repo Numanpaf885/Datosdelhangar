@@ -204,3 +204,150 @@ def make_narration(ep, ep_dir, cfg, log=print, only=None):
     write_wav(os.path.join(ep_dir, "narration.wav"), audio * (0.89 / peak))
     json.dump(timing, open(os.path.join(ep_dir, "timing.json"), "w"), indent=1)
     return flags
+
+
+# ------------------------------------------------------------------ B5: one take, short pauses, word timings
+# The whole script is recorded in ONE take (natural intonation across sentences), pauses
+# longer than `min_pause` are cut down to 2 × `keep_pause`, and every caption word gets
+# its time from Whisper. The animation (b5/) is anchored to those words.
+
+def _decode(path, sr=48000):
+    import subprocess
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(pcm, np.float32).copy()
+
+
+def trim_pauses(a, sr, min_pause=0.25, keep=0.09, lead=0.04, tail=0.15, floor_db=-45):
+    """Cut every silence longer than min_pause down to 2*keep; trim the start and the end."""
+    win = int(.01 * sr)
+    n = len(a) // win
+    if n == 0:
+        return a
+    rms = np.sqrt(np.mean(a[:n * win].reshape(n, win) ** 2, axis=1))
+    sil = 20 * np.log10(rms + 1e-9) < floor_db
+    keep_mask = np.ones(len(a), bool)
+    i = 0
+    while i < n:
+        if not sil[i]:
+            i += 1
+            continue
+        j = i
+        while j < n and sil[j]:
+            j += 1
+        if i == 0:
+            cut = (0, max(0, j * win - int(lead * sr)))
+        elif j >= n:
+            cut = (i * win + int(tail * sr), len(a))
+        elif (j - i) * .01 >= min_pause:
+            cut = (i * win + int(keep * sr), j * win - int(keep * sr))
+        else:
+            cut = (0, 0)
+        if cut[1] > cut[0]:
+            keep_mask[cut[0]:cut[1]] = False
+        i = j
+    return a[keep_mask]
+
+
+def _spoken_words(ep):
+    """Per line: (spoken tokens, caption tokens)."""
+    out = []
+    for ln in ep["lines"]:
+        text = ln.get("text", "").split()
+        said = (ln.get("say") or ln.get("text", "")).split()
+        out.append((said, text))
+    return out
+
+
+def align_words(audio16, ep, model):
+    """Times for every caption word: Whisper word timestamps matched to the spoken text."""
+    lines = _spoken_words(ep)
+    spoken = [w for said, _ in lines for w in said]
+    segs, _ = model.transcribe(audio16, language="es", beam_size=5, word_timestamps=True,
+                               initial_prompt=" ".join(spoken))
+    heard = [w for s in segs for w in s.words]
+    A, B = [" ".join(_norm(w)) for w in spoken], [" ".join(_norm(w.word)) for w in heard]
+    sm = difflib.SequenceMatcher(None, A, B, autojunk=False)
+    times = [None] * len(spoken)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal" or (tag == "replace" and i2 - i1 == j2 - j1):
+            for k in range(i2 - i1):
+                times[i1 + k] = (heard[j1 + k].start, heard[j1 + k].end)
+        elif tag == "replace":  # merged/split words: spread the heard span evenly
+            t0, t1 = heard[j1].start, heard[j2 - 1].end
+            for k in range(i2 - i1):
+                times[i1 + k] = (t0 + (t1 - t0) * k / (i2 - i1), t0 + (t1 - t0) * (k + 1) / (i2 - i1))
+    for i, t in enumerate(times):  # unmatched: interpolate between neighbours
+        if t is None:
+            prev = next((times[j][1] for j in range(i - 1, -1, -1) if times[j]), 0.0)
+            nxt = next((times[j][0] for j in range(i + 1, len(times)) if times[j]), prev + .3)
+            times[i] = (prev, max(prev + .05, nxt))
+    words, k = [], 0
+    for li, (said, text) in enumerate(lines):
+        span = times[k:k + len(said)]
+        k += len(said)
+        if not span or not text:
+            continue
+        if len(said) == len(text):
+            ts = span
+        else:  # spelled-out numbers etc.: spread the caption words over the spoken span
+            t0, t1 = span[0][0], span[-1][1]
+            weights = [max(2, len(_norm(w)) or 2) for w in text]
+            tot, acc, ts = sum(weights), 0, []
+            for wgt in weights:
+                ts.append((t0 + (t1 - t0) * acc / tot, t0 + (t1 - t0) * (acc + wgt) / tot))
+                acc += wgt
+        for w, (a, b) in zip(text, ts):
+            words.append({"text": w, "line": li, "start": round(float(a), 3), "end": round(float(max(b, a + .04)), 3)})
+    return words, sm.ratio()
+
+
+def make_narration_b5(ep, ep_dir, cfg, log=print, voice_file=None):
+    """B5 narration: one take (TTS or a supplied audio file) → short pauses → words.json + narration.wav."""
+    vcfg = cfg["voice"]
+    b5 = vcfg.get("b5", {})
+    flags = []
+    spoken = " ".join((ln.get("say") or ln.get("text", "")).strip() for ln in ep["lines"])
+    if voice_file:
+        log(f"  using supplied audio {voice_file}")
+        a = _decode(voice_file)
+    else:
+        eng_name = vcfg.get("engine", "azure")
+        engine = ENGINES[eng_name](vcfg.get(eng_name, {}))
+        raw, sr = engine.synth(spoken, seed=0)
+        tmp = os.path.join(ep_dir, "voice-raw.wav")
+        write_wav(tmp, raw, sr)
+        a = _decode(tmp)
+        os.remove(tmp)
+    a = trim_pauses(a, 48000, min_pause=b5.get("min_pause", .25), keep=b5.get("keep_pause", .09))
+    peak = float(np.max(np.abs(a))) or 1.0
+    a = a * (0.89 / peak)
+    import subprocess
+    pcm16 = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-ar", "16000",
+                            "-f", "f32le", "-"], input=a.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+    a16 = np.frombuffer(pcm16, np.float32).copy()
+    model = Verifier().m
+    words, ratio = align_words(a16, ep, model)
+    # independent check: transcribe without the script as a hint
+    segs, _ = model.transcribe(a16, language="es", beam_size=5)
+    heard = " ".join(s.text for s in segs)
+    score = difflib.SequenceMatcher(None, _norm(spoken), _norm(heard)).ratio()
+    log(f"  one take: {len(a) / 48000:.1f} s, alignment {ratio:.2f}, check {score:.2f}")
+    if score < vcfg.get("verify_min_score", .82):
+        flags.append(f"Voz: se oye «{heard.strip()[:300]}» (revisa la pronunciación)")
+    out = os.path.join(ep_dir, "narration.wav")
+    pcm = (np.clip(a, -1, 1) * 32767).astype(np.int16)
+    with wave.open(out, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(48000)
+        w.writeframes(pcm.tobytes())
+    json.dump({"duration": round(len(a) / 48000, 3), "words": words}, open(os.path.join(ep_dir, "words.json"), "w"),
+              ensure_ascii=False, indent=1)
+    timing = []
+    for li in range(len(ep["lines"])):
+        ws = [w for w in words if w["line"] == li]
+        if ws:
+            timing.append({"i": li, "start": ws[0]["start"], "end": ws[-1]["end"], "score": round(score, 3)})
+    json.dump(timing, open(os.path.join(ep_dir, "timing.json"), "w"), indent=1)
+    return flags

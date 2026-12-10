@@ -5,8 +5,6 @@ import os
 import re
 
 from . import config
-from .render import svg as svgmod
-from .render.scenes import SCENES
 
 PROMPTS = os.path.join(config.ROOT, "prompts")
 TOPICS = os.path.join(config.ROOT, "topics.csv")
@@ -94,8 +92,33 @@ def parse_json(text):
 
 # ------------------------------------------------------------------ checks
 
+def problems_b5(ep):
+    """B5 scripts: short, one take, no scene/svg fields."""
+    out = []
+    lines = ep.get("lines") or []
+    if not 4 <= len(lines) <= 14:
+        out.append(f"{len(lines)} lines (expected 5–10)")
+    for i, ln in enumerate(lines):
+        if not ln.get("text", "").strip():
+            out.append(f"line {i + 1} has no text")
+        if re.search(r"[0-9%°/&]", ln.get("say") or ln.get("text", "")) and not ln.get("say"):
+            out.append(f"line {i + 1} has digits or symbols but no 'say'")
+        elif ln.get("say") and re.search(r"[0-9%°&]", ln["say"]):
+            out.append(f"line {i + 1}: 'say' still contains digits or symbols")
+    words = sum(len(ln.get("text", "").split()) for ln in lines)
+    if words > 110:
+        out.append(f"{words} words: too long, keep it to 55–90")
+    if words < 35:
+        out.append(f"{words} words: too short, aim for 55–90")
+    return out
+
+
 def problems(ep):
     """Structural problems the renderer can't handle."""
+    if ep.get("style") == "b5":
+        return problems_b5(ep)
+    from .render import svg as svgmod  # blueprint style only (needs skia)
+    from .render.scenes import SCENES
     out = []
     lines, scenes = ep.get("lines") or [], ep.get("scenes") or {}
     if not 8 <= len(lines) <= 24:
@@ -129,7 +152,7 @@ def problems(ep):
 # ------------------------------------------------------------------ main entry
 
 def write_episode(topic, cfg, log=print):
-    system = open(os.path.join(PROMPTS, "writer.md"), encoding="utf-8").read()
+    system = open(os.path.join(PROMPTS, "writer-blueprint.md"), encoding="utf-8").read()
     avoid = "\n".join(f"- {t}" for t in recent_titles())
     brief = (f"Topic: {topic['topic']}\nFormat: {topic.get('format') or 'choose the best one'}\n"
              f"Angle: {topic.get('angle') or '-'}\nTarget length: about {cfg['channel']['target_seconds']} seconds.\n"

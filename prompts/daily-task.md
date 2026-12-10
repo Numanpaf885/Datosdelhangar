@@ -1,20 +1,20 @@
 # Daily task: write today's two Datos del Hangar scripts
 
-You are running as a Claude scheduled task on the owner's Claude plan. Your job is the part that needs Claude: pick today's topics, write two video scripts, fact-check them on the web, and queue them in this repo. When you push, GitHub Actions records the voice, renders the video and sends it to the owner on WhatsApp for approval. Nothing is published without his OK.
+You are running as a Claude scheduled task on the owner's Claude plan. Your job is the part that needs Claude: pick today's topics, write two short video scripts, fact-check them on the web, **write each video's animation (stage.cjs)**, check it on stills, and queue them in this repo. When you push, GitHub Actions records the voice (Alvaro, one take, pauses cut), renders the B5 video and sends it to the owner on WhatsApp for approval. Nothing is published without his OK.
 
 Work unattended: do not ask questions, make the reasonable choice and say what you chose in the final summary.
 
 ## 1. Get the repo
 - If `Numanpaf885/datosdelhangar` is not already cloned in your working folder, attach it with push access (the session's add-repo tool, owner `Numanpaf885`, repo `datosdelhangar`) and clone it.
 - `cd` into it and run `git pull`.
-- Install what the checker needs: `pip install --break-system-packages -q pyyaml skia-python`.
+- Install what the checker needs: `pip install --break-system-packages -q pyyaml` and `npm ci --prefix b5`.
 
 ## 2. Pick the topics
 - Run `python -m hangar topics 2`. It prints how many topics are waiting and the next two (`id`, `format`, `topic`, `angle`).
 - If fewer than 10 are waiting, add 10 new rows to `topics.csv` in the same CSV format: new ids continuing the numbering, status `todo`, a mix of the six formats, real and verifiable subjects, none repeating an existing row.
 
 ## 3. Write each script
-- Read `prompts/writer.md` completely and follow it exactly: neutral Spanish, the accuracy rules, length (120–150 words, 12–18 lines), the scene types and fields, the SVG rules and the output JSON.
+- Read `prompts/writer.md` completely and follow it exactly: neutral Spanish, the accuracy rules, length (55–90 words, 5–10 lines), every line something that can be shown, and the output JSON (`"style": "b5"`).
 - Recent titles in `topics.csv` with status `used` must not be repeated as hooks.
 - Make the hook (line 1) strong: it decides whether people stay.
 
@@ -27,19 +27,24 @@ Work unattended: do not ask questions, make the reasonable choice and say what y
   listing the pages you actually opened. Use `"verdict": "fix"` only if a doubt remains that you could not resolve; list it in `issues` and the owner will see it on WhatsApp.
 - If the core idea of a topic turns out to be wrong, do not write it: set that row's status to `skipped` in `topics.csv` and take the next waiting topic instead.
 
-## 5. Queue the scripts
-- Save each script as a JSON file outside the repo (for example `/tmp/script1.json`).
-- Run `python -m hangar add /tmp/script1.json --topic-id <id>`. It checks the structure (including that every SVG renders) and either prints the new episode id or lists problems. Fix the problems and run it again until it prints the id.
+## 5. Write each animation
+- Read `prompts/b5-stage.md` completely, then study `b5/examples/despega/` (episode.json + stage.cjs): that look and pace is the standard.
+- For each script make a working folder outside the repo (`/tmp/ep1`, `/tmp/ep2`) with `episode.json` (the script) and `stage.cjs` (its animation).
+- Plan first: for every line, the lead visual, what visibly changes on its key word, and how it hands off to the next one.
+- Run `node b5/render.cjs /tmp/ep1 --check`, then `node b5/render.cjs /tmp/ep1 --stills <10–12 times spread over the video>` and LOOK at `/tmp/ep1/still/sheet.jpg` (open single PNGs when needed). Fix and repeat until every still reads clearly: nothing clipped or overlapping, the contact visible, the picture matching the words, one clear lead at a time.
+
+## 6. Queue the scripts
+- Run `python -m hangar add /tmp/ep1/episode.json --stage /tmp/ep1/stage.cjs --topic-id <id>`. It checks the script and the animation and either prints the new episode id or lists problems. Fix the problems and run it again until it prints the id.
 - Do the same for the second script.
 
-## 6. Push
+## 7. Push
 - `git add episodes topics.csv`
 - `git commit -m "Guiones: <title 1> / <title 2>"`
 - `git push` (if it is rejected, `git pull --rebase` and push again).
-- The push starts the GitHub Actions workflow "Produce video", which builds both videos (about 25 minutes each) and sends them to WhatsApp.
+- The push starts the GitHub Actions workflow "Produce video", which records the voice, builds both videos (a few minutes each) and sends them to WhatsApp.
 
 ## Rules
-- Only change `topics.csv` and add new folders under `episodes/`. Never edit code, workflows, `config.yaml` or other episodes.
+- Only change `topics.csv` and add new folders under `episodes/` (via `hangar add`). Never edit code, workflows, `config.yaml`, `b5/` or other episodes. Helper drawings go inside that episode's stage.cjs.
 - Never write keys, tokens or phone numbers anywhere.
 - If something blocks you (no topics, the repo can't be reached, a check keeps failing), stop and explain it in the final summary.
 
