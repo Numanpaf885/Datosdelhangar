@@ -20,7 +20,7 @@ Every day this repository makes **two 45–60 s vertical videos** in neutral Spa
 
 - **Script:** a **Claude scheduled task** on your Claude Pro plan runs once a day at 10:55 Madrid time. It follows `prompts/daily-task.md`: takes the next two topics in `topics.csv`, writes a short script following `prompts/writer.md`, checks every fact on the web following `prompts/factcheck.md`, writes the video's animation (`stage.cjs`, following `prompts/b5-stage.md`) and checks it on stills, queues them with `python -m hangar add --stage`, and pushes. No API key needed.
 - **Voice:** Azure neural voice **es-ES-AlvaroNeural** (the same voice as TTSMaker's "alvaro – Spain male"), free tier (500,000 characters a month; you use ~5,000). The whole script is recorded in ONE take, pauses longer than 0.25 s are cut to ~0.18 s, and Whisper gives every word its time.
-- **Animation (B5 style):** `b5/render.cjs` draws a stickman explainer by code: El Técnico presents at the bottom right, the idea is acted out above him, word-by-word captions, camera punch-ins, sound effects and soft music. 1080×1920, 30 fps, about 20–30 s.
+- **Animation (B5 style):** `b5/render.cjs` draws a stickman explainer by code: El Técnico presents at the bottom right, the idea is acted out above him, word-by-word captions, camera punch-ins, sound effects (no music by default). 1080×1920, 30 fps, about 20–30 s.
 - **Approval:** WhatsApp message with the video and two buttons. Approved videos go out at the next publishing slot (18:07 UTC for Spain, 00:07 UTC for Latin America).
 
 The push of new `episodes/*/episode.json` files is what starts the **Produce video** workflow, so voice, render and the WhatsApp message happen on GitHub's free machines.
@@ -118,7 +118,7 @@ Nothing to set up. After publishing, the bot sends you the full-quality video as
 - **Publish right now:** Actions → *Approve and publish* → Run workflow → action `publish`, episode id (or set `publish.mode: immediate` in `config.yaml`).
 - **Make one about a specific topic:** add it as the next `todo` row in `topics.csv` (the daily task takes rows in order), or ask Claude in a chat to write it following `prompts/daily-task.md` for that topic. With `ANTHROPIC_API_KEY` you can also use Actions → *Produce video* → Run workflow → topic.
 - **Topics:** edit `topics.csv` (status `todo` = waiting). Keep 20+ waiting. You can ask Claude to add rows in the same format.
-- **Music:** B5 videos use `b5/assets/music/` under the voice (`config.yaml → video.music: soft | none`, `music_db: -30`). Credit is already in the captions (see `b5/assets/CREDITS.md`).
+- **Music:** off by default (`config.yaml → video.music: none`): voice + sound effects only. `soft` puts `b5/assets/music/` under the voice; then add its credit to the captions (see `b5/assets/CREDITS.md`).
 - **Change the voice:** `config.yaml → voice` (`azure` Alvaro by default; `chatterbox`, `kokoro`, `elevenlabs` also work).
 
 ## Files

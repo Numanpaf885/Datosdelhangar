@@ -41,7 +41,7 @@ voice:
 
 video:
   music_volume: 0.10        # blueprint videos only: royalty-free .mp3 files in assets/music/
-  music: "soft"             # B5 videos: "soft" = b5/assets/music under the voice, "none" = voice + effects only
+  music: "none"             # B5 videos: "none" = voice + effects only (owner's choice); "soft" = b5/assets/music under the voice (then add its credit to the captions, see b5/assets/CREDITS.md)
   music_db: -30             # B5 music level (−30 is quiet; −25 more present)
 
 whatsapp:
