@@ -10,8 +10,8 @@ t008,por_que,¿Por qué las ventanillas de los aviones tienen las esquinas redon
 t009,caso_real,Aloha 243 (1988): el techo que se abrió en pleno vuelo,"Fatiga y corrosión en uniones remachadas, y el nacimiento de los programas de aviones envejecidos",used,ep-20261209-1827
 t010,asi_se_hace,Cómo se buscan grietas con líquidos penetrantes,"Limpiar, aplicar el tinte, retirar, revelador y leer la indicación",used,ep-20261210-1009
 t011,apto_no_apto,Hielo y escarcha sobre las alas antes de despegar,"El concepto de ala limpia, deshielo y antihielo en tierra",used,ep-20261210-1010
-t012,pieza_pequena,La tuerca autoblocante con inserto de nailon,"Por qué no se afloja, por qué tiene límite de reutilización y dónde no se puede usar",todo,
-t013,por_que,¿Por qué el líquido hidráulico de muchos aviones es morado?,"Fluido resistente al fuego, cuidado con la piel y los ojos, sellos compatibles",todo,
+t012,pieza_pequena,La tuerca autoblocante con inserto de nailon,"Por qué no se afloja, por qué tiene límite de reutilización y dónde no se puede usar",used,ep-20261210-1603
+t013,por_que,¿Por qué el líquido hidráulico de muchos aviones es morado?,"Fluido resistente al fuego, cuidado con la piel y los ojos, sellos compatibles",used,ep-20261210-1604
 t014,caso_real,Japan Airlines 123 (1985): una reparación mal hecha en el mamparo trasero,"Una fila de remaches en lugar de dos, años después la fatiga",todo,
 t015,asi_se_hace,Cómo se prueba en tierra la turbina de aire de impacto (RAT),"Qué es, cuándo sale y cómo se comprueba sin volar",todo,
 t016,apto_no_apto,El nivel de aceite del motor más bajo de lo habitual,"Consumo normal, tendencia y cuándo hay que investigar",todo,

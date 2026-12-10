@@ -1,0 +1,114 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "¿Por qué el líquido hidráulico de muchos aviones es morado?",
+ "title": "¿Por qué el líquido hidráulico de muchos aviones es morado?",
+ "lines": [
+  {
+   "text": "¿Por qué el líquido hidráulico de muchos aviones es morado?"
+  },
+  {
+   "text": "Porque no es aceite mineral: es un éster fosfato."
+  },
+  {
+   "text": "Resiste el fuego: le cuesta arder y no propaga las llamas."
+  },
+  {
+   "text": "El aceite mineral se tiñe de rojo: así no se confunden."
+  },
+  {
+   "text": "Con el fluido equivocado se dañan los sellos: hay que drenar y lavar."
+  },
+  {
+   "text": "Y cuidado: irrita la piel y en los ojos duele. Gafas y guantes."
+  },
+  {
+   "text": "Ese morado avisa qué fluido es, antes de que lo toques."
+  }
+ ],
+ "captions": {
+  "youtube_title": "¿Por qué el líquido hidráulico de muchos aviones es morado? 💜",
+  "description": "Muchos aviones de transporte usan un fluido hidráulico de éster fosfato (como Skydrol), que es morado, en lugar del fluido de base mineral, que se tiñe de rojo. El éster fosfato se adoptó por su resistencia al fuego: le cuesta arder y la combustión no se extiende más allá de la fuente de calor. Los dos fluidos no se mezclan y cada uno lleva sellos de su propio material (neopreno o Buna-N para el mineral; caucho butilo o etileno-propileno para el éster fosfato); si se rellena un sistema con el fluido equivocado, hay que drenarlo y lavarlo.\n\nSimplificado para el video: resistente al fuego no quiere decir que no arda; no todos los fluidos de éster fosfato son morados y cada producto tiene su ficha de seguridad (la irritación de la piel varía de uno a otro). El fluido correcto lo dicen el manual del avión y la placa del depósito: mandan siempre.\nFuentes: FAA AC 65-15A, cap. 8 (Hydraulic fluids, p. 310-311); US Navy NAVEDTRA, Hydraulic fluids; fichas de seguridad de Eastman Skydrol 500B-4 y LD4; folleto Eastman Skydrol aviation hydraulic fluids.",
+  "instagram": "¿Por qué el líquido hidráulico de muchos aviones es morado? 💜\n\n🧪 No es aceite mineral: es un éster fosfato\n🔥 Resiste el fuego: le cuesta arder y no propaga las llamas\n🔴 El fluido mineral se tiñe de rojo para no confundirlos\n⭕ Con el fluido equivocado se dañan los sellos: drenar y lavar\n🥽 Irrita la piel y en los ojos duele: gafas y guantes\n\n¿Lo habías visto alguna vez gotear debajo de un avión? 👇\n\nSimplificado para el video: no todos los fluidos de éster fosfato son morados; el fluido correcto lo dicen el manual y la placa del depósito.\nFuentes: FAA AC 65-15A (cap. 8), US Navy NAVEDTRA, fichas de seguridad Eastman Skydrol.\n\n#aviacion #mantenimientoaeronautico #avgeek #part66 #tma",
+  "tiktok": "Morado no es decoración: es un fluido hidráulico que resiste el fuego y no se mezcla con el rojo 💜 #aviacion #avgeek #tma #part66",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#part66",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El fluido hidráulico de éster fosfato Skydrol es un líquido morado.",
+   "source": "FAA AC 65-15A, p. 311 ('Skydrol 500B a clear purple liquid'; LD-4 'a clear purple low weight fluid'); Eastman SDS Skydrol 500B-4 y LD4 ('Color: purple')"
+  },
+  {
+   "claim": "Skydrol es un fluido de base éster fosfato, no derivado del petróleo.",
+   "source": "FAA AC 65-15A, p. 311 (non-petroleum base / phosphate ester base fluids); Eastman, folleto Skydrol aviation hydraulic fluids (EAS-AF-7870B)"
+  },
+  {
+   "claim": "Lo usan muchos aviones de transporte: Airbus, Boeing, ATR, Embraer y otros fabricantes lo aprueban (no todos los modelos).",
+   "source": "Eastman EAS-AF-7870B, matriz 'Which hydraulic fluids are approved for your fleet?' (nota: 'Skydrol hydraulic fluids are not approved in B787')"
+  },
+  {
+   "claim": "Los fluidos de éster fosfato se introdujeron para tener un fluido hidráulico resistente al fuego; no mantienen la combustión y no propagan el fuego porque la combustión queda localizada en la fuente de calor.",
+   "source": "FAA AC 65-15A, p. 311 ('to provide a fire-resistant hydraulic fluid'; 'would not support combustion'; 'could not spread a fire because burning was localized at the source of heat'); Eastman: 'Skydrol … was the first fire-resistant fluid on the market'"
+  },
+  {
+   "claim": "El fluido hidráulico de base mineral (MIL-H-5606) se tiñe de rojo para distinguirlo de fluidos incompatibles.",
+   "source": "FAA AC 65-15A, p. 311 ('is dyed red'); US Navy NAVEDTRA, Hydraulic fluids ('It is dyed red so it can be distinguished from incompatible fluids')"
+  },
+  {
+   "claim": "Los fluidos de base vegetal, mineral y éster fosfato no se mezclan; los sellos de neopreno o Buna-N del sistema de aceite mineral no son compatibles con Skydrol (requiere caucho butilo o etileno-propileno); si un sistema se rellena con el fluido equivocado, hay que drenarlo y lavarlo de inmediato.",
+   "source": "FAA AC 65-15A, p. 311"
+  },
+  {
+   "claim": "En contacto con los ojos causa dolor; puede irritar la piel; se recomiendan gafas de seguridad y guantes resistentes a productos químicos.",
+   "source": "FAA AC 65-15A, p. 311 ('It causes pain on contact with eye tissue'; rubber gloves); Eastman SDS Skydrol LD4 (H315 'Causes skin irritation'; 'Eye may become red, tear, and become painful'; goggles, chemical resistant gloves)"
+  }
+ ],
+ "sources": [
+  "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook, chapter 8 (Hydraulic fluids, pp. 310-311)",
+  "US Navy NAVEDTRA Aviation Structural Mechanic: Hydraulic fluids",
+  "Eastman, Skydrol 500B-4 and Skydrol LD4 Safety Data Sheets",
+  "Eastman, Skydrol aviation hydraulic fluids brochure (EAS-AF-7870B)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook (ch. 8, Hydraulic fluids)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-15A.pdf"
+   },
+   {
+    "title": "US Navy NAVEDTRA 14018: Hydraulic fluids",
+    "url": "https://navyaviation.tpub.com/14018/css/Hydraulic-Fluids-178.htm"
+   },
+   {
+    "title": "Eastman Skydrol 500B-4 Safety Data Sheet",
+    "url": "https://cdn.shopify.com/s/files/1/0632/9624/1914/files/500b4_sds.pdf"
+   },
+   {
+    "title": "Eastman Skydrol LD4 Safety Data Sheet",
+    "url": "https://cdn.shopify.com/s/files/1/0632/9624/1914/files/skydrol.ld-4.msds.eng.pdf"
+   },
+   {
+    "title": "Eastman: Skydrol aviation hydraulic fluids brochure (EAS-AF-7870B)",
+    "url": "https://www.eastman.com/Literature_Center/E/EASAF7870.pdf"
+   },
+   {
+    "title": "Eastman: Skydrol aviation hydraulic fluids",
+    "url": "https://www.eastman.com/Brands/EAS/Products/Pages/Skydrol.aspx"
+   },
+   {
+    "title": "Wikipedia: Skydrol (secondary, colour and handling)",
+    "url": "https://en.wikipedia.org/wiki/Skydrol"
+   }
+  ]
+ },
+ "id": "ep-20261210-1604",
+ "flags": []
+}

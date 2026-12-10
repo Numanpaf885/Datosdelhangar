@@ -1,0 +1,134 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "La tuerca autoblocante con inserto de nailon",
+ "title": "Esta tuerca esconde un anillo de nailon. ¿Para qué?",
+ "lines": [
+  {
+   "text": "Esta tuerca esconde un anillo de nailon. ¿Para qué sirve?"
+  },
+  {
+   "text": "El anillo no tiene rosca y es más estrecho que el perno."
+  },
+  {
+   "text": "Al apretar, el perno marca su rosca en el nailon."
+  },
+  {
+   "text": "El nailon presiona la rosca y la frena por fricción."
+  },
+  {
+   "text": "Por eso la vibración no la afloja."
+  },
+  {
+   "text": "Pero se desgasta: si gira solo con los dedos, se cambia."
+  },
+  {
+   "text": "Y no va donde el perno gira, ni donde hace mucho calor."
+  },
+  {
+   "text": "¿Dudas? Tuerca nueva. Y siempre, lo que diga el manual."
+  }
+ ],
+ "captions": {
+  "youtube_title": "Esta tuerca esconde un anillo de nailon. ¿Para qué? 🔩",
+  "description": "La tuerca autoblocante con inserto de nailon (en inglés, elastic stop nut) lleva arriba un anillo sin rosca, más estrecho que el perno. Al apretarla, la rosca del perno se marca en el nailon, que la presiona y la frena por fricción: así la vibración no la afloja. Ese agarre se pierde con cada uso: si se puede girar con los dedos, se cambia, y no se usa en piezas que giran ni donde la temperatura pasa de unos 121 °C (250 °F).\n\nSimplificado para el video: hay más restricciones (por ejemplo, en tapas de acceso que se abren a menudo o donde una pieza suelta podría entrar en la toma de aire de un motor de turbina), el perno debe asomar al menos un hilo por fuera de la tuerca y la reutilización se comprueba con el par mínimo de frenado de la tabla 7-2 del AC 43.13-1B. Manda siempre el manual del avión.\nFuentes: FAA AC 43.13-1B, cap. 7 (par. 7-37 y 7-64, tabla 7-2); FAA AC 65-9A, cap. Aircraft Hardware (tuercas autoblocantes); NTSB Safety Alert SA-028; 14 CFR 25.607(c).",
+  "instagram": "Esta tuerca esconde un anillo de nailon. ¿Para qué? 🔩\n\n⭕ El anillo no tiene rosca y es más estrecho que el perno\n🔧 Al apretar, el perno marca su rosca en el nailon\n✊ El nailon presiona la rosca y la frena por fricción\n📳 Por eso la vibración no la afloja\n👌 Si gira solo con los dedos, ya no frena: se cambia\n🔥 No va en piezas que giran ni donde hace mucho calor\n\n¿Alguna vez reutilizaste una tuerca que ya no frenaba? 👇\n\nSimplificado para el video: hay más restricciones y la reutilización se comprueba con el par mínimo de frenado; manda el manual del avión.\nFuentes: FAA AC 43.13-1B (cap. 7), FAA AC 65-9A, NTSB SA-028, 14 CFR 25.607.\n\n#aviacion #mantenimientoaeronautico #avgeek #part66 #tma",
+  "tiktok": "Un anillo de nailon y la tuerca ya no se afloja con la vibración. Pero no es eterna 🔩 #aviacion #avgeek #tma #part66",
+  "hashtags": [
+   "#aviacion",
+   "#mantenimientoaeronautico",
+   "#avgeek",
+   "#part66",
+   "#tma"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Hay dos tipos de tuercas autoblocantes en uso: las totalmente metálicas y las de fibra o nailon.",
+   "source": "FAA AC 43.13-1B, par. 7-64 ('Two types of self-locking nuts are currently in use, the all-metal type, and the fiber or nylon type')"
+  },
+  {
+   "claim": "El inserto de fibra o nailon no tiene rosca y su diámetro interior es menor que el de la rosca del perno; esa diferencia es lo que da el frenado.",
+   "source": "FAA AC 43.13-1B, par. 7-64f ('unthreaded fiber or nylon locking insert'; 'provides the locking action because it has a smaller diameter than the nut'); FAA AC 65-9A, Self-locking nuts (collar 'not threaded and its inside diameter is smaller than the largest diameter' of the threaded portion)"
+  },
+  {
+   "claim": "Al enroscarla, la rosca del perno se imprime en la fibra o el nailon sin roscar.",
+   "source": "FAA AC 65-9A, p. 129 ('the bolt threads impress themselves … into the untapped fiber'; 'Do not tap the fiber-locking insert')"
+  },
+  {
+   "claim": "La fricción del collar crea una presión que bloquea la tuerca incluso con vibración severa; las tuercas autoblocantes dan uniones que no se aflojan con la vibración.",
+   "source": "FAA AC 65-9A, pp. 127-128 ('tight connections which will not shake loose under severe vibration'; 'This pressure locks and holds the nut securely in place even under severe vibration'); US Navy NAVEDTRA 14014 ('tight connections that will not loosen under vibrations')"
+  },
+  {
+   "claim": "La capacidad de frenado de las tuercas de fibra o nailon se degrada con cada uso; si la tuerca se puede girar con los dedos, se cambia.",
+   "source": "NTSB Safety Alert SA-028 ('degrades with each use'; 'Throw out a nut that can be rotated on the thread by hand'); FAA AC 65-9A, p. 129 ('If a nut can be turned with the fingers, replace it')"
+  },
+  {
+   "claim": "No se reutiliza una tuerca de fibra o nailon que no alcanza el par mínimo de frenado.",
+   "source": "FAA AC 43.13-1B, par. 7-64f y tabla 7-2"
+  },
+  {
+   "claim": "No se usan tuercas autoblocantes en piezas sometidas a rotación.",
+   "source": "FAA AC 43.13-1B, par. 7-64a ('DO NOT use self-locking nuts on parts subject to rotation'); 14 CFR 25.607(c) (no self-locking nut on any bolt subject to rotation in operation unless a nonfriction locking device is added)"
+  },
+  {
+   "claim": "Las tuercas de fibra o nailon no se instalan donde la temperatura supera 250 °F (unos 121 °C).",
+   "source": "FAA AC 43.13-1B, par. 7-64f; FAA AC 65-9A, p. 129"
+  },
+  {
+   "claim": "El perno debe asomar al menos un hilo por fuera de la tuerca.",
+   "source": "FAA AC 43.13-1B, par. 7-37 y 7-64f"
+  },
+  {
+   "claim": "En caso de duda, tuerca nueva; y se siguen las instrucciones del manual de mantenimiento del avión.",
+   "source": "NTSB Safety Alert SA-028 ('WHEN IN DOUBT, THROW IT OUT!'; 'Comply with instructions in your aircraft's applicable maintenance manual')"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair, chapter 7 (pars. 7-37, 7-64, table 7-2)",
+  "FAA AC 65-9A, Airframe & Powerplant Mechanics General Handbook, Aircraft Hardware: self-locking nuts / elastic stop nut",
+  "NTSB Safety Alert SA-028, Proper Use of Fiber or Nylon Self-Locking Nuts",
+  "14 CFR 25.607 Fasteners",
+  "US Navy NAVEDTRA 14014 Airman, Self-locking nuts"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B, chapter 7 (Aircraft Hardware, Control Cables, and Turnbuckles)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2023-08/AC_43.13-1B_Ch7.pdf"
+   },
+   {
+    "title": "FAA AC 65-9A, Airframe & Powerplant Mechanics General Handbook",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-9A.pdf"
+   },
+   {
+    "title": "NTSB Safety Alert SA-028: Proper Use of Fiber or Nylon Self-Locking Nuts",
+    "url": "https://www.ntsb.gov/Advocacy/safety-alerts/Documents/SA-028.pdf"
+   },
+   {
+    "title": "14 CFR 25.607 Fasteners",
+    "url": "https://www.faraim.org/faa/far/cfr/title-14/part-25/section-25.607/index.html"
+   },
+   {
+    "title": "14 CFR 27.607 Fasteners (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/27.607"
+   },
+   {
+    "title": "US Navy NAVEDTRA 14014 Airman: Self-locking nuts",
+    "url": "https://navyaviation.tpub.com/14014/css/Self-Locking-Nuts-105.htm"
+   },
+   {
+    "title": "US Navy NAVEDTRA 14014 Airman: Installation of nuts and bolts",
+    "url": "https://navyaviation.tpub.com/14014/css/14014_106.htm"
+   },
+   {
+    "title": "AOPA: Aircraft maintenance – Understanding nuts",
+    "url": "https://www.aopa.org/news-and-media/all-news/2021/october/14/aircraft-maintenance-understanding-nuts"
+   }
+  ]
+ },
+ "id": "ep-20261210-1603",
+ "flags": []
+}
