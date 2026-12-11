@@ -1,0 +1,132 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "topic": "Cómo se prueba en tierra la turbina de aire de impacto (RAT)",
+ "title": "¿Cómo se prueba algo que solo sale en una emergencia?",
+ "lines": [
+  {
+   "text": "¿Cómo se prueba algo que solo sale en una emergencia?"
+  },
+  {
+   "text": "Si el avión pierde su energía principal, esta turbina de aire sale al viento."
+  },
+  {
+   "text": "Gira y mueve una bomba hidráulica o un generador para lo esencial."
+  },
+  {
+   "text": "Primero, con todos lejos, se despliega y se comprueba que quede bloqueada."
+  },
+  {
+   "text": "Luego, un equipo hidráulico de tierra la hace girar, como el viento."
+  },
+  {
+   "text": "Y se mide si da la presión o la electricidad que debe."
+  },
+  {
+   "text": "Al final se recoge y queda lista, esperando no salir nunca."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "captions": {
+  "youtube_title": "¿Qué es la hélice que sale del avión en una emergencia? 🌀",
+  "description": "La turbina de aire de impacto (RAT, ram air turbine) es una pequeña hélice guardada en el fuselaje o bajo el ala. Si el avión pierde su energía principal (por ejemplo, fallan los motores o toda la generación eléctrica), sale al aire (en algunos aviones sola, y también se puede sacar desde la cabina) y el viento la hace girar para mover una bomba hidráulica o un generador que alimentan lo esencial: mandos de vuelo e instrumentos. En tierra no hay viento de vuelo, así que mantenimiento la despliega con la zona despejada, comprueba que queda bloqueada, la hace girar con potencia hidráulica de un equipo de tierra (en muchos modelos, un motor de prueba acoplado a la turbina) y verifica que entrega la presión o la electricidad que debe. Después se vuelve a recoger en su alojamiento.\n\nSimplificado para el video: cada avión tiene su propia prueba, sus intervalos y sus precauciones (en unos se mira la presión hidráulica, en otros la frecuencia del generador, y algunas pruebas incluyen el despliegue automático); en algunos modelos la RAT se recoge a mano. Una RAT que se despliega puede herir a quien esté cerca. Manda siempre el manual del avión.\nFuentes: SKYbrary, Ram Air Turbine (RAT); Airbus, Maintenance Briefing Notes «Uncommanded RAT extensions»; FAA, propuesta de AD de 2005 para el A320 («ground functional test» de la RAT); FAA, propuesta de AD de 2016 para A330/A340 (prueba operacional de la RAT); FAA AD 2016-08-01 (Falcon 7X); EASA AD 2025-0238 (A350); Tronair y RH Aero/Test-Fuchs (motores de prueba en tierra para RAT).",
+  "instagram": "¿Cómo se prueba algo que solo sale en una emergencia? ✈️\n\n🌀 La RAT es una hélice escondida en el fuselaje o bajo el ala\n⚡ Si el avión pierde su energía principal, sale al viento y mueve una bomba hidráulica o un generador\n🚧 En tierra: zona despejada, se despliega y se comprueba que queda bloqueada\n🔄 Un equipo hidráulico de tierra la hace girar, como haría el viento\n📏 Se mide que entregue la presión o la electricidad que debe\n✅ Se recoge y queda lista\n\n¿Sabías que los aviones llevan esta hélice escondida? 👇\n\nSimplificado para el video: cada avión tiene su propia prueba e intervalos; manda el manual del avión.\nFuentes: SKYbrary (RAT), Airbus Maintenance Briefing Notes, AD de FAA y EASA sobre la RAT.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "La hélice escondida que sale del avión en una emergencia: así se prueba en tierra 🌀 #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "La RAT es una pequeña turbina, guardada normalmente en el fuselaje o el ala, que sirve como fuente de energía hidráulica o eléctrica de emergencia, conectada a un generador o a una bomba hidráulica, para sistemas vitales como los mandos de vuelo y los instrumentos.",
+   "source": "SKYbrary, Ram Air Turbine (RAT) ('connected to an electrical generator or to a hydraulic pump'; 'stowed in a compartment in the fuselage or wing'; 'vital systems such as flight controls or flight-critical instrumentation')"
+  },
+  {
+   "claim": "Se puede desplegar manualmente y, en algunas instalaciones, se despliega sola tras una pérdida total de corriente alterna; en la familia A320, automáticamente si fallan los dos motores o toda la generación eléctrica (por encima de 100 kt).",
+   "source": "SKYbrary, Ram Air Turbine (RAT); Airbus, Maintenance Briefing Notes: Uncommanded Ram Air Turbine (RAT) extensions ('A failure of both engines', 'A total electrical system failure', 'more than 100 kts')"
+  },
+  {
+   "claim": "Los aviones modernos solo usan la RAT en emergencia.",
+   "source": "SKYbrary, Ram Air Turbine (RAT) ('modern aircraft only utilize the RAT in emergency')"
+  },
+  {
+   "claim": "En mantenimiento hay tareas programadas para desplegar la RAT en tierra y comprobar el ajuste de su varilla de bloqueo; una RAT que se despliega puede herir al personal que esté cerca.",
+   "source": "Airbus, Maintenance Briefing Notes: Uncommanded RAT extensions (MPD 292500-06-1 'Extend RAT and check for correct adjustment of locking rod'; 'maintenance personnel could be injured if in the vicinity of the RAT during deployment')"
+  },
+  {
+   "claim": "Existen pruebas funcionales y operacionales de la RAT en tierra exigidas o mencionadas por directivas de aeronavegabilidad.",
+   "source": "FAA NPRM 2005 Airbus A320 (FAA-2005-20500: 'perform a ground functional test of the RAT system'); FAA NPRM 2016 A330/A340 (81 FR 10546: AD 2012-21-19 'performing a functional ground test of the RAT'); FAA AD 2016-08-01 Falcon 7X ('RAT functional test')"
+  },
+  {
+   "claim": "Para la prueba en tierra, la RAT se hace girar con potencia hidráulica de un equipo de tierra (por ejemplo, un motor de prueba alimentado por un carro hidráulico que la retroimpulsa), simulando su funcionamiento en vuelo.",
+   "source": "Tronair AGE13604A ('powered by a suitable hydraulic cart, is used to back drive the RAT during ground testing'); RH Aero / Test-Fuchs RATMK ('hydraulic ground-drive motors and accessories used to perform Ram Air Turbine functional tests')"
+  },
+  {
+   "claim": "En las pruebas se comprueba lo que entrega la RAT: presión hidráulica (A320: presurizar el circuito azul) o la frecuencia del generador (A350).",
+   "source": "FAA NPRM 2005 Airbus A320 ('a deployed RAT failed to pressurize the blue hydraulic circuit'); EASA AD 2025-0238 ('During scheduled functional checks, abnormal RAT Point of Regulation (POR) frequencies were observed'); Pilot John/Tronair guide (flow, pressure and turbine speed)"
+  },
+  {
+   "claim": "Después se recoge en su alojamiento en tierra (en Airbus, de forma manual).",
+   "source": "Airbus, Maintenance Briefing Notes ('Stowage of the RAT in its compartment is achieved manually on the ground'); FAA AD 2016-08-01 Falcon 7X ('during stowage of the RAT, after its deployment for maintenance purposes')"
+  }
+ ],
+ "sources": [
+  "SKYbrary: Ram Air Turbine (RAT)",
+  "Airbus: Maintenance Briefing Notes, Uncommanded Ram Air Turbine (RAT) extensions",
+  "FAA: Airworthiness Directives; Airbus Model A320 Series Airplanes, NPRM, 70 FR 11170 (2005)",
+  "FAA: Airworthiness Directives; Airbus A330/A340, NPRM, 81 FR 10546 (2016)",
+  "FAA AD 2016-08-01, Dassault Falcon 7X, 81 FR 24463",
+  "EASA AD 2025-0238, Airbus A350",
+  "Tronair AGE13604A RAT ground test motor; RH Aero / Test-Fuchs RATMK ground-drive"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "SKYbrary: Ram Air Turbine (RAT)",
+    "url": "https://skybrary.aero/articles/ram-air-turbine-rat"
+   },
+   {
+    "title": "Airbus: Maintenance Briefing Notes, Uncommanded Ram Air Turbine (RAT) extensions",
+    "url": "https://dru10.imibo.com/sites/default/files/bookshelf/4022.pdf"
+   },
+   {
+    "title": "FAA NPRM: Airworthiness Directives; Airbus Model A320 Series Airplanes (70 FR 11170, 2005)",
+    "url": "https://www.federalregister.gov/documents/2005/03/08/05-4408/airworthiness-directives-airbus-model-a320-series-airplanes"
+   },
+   {
+    "title": "FAA NPRM: Airbus A330/A340 RAT operational test (81 FR 10546, 2016)",
+    "url": "https://govinfo.gov/content/pkg/FR-2016-03-01/pdf/2016-04288.pdf"
+   },
+   {
+    "title": "FAA AD 2016-08-01, Dassault Falcon 7X RAT (81 FR 24463)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2016-04-26/pdf/2016-08952.pdf"
+   },
+   {
+    "title": "EASA AD 2025-0238, Airbus A350 RAT module",
+    "url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0238.pdf/AD_2025-0238_1"
+   },
+   {
+    "title": "Tronair AGE13604A RAT Ground Motor Test Tool",
+    "url": "https://www.tronair.com/products/age13604a"
+   },
+   {
+    "title": "RH Aero / Test-Fuchs RATMK RAT ground-drive",
+    "url": "https://rhaero.com/en/productfamily/rat-ground-drive~2198"
+   },
+   {
+    "title": "Pilot John: Ram Air Turbine testing guide",
+    "url": "https://pilotjohn.com/blog/from-deployment-to-testing-comprehensive-guide-to-ram-air-turbines-rats"
+   }
+  ]
+ },
+ "id": "ep-20261211-0903",
+ "flags": []
+}

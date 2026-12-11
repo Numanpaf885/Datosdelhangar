@@ -1,0 +1,120 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Japan Airlines 123 (1985): una reparación mal hecha en el mamparo trasero",
+ "title": "¿Puede una reparación fallar siete años después?",
+ "lines": [
+  {
+   "text": "¿Puede una reparación fallar siete años después?"
+  },
+  {
+   "text": "En 1978, este 747 golpeó la pista con la cola.",
+   "say": "En mil novecientos setenta y ocho, este siete cuatro siete golpeó la pista con la cola."
+  },
+  {
+   "text": "Se reparó el mamparo trasero, que cierra la cabina."
+  },
+  {
+   "text": "La unión pedía dos filas de remaches. Quedó una sola."
+  },
+  {
+   "text": "El sellador la tapaba: parecía bien hecha."
+  },
+  {
+   "text": "Vuelo a vuelo, la presión abrió grietas en esa fila."
+  },
+  {
+   "text": "En 1985 el mamparo reventó y el aire arrancó gran parte de la cola.",
+   "say": "En mil novecientos ochenta y cinco el mamparo reventó y el aire arrancó gran parte de la cola."
+  },
+  {
+   "text": "Sin hidráulica, se estrelló 32 minutos después. Murieron 520 personas.",
+   "say": "Sin hidráulica, se estrelló treinta y dos minutos después. Murieron quinientas veinte personas."
+  },
+  {
+   "text": "La lección: reparar exactamente como se aprobó."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "captions": {
+  "youtube_title": "¿Por qué se estrelló el JAL 123? Una reparación de 7 años antes",
+  "description": "El 12 de agosto de 1985, el Boeing 747SR del vuelo 123 de Japan Air Lines (de Haneda, Tokio, a Osaka) sufrió la rotura del mamparo de presión trasero cerca de 24 000 pies, unos 12 minutos después de despegar. El aire de la cabina llenó la parte trasera del fuselaje, que no está hecha para aguantar esa presión: se desprendió gran parte del estabilizador vertical y se perdieron los cuatro sistemas hidráulicos. El avión chocó contra las montañas de Gunma 32 minutos después; de las 524 personas a bordo murieron 520 y sobrevivieron 4. El origen estaba en una reparación de 1978, tras un golpe de cola al aterrizar en Osaka: en una unión del mamparo, la carga quedó en una sola fila de remaches en vez de las dos del plano de reparación, y el sellador hacía que pareciera correcta. La comisión investigadora estimó que la reparación quedó con un 70 % de la resistencia de una reparación bien hecha.\n\nSimplificado para el video: se cambió la mitad inferior del mamparo; la reparación la hizo un equipo de Boeing contratado por la aerolínea y la desviación afectaba a una parte de la unión entre las dos mitades. Las grietas de fatiga tampoco se encontraron en las inspecciones posteriores. Toda reparación estructural sigue los datos aprobados y el manual de reparaciones del avión.\nFuentes: Aircraft Accident Investigation Commission de Japón, informe final de 1987, resumido por la FAA (Lessons Learned, JA8119); SKYbrary, B741 en route, Gunma Japan 1985.",
+  "instagram": "¿Puede una reparación fallar siete años después? Japan Air Lines 123, 1985.\n\n🛬 1978: el 747 golpea la pista con la cola en Osaka\n🔧 Se repara el mamparo trasero, la pared que cierra la cabina\n🔩 El plano pedía dos filas de remaches en una unión; quedó una\n🫥 El sellador lo tapaba: por fuera parecía correcta\n📈 Ciclo a ciclo de presión, crecieron grietas de fatiga\n💥 1985: el mamparo revienta, se pierde gran parte de la cola y la hidráulica\n\n¿Qué te parece más difícil de detectar en una reparación? 👇\n\nSimplificado para el video: se cambió la mitad inferior del mamparo y la desviación afectaba a parte de la unión; manda siempre la reparación aprobada.\nFuentes: informe final de la AAIC de Japón (1987), resumido por la FAA (Lessons Learned, JA8119); SKYbrary.\n\n#aviones #aviacion #seguridadaerea #datoscuriosos #avgeek",
+  "tiktok": "¿Por qué se estrelló el JAL 123? Una fila de remaches en vez de dos, tapada por el sellador #aviones #aviacion #seguridadaerea #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#seguridadaerea",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 2 de junio de 1978, el avión (JA8119) sufrió un golpe de cola grave al aterrizar en Osaka, que dañó entre otras cosas el mamparo de presión trasero; la reparación incluyó cambiar la mitad inferior del mamparo.",
+   "source": "FAA Lessons Learned JA8119 ('on June 2, 1978, the airplane experienced a severe tail strike incident during landing at Osaka, Japan'; 'replacement of the lower half of the aft pressure bulkhead')"
+  },
+  {
+   "claim": "Entre la reparación (junio de 1978) y el accidente (12 de agosto de 1985) pasaron más de siete años.",
+   "source": "FAA Lessons Learned JA8119 ('More than seven years prior to the accident, on June 2, 1978…')"
+  },
+  {
+   "claim": "La reparación se desvió de lo aprobado: una sola fila de remaches transmitía la carga en vez de las dos que pedía el plano de reparación.",
+   "source": "FAA Lessons Learned JA8119 ('a single row of rivets transferring the load to the upper affected web plate instead of the two rows specified in the repair instruction drawing')"
+  },
+  {
+   "claim": "Por la geometría de la reparación y el sellador que rellenaba el hueco, la desviación parecía conforme a la reparación aprobada vista desde cualquier lado y no se podía encontrar por inspección visual.",
+   "source": "FAA Lessons Learned JA8119 ('the splice deviation would visually appear to conform to the approved repair when viewed from either side'; 'could not be found through visual inspection since the gap was filled with fillet sealant')"
+  },
+  {
+   "claim": "Los ciclos repetidos de presurización hicieron que las grietas de fatiga nacieran y crecieran; la fila de remaches única fue el origen de las grietas.",
+   "source": "FAA Lessons Learned JA8119 ('repeated pressurization cycling of the aft pressure bulkhead allowed fatigue cracks to form and propagate'; 'The single (middle) rivet row became the origin of structural fatigue cracking')"
+  },
+  {
+   "claim": "La comisión estimó que la resistencia de la reparación bajó a cerca del 70 % de la de una reparación correcta.",
+   "source": "FAA Lessons Learned JA8119 ('the strength of the repair decreased to about 70% of the strength that would have resulted from a proper repair')"
+  },
+  {
+   "claim": "El 12 de agosto de 1985, cerca de 24 000 pies, el mamparo se rompió; la sobrepresión llenó la parte trasera del fuselaje y se desprendió el estabilizador vertical (se perdieron el APU, el timón y gran parte del estabilizador vertical).",
+   "source": "FAA Lessons Learned JA8119 ('at an altitude of 24,000 feet'; 'The overpressure filled the aft body and the lower portion of the vertical stabilizer'; 'APU, rudder, and a large portion of the vertical stabilizer were lost')"
+  },
+  {
+   "claim": "Se cortaron las líneas de los cuatro sistemas hidráulicos y se perdió toda la presión hidráulica.",
+   "source": "FAA Lessons Learned JA8119 ('all four of the airplane's hydraulic lines were severed, resulting in complete hydraulic pressure loss')"
+  },
+  {
+   "claim": "El avión chocó contra las montañas 32 minutos después de la descompresión.",
+   "source": "FAA Lessons Learned JA8119 ('Forty-six minutes after takeoff (32 minutes after decompression), the airplane struck mountains')"
+  },
+  {
+   "claim": "De las 524 personas a bordo murieron 520 (505 pasajeros y 15 tripulantes) y sobrevivieron 4.",
+   "source": "FAA Lessons Learned JA8119 ('Out of the 524 passengers and crew aboard only four survived'; '505 passengers and 15 crew members were killed')"
+  },
+  {
+   "claim": "La reparación la hizo un equipo AOG de Boeing contratado por la aerolínea.",
+   "source": "FAA Lessons Learned JA8119 ('The airline contracted to a Boeing Airplane-On-Ground (AOG) team to disposition the aircraft and perform the damage repair')"
+  }
+ ],
+ "sources": [
+  "FAA Lessons Learned: Japan Air Lines Flight 123, Boeing 747SR-100 JA8119 (resumen del informe final de la Aircraft Accident Investigation Commission de Japón, 1987)",
+  "SKYbrary: B741, en-route, Gunma Japan, 1985"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA Lessons Learned: Japan Air Lines Flight 123, Boeing 747SR-100 JA8119",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/JA8119"
+   },
+   {
+    "title": "SKYbrary: B741, en-route, Gunma Japan, 1985",
+    "url": "https://skybrary.aero/accidents-and-incidents/b741-en-route-gunma-japan-1985"
+   }
+  ]
+ },
+ "id": "ep-20261211-0902",
+ "flags": []
+}
