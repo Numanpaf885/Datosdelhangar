@@ -21,6 +21,7 @@ import traceback
 from . import config
 
 EP = config.EPISODES
+MIN_GAP_HOURS = 4  # Shorts published minutes apart starve each other in the feed
 
 
 def log(*a):
@@ -347,6 +348,27 @@ def report(eid, ep, m, errors, path, cfg):
         wa.document(path, caption="Video para TikTok", filename=f"{eid}.mp4")
 
 
+def too_soon(skip=None, now_utc=None):
+    """Return a Spanish message if the last published video is under MIN_GAP_HOURS old, else None."""
+    last = None
+    for eid in os.listdir(EP) if os.path.isdir(EP) else []:
+        if eid == skip or not os.path.isdir(ep_dir(eid)):
+            continue
+        m = meta(eid)
+        if m.get("status") in ("published", "partial") and m.get("published_at"):
+            t = dt.datetime.strptime(m["published_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+            last = t if last is None or t > last else last
+    if last is None:
+        return None
+    age = (now_utc or dt.datetime.now(dt.timezone.utc)) - last
+    if age < dt.timedelta(hours=MIN_GAP_HOURS):
+        secs = int(age.total_seconds())
+        h, mins = secs // 3600, (secs % 3600) // 60
+        return (f"⏳ Demasiado pronto: el último video salió hace {h} h {mins} min. "
+                f"Mínimo {MIN_GAP_HOURS} h entre videos; sale en el próximo horario.")
+    return None
+
+
 def next_approved():
     items = []
     for eid in sorted(os.listdir(EP)):
@@ -399,14 +421,22 @@ def cmd_event(args):
             subprocess.run(["gh", "release", "download", eid, "-p", "preview.mp4", "-D", ep_dir(eid), "--clobber"],
                            check=True)
         cmd_notify(argparse.Namespace(id=eid))
-    elif action == "publish":
-        publish(eid or next_approved())
-    elif action == "publish_next":
-        eid = next_approved()
-        if eid:
-            publish(eid)
-        else:
+    elif action in ("publish", "publish_next"):
+        target = (eid or next_approved()) if action == "publish" else next_approved()
+        if not target:
             log("nothing approved to publish")
+            return
+        wait = too_soon(skip=target)
+        if wait:
+            log(wait)
+            if name == "workflow_dispatch":
+                try:
+                    from .whatsapp import WA
+                    WA().text(wait)
+                except (Exception, SystemExit) as e:  # noqa: BLE001
+                    log(f"notice not sent: {e}")
+            return
+        publish(target)
 
 
 def cmd_publish(args):

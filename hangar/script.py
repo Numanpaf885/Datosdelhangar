@@ -9,6 +9,7 @@ from . import config
 PROMPTS = os.path.join(config.ROOT, "prompts")
 TOPICS = os.path.join(config.ROOT, "topics.csv")
 FIELDS = ["id", "format", "topic", "angle", "status", "episode"]
+FOLLOW_LINE = "Sigue para el dato de mañana."
 
 
 # ------------------------------------------------------------------ topics
@@ -110,6 +111,8 @@ def problems_b5(ep):
         out.append(f"{words} words: too long, keep it to 55–90")
     if words < 35:
         out.append(f"{words} words: too short, aim for 55–90")
+    if lines and (lines[-1].get("text") or "").strip() != FOLLOW_LINE:
+        out.append(f'the last line must be exactly "{FOLLOW_LINE}" (see prompts/writer.md)')
     return out
 
 

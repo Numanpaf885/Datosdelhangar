@@ -2,7 +2,7 @@
 
 Every B5 video = the script (episode.json) + **stage.cjs**: a small JavaScript module that draws the stage area frame by frame as SVG. The renderer (`b5/render.cjs`) adds everything else: the paper background, the section titles, El Técnico talking at the bottom right, the captions at the bottom left, the counters, the camera punch-ins, the music and the sound effects you list.
 
-Study the approved example first: `b5/examples/despega/episode.json` + `b5/examples/despega/stage.cjs` (fan → nicked blade → technician measures → manual → 1/3 · 2/3 · 3/3 outcomes). Its look, pace and level of detail are the standard.
+Study the approved example first: `b5/examples/despega/episode.json` + `b5/examples/despega/stage.cjs` (fan → nicked blade → technician measures → manual → 1/3 · 2/3 · 3/3 outcomes). Its look, pace and level of detail are the standard. It was made before the follow line and title rules below; where they differ, the rules here win.
 
 ## The module
 
@@ -35,11 +35,12 @@ module.exports = ({ lib, words, tx, textWidth, D }) => {
 2. **Show the verb.** "mide" = a tool touches the part and a measurement draws; "se pule" = the file rubs and the nick turns into a smooth curve; "despega" = the plane rolls and climbs. The change itself is the animation, not a zoom or a fade.
 3. **Big, simple, recognisable shapes.** White fills, dark ink outlines (6–12 px), red only for what matters (the defect, the arrow, the verdict). No rows of tiny icons beside an idle figure. Generic parts only: no logos, liveries, real airlines or copies of manual figures.
 4. **Something meaningful changes at least every ~2 seconds**, including the last second (a shine sweep, sparkles, a settle). A held result is fine for ~1 s.
-5. **The first frame is already a strong image** (no fade from an empty page): it is the thumbnail and decides if people stay.
+5. **The first frame is already a strong image** (no fade from an empty page): it already shows the problem or the question of line 1 (the dent, the strange purple fluid, the ring inside the nut), something visibly moves within 0.3 s, and an entry sound plays at time 0. It is the thumbnail and decides if people stay.
 6. **Contact must be readable.** When a person uses a tool, the hand holds it and the tool touches the part. Use `lib.actor` (fixed B5 proportions; reach ≤ 170·scale) and place the figure so the arm does not cross the head. A close-up (magnifier) can show what the eye can't.
 7. **Text on the stage is short labels only** (Anton, uppercase, 1–2 words: VUELA, PULIR, CAMBIAR, A/B/C). The captions already carry the words. Never put a number or fact in a drawing that is not in the script.
 8. **Sound follows the picture.** Add an effect for each visible event (entry whoosh, pop, tool click, rubbing, crack, stamp, sparkle) at gains −10 to −20 dB; skip silence-fillers.
-9. **End on the result**, not on a recap.
+9. **End on the result**, not on a recap. The script's last line is always "Sigue para el dato de mañana.": keep the result on screen with a small final change (a shine, sparkles, a settle), switch the title to something like [['MAÑANA,', 'ink'], ['OTRO DATO', 'red']], and give El Técnico a gesture on "Sigue" (point or palms). No new lead visual for that line.
+10. **The title at time 0 is the hook** in 1–3 words, a question or the stakes (¿DESPEGA?, ¿POR QUÉ MORADO?, ¿SE AFLOJA?), never the part's name (not TUERCA AUTOBLOCANTE). Later titles can name things.
 
 ## Library (`lib`)
 

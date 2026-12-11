@@ -16,7 +16,7 @@ Work unattended: do not ask questions, make the reasonable choice and say what y
 ## 3. Write each script
 - Read `prompts/writer.md` completely and follow it exactly: neutral Spanish, the accuracy rules, length (55–90 words, 5–10 lines), every line something that can be shown, and the output JSON (`"style": "b5"`).
 - Recent titles in `topics.csv` with status `used` must not be repeated as hooks.
-- Make the hook (line 1) strong: it decides whether people stay.
+- The hook decides whether people stay: line 1 and the on-screen title at second 0 ask the question or state the stakes, never the part's name (see writer.md and b5-stage.md). Write for passengers, not technicians, even when the topic row is technical. The last line is always "Sigue para el dato de mañana."
 
 ## 4. Fact-check each script yourself
 - Read `prompts/factcheck.md` and apply it to your own script as a strict, separate reviewer.
