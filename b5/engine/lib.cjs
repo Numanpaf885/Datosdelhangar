@@ -167,9 +167,55 @@ function actor({ x = 540, feetY = 1130, s = 1.3, hand = null, walk = 0, step = 0
   b += mouth === 'o' ? circle(gx * .5, hy + 26, 9, WHITE, INK, 5) : mouth === 'flat' ? P(`M${-16 + gx * .5} ${hy + 26}L${16 + gx * .5} ${hy + 26}`, INK, 7) : P(`M${-18 + gx * .5} ${hy + 20}Q${gx * .5} ${hy + 36} ${18 + gx * .5} ${hy + 20}`, INK, 7);
   return { svg: G(b, { x, y: hipY, s }), hand: [x + reach[2][0] * s, hipY + reach[2][1] * s] };
 }
+/* ---------- seats for the sitting presenter (hip at x,y; seat cushion under him) ---------- */
+const sq = v => r2(v);
+const dot = (cx, cy, r, fill, extra = '') => `<circle cx="${sq(cx)}" cy="${sq(cy)}" r="${sq(r)}" fill="${fill}" ${extra}/>`;
+const stitches = (c, y, s) => P(`M${sq(c - 110 * s)} ${sq(y - 470 * s)}L${sq(c - 110 * s)} ${sq(y - 20 * s)}`, '#9FAEC6', sq(4 * s)) + P(`M${sq(c + 110 * s)} ${sq(y - 470 * s)}L${sq(c + 110 * s)} ${sq(y - 20 * s)}`, '#9FAEC6', sq(4 * s));
+/** Passenger seat seen from the front, with the cabin wall and a window beside it.
+ *  back = behind him, front = armrests over him, hole/window = [x,y] of the breather hole and window centre. */
+function cabinSeat(x, y, s = .8, { side = 'right', hole = 0 } = {}) {
+  const c = x + 40 * s, k = side === 'left' ? -1 : 1;
+  const xa = c + k * 270 * s, xb = c + k * 570 * s, wx = c + k * 420 * s, wy = y - 440 * s;
+  const hx = wx, hy = wy + 92 * s, sw = Math.max(4, 8 * s);
+  let bk = rect(Math.min(xa, xb), y - 780 * s, Math.abs(xb - xa), 1010 * s, '#F2EEE8', INK, sw, 40 * s);
+  bk += rect(wx - 110 * s, wy - 165 * s, 220 * s, 330 * s, WHITE, INK, 8 * s, 105 * s);
+  bk += rect(wx - 80 * s, wy - 130 * s, 160 * s, 260 * s, SKY, INK, 5 * s, 78 * s);
+  bk += `<g>${dot(wx - 20 * s, wy - 60 * s, 22 * s, '#FFFFFF', 'opacity=".9"')}${dot(wx + 10 * s, wy - 72 * s, 28 * s, '#FFFFFF', 'opacity=".9"')}${dot(wx + 38 * s, wy - 56 * s, 20 * s, '#FFFFFF', 'opacity=".9"')}</g>`;
+  bk += rect(wx - 96 * s, wy - 158 * s, 192 * s, 22 * s, LIGHT, INK, 4 * s, 8 * s);
+  bk += dot(hx, hy, 9 * s, INK);
+  if (hole > 0) bk += `<circle cx="${sq(hx)}" cy="${sq(hy)}" r="${sq(28 * s)}" fill="none" stroke="${RED}" stroke-width="${sq(6 * s)}" opacity="${r2(clamp(hole))}"/>`;
+  bk += P(`M${sq(c - 150 * s)} ${sq(y + 50 * s)}L${sq(c - 150 * s)} ${sq(y + 200 * s)}`, GRAY, sq(5 * s));
+  bk += P(`M${sq(c + 150 * s)} ${sq(y + 50 * s)}L${sq(c + 150 * s)} ${sq(y + 200 * s)}`, GRAY, sq(5 * s));
+  bk += P(`M${sq(c - 300 * s)} ${sq(y + 200 * s)}L${sq(c + 300 * s)} ${sq(y + 200 * s)}`, GRAY, sq(5 * s));
+  bk += rect(c - 200 * s, y - 520 * s, 400 * s, 530 * s, '#B8C4D8', INK, 8 * s, 70 * s) + stitches(c, y, s);
+  bk += rect(c - 150 * s, y - 515 * s, 300 * s, 95 * s, WHITE, INK, 6 * s, 30 * s);
+  bk += rect(c - 220 * s, y - 30 * s, 440 * s, 80 * s, '#9FAEC6', INK, 8 * s, 30 * s);
+  let fr = '';
+  for (const ax of [c - 230 * s, c + 230 * s]) fr += rect(ax - 23 * s, y - 110 * s, 46 * s, 140 * s, '#9FAEC6', INK, 7 * s, 18 * s) + rect(ax - 23 * s, y - 110 * s, 46 * s, 18 * s, '#8796B0', INK, 4 * s, 9 * s);
+  return { back: bk, front: fr, hole: [r2(hx), r2(hy)], window: [r2(wx), r2(wy)] };
+}
+/** Pilot seat seen from outside the nose, through the left windscreen pane. back = cockpit interior and seat,
+ *  front = nose skin with the pane openings cut out (evenodd), glareshield and panel details. */
+function cockpitSeat(x, y, s = .8) {
+  const c = x + 40 * s, p = v => sq(v);
+  let bk = rect(c - 470 * s, y - 820 * s, 1070 * s, 1000 * s, '#D9D4CC', 'none', 0, 60 * s);
+  bk += rect(c + 380 * s, y - 640 * s, 180 * s, 260 * s, SKY, INK, 5 * s, 30 * s);
+  bk += rect(c - 200 * s, y - 560 * s, 400 * s, 570 * s, '#B8C4D8', INK, 8 * s, 70 * s) + stitches(c, y + 0, s);
+  bk += rect(c - 150 * s, y - 555 * s, 300 * s, 95 * s, WHITE, INK, 6 * s, 30 * s);
+  const X = (dx) => p(c + dx * s), Y = (dy) => p(y + dy * s);
+  const nose = `M${X(-600)} ${Y(460)} L${X(-600)} ${Y(-420)} C${X(-600)} ${Y(-760)} ${X(-330)} ${Y(-930)} ${X(20)} ${Y(-930)} C${X(370)} ${Y(-930)} ${X(640)} ${Y(-760)} ${X(640)} ${Y(-420)} L${X(640)} ${Y(460)} Z`;
+  const paneL = `M${X(-310)} ${Y(-170)} L${X(-260)} ${Y(-700)} L${X(270)} ${Y(-740)} L${X(300)} ${Y(-170)} Z`;
+  const paneR = `M${X(360)} ${Y(-170)} L${X(330)} ${Y(-740)} L${X(560)} ${Y(-690)} L${X(600)} ${Y(-170)} Z`;
+  let fr = `<path d="${nose} ${paneL} ${paneR}" fill="${WHITE}" stroke="${INK}" stroke-width="${p(10 * s)}" stroke-linejoin="round" fill-rule="evenodd"/>`;
+  fr += rect(c - 300 * s, y - 175 * s, 890 * s, 55 * s, DARK, INK, 6 * s, 12 * s);
+  fr += P(`M${X(-560)} ${Y(120)}L${X(600)} ${Y(120)}`, GRAY, p(5 * s));
+  for (let i = 0; i < 9; i++) fr += dot(c - 520 * s + i * 135 * s, y + 60 * s, 5 * s, GRAY);
+  return { back: bk, front: fr };
+}
 module.exports = {
   INK, RED, WHITE, GRAY, LIGHT, DARK, PAPER, ORANGE, NAVY, SKY, SHADE, LINE, STAGE,
   clamp, mix, lin, out, inn, io, back, r2, hash, polar,
   G, about, P, pts, circle, rect, partial, drawPoly, arc, cubic, arrow, check, cross, star, burst, magnifier,
-  fanFront, fanDentPoint, bladeSide, bladeEdgeY, bladeTopY, gauge, fileTool, plane, bookCover, bookSpread, limitsBar, actor, ik, NORMAL: N
+  fanFront, fanDentPoint, bladeSide, bladeEdgeY, bladeTopY, gauge, fileTool, plane, bookCover, bookSpread, limitsBar, actor, ik, NORMAL: N,
+  cabinSeat, cockpitSeat
 };

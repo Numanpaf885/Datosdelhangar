@@ -21,17 +21,30 @@ function hand(x,y,r=0,scale=1,open=false){
  return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${scale})" fill="${orange}" stroke="${ink}" stroke-width="5" stroke-linejoin="round">`+
  `<path d="${shape}"/>${P('M-12-15L-10 4M0-18L2 1M12-17L14-1M-20 8Q-5 13 7 11',ink,2.6)}</g>`;
 }
+/* Legs: standing = curve control c + foot f (the original drawing at sit=0, lift=0); seated = knee ks on
+ * the curve + foot fs (front view: knees out to the sides, shins down). lift raises a foot for walking. */
+const HIP=[679,788],LEGS={
+ L:{d:-1,c:[628,832],f:[592,902],ks:[574,806],fs:[579,930],toe:[-41,18],shoe:'M-11 -8Q9 -1 9 12L-27 36Q-49 47 -65 33Q-69 20 -50 14Z'},
+ R:{d:1,c:[727,825],f:[767,891],ks:[784,806],fs:[779,930],toe:[51,19],shoe:'M-3 -8Q-17 7 -7 24L34 42Q62 53 76 38Q80 25 55 18Z'}};
+function leg(g,legs,lift,sit){
+ const r=v=>Math.round(v*10)/10;
+ const fS=[g.f[0]+g.d*legs*20,g.f[1]-lift],cS=[g.c[0]+g.d*(legs*15+lift*.5),g.c[1]-lift*.5];
+ const cSit=[2*g.ks[0]-(HIP[0]+g.fs[0])/2,2*g.ks[1]-(HIP[1]+g.fs[1])/2];
+ const f=[mix(fS[0],g.fs[0],sit),mix(fS[1],g.fs[1],sit)],c=[mix(cS[0],cSit[0],sit),mix(cS[1],cSit[1],sit)];
+ return {d:`M${HIP[0]} ${HIP[1]}Q${r(c[0])} ${r(c[1])} ${r(f[0])} ${r(f[1])}L${r(f[0]+g.toe[0])} ${r(f[1]+g.toe[1])}`,
+  shoe:`<path transform="translate(${r(f[0])} ${r(f[1])})" d="${g.shoe}"/>`};
+}
 function makeRig(rigPath){
  const {defs,rawHead}=load(rigPath);
- return function rig(id,{x,y,s=1,tilt=0,amp=0,round=false,blink=0,left=[535,760],right=[780,765],leftStyle='fist',rightStyle='fist',leftRotation=-8,rightRotation=8,legs=.15}={}){
+ return function rig(id,{x,y,s=1,tilt=0,amp=0,round=false,blink=0,left=[535,760],right=[780,765],leftStyle='fist',rightStyle='fist',leftRotation=-8,rightRotation=8,legs=.15,liftL=0,liftR=0,sit=0}={}){
   let head=rawHead.replace('rotate(-7 635 355)',`rotate(${-7+tilt} 635 355)`);
   const ey=1-.88*blink;
   head=head.replace('id="eye-left"',`id="eye-left" transform="translate(531 358) scale(1 ${ey}) translate(-531 -358)"`)
    .replace('id="eye-right"',`id="eye-right" transform="translate(741 348) scale(1 ${ey}) translate(-741 -348)"`);
   head=head.replace(/\s*<\/g>\s*$/,`${mouth(amp,round)}</g>`);
   let body=P('M661 555Q649 661 679 788',ink,14)+P(`M658 620Q${mix(658,left[0],.65)-35} ${mix(620,left[1],.6)} ${left[0]} ${left[1]}`,ink,14)+P(`M658 625Q${mix(658,right[0],.55)+20} ${mix(625,right[1],.5)+30} ${right[0]} ${right[1]}`,ink,14);
-  body+=P(`M679 788Q${628-legs*15} 832 ${592-legs*20} 902L${551-legs*20} 920M679 788Q${727+legs*15} 825 ${767+legs*20} 891L${818+legs*20} 910`,ink,14);
-  body+=`<g fill="${orange}" stroke="${ink}" stroke-width="6"><path d="M${581-legs*20} 894Q${601-legs*20} 901 ${601-legs*20} 914L${565-legs*20} 938Q${543-legs*20} 949 ${527-legs*20} 935Q${523-legs*20} 922 ${542-legs*20} 916Z"/><path d="M${764+legs*20} 883Q${750+legs*20} 898 ${760+legs*20} 915L${801+legs*20} 933Q${829+legs*20} 944 ${843+legs*20} 929Q${847+legs*20} 916 ${822+legs*20} 909Z"/></g>`;
+  const L=leg(LEGS.L,legs,liftL,sit),R=leg(LEGS.R,legs,liftR,sit);
+  body+=P(L.d+R.d,ink,14)+`<g fill="${orange}" stroke="${ink}" stroke-width="6">${L.shoe}${R.shoe}</g>`;
   let inner=body+head+hand(...left,leftRotation,1,leftStyle)+hand(...right,rightRotation,1,rightStyle);
   inner=(`<defs>${defs}</defs><g fill="none" stroke="${ink}" stroke-linecap="round" stroke-linejoin="round">${inner}</g>`).replace(/head-silhouette/g,`sil-${id}`).replace(/mask-clip/g,`clip-${id}`);
   return `<g transform="translate(${x} ${y}) scale(${s}) translate(-638 -355)">${inner}</g>`;

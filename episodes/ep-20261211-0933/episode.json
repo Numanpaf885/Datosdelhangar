@@ -1,0 +1,87 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "¿Para qué sirve el agujerito de la ventanilla del avión?",
+ "title": "¿Para qué sirve el agujerito de la ventanilla del avión?",
+ "lines": [
+  {
+   "text": "¿Para qué sirve el agujerito de la ventanilla?"
+  },
+  {
+   "text": "Tu ventanilla tiene tres paneles de acrílico."
+  },
+  {
+   "text": "El de dentro solo la protege de los arañazos."
+  },
+  {
+   "text": "El agujerito está en el del medio."
+  },
+  {
+   "text": "Por él pasa el aire, y la presión carga sobre el de fuera."
+  },
+  {
+   "text": "El de fuera es el panel fuerte, hecho para aguantarla."
+  },
+  {
+   "text": "Y el del medio queda de reserva: si el de fuera falla, aguanta él."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "captions": {
+  "youtube_title": "¿Para qué sirve el agujerito de la ventanilla del avión? ✈️",
+  "description": "La ventanilla de un avión de pasajeros tiene tres paneles de acrílico. El de dentro solo protege de arañazos; el agujerito (orificio de respiración) está cerca de la parte baja del panel del medio. Por él se iguala la presión entre la cabina y el hueco entre los paneles, así que la presión de la cabina carga sobre el panel exterior, el estructural. El del medio es de reserva: puede aguantar la presión si el exterior falla.\n\nSimplificado para el video: el diseño exacto cambia según el avión y el fabricante de la ventanilla, y el agujero también ayuda a que se empañe menos. Ante cualquier duda, manda el manual del avión.\n\nFuentes: GKN Aerospace y el manual de mantenimiento del Boeing 737, citados en Gizmodo/io9 («Why Is There A Hole In Airplane Windows?»); GlobalAir, «Why do airplane windows have tiny holes?».",
+  "instagram": "¿Para qué sirve el agujerito de la ventanilla? ✈️\n\n🪟 Tu ventanilla tiene tres paneles de acrílico\n🛡️ El de dentro solo protege de arañazos\n🕳️ El agujerito está en el del medio\n💨 Por él pasa el aire: la presión carga sobre el panel de fuera\n✅ El del medio queda de reserva por si el de fuera falla\n\n¿Lo habías visto alguna vez en tu ventanilla? 👇\n\nSimplificado para el video: el diseño cambia según el avión; manda el manual. Fuentes: GKN Aerospace y manual de mantenimiento del Boeing 737 (vía Gizmodo/io9); GlobalAir.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Para qué sirve el agujerito de la ventanilla del avión? ✈️ #aviones #curiosidades #datoscuriosos #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Las ventanillas de cabina de los aviones de pasajeros tienen tres paneles de acrílico (exterior, medio e interior).",
+   "source": "GKN Aerospace (Marlowe Moncur) y manual de mantenimiento del Boeing 737, citados en Gizmodo/io9"
+  },
+  {
+   "claim": "El panel interior no es estructural: protege a los otros de arañazos.",
+   "source": "Gizmodo/io9 (GKN Aerospace); GlobalAir"
+  },
+  {
+   "claim": "El orificio de respiración está en el panel del medio, cerca de la parte baja.",
+   "source": "Gizmodo/io9; GlobalAir"
+  },
+  {
+   "claim": "El orificio iguala la presión entre la cabina y el hueco entre el panel exterior y el del medio, así que la presión de la cabina carga sobre el panel exterior, el estructural principal.",
+   "source": "Gizmodo/io9 (GKN Aerospace: 'the outer pane is the primary structural window'); GlobalAir"
+  },
+  {
+   "claim": "El panel del medio es de reserva (fail-safe) y puede aguantar la presión de la cabina si el exterior falla.",
+   "source": "Gizmodo/io9, citando el manual de mantenimiento del Boeing 737"
+  }
+ ],
+ "sources": [
+  "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371",
+  "https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes?id=11063"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "Why Is There A Hole In Airplane Windows? (Gizmodo/io9, citing GKN Aerospace and the Boeing 737 maintenance manual)",
+    "url": "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371"
+   },
+   {
+    "title": "Why do airplane windows have tiny holes? (GlobalAir)",
+    "url": "https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes?id=11063"
+   }
+  ]
+ },
+ "id": "ep-20261211-0933",
+ "flags": []
+}

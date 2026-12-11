@@ -50,6 +50,7 @@ function load() {
   const st = typeof mod === 'function' ? mod(ctx) : mod;
   if (st.tail != null && typeof mod === 'function') { D = +(voiceDur + st.tail).toFixed(2); ctx.D = D; }
   if (typeof st.scene !== 'function') throw Error('stage.cjs must export scene(t) (or a function returning {scene, …})');
+  if (st.front != null && typeof st.front !== 'function') throw Error('stage.cjs: front must be a function front(t) returning SVG');
   const tOf = (it, what) => { try { return (it.time != null ? it.time : words.start(it.at, it.n)) + (it.offset || 0); } catch (e) { throw Error(`${what}: ${e.message}`); } };
   const titles = (st.titles || [{ time: 0, parts: [[String(ep.title || 'DATOS DEL HANGAR').toUpperCase(), 'ink']] }]).map(x => ({ ...x, from: tOf(x, 'title') })).sort((a, b) => a.from - b.from);
   const keys = new Set((st.keys || []).map(k => words.idx(typeof k === 'object' ? k.at : k, typeof k === 'object' ? k.n : 1)));
@@ -57,7 +58,7 @@ function load() {
   const counter = (st.counter || []).map(c => ({ ...c, from: tOf(c, 'counter') })).sort((a, b) => a.from - b.from);
   const sfx = (st.sfx || []).map(c => { const f = path.join(SFX_DIR, c.sound + '.wav'); if (!fs.existsSync(f)) throw Error(`sfx "${c.sound}" not found; available: ${fs.readdirSync(SFX_DIR).map(x => x.replace('.wav', '')).join(', ')}`); return { file: f, t: Math.max(0, tOf(c, 'sfx ' + c.sound)), gain: c.gain ?? -14 }; });
   const emphasis = [...keys];
-  const presenter = makePresenter({ words, levels: real ? speechLevels(voice, D) : null, fps: FPS, duration: D, gestures: (st.gestures || []).map(g => ({ kind: g.kind, t: tOf(g, 'gesture ' + g.kind) })), emphasis });
+  const presenter = makePresenter({ words, levels: real ? speechLevels(voice, D) : null, fps: FPS, duration: D, gestures: (st.gestures || []).map(g => ({ kind: g.kind, t: tOf(g, 'gesture ' + g.kind) })), emphasis, moves: (st.moves || []).map(m => ({ to: m.to, t: tOf(m, 'move') })) });
   const captions = makeCaptions(words, D, keys);
   return { ep, words, st, D, voice: real ? voice : null, titles, punch, counter, sfx, presenter, captions };
 }
@@ -85,8 +86,11 @@ function makeFrame(E) {
   return function frame(t, { text = true } = {}) {
     resetMasks();
     const k = 1 + .045 * punch(t);
-    const stage = `<defs><clipPath id="stageclip"><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}"/></clipPath></defs><g clip-path="url(#stageclip)"><g transform="translate(${S.cx} ${S.cy}) scale(${k.toFixed(4)}) translate(${-S.cx} ${-S.cy})">${E.st.scene(t)}${counter(t)}</g></g>`;
-    return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="${lib.PAPER}"/><image width="${W}" height="${H}" href="${paper}" opacity=".48"/>${text ? title(t) : ''}${stage}${E.presenter(t)}${text ? E.captions.draw(t) : ''}</svg>`);
+    const zoom = (kk, body) => kk === 1 ? body : `<g transform="translate(${S.cx} ${S.cy}) scale(${kk.toFixed(4)}) translate(${-S.cx} ${-S.cy})">${body}</g>`;
+    const stage = `<defs><clipPath id="stageclip"><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}"/></clipPath></defs><g clip-path="url(#stageclip)">${zoom(k, E.st.scene(t) + counter(t))}</g>`;
+    const presenter = zoom(1 + (k - 1) * E.presenter.scene(t), E.presenter(t));          // in the scene he follows the camera punch
+    const front = E.st.front ? `<g clip-path="url(#stageclip)">${zoom(k, E.st.front(t))}</g>` : ''; // drawn over him (e.g. a cockpit windscreen)
+    return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="${lib.PAPER}"/><image width="${W}" height="${H}" href="${paper}" opacity=".48"/>${text ? title(t) : ''}${stage}${presenter}${front}${text ? E.captions.draw(t) : ''}</svg>`);
   };
 }
 async function stills(E, frame, times) {

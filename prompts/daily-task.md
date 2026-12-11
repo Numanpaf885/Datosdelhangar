@@ -30,7 +30,7 @@ Work unattended: do not ask questions, make the reasonable choice and say what y
 ## 5. Write each animation
 - Read `prompts/b5-stage.md` completely, then study `b5/examples/despega/` (episode.json + stage.cjs): that look and pace is the standard.
 - For each script make a working folder outside the repo (`/tmp/ep1`, `/tmp/ep2`) with `episode.json` (the script) and `stage.cjs` (its animation).
-- Plan first: for every line, the lead visual, what visibly changes on its key word, and how it hands off to the next one.
+- Plan first: for every line, the lead visual, what visibly changes on its key word, how it hands off to the next one, and where El Técnico is (at least one move into the scene for the key moment; a seat only for passenger or pilot topics).
 - Run `node b5/render.cjs /tmp/ep1 --check`, then `node b5/render.cjs /tmp/ep1 --stills <10–12 times spread over the video>` and LOOK at `/tmp/ep1/still/sheet.jpg` (open single PNGs when needed). Fix and repeat until every still reads clearly: nothing clipped or overlapping, the contact visible, the picture matching the words, one clear lead at a time.
 
 ## 6. Queue the scripts

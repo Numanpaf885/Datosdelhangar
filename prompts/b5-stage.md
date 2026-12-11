@@ -19,6 +19,8 @@ module.exports = ({ lib, words, tx, textWidth, D }) => {
     gestures:[{ at: 'Despega', kind: 'palms' }],
     counter: [{ at: 'Dentro', label: '1/3' }],  // optional big red 1/3 2/3 3/3 at the stage bottom-left
     sfx:     [{ at: 'abolladura', offset: -.08, sound: 'whoosh', gain: -13 }],
+    moves:   [{ at: 'ventanilla', to: { x: 450, y: 980, s: .85, pose: 'sit' } }, { at: 'Sigue', to: 'corner' }], // El Técnico walks into the scene and back
+    front:   t => '',                            // optional: SVG drawn OVER El Técnico (seat armrests, cockpit nose)
     tail: .6,                                   // seconds after the voice ends (0.5–0.9)
     scene
   };
@@ -42,6 +44,21 @@ module.exports = ({ lib, words, tx, textWidth, D }) => {
 9. **End on the result**, not on a recap. The script's last line is always "Sigue para el dato de mañana.": keep the result on screen with a small final change (a shine, sparkles, a settle), switch the title to something like [['MAÑANA,', 'ink'], ['OTRO DATO', 'red']], and give El Técnico a gesture on "Sigue" (point or palms). No new lead visual for that line.
 10. **The title at time 0 is the hook** in 1–3 words, a question or the stakes (¿DESPEGA?, ¿POR QUÉ MORADO?, ¿SE AFLOJA?), never the part's name (not TUERCA AUTOBLOCANTE). Later titles can name things.
 11. **¿Despega? videos (format apto_no_apto) invite a guess.** From time 0 until line 2 starts, show the stage label ¿TÚ QUÉ DICES? (Anton, red) with a small red arrow pointing down (`lib.arrow`), placed where it does not cover the defect; it clears when line 2 starts. No emoji on the stage (the font has none).
+12. **El Técnico is part of the show.** Plan where he is for every line: in the corner while the drawing explains, in the scene for the key moment (standing beside it, pointing, or sitting in a seat when the topic is about passengers or pilots), and a `wow` or `palms` on the hook. See "El Técnico acts in the scene".
+
+## El Técnico acts in the scene
+
+He is never frozen: breathing, weight shifts, a small hand beat on each new line and a pop at second 0 are automatic. On top of that, **every video sends him into the scene at least once for its key moment** (the reveal, the verdict, the thing to look at), so the viewer follows him.
+
+- `moves: [{ at, to }]` (anchors like everything else; start ~0.3 s before the word): he walks there in about 0.5–1 s with his legs moving, then stays until the next move. `to` is `'corner'` (his spot at the bottom right) or `{ x, y, s, pose }`:
+  - `pose: 'stand'`: `y` is his feet line. Keep feet at y ≤ 1180 so the captions stay clear. `s` .6–1.0 (he is .62 in the corner); at .85 he is about 680 px tall from cap to shoes.
+  - `pose: 'sit'`: `y` is his hip (the seat cushion). Use it only with a seat below.
+- Place him BESIDE the lead visual, never in front of it, and send him back to the corner when the next drawing needs the space. At most one move every ~3 s.
+- While he is in the scene he follows the camera punch-ins with the stage.
+- `front: t => svg` (optional) is drawn over him, inside the stage clip.
+- Sitting in the plane (only when the topic is about passengers or pilots):
+  - Passenger window seat: `const seat = lib.cabinSeat(x, y, s, { side: 'right', hole })` returns `{ back, front, hole: [hx, hy], window: [wx, wy] }`. Draw `seat.back` in `scene(t)` and `seat.front` in `front(t)`, and move him to `{ x, y, s, pose: 'sit' }` with the SAME x, y, s. The window is on `side`; `hole` (0–1) draws a red ring around the window's small breather hole; use `seat.hole` / `seat.window` to point at it or open a `lib.magnifier` on it. Example that fits: `lib.cabinSeat(450, 980, .85, { side: 'right' })`.
+  - Cockpit (seen from outside the nose, he shows through the left windscreen pane): `const ck = lib.cockpitSeat(x, y, s)` returns `{ back, front }`; draw `ck.back` in `scene(t)` and `ck.front` in `front(t)`, and move him to the same `{ x, y, s, pose: 'sit' }`. Use s ≤ .8 and x ≈ 490 so the nose fits the stage width: `lib.cockpitSeat(490, 980, .8)`.
 
 ## Library (`lib`)
 
@@ -61,7 +78,7 @@ whoosh, whoosh-soft, whoosh-short, whoosh-drop · pop, pop2, sparkle, bubble, sp
 
 ## Presenter gestures (`gestures` kinds)
 
-palms (open both hands: a question / "done"), point (points up-left at the stage), present (open palm toward the stage), up (index up: idea, take-off), rub (fist rubbing: filing, cleaning), stop (palm out: no / stop), count. Use 4–6 per video, on strong words.
+palms (open both hands: a question / "done"), point (points up-left at the stage), present (open palm toward the stage), up (index up: idea, take-off), rub (fist rubbing: filing, cleaning), stop (palm out: no / stop), count, point-right (points up-right at the stage), wow (hands to the cheeks, mouth open: surprise, great on the hook or the reveal). Use 4–6 per video, on strong words.
 
 ## Check it before queueing
 
