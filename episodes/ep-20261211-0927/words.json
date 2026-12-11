@@ -1,0 +1,503 @@
+{
+ "duration": 24.31,
+ "words": [
+  {
+   "text": "¿Para",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.32
+  },
+  {
+   "text": "sirve",
+   "line": 0,
+   "start": 0.32,
+   "end": 0.62
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "text": "agujerito",
+   "line": 0,
+   "start": 0.8,
+   "end": 1.36
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.46
+  },
+  {
+   "text": "la",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.56
+  },
+  {
+   "text": "ventanilla?",
+   "line": 0,
+   "start": 1.56,
+   "end": 2.04
+  },
+  {
+   "text": "La",
+   "line": 1,
+   "start": 2.34,
+   "end": 2.42
+  },
+  {
+   "text": "ventanilla",
+   "line": 1,
+   "start": 2.42,
+   "end": 2.9
+  },
+  {
+   "text": "suele",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.24
+  },
+  {
+   "text": "tener",
+   "line": 1,
+   "start": 3.24,
+   "end": 3.48
+  },
+  {
+   "text": "tres",
+   "line": 1,
+   "start": 3.48,
+   "end": 3.76
+  },
+  {
+   "text": "paneles",
+   "line": 1,
+   "start": 3.76,
+   "end": 4.22
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.3
+  },
+  {
+   "text": "acrílico.",
+   "line": 1,
+   "start": 4.3,
+   "end": 4.84
+  },
+  {
+   "text": "El",
+   "line": 2,
+   "start": 4.98,
+   "end": 5.1
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 5.1,
+   "end": 5.2
+  },
+  {
+   "text": "dentro",
+   "line": 2,
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "text": "solo",
+   "line": 2,
+   "start": 5.44,
+   "end": 5.72
+  },
+  {
+   "text": "protege",
+   "line": 2,
+   "start": 5.72,
+   "end": 6.24
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 6.24,
+   "end": 6.32
+  },
+  {
+   "text": "los",
+   "line": 2,
+   "start": 6.32,
+   "end": 6.44
+  },
+  {
+   "text": "otros",
+   "line": 2,
+   "start": 6.44,
+   "end": 6.66
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 6.66,
+   "end": 6.82
+  },
+  {
+   "text": "rayones.",
+   "line": 2,
+   "start": 6.82,
+   "end": 7.2
+  },
+  {
+   "text": "El",
+   "line": 3,
+   "start": 7.54,
+   "end": 7.66
+  },
+  {
+   "text": "agujerito",
+   "line": 3,
+   "start": 7.66,
+   "end": 8.24
+  },
+  {
+   "text": "está",
+   "line": 3,
+   "start": 8.24,
+   "end": 8.44
+  },
+  {
+   "text": "en",
+   "line": 3,
+   "start": 8.44,
+   "end": 8.58
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 8.58,
+   "end": 8.68
+  },
+  {
+   "text": "panel",
+   "line": 3,
+   "start": 8.68,
+   "end": 8.86
+  },
+  {
+   "text": "del",
+   "line": 3,
+   "start": 8.86,
+   "end": 9.06
+  },
+  {
+   "text": "medio.",
+   "line": 3,
+   "start": 9.06,
+   "end": 9.32
+  },
+  {
+   "text": "Deja",
+   "line": 4,
+   "start": 9.64,
+   "end": 9.96
+  },
+  {
+   "text": "pasar",
+   "line": 4,
+   "start": 9.96,
+   "end": 10.2
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 10.2,
+   "end": 10.42
+  },
+  {
+   "text": "aire,",
+   "line": 4,
+   "start": 10.42,
+   "end": 10.6
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 10.92,
+   "end": 11.02
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 11.02,
+   "end": 11.12
+  },
+  {
+   "text": "presión",
+   "line": 4,
+   "start": 11.12,
+   "end": 11.46
+  },
+  {
+   "text": "empuja",
+   "line": 4,
+   "start": 11.46,
+   "end": 11.88
+  },
+  {
+   "text": "solo",
+   "line": 4,
+   "start": 11.88,
+   "end": 12.08
+  },
+  {
+   "text": "al",
+   "line": 4,
+   "start": 12.08,
+   "end": 12.24
+  },
+  {
+   "text": "panel",
+   "line": 4,
+   "start": 12.24,
+   "end": 12.44
+  },
+  {
+   "text": "exterior.",
+   "line": 4,
+   "start": 12.44,
+   "end": 12.8
+  },
+  {
+   "text": "Si",
+   "line": 5,
+   "start": 13.22,
+   "end": 13.38
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 13.38,
+   "end": 13.48
+  },
+  {
+   "text": "exterior",
+   "line": 5,
+   "start": 13.48,
+   "end": 13.84
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 13.84,
+   "end": 14.06
+  },
+  {
+   "text": "rompiera,",
+   "line": 5,
+   "start": 14.06,
+   "end": 14.5
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 14.76,
+   "end": 14.9
+  },
+  {
+   "text": "del",
+   "line": 5,
+   "start": 14.9,
+   "end": 15.0
+  },
+  {
+   "text": "medio",
+   "line": 5,
+   "start": 15.0,
+   "end": 15.28
+  },
+  {
+   "text": "resiste",
+   "line": 5,
+   "start": 15.28,
+   "end": 15.8
+  },
+  {
+   "text": "solo.",
+   "line": 5,
+   "start": 15.8,
+   "end": 16.04
+  },
+  {
+   "text": "Y",
+   "line": 6,
+   "start": 16.32,
+   "end": 16.42
+  },
+  {
+   "text": "deja",
+   "line": 6,
+   "start": 16.42,
+   "end": 16.68
+  },
+  {
+   "text": "salir",
+   "line": 6,
+   "start": 16.68,
+   "end": 16.92
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 16.92,
+   "end": 17.12
+  },
+  {
+   "text": "humedad,",
+   "line": 6,
+   "start": 17.12,
+   "end": 17.54
+  },
+  {
+   "text": "así",
+   "line": 6,
+   "start": 17.7,
+   "end": 17.86
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 17.86,
+   "end": 18.02
+  },
+  {
+   "text": "ventanilla",
+   "line": 6,
+   "start": 18.02,
+   "end": 18.5
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 18.5,
+   "end": 18.72
+  },
+  {
+   "text": "empaña",
+   "line": 6,
+   "start": 18.72,
+   "end": 19.08
+  },
+  {
+   "text": "menos.",
+   "line": 6,
+   "start": 19.08,
+   "end": 19.28
+  },
+  {
+   "text": "Un",
+   "line": 7,
+   "start": 19.66,
+   "end": 19.84
+  },
+  {
+   "text": "agujero",
+   "line": 7,
+   "start": 19.84,
+   "end": 20.24
+  },
+  {
+   "text": "diminuto",
+   "line": 7,
+   "start": 20.24,
+   "end": 20.72
+  },
+  {
+   "text": "para",
+   "line": 7,
+   "start": 20.72,
+   "end": 20.92
+  },
+  {
+   "text": "tener",
+   "line": 7,
+   "start": 20.92,
+   "end": 21.24
+  },
+  {
+   "text": "siempre",
+   "line": 7,
+   "start": 21.24,
+   "end": 21.5
+  },
+  {
+   "text": "un",
+   "line": 7,
+   "start": 21.5,
+   "end": 21.66
+  },
+  {
+   "text": "panel",
+   "line": 7,
+   "start": 21.66,
+   "end": 21.88
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 21.88,
+   "end": 22.04
+  },
+  {
+   "text": "reserva.",
+   "line": 7,
+   "start": 22.04,
+   "end": 22.56
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 22.72,
+   "end": 23.02
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 23.02,
+   "end": 23.26
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 23.26,
+   "end": 23.38
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 23.38,
+   "end": 23.58
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 23.58,
+   "end": 23.7
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 23.7,
+   "end": 23.92
+  }
+ ]
+}

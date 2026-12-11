@@ -1,0 +1,539 @@
+{
+ "duration": 26.16,
+ "words": [
+  {
+   "text": "A",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.12,
+   "end": 0.3
+  },
+  {
+   "text": "avión",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.6
+  },
+  {
+   "text": "le",
+   "line": 0,
+   "start": 0.6,
+   "end": 0.74
+  },
+  {
+   "text": "cayó",
+   "line": 0,
+   "start": 0.74,
+   "end": 1.04
+  },
+  {
+   "text": "un",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.14
+  },
+  {
+   "text": "rayo.",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.54
+  },
+  {
+   "text": "¿Despega",
+   "line": 0,
+   "start": 1.74,
+   "end": 2.12
+  },
+  {
+   "text": "otra",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.28
+  },
+  {
+   "text": "vez?",
+   "line": 0,
+   "start": 2.28,
+   "end": 2.54
+  },
+  {
+   "text": "Se",
+   "line": 1,
+   "start": 2.74,
+   "end": 2.88
+  },
+  {
+   "text": "estima",
+   "line": 1,
+   "start": 2.88,
+   "end": 3.2
+  },
+  {
+   "text": "que",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.34
+  },
+  {
+   "text": "cada",
+   "line": 1,
+   "start": 3.34,
+   "end": 3.56
+  },
+  {
+   "text": "avión",
+   "line": 1,
+   "start": 3.56,
+   "end": 3.86
+  },
+  {
+   "text": "recibe,",
+   "line": 1,
+   "start": 3.86,
+   "end": 4.38
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 4.6,
+   "end": 4.78
+  },
+  {
+   "text": "media,",
+   "line": 1,
+   "start": 4.78,
+   "end": 5.0
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "text": "rayo",
+   "line": 1,
+   "start": 5.52,
+   "end": 5.82
+  },
+  {
+   "text": "al",
+   "line": 1,
+   "start": 5.82,
+   "end": 5.9
+  },
+  {
+   "text": "año.",
+   "line": 1,
+   "start": 5.9,
+   "end": 6.14
+  },
+  {
+   "text": "El",
+   "line": 2,
+   "start": 6.4,
+   "end": 6.54
+  },
+  {
+   "text": "rayo",
+   "line": 2,
+   "start": 6.54,
+   "end": 6.82
+  },
+  {
+   "text": "entra",
+   "line": 2,
+   "start": 6.82,
+   "end": 6.98
+  },
+  {
+   "text": "por",
+   "line": 2,
+   "start": 6.98,
+   "end": 7.2
+  },
+  {
+   "text": "una",
+   "line": 2,
+   "start": 7.2,
+   "end": 7.36
+  },
+  {
+   "text": "punta",
+   "line": 2,
+   "start": 7.36,
+   "end": 7.72
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 7.72,
+   "end": 7.8
+  },
+  {
+   "text": "sale",
+   "line": 2,
+   "start": 7.8,
+   "end": 8.0
+  },
+  {
+   "text": "por",
+   "line": 2,
+   "start": 8.0,
+   "end": 8.2
+  },
+  {
+   "text": "otra.",
+   "line": 2,
+   "start": 8.2,
+   "end": 8.4
+  },
+  {
+   "text": "La",
+   "line": 3,
+   "start": 8.7,
+   "end": 8.8
+  },
+  {
+   "text": "corriente",
+   "line": 3,
+   "start": 8.8,
+   "end": 9.22
+  },
+  {
+   "text": "viaja",
+   "line": 3,
+   "start": 9.22,
+   "end": 9.62
+  },
+  {
+   "text": "por",
+   "line": 3,
+   "start": 9.62,
+   "end": 9.8
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 9.8,
+   "end": 9.92
+  },
+  {
+   "text": "piel",
+   "line": 3,
+   "start": 9.92,
+   "end": 10.08
+  },
+  {
+   "text": "del",
+   "line": 3,
+   "start": 10.08,
+   "end": 10.26
+  },
+  {
+   "text": "avión",
+   "line": 3,
+   "start": 10.26,
+   "end": 10.56
+  },
+  {
+   "text": "hasta",
+   "line": 3,
+   "start": 10.56,
+   "end": 10.74
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 10.74,
+   "end": 10.86
+  },
+  {
+   "text": "salida.",
+   "line": 3,
+   "start": 10.86,
+   "end": 11.24
+  },
+  {
+   "text": "Antes",
+   "line": 4,
+   "start": 11.44,
+   "end": 11.72
+  },
+  {
+   "text": "de",
+   "line": 4,
+   "start": 11.72,
+   "end": 11.86
+  },
+  {
+   "text": "volver",
+   "line": 4,
+   "start": 11.86,
+   "end": 12.1
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 12.1,
+   "end": 12.26
+  },
+  {
+   "text": "volar,",
+   "line": 4,
+   "start": 12.26,
+   "end": 12.64
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 12.86,
+   "end": 12.98
+  },
+  {
+   "text": "técnico",
+   "line": 4,
+   "start": 12.98,
+   "end": 13.4
+  },
+  {
+   "text": "busca",
+   "line": 4,
+   "start": 13.4,
+   "end": 13.66
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 13.66,
+   "end": 13.84
+  },
+  {
+   "text": "entrada",
+   "line": 4,
+   "start": 13.84,
+   "end": 14.14
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 14.14,
+   "end": 14.32
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 14.32,
+   "end": 14.42
+  },
+  {
+   "text": "salida.",
+   "line": 4,
+   "start": 14.42,
+   "end": 14.8
+  },
+  {
+   "text": "Busca",
+   "line": 5,
+   "start": 15.06,
+   "end": 15.42
+  },
+  {
+   "text": "quemaduras,",
+   "line": 5,
+   "start": 15.42,
+   "end": 15.9
+  },
+  {
+   "text": "picaduras",
+   "line": 5,
+   "start": 16.2,
+   "end": 16.66
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 16.66,
+   "end": 16.8
+  },
+  {
+   "text": "agujeritos",
+   "line": 5,
+   "start": 16.8,
+   "end": 17.32
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 17.32,
+   "end": 17.48
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 17.48,
+   "end": 17.58
+  },
+  {
+   "text": "piel.",
+   "line": 5,
+   "start": 17.58,
+   "end": 17.82
+  },
+  {
+   "text": "Lo",
+   "line": 6,
+   "start": 18.12,
+   "end": 18.24
+  },
+  {
+   "text": "compara",
+   "line": 6,
+   "start": 18.24,
+   "end": 18.64
+  },
+  {
+   "text": "con",
+   "line": 6,
+   "start": 18.64,
+   "end": 18.8
+  },
+  {
+   "text": "los",
+   "line": 6,
+   "start": 18.8,
+   "end": 18.96
+  },
+  {
+   "text": "límites",
+   "line": 6,
+   "start": 18.96,
+   "end": 19.32
+  },
+  {
+   "text": "del",
+   "line": 6,
+   "start": 19.32,
+   "end": 19.5
+  },
+  {
+   "text": "manual.",
+   "line": 6,
+   "start": 19.5,
+   "end": 19.76
+  },
+  {
+   "text": "¿Dentro",
+   "line": 7,
+   "start": 20.16,
+   "end": 20.48
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 20.48,
+   "end": 20.56
+  },
+  {
+   "text": "límites?",
+   "line": 7,
+   "start": 20.56,
+   "end": 20.94
+  },
+  {
+   "text": "Despega.",
+   "line": 7,
+   "start": 21.34,
+   "end": 21.78
+  },
+  {
+   "text": "¿Fuera",
+   "line": 8,
+   "start": 22.0,
+   "end": 22.22
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 22.22,
+   "end": 22.32
+  },
+  {
+   "text": "límites?",
+   "line": 8,
+   "start": 22.32,
+   "end": 22.7
+  },
+  {
+   "text": "Se",
+   "line": 8,
+   "start": 23.0,
+   "end": 23.2
+  },
+  {
+   "text": "repara",
+   "line": 8,
+   "start": 23.2,
+   "end": 23.58
+  },
+  {
+   "text": "antes",
+   "line": 8,
+   "start": 23.58,
+   "end": 23.86
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 23.86,
+   "end": 24.0
+  },
+  {
+   "text": "volar.",
+   "line": 8,
+   "start": 24.0,
+   "end": 24.38
+  },
+  {
+   "text": "Sigue",
+   "line": 9,
+   "start": 24.58,
+   "end": 24.88
+  },
+  {
+   "text": "para",
+   "line": 9,
+   "start": 24.88,
+   "end": 25.1
+  },
+  {
+   "text": "el",
+   "line": 9,
+   "start": 25.1,
+   "end": 25.24
+  },
+  {
+   "text": "dato",
+   "line": 9,
+   "start": 25.24,
+   "end": 25.42
+  },
+  {
+   "text": "de",
+   "line": 9,
+   "start": 25.42,
+   "end": 25.56
+  },
+  {
+   "text": "mañana.",
+   "line": 9,
+   "start": 25.56,
+   "end": 25.74
+  }
+ ]
+}

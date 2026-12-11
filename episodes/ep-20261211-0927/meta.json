@@ -1,9 +1,15 @@
 {
  "id": "ep-20261211-0927",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-11T09:27:24Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t056",
  "topic": "¿Para qué sirve el agujerito de la ventanilla del avión?",
- "title": "¿Para qué sirve este agujerito de la ventanilla?"
+ "title": "¿Para qué sirve este agujerito de la ventanilla?",
+ "build_started": "2026-12-11T09:29:06Z",
+ "format": "pieza_pequena",
+ "flags": [],
+ "seconds": 25.0,
+ "rendered": "2026-12-11T09:33:30Z",
+ "notified": "2026-12-11T09:33:37Z"
 }

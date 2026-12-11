@@ -1,9 +1,15 @@
 {
  "id": "ep-20261211-0928",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-11T09:27:31Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t057",
  "topic": "A un avión le cayó un rayo. ¿Puede volver a despegar?",
- "title": "A este avión le cayó un rayo. ¿Despega otra vez?"
+ "title": "A este avión le cayó un rayo. ¿Despega otra vez?",
+ "build_started": "2026-12-11T09:33:37Z",
+ "format": "apto_no_apto",
+ "flags": [],
+ "seconds": 26.9,
+ "rendered": "2026-12-11T09:37:31Z",
+ "notified": "2026-12-11T09:37:39Z"
 }
