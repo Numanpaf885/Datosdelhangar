@@ -1,0 +1,55 @@
+name: Voice samples
+
+# Records the same short Urdu/Hindi script with every Azure voice that can speak it, so you can pick the
+# Urdu channel's voice by ear. Actions → Voice samples → Run workflow. The MP3s go to the release
+# "voice-samples" (and, if you choose, to your WhatsApp). Uses about 15,000 of the 500,000 free characters.
+on:
+  workflow_dispatch:
+    inputs:
+      whatsapp:
+        description: "Also send them to my WhatsApp (yes / no)"
+        required: true
+        default: "yes"
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      WA_TOKEN: ${{ secrets.WA_TOKEN }}
+      WA_PHONE_NUMBER_ID: ${{ secrets.WA_PHONE_NUMBER_ID }}
+      WA_TO: ${{ secrets.WA_TO }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Record the samples
+        run: |
+          pip install -q requests pyyaml
+          python setup/voice_samples.py samples
+      - name: Store them in the release "voice-samples"
+        run: |
+          gh release delete voice-samples --yes --cleanup-tag 2>/dev/null || true
+          gh release create voice-samples samples/*.mp3 samples/index.txt --prerelease \
+            --title "Voice samples (Urdu/Hindi)" --notes-file samples/index.txt
+      - name: Send them to WhatsApp
+        if: inputs.whatsapp == 'yes'
+        continue-on-error: true
+        shell: python
+        run: |
+          import glob, os, sys
+          sys.path.insert(0, os.getcwd())
+          from hangar.whatsapp import WA
+          wa = WA()
+          files = sorted(glob.glob("samples/*.mp3"))
+          wa.text(f"🎙️ {len(files)} voces para el canal Urdu. Dime el número de la que más te guste.")
+          for f in files:
+              wa.text(os.path.basename(f)[:-4])
+              wa._send({"type": "audio", "audio": {"id": wa.upload(f, "audio/mpeg")}})
