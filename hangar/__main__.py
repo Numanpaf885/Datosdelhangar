@@ -119,7 +119,7 @@ def build(eid, log=log, voice_file=None):
     from . import voice
     d = ep_dir(eid)
     ep = load_json(os.path.join(d, "episode.json"))
-    cfg = chan_cfg(config.ep_channel(ep))  # the channel's voice (Alvaro for Spanish, Asad for Urdu…)
+    cfg = chan_cfg(config.ep_channel(ep))  # the channel's voice (Alvaro for Spanish, Arjun for Urdu/Hindi…)
     m = meta(eid)
     m.update(status="building", build_started=now())
     save_meta(eid, m)

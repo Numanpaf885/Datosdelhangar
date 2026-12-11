@@ -120,11 +120,11 @@ Nothing to set up. After publishing, the bot sends you the full-quality video as
 
 What happens every day once the Spanish scripts are pushed:
 - The daily Claude task translates each of the two Spanish videos (`prompts/translate-ur.md`): the voice text in Urdu script, the captions and stage texts in **Roman Urdu**, aviation words in English as people say them. The animation (`stage.cjs`) is reused as it is: each line's word `map` moves every animation moment onto the matching Urdu word, and `labels` translates the stage texts. Example: `b5/examples/ventanilla-ur/`.
-- GitHub records it with Azure's Urdu voice **ur-PK-AsadNeural** (same free Azure key) and sends it to your WhatsApp marked **🇵🇰 Canal Urdu**.
+- GitHub records it with Azure's Hindi voice **Arjun** (hi-IN-ArjunNeural, chosen with Actions → Voice samples; same free Azure key), keeping short natural pauses, and sends it to your WhatsApp marked **🇵🇰 Canal Urdu/Hindi**.
 - Approved Urdu videos go out at **07:07 and 14:07 UTC** (12:07 / 19:07 in Pakistan, 12:37 / 19:37 in India), one per slot, at least 4 h apart. The Spanish slots don't change.
 - Until the Urdu channel's keys exist, approved Urdu videos simply wait (WhatsApp tells you which keys are missing). Nothing can go out on the wrong channel: the Urdu channel never uses the Spanish channel's login or account id.
 
-Settings in `config.yaml → channels.ur`: `name` (put the name you give the channel), `enabled: false` to pause it, the voice (`hi-IN-MadhurNeural` for a Hindi voice; the daily task then writes the voice text in Hindi script), `publish_slots_utc` (change the crons in `.github/workflows/publish.yml` to match), `follow_line`.
+Settings in `config.yaml → channels.ur`: `name` (put the name you give the channel), `enabled: false` to pause it, the voice (any voice from Actions → Voice samples; with an Urdu one such as `ur-PK-AsadNeural` the daily task writes the voice text in Urdu script), the pauses (`voice.b5`), `publish_slots_utc` (change the crons in `.github/workflows/publish.yml` to match), `follow_line`.
 
 ### Keys for the Urdu channel
 They go in GitHub → Settings → Secrets and variables → Actions, like the others.

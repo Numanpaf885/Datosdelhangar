@@ -74,7 +74,7 @@ channels:
   ur:
     enabled: true             # true = the daily task also makes an Urdu/Hindi version of each video
     name: "Hangar Ki Baat"    # change it to the name you give the YouTube channel
-    label: "🇵🇰 Canal Urdu"   # how WhatsApp tells you which channel a video is for
+    label: "🇵🇰 Canal Urdu/Hindi"   # how WhatsApp tells you which channel a video is for
     language: "ur"            # language of the captions and titles: Roman Urdu (Urdu in Latin letters)
     follow_line: "Kal ke naye fact ke liye follow karein."   # the fixed last line (captions)
     publish_slots_utc: ["07:07", "14:07"]     # 12:07 / 19:07 Pakistan, 12:37 / 19:37 India
@@ -82,7 +82,13 @@ channels:
     voice:
       engine: "azure"
       azure:
-        voice: "ur-PK-AsadNeural"   # Urdu male. Hindi instead: "hi-IN-MadhurNeural" (the daily task then writes the voice text in Hindi script)
+        voice: "hi-IN-ArjunNeural"  # chosen from the voice samples (Actions → Voice samples). A Hindi voice reads Hindi
+                                    # script, so the daily task writes "say" in Devanagari. Urdu instead: "ur-PK-AsadNeural"
+      b5:                           # natural pauses: a silence over min_pause is shortened, not removed: it keeps
+        min_pause: 0.22             # min_pause + pause_ratio × the rest, at most max_pause (sentence ends ≈ 0.35–0.45 s)
+        keep_pause: 0.09
+        pause_ratio: 0.35
+        max_pause: 0.45
       whisper_model: "small"        # word timings; "medium" is more exact but slower
       verify_min_score: 0.55        # the speech check is less exact in Urdu/Hindi than in Spanish
     publish:

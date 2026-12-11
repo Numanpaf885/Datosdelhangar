@@ -25,7 +25,8 @@ def test_channel_config():
     es, ur = config.channel(cfg, "es"), config.channel(cfg, "ur")
     assert es["voice"]["azure"]["voice"] == "es-ES-AlvaroNeural"
     assert ur["voice"]["azure"]["voice"].startswith(("ur-", "hi-"))
-    assert ur["voice"]["b5"] == es["voice"]["b5"]                     # not overridden: inherited
+    assert ur["voice"]["max_attempts"] == es["voice"]["max_attempts"]   # not overridden: inherited
+    assert ur["voice"]["b5"].get("pause_ratio") and "pause_ratio" not in es["voice"]["b5"]  # natural pauses: Urdu only
     assert es["channel"]["secrets_suffix"] == "" and ur["channel"]["secrets_suffix"] == "_UR"
     assert config.voice_language(ur["voice"]) in ("ur", "hi") and config.voice_language(es["voice"]) == "es"
     assert set(es["channel"]["publish_slots_utc"]).isdisjoint(ur["channel"]["publish_slots_utc"])
@@ -98,6 +99,19 @@ def test_queue_per_channel():
             assert main_mod.too_soon(skip="ep-20261211-1001", now_utc=noon) is None  # Urdu channel: free
         finally:
             main_mod.EP = saved
+
+
+def test_natural_pauses():
+    import numpy as np
+    from hangar.voice import trim_pauses
+    sr = 48000
+    tone = lambda s: np.sin(np.arange(int(s * sr)) * 0.05).astype(np.float32) * .5  # noqa: E731
+    gap = lambda s: np.zeros(int(s * sr), np.float32)  # noqa: E731
+    a = np.concatenate([tone(.5), gap(.6), tone(.5), gap(.3), tone(.5), gap(2.0), tone(.5)])
+    flat = trim_pauses(a, sr, .25, .09)                                   # Spanish: every pause → 0.18 s
+    nat = trim_pauses(a, sr, .22, .09, ratio=.35, max_pause=.45)          # Urdu/Hindi: shortened in proportion
+    assert abs(len(flat) / sr - (2.0 + 3 * .18)) < .05
+    assert abs(len(nat) / sr - (2.0 + (.22 + .38 * .35) + (.22 + .08 * .35) + .45)) < .05
 
 
 def test_alignment_helpers():

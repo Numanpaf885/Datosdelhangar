@@ -236,8 +236,10 @@ def _decode(path, sr=48000):
     return np.frombuffer(pcm, np.float32).copy()
 
 
-def trim_pauses(a, sr, min_pause=0.25, keep=0.09, lead=0.04, tail=0.15, floor_db=-45):
-    """Cut every silence longer than min_pause down to 2*keep; trim the start and the end."""
+def trim_pauses(a, sr, min_pause=0.25, keep=0.09, lead=0.04, tail=0.15, floor_db=-45, ratio=None, max_pause=None):
+    """Cut every silence longer than min_pause down to 2*keep; trim the start and the end.
+    With ratio (natural pauses): a silence longer than min_pause is shortened, not flattened: it keeps
+    min_pause + ratio × the rest, at most max_pause, so sentence ends still breathe a little longer than commas."""
     win = int(.01 * sr)
     n = len(a) // win
     if n == 0:
@@ -257,6 +259,12 @@ def trim_pauses(a, sr, min_pause=0.25, keep=0.09, lead=0.04, tail=0.15, floor_db
             cut = (0, max(0, j * win - int(lead * sr)))
         elif j >= n:
             cut = (i * win + int(tail * sr), len(a))
+        elif (j - i) * .01 >= min_pause and ratio is not None:
+            length = (j - i) * .01
+            target = min(max_pause or length, min_pause + (length - min_pause) * ratio)
+            half = int((length - target) / 2 * sr)  # take it out of the middle, keeping both edges
+            mid = (i * win + j * win) // 2
+            cut = (mid - half, mid + half)
         elif (j - i) * .01 >= min_pause:
             cut = (i * win + int(keep * sr), j * win - int(keep * sr))
         else:
@@ -416,7 +424,8 @@ def make_narration_b5(ep, ep_dir, cfg, log=print, voice_file=None):
         write_wav(tmp, raw, sr)
         a = _decode(tmp)
         os.remove(tmp)
-    a = trim_pauses(a, 48000, min_pause=b5.get("min_pause", .25), keep=b5.get("keep_pause", .09))
+    a = trim_pauses(a, 48000, min_pause=b5.get("min_pause", .25), keep=b5.get("keep_pause", .09),
+                    ratio=b5.get("pause_ratio"), max_pause=b5.get("max_pause"))
     peak = float(np.max(np.abs(a))) or 1.0
     a = a * (0.89 / peak)
     import subprocess
