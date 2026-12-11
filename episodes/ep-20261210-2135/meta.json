@@ -1,6 +1,6 @@
 {
  "id": "ep-20261210-2135",
- "status": "approved",
+ "status": "published",
  "created": "2026-12-10T21:34:22Z",
  "written_by": "owner-test",
  "topic": "Una abolladura en el borde de ataque de un álabe del fan",
@@ -11,5 +11,17 @@
  "rendered": "2026-12-10T21:34:22Z",
  "note": "Prueba: vídeo B5 sin música subido por Numan (b5/examples/despega).",
  "notified": "2026-12-10T21:39:36Z",
- "approved_at": "2026-12-10T21:40:49Z"
+ "approved_at": "2026-12-10T21:40:49Z",
+ "published": {
+  "youtube": {
+   "id": "4fIhLiVZfTI",
+   "url": "https://youtube.com/shorts/4fIhLiVZfTI",
+   "privacy": "public"
+  },
+  "instagram": {
+   "id": "17901203847418638",
+   "url": "https://www.instagram.com/reel/Dgy5lR7hzy5/"
+  }
+ },
+ "published_at": "2026-12-11T04:44:59Z"
 }
