@@ -1,9 +1,15 @@
 {
  "id": "ep-20261211-0902",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-11T09:02:31Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t014",
  "topic": "Japan Airlines 123 (1985): una reparación mal hecha en el mamparo trasero",
- "title": "¿Puede una reparación fallar siete años después?"
+ "title": "¿Puede una reparación fallar siete años después?",
+ "build_started": "2026-12-11T09:04:48Z",
+ "format": "caso_real",
+ "flags": [],
+ "seconds": 33.8,
+ "rendered": "2026-12-11T09:09:38Z",
+ "notified": "2026-12-11T09:09:45Z"
 }

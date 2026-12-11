@@ -1,0 +1,545 @@
+{
+ "duration": 33.05,
+ "words": [
+  {
+   "text": "¿Puede",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "text": "una",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "text": "reparación",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.9
+  },
+  {
+   "text": "fallar",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.28
+  },
+  {
+   "text": "siete",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.5
+  },
+  {
+   "text": "años",
+   "line": 0,
+   "start": 1.5,
+   "end": 1.76
+  },
+  {
+   "text": "después?",
+   "line": 0,
+   "start": 1.76,
+   "end": 2.14
+  },
+  {
+   "text": "En",
+   "line": 1,
+   "start": 2.5,
+   "end": 2.854
+  },
+  {
+   "text": "1978,",
+   "line": 1,
+   "start": 2.854,
+   "end": 3.738
+  },
+  {
+   "text": "este",
+   "line": 1,
+   "start": 3.738,
+   "end": 4.091
+  },
+  {
+   "text": "747",
+   "line": 1,
+   "start": 4.091,
+   "end": 4.798
+  },
+  {
+   "text": "golpeó",
+   "line": 1,
+   "start": 4.798,
+   "end": 5.152
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 5.152,
+   "end": 5.506
+  },
+  {
+   "text": "pista",
+   "line": 1,
+   "start": 5.506,
+   "end": 5.859
+  },
+  {
+   "text": "con",
+   "line": 1,
+   "start": 5.859,
+   "end": 6.213
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 6.213,
+   "end": 6.566
+  },
+  {
+   "text": "cola.",
+   "line": 1,
+   "start": 6.566,
+   "end": 6.92
+  },
+  {
+   "text": "Se",
+   "line": 2,
+   "start": 7.22,
+   "end": 7.38
+  },
+  {
+   "text": "reparó",
+   "line": 2,
+   "start": 7.38,
+   "end": 7.76
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 7.76,
+   "end": 7.86
+  },
+  {
+   "text": "mamparo",
+   "line": 2,
+   "start": 7.86,
+   "end": 8.24
+  },
+  {
+   "text": "trasero,",
+   "line": 2,
+   "start": 8.24,
+   "end": 8.72
+  },
+  {
+   "text": "que",
+   "line": 2,
+   "start": 8.96,
+   "end": 9.04
+  },
+  {
+   "text": "cierra",
+   "line": 2,
+   "start": 9.04,
+   "end": 9.3
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 9.3,
+   "end": 9.46
+  },
+  {
+   "text": "cabina.",
+   "line": 2,
+   "start": 9.46,
+   "end": 9.78
+  },
+  {
+   "text": "La",
+   "line": 3,
+   "start": 10.1,
+   "end": 10.18
+  },
+  {
+   "text": "unión",
+   "line": 3,
+   "start": 10.18,
+   "end": 10.38
+  },
+  {
+   "text": "pedía",
+   "line": 3,
+   "start": 10.38,
+   "end": 10.72
+  },
+  {
+   "text": "dos",
+   "line": 3,
+   "start": 10.72,
+   "end": 10.94
+  },
+  {
+   "text": "filas",
+   "line": 3,
+   "start": 10.94,
+   "end": 11.2
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 11.2,
+   "end": 11.32
+  },
+  {
+   "text": "remaches.",
+   "line": 3,
+   "start": 11.32,
+   "end": 11.7
+  },
+  {
+   "text": "Quedó",
+   "line": 3,
+   "start": 12.12,
+   "end": 12.3
+  },
+  {
+   "text": "una",
+   "line": 3,
+   "start": 12.3,
+   "end": 12.44
+  },
+  {
+   "text": "sola.",
+   "line": 3,
+   "start": 12.44,
+   "end": 12.72
+  },
+  {
+   "text": "El",
+   "line": 4,
+   "start": 13.0,
+   "end": 13.14
+  },
+  {
+   "text": "sellador",
+   "line": 4,
+   "start": 13.14,
+   "end": 13.48
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 13.48,
+   "end": 13.64
+  },
+  {
+   "text": "tapaba:",
+   "line": 4,
+   "start": 13.64,
+   "end": 14.0
+  },
+  {
+   "text": "parecía",
+   "line": 4,
+   "start": 14.26,
+   "end": 14.62
+  },
+  {
+   "text": "bien",
+   "line": 4,
+   "start": 14.62,
+   "end": 14.86
+  },
+  {
+   "text": "hecha.",
+   "line": 4,
+   "start": 14.86,
+   "end": 15.12
+  },
+  {
+   "text": "Vuelo",
+   "line": 5,
+   "start": 15.5,
+   "end": 15.72
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 15.72,
+   "end": 15.78
+  },
+  {
+   "text": "vuelo,",
+   "line": 5,
+   "start": 15.78,
+   "end": 16.08
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 16.36,
+   "end": 16.46
+  },
+  {
+   "text": "presión",
+   "line": 5,
+   "start": 16.46,
+   "end": 16.8
+  },
+  {
+   "text": "abrió",
+   "line": 5,
+   "start": 16.8,
+   "end": 17.06
+  },
+  {
+   "text": "grietas",
+   "line": 5,
+   "start": 17.06,
+   "end": 17.46
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 17.46,
+   "end": 17.64
+  },
+  {
+   "text": "esa",
+   "line": 5,
+   "start": 17.64,
+   "end": 17.82
+  },
+  {
+   "text": "fila.",
+   "line": 5,
+   "start": 17.82,
+   "end": 18.22
+  },
+  {
+   "text": "En",
+   "line": 6,
+   "start": 18.44,
+   "end": 18.735
+  },
+  {
+   "text": "1985",
+   "line": 6,
+   "start": 18.735,
+   "end": 19.474
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 19.474,
+   "end": 19.77
+  },
+  {
+   "text": "mamparo",
+   "line": 6,
+   "start": 19.77,
+   "end": 20.065
+  },
+  {
+   "text": "reventó",
+   "line": 6,
+   "start": 20.065,
+   "end": 20.361
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 20.361,
+   "end": 20.656
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 20.656,
+   "end": 20.952
+  },
+  {
+   "text": "aire",
+   "line": 6,
+   "start": 20.952,
+   "end": 21.247
+  },
+  {
+   "text": "arrancó",
+   "line": 6,
+   "start": 21.247,
+   "end": 21.543
+  },
+  {
+   "text": "gran",
+   "line": 6,
+   "start": 21.543,
+   "end": 21.838
+  },
+  {
+   "text": "parte",
+   "line": 6,
+   "start": 21.838,
+   "end": 22.134
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 22.134,
+   "end": 22.429
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 22.429,
+   "end": 22.725
+  },
+  {
+   "text": "cola.",
+   "line": 6,
+   "start": 22.725,
+   "end": 23.02
+  },
+  {
+   "text": "Sin",
+   "line": 7,
+   "start": 23.28,
+   "end": 23.745
+  },
+  {
+   "text": "hidráulica,",
+   "line": 7,
+   "start": 23.745,
+   "end": 24.21
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 24.21,
+   "end": 24.674
+  },
+  {
+   "text": "estrelló",
+   "line": 7,
+   "start": 24.674,
+   "end": 25.139
+  },
+  {
+   "text": "32",
+   "line": 7,
+   "start": 25.139,
+   "end": 25.836
+  },
+  {
+   "text": "minutos",
+   "line": 7,
+   "start": 25.836,
+   "end": 26.301
+  },
+  {
+   "text": "después.",
+   "line": 7,
+   "start": 26.301,
+   "end": 26.766
+  },
+  {
+   "text": "Murieron",
+   "line": 7,
+   "start": 26.766,
+   "end": 27.23
+  },
+  {
+   "text": "520",
+   "line": 7,
+   "start": 27.23,
+   "end": 27.695
+  },
+  {
+   "text": "personas.",
+   "line": 7,
+   "start": 27.695,
+   "end": 28.16
+  },
+  {
+   "text": "La",
+   "line": 8,
+   "start": 28.16,
+   "end": 28.72
+  },
+  {
+   "text": "lección:",
+   "line": 8,
+   "start": 28.72,
+   "end": 29.18
+  },
+  {
+   "text": "reparar",
+   "line": 8,
+   "start": 29.42,
+   "end": 29.9
+  },
+  {
+   "text": "exactamente",
+   "line": 8,
+   "start": 29.9,
+   "end": 30.32
+  },
+  {
+   "text": "como",
+   "line": 8,
+   "start": 30.32,
+   "end": 30.76
+  },
+  {
+   "text": "se",
+   "line": 8,
+   "start": 30.76,
+   "end": 30.92
+  },
+  {
+   "text": "aprobó.",
+   "line": 8,
+   "start": 30.92,
+   "end": 31.28
+  },
+  {
+   "text": "Sigue",
+   "line": 9,
+   "start": 31.44,
+   "end": 31.76
+  },
+  {
+   "text": "para",
+   "line": 9,
+   "start": 31.76,
+   "end": 32.0
+  },
+  {
+   "text": "el",
+   "line": 9,
+   "start": 32.0,
+   "end": 32.12
+  },
+  {
+   "text": "dato",
+   "line": 9,
+   "start": 32.12,
+   "end": 32.32
+  },
+  {
+   "text": "de",
+   "line": 9,
+   "start": 32.32,
+   "end": 32.46
+  },
+  {
+   "text": "mañana.",
+   "line": 9,
+   "start": 32.46,
+   "end": 32.66
+  }
+ ]
+}

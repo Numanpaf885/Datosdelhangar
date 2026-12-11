@@ -1,0 +1,7 @@
+**¿Puede una reparación fallar siete años después?**
+
+El 12 de agosto de 1985, el Boeing 747SR del vuelo 123 de Japan Air Lines (de Haneda, Tokio, a Osaka) sufrió la rotura del mamparo de presión trasero cerca de 24 000 pies, unos 12 minutos después de despegar. El aire de la cabina llenó la parte trasera del fuselaje, que no está hecha para aguantar esa presión: se desprendió gran parte del estabilizador vertical y se perdieron los cuatro sistemas hidráulicos. El avión chocó contra las montañas de Gunma 32 minutos después; de las 524 personas a bordo murieron 520 y sobrevivieron 4. El origen estaba en una reparación de 1978, tras un golpe de cola al aterrizar en Osaka: en una unión del mamparo, la carga quedó en una sola fila de remaches en vez de las dos del plano de reparación, y el sellador hacía que pareciera correcta. La comisión investigadora estimó que la reparación quedó con un 70 % de la resistencia de una reparación bien hecha.
+
+Simplificado para el video: se cambió la mitad inferior del mamparo; la reparación la hizo un equipo de Boeing contratado por la aerolínea y la desviación afectaba a una parte de la unión entre las dos mitades. Las grietas de fatiga tampoco se encontraron en las inspecciones posteriores. Toda reparación estructural sigue los datos aprobados y el manual de reparaciones del avión.
+Fuentes: Aircraft Accident Investigation Commission de Japón, informe final de 1987, resumido por la FAA (Lessons Learned, JA8119); SKYbrary, B741 en route, Gunma Japan 1985.
+

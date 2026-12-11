@@ -1,9 +1,15 @@
 {
  "id": "ep-20261211-0903",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-11T09:02:38Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t015",
  "topic": "Cómo se prueba en tierra la turbina de aire de impacto (RAT)",
- "title": "¿Cómo se prueba algo que solo sale en una emergencia?"
+ "title": "¿Cómo se prueba algo que solo sale en una emergencia?",
+ "build_started": "2026-12-11T09:09:45Z",
+ "format": "asi_se_hace",
+ "flags": [],
+ "seconds": 26.6,
+ "rendered": "2026-12-11T09:13:32Z",
+ "notified": "2026-12-11T09:13:38Z"
 }
