@@ -1,6 +1,6 @@
 {
  "id": "ep-20261211-0933",
- "status": "pending",
+ "status": "approved",
  "created": "2026-12-11T09:33:10Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t056",
@@ -11,5 +11,6 @@
  "flags": [],
  "seconds": 20.8,
  "rendered": "2026-12-11T09:47:58Z",
- "notified": "2026-12-11T09:48:06Z"
+ "notified": "2026-12-11T09:48:06Z",
+ "approved_at": "2026-12-11T09:54:47Z"
 }
