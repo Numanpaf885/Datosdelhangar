@@ -1,11 +1,17 @@
 {
  "id": "ep-20261211-2315",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-11T23:15:52Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t056",
  "topic": "¿Para qué sirve el agujerito de la ventanilla del avión?",
  "title": "Khidki ke is chhote se surakh ka kya kaam hai?",
  "channel": "ur",
- "source_episode": "ep-20261211-0927"
+ "source_episode": "ep-20261211-0927",
+ "build_started": "2026-12-11T23:17:12Z",
+ "format": "pieza_pequena",
+ "flags": [],
+ "seconds": 32.5,
+ "rendered": "2026-12-11T23:22:04Z",
+ "notified": "2026-12-11T23:22:11Z"
 }
