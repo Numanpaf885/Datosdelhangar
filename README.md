@@ -6,6 +6,8 @@
 
 Every day this repository makes **two 45–60 s vertical videos** in neutral Spanish about aircraft maintenance, sends them to your **WhatsApp** for approval, and publishes the ones you approve on **YouTube Shorts** and **Instagram Reels**. TikTok is posted by you from your phone: the bot sends you the file and the caption.
 
+It also makes an **Urdu/Hindi version of each video** for a second channel (Urdu voice, captions in Roman Urdu, the same animation): see [Second channel: Urdu/Hindi](#second-channel-urduhindi).
+
 ```
  10:55 Madrid               ~11:30–12:30            WhatsApp               18:07 / 00:07 UTC
 ┌───────────────────┐   ┌──────────────────┐   ┌──────────────┐   ┌──────────────────────────┐
@@ -31,6 +33,7 @@ The push of new `episodes/*/episode.json` files is what starts the **Produce vid
 |---|---|
 | Writing and fact-checking (Claude scheduled task) | included in your Claude Pro plan |
 | Voice, animation, GitHub Actions, Vercel, WhatsApp test number | $0 |
+| Second channel (Urdu/Hindi): same free tiers | $0 (both channels use about 70,000 of Azure's 500,000 free characters, and about 360 of WhatsApp's 1,000 free messages a month) |
 | Claude API (only if you add `ANTHROPIC_API_KEY` for manual one-off topics) | optional, pay per use |
 
 GitHub Actions: a B5 video takes about 3–5 minutes (voice + render), well inside the free minutes.
@@ -113,9 +116,26 @@ Nothing to set up. After publishing, the bot sends you the full-quality video as
 
 ---
 
+## Second channel: Urdu/Hindi
+
+What happens every day once the Spanish scripts are pushed:
+- The daily Claude task translates each of the two Spanish videos (`prompts/translate-ur.md`): the voice text in Urdu script, the captions and stage texts in **Roman Urdu**, aviation words in English as people say them. The animation (`stage.cjs`) is reused as it is: each line's word `map` moves every animation moment onto the matching Urdu word, and `labels` translates the stage texts. Example: `b5/examples/ventanilla-ur/`.
+- GitHub records it with Azure's Urdu voice **ur-PK-AsadNeural** (same free Azure key) and sends it to your WhatsApp marked **🇵🇰 Canal Urdu**.
+- Approved Urdu videos go out at **07:07 and 14:07 UTC** (12:07 / 19:07 in Pakistan, 12:37 / 19:37 in India), one per slot, at least 4 h apart. The Spanish slots don't change.
+- Until the Urdu channel's keys exist, approved Urdu videos simply wait (WhatsApp tells you which keys are missing). Nothing can go out on the wrong channel: the Urdu channel never uses the Spanish channel's login or account id.
+
+Settings in `config.yaml → channels.ur`: `name` (put the name you give the channel), `enabled: false` to pause it, the voice (`hi-IN-MadhurNeural` for a Hindi voice; the daily task then writes the voice text in Hindi script), `publish_slots_utc` (change the crons in `.github/workflows/publish.yml` to match), `follow_line`.
+
+### Keys for the Urdu channel
+They go in GitHub → Settings → Secrets and variables → Actions, like the others.
+1. **YouTube.** Create the channel (another Google account, or a second channel on a Brand Account). Use the **same** Google Cloud project and OAuth client as Datos del Hangar: run `python setup/youtube_auth.py client_secret.json` again (or the OAuth Playground route in step 3.5) and, when Google asks, log in with **the Urdu channel**. Save the refresh token as **`YT_REFRESH_TOKEN_UR`**. `YT_CLIENT_ID` and `YT_CLIENT_SECRET` are shared (add `YT_CLIENT_ID_UR` / `YT_CLIENT_SECRET_UR` only if you use another project).
+2. **Instagram.** Create the account, switch it to **Professional → Creator** and link it to a Facebook Page (a new Page for this channel). Business settings → System users → your system user → **Assign assets**: the new Instagram account and its Page, full control. Then run **Actions → Check keys**: under *Instagram* it lists every account the token can publish to; save the Urdu account's id as **`IG_USER_ID_UR`**. If the new account isn't listed, generate the system-user token again (step 4.3) and update `IG_TOKEN` (one token serves both accounts; `IG_TOKEN_UR` only if you want a separate one).
+3. **TikTok.** Create the account; the bot sends you each Urdu video and its caption to post, like the Spanish ones.
+4. Run **Actions → Check keys** again: the section *Urdu/Hindi channel* should say OK for YouTube and Instagram.
+
 ## Daily use
 - **WhatsApp:** tap ✅ to approve or ❌ to skip. Approved videos go out at the next slot; you can approve several in advance.
-- **Publish right now:** Actions → *Approve and publish* → Run workflow → action `publish`, episode id (or set `publish.mode: immediate` in `config.yaml`).
+- **Publish right now:** Actions → *Approve and publish* → Run workflow → action `publish`, episode id (or set `publish.mode: immediate` in `config.yaml`). Without an episode id, `publish_next` takes the oldest approved video of the channel you choose (`es` or `ur`).
 - **Make one about a specific topic:** add it as the next `todo` row in `topics.csv` (the daily task takes rows in order), or ask Claude in a chat to write it following `prompts/daily-task.md` for that topic. With `ANTHROPIC_API_KEY` you can also use Actions → *Produce video* → Run workflow → topic.
 - **Topics:** edit `topics.csv` (status `todo` = waiting). Keep 20+ waiting. You can ask Claude to add rows in the same format.
 - **Music:** off by default (`config.yaml → video.music: none`): voice + sound effects only. `soft` puts `b5/assets/music/` under the voice; then add its credit to the captions (see `b5/assets/CREDITS.md`).
@@ -125,10 +145,10 @@ Nothing to set up. After publishing, the bot sends you the full-quality video as
 ```
 config.yaml              all settings
 topics.csv               topic list (status: todo / used)
-prompts/                 daily-task.md (the scheduled task), writer, b5-stage (animation) and fact-checker instructions
+prompts/                 daily-task.md (the scheduled task), writer, b5-stage (animation), translate-ur (Urdu/Hindi version) and fact-checker instructions
 hangar/script.py         topic → Claude → fact-check → episode.json
 hangar/voice.py          narration: B5 one take + pause cutting + word timings (Azure Alvaro)
-b5/                      B5 renderer (Node): engine/, assets/ (presenter, fonts, sfx, music), examples/despega
+b5/                      B5 renderer (Node): engine/, assets/ (presenter, fonts, sfx, music), examples/despega, examples/ventanilla-ur
 hangar/render/           scenes, illustrations, subtitles, video
 hangar/whatsapp.py       approval and result messages
 hangar/publish/          YouTube and Instagram uploads
@@ -149,7 +169,10 @@ python -m hangar build <id> [--voice-file x.mp3]   # voice + render one queued s
 python -m hangar produce                 # all-in-one with the Claude API (needs ANTHROPIC_API_KEY)
 python -m hangar stills sample-descargadores 2 10 30   # check frames without rendering everything
 python -m hangar render sample-descargadores
-python -m hangar status
+python -m hangar status                  # every episode, its channel and status
+python -m hangar channels                # channels, voices, publishing slots, missing keys
+node b5/render.cjs ep --translate-report # Urdu/Hindi version: stage texts without a translation, anchor problems
+python3 tests/test_rules.py && python3 tests/test_channels.py && node tests/test_words.cjs
 ```
 
 ## Troubleshooting

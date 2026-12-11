@@ -1,0 +1,119 @@
+"""Plain-assert checks for the second channel (Urdu/Hindi). Run: python3 tests/test_channels.py"""
+import datetime as dt
+import json
+import os
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+import hangar.__main__ as main_mod  # noqa: E402
+from hangar import config, script  # noqa: E402
+
+UTC = dt.timezone.utc
+EXAMPLE = os.path.join(ROOT, "b5", "examples", "ventanilla-ur", "episode.json")
+
+
+def example():
+    with open(EXAMPLE, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def test_channel_config():
+    cfg = config.load()
+    es, ur = config.channel(cfg, "es"), config.channel(cfg, "ur")
+    assert es["voice"]["azure"]["voice"] == "es-ES-AlvaroNeural"
+    assert ur["voice"]["azure"]["voice"].startswith(("ur-", "hi-"))
+    assert ur["voice"]["b5"] == es["voice"]["b5"]                     # not overridden: inherited
+    assert es["channel"]["secrets_suffix"] == "" and ur["channel"]["secrets_suffix"] == "_UR"
+    assert config.voice_language(ur["voice"]) in ("ur", "hi") and config.voice_language(es["voice"]) == "es"
+    assert set(es["channel"]["publish_slots_utc"]).isdisjoint(ur["channel"]["publish_slots_utc"])
+
+
+def test_secrets_never_cross_channels():
+    cfg = config.channel(config.load(), "ur")
+    saved = dict(os.environ)
+    try:
+        for k in list(os.environ):
+            if k.startswith(("YT_", "IG_")):
+                del os.environ[k]
+        os.environ.update(YT_CLIENT_ID="cid", YT_CLIENT_SECRET="sec", YT_REFRESH_TOKEN="spanish-login",
+                          IG_TOKEN="EAAtoken", IG_USER_ID="111", IG_USER_ID_UR="")
+        assert config.secret("YT_REFRESH_TOKEN", cfg) is None             # never the Spanish channel's login
+        assert config.secret("IG_USER_ID", cfg) is None
+        assert config.secret("YT_CLIENT_ID", cfg, shared=True) == "cid"  # the OAuth client is shared
+        assert config.ready_platforms(cfg) == []
+        assert set(config.missing_secrets(cfg)) == {"YT_REFRESH_TOKEN_UR", "IG_USER_ID_UR"}
+        os.environ["YT_REFRESH_TOKEN_UR"] = "urdu-login"
+        assert config.ready_platforms(cfg) == ["youtube"]
+        es = config.channel(config.load(), "es")
+        assert config.secret("YT_REFRESH_TOKEN", es) == "spanish-login" and config.ready_platforms(es)
+    finally:
+        os.environ.clear()
+        os.environ.update(saved)
+
+
+def test_translated_script_rules():
+    ep = example()
+    assert script.problems_b5(ep) == [], script.problems_b5(ep)
+    bad = example()
+    bad["lines"][1]["say"] = "Khidki mein aksar teen panel hote hain."         # Latin letters for the voice
+    bad["lines"][2]["map"] = [0, 1]                                         # wrong length
+    bad["lines"][3]["text"] = "Surākh beech wale panel mein hota hai."       # not plain Latin
+    bad["lines"][-1]["text"] = "Follow karein."                             # not the channel's follow line
+    probs = " | ".join(script.problems_b5(bad))
+    for needle in ("line 2: 'say' must be written", "line 3: 'map'", "line 4: 'text' must be Roman Urdu", "last line"):
+        assert needle in probs, (needle, probs)
+    del bad["lines"][0]["src"]
+    assert "line 1: 'src'" in " | ".join(script.problems_b5(bad))
+
+
+def test_slots():
+    cfg = config.load()
+    assert main_mod.slot_channels(cfg, "7 18 * * *") == ["es"]
+    assert main_mod.slot_channels(cfg, "7 7 * * *") == ["ur"]
+    late = dt.datetime(2026, 12, 12, 14, 50, tzinfo=UTC)                   # GitHub started 43 min late
+    assert main_mod.slot_channels(cfg, None, now_utc=late) == ["ur"]
+    assert main_mod.slot_channels(cfg, None, now_utc=dt.datetime(2026, 12, 12, 0, 20, tzinfo=UTC)) == ["es"]
+    assert main_mod.slot_channels(cfg, None, now_utc=dt.datetime(2026, 12, 12, 10, 0, tzinfo=UTC)) == []
+
+
+def test_queue_per_channel():
+    saved = main_mod.EP
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            def put(eid, **m):
+                os.makedirs(os.path.join(tmp, eid))
+                with open(os.path.join(tmp, eid, "meta.json"), "w", encoding="utf-8") as f:
+                    json.dump(m, f)
+            put("ep-20261211-1000", status="published", published_at="2026-12-11T10:00:00Z")   # Spanish (no field)
+            put("ep-20261211-1001", status="approved", approved_at="2026-12-11T09:00:00Z", channel="ur")
+            put("ep-20261211-1002", status="approved", approved_at="2026-12-11T09:30:00Z")
+            main_mod.EP = tmp
+            assert main_mod.next_approved("es") == "ep-20261211-1002"
+            assert main_mod.next_approved("ur") == "ep-20261211-1001"
+            noon = dt.datetime(2026, 12, 11, 12, 0, tzinfo=UTC)
+            assert main_mod.too_soon(skip="ep-20261211-1002", now_utc=noon)          # Spanish posted 2 h ago
+            assert main_mod.too_soon(skip="ep-20261211-1001", now_utc=noon) is None  # Urdu channel: free
+        finally:
+            main_mod.EP = saved
+
+
+def test_alignment_helpers():
+    from hangar.voice import _fuzzy_pairs, _norm, _spread_gaps
+    A = ["".join(_norm(w, "ur")) for w in "کھڑکی کے اس چھوٹے سے سوراخ".split()]
+    B = ["".join(_norm(w, "ur")) for w in "کیرکی کس چھوٹی سی سوراخ".split()]   # misheard + merged, as Whisper does
+    p = _fuzzy_pairs(A, B)
+    assert sorted(p) == list(range(6)), p                       # every script word got a time (merge used)
+    assert p[0][0] == 0 and p[3] == (2, 2, 0.0, 1.0) and p[5] == (4, 4, 0.0, 1.0), p
+    assert all(p[i] <= p[j] for i in p for j in p if i < j)
+    t = _spread_gaps([(0.0, .5), None, None, (1.5, 2.0)], [2, 2, 2, 2], 3.0)
+    assert t[1] == (.5, 1.0) and t[2] == (1.0, 1.5)
+
+
+if __name__ == "__main__":
+    for name, fn in list(globals().items()):
+        if name.startswith("test_"):
+            fn()
+    print("ok")

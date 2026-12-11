@@ -1,0 +1,243 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "claims": [
+  {
+   "claim": "Las ventanillas de cabina suelen tener tres paneles de acrílico; el interior (scratch pane) solo protege al siguiente.",
+   "source": "Slate, Mark Vanhoenacker, 29-5-2015 ('three panes, typically made of acrylic materials'; the inner one is there 'merely to protect the next one')"
+  },
+  {
+   "claim": "Las ventanillas de cabina tienen dos paneles estructurales, uno principal y otro fail-safe, separados por una cámara de aire; normalmente el fail-safe no recibe carga salvo que falle el principal.",
+   "source": "FAA AC 25.775-1, sección 6 ('two structural panes (a main load bearing pane and a fail-safe pane)'; 'the fail-safe pane is not loaded unless the main pane has failed')"
+  },
+  {
+   "claim": "Los paneles deben soportar la presión de cabina máxima tras cualquier fallo único de la instalación.",
+   "source": "14 CFR 25.775(d)"
+  },
+  {
+   "claim": "El agujerito (breather hole o bleed hole) está en el panel del medio, cerca de la parte de abajo, e iguala la presión del hueco entre paneles con la de la cabina, de modo que en vuelo la presión se aplica solo al panel exterior; si este falla, el del medio toma la carga.",
+   "source": "Slate, Mark Vanhoenacker, 2015, citando a Marlowe Moncur, director de tecnología de GKN Aerospace (fabricante de ventanillas de cabina)"
+  },
+  {
+   "claim": "El agujero deja salir la humedad de la cámara de aire y evita que se forme la mayor parte del vaho o la escarcha.",
+   "source": "Slate, 2015, citando a Bret Jensen, de Boeing Commercial Airplanes"
+  }
+ ],
+ "sources": [
+  "FAA AC 25.775-1, Windows and Windshields (2003)",
+  "14 CFR 25.775, Windshields and windows",
+  "Slate: Why Do Airplane Windows Have Tiny Holes? (Mark Vanhoenacker, 2015)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 25.775-1, Windows and Windshields",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_775-1.pdf"
+   },
+   {
+    "title": "14 CFR 25.775 Windshields and windows (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.775"
+   },
+   {
+    "title": "Slate: Why Do Airplane Windows Have Tiny Holes? (Mark Vanhoenacker, 2015)",
+    "url": "https://slate.com/human-interest/2015/05/whats-that-thing-why-are-there-holes-in-airplane-windows.html"
+   },
+   {
+    "title": "Fortune: Here's the perfectly logical reason airplane windows have holes (2015)",
+    "url": "https://fortune.com/2015/06/01/airplane-window-holes/"
+   },
+   {
+    "title": "FAA AD 2022-16-01, Embraer passenger windows: fail-safe if the outer pane fails",
+    "url": "https://downloads.regulations.gov/FAA-2022-0976-0001/content.htm"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261211-0927",
+ "topic": "Hawai jahaz ki khidki mein chhota sa surakh kyun hota hai?",
+ "title": "Khidki ke is chhote se surakh ka kya kaam hai?",
+ "lines": [
+  {
+   "src": "¿Para qué sirve este agujerito de la ventanilla?",
+   "text": "Khidki ke is chhote se surakh ka kya kaam hai?",
+   "say": "کھڑکی کے اس چھوٹے سے سوراخ کا کیا کام ہے؟",
+   "map": [
+    7,
+    7,
+    8,
+    2,
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "src": "La ventanilla suele tener tres paneles de acrílico.",
+   "text": "Khidki mein aksar teen acrylic panel hote hain.",
+   "say": "کھڑکی میں اکثر تین ایکریلک پینل ہوتے ہیں۔",
+   "map": [
+    0,
+    0,
+    2,
+    6,
+    3,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "El de dentro solo protege a los otros de rayones.",
+   "text": "Andar wala panel sirf baaki dono ko scratch se bachata hai.",
+   "say": "اندر والا پینل صرف باقی دونوں کو اسکریچ سے بچاتا ہے۔",
+   "map": [
+    2,
+    1,
+    0,
+    3,
+    9,
+    6,
+    5,
+    4,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "El agujerito está en el panel del medio.",
+   "text": "Surakh beech wale panel mein hota hai.",
+   "say": "سوراخ بیچ والے پینل میں ہوتا ہے۔",
+   "map": [
+    0,
+    0,
+    5,
+    4,
+    3,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "src": "Deja pasar el aire, y la presión empuja solo al panel exterior.",
+   "text": "Is se hawa guzarti hai, aur pressure sirf bahar wale panel par padta hai.",
+   "say": "اس سے ہوا گزرتی ہے، اور پریشر صرف باہر والے پینل پر پڑتا ہے۔",
+   "map": [
+    3,
+    3,
+    2,
+    2,
+    5,
+    6,
+    6,
+    12,
+    7,
+    11,
+    10,
+    8
+   ]
+  },
+  {
+   "src": "Si el exterior se rompiera, el del medio resiste solo.",
+   "text": "Agar bahar wala toot jaye, to beech wala akela sambhal leta hai.",
+   "say": "اگر باہر والا ٹوٹ جائے، تو بیچ والا اکیلا سنبھال لیتا ہے۔",
+   "map": [
+    0,
+    1,
+    1,
+    3,
+    3,
+    6,
+    7,
+    6,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Y deja salir la humedad, así la ventanilla se empaña menos.",
+   "text": "Aur nami bahar nikal jaati hai, is liye khidki kam dhundhli hoti hai.",
+   "say": "اور نمی باہر نکل جاتی ہے، اس لیے کھڑکی کم دھندلی ہوتی ہے۔",
+   "map": [
+    0,
+    3,
+    3,
+    1,
+    1,
+    6,
+    8,
+    8,
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "src": "Un agujero diminuto para tener siempre un panel de reserva.",
+   "text": "Ek chhota sa surakh, taake hamesha ek reserve panel rahe.",
+   "say": "ایک چھوٹا سا سوراخ، تاکہ ہمیشہ ایک ریزرو پینل رہے۔",
+   "map": [
+    0,
+    3,
+    1,
+    4,
+    9,
+    5,
+    6,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "کل کے نئے فیکٹ کے لیے فالو کریں۔",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿PARA QUÉ": "KYUN HAI",
+  "ESTE AGUJERO?": "YEH SURAKH?",
+  "TRES": "TEEN",
+  "PANELES": "PANEL",
+  "EL AGUJERO,": "SURAKH,",
+  "EN EL MEDIO": "BEECH MEIN",
+  "EMPUJA": "PRESSURE",
+  "EL EXTERIOR": "BAHAR PAR",
+  "PANEL DE": "HAMESHA",
+  "RESERVA": "RESERVE",
+  "MENOS": "KAM",
+  "EMPAÑADO": "DHUNDH",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "FUERA": "BAHAR",
+  "CABINA": "CABIN",
+  "EXTERIOR": "BAHRI",
+  "MEDIO": "BEECH",
+  "INTERIOR": "ANDAR"
+ },
+ "captions": {
+  "youtube_title": "Hawai jahaz ki khidki mein chhota sa surakh kyun hota hai? ✈️",
+  "description": "Jahaz ki khidki mein aam tor par teen acrylic panel hote hain. Andar wala, jise aap chhoote hain, sirf baaki dono ko scratch se bachata hai. Bahar wala panel cabin ka pressure uthata hai, aur beech wala reserve hai: agar bahar wala fail ho jaye to woh akela sambhal leta hai. Chhota sa surakh (breather hole) beech wale panel mein hota hai: yeh panelon ke beech ka pressure cabin jaisa rakhta hai, taake zor bahar wale panel par pade, aur nami bahar nikalta hai, is liye khidki kam dhundhli hoti hai.\n\nVideo ke liye simple kiya gaya: har jahaz ka design alag hota hai; panel aur unki limits manufacturer tay karta hai. Hamesha jahaz ka manual follow hota hai.\nSources: FAA AC 25.775-1; 14 CFR 25.775; Slate, \"Why Do Airplane Windows Have Tiny Holes?\" (2015).",
+  "instagram": "Jahaz ki khidki mein yeh chhota sa surakh kyun hota hai? ✈️\n\n🪟 Khidki mein teen acrylic panel hote hain\n🛡️ Andar wala sirf scratch se bachata hai\n🕳️ Surakh beech wale panel mein hota hai\n💨 Pressure sirf bahar wale panel par padta hai\n🔁 Bahar wala toote to beech wala sambhal leta hai\n💧 Nami nikal jaati hai: khidki kam dhundhli\n\nAapne yeh surakh kabhi dekha hai? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ka apna design hai; manual hamesha pehle.\nSources: FAA AC 25.775-1, 14 CFR 25.775, Slate.\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Jahaz ki khidki mein chhota sa surakh kyun hota hai? Hamesha ek reserve panel ke liye ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ }
+}

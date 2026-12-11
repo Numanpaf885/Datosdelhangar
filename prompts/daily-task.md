@@ -43,10 +43,17 @@ Work unattended: do not ask questions, make the reasonable choice and say what y
 - `git push` (if it is rejected, `git pull --rebase` and push again).
 - The push starts the GitHub Actions workflow "Produce video", which records the voice, builds both videos (a few minutes each) and sends them to WhatsApp.
 
+## 8. Urdu/Hindi versions (second channel)
+Only after the Spanish push above, so a problem here never holds up the Spanish videos.
+- Run `python -m hangar channels`. If `ur` is missing or `"enabled": false`, skip this step.
+- Read `prompts/translate-ur.md` completely and follow it for each of today's two Spanish episodes (the ids `hangar add` printed in step 6), using the same topic id.
+- `git add episodes`, `git commit -m "Urdu: <title 1> / <title 2>"`, `git push` (if rejected, `git pull --rebase` and push again). The push builds them the same way and sends them to WhatsApp, marked with the channel.
+- If one translation keeps failing its checks, leave it out and say so in the summary.
+
 ## Rules
-- Only change `topics.csv` and add new folders under `episodes/` (via `hangar add`). Never edit code, workflows, `config.yaml`, `b5/` or other episodes. Helper drawings go inside that episode's stage.cjs.
+- Only change `topics.csv` and add new folders under `episodes/` (via `hangar add`). Never edit code, workflows, `config.yaml`, `b5/` or other episodes. Helper drawings go inside that episode's stage.cjs (the Urdu/Hindi versions copy it unchanged).
 - Never write keys, tokens or phone numbers anywhere.
 - If something blocks you (no topics, the repo can't be reached, a check keeps failing), stop and explain it in the final summary.
 
 ## Final summary
-End with: the two titles, their episode ids, the format of each, any remaining fact-check doubts, and the number of topics still waiting.
+End with: the two titles, their episode ids, the format of each, any remaining fact-check doubts, the Urdu/Hindi episode ids (or why they were skipped), and the number of topics still waiting.

@@ -8,6 +8,7 @@
   python -m hangar notify <id>               send the WhatsApp approval message
   python -m hangar event                     handle a GitHub Actions event (approve/skip/schedule)
   python -m hangar publish <id>              publish one approved episode now
+  python -m hangar channels                  the channels (Spanish, Urdu…) and their settings
   python -m hangar voice <id> | render <id> | stills <id> <t> [t...] | status
 """
 import argparse
@@ -56,6 +57,26 @@ def save_meta(eid, m):
     save_json(os.path.join(ep_dir(eid), "meta.json"), m)
 
 
+def ep_chan(eid):
+    """Channel of an episode: meta.json (set when queued), else episode.json, else Spanish."""
+    m = meta(eid)
+    if m.get("channel"):
+        return m["channel"]
+    return config.ep_channel(load_json(os.path.join(ep_dir(eid), "episode.json"), {}))
+
+
+def chan_cfg(ch, cfg=None):
+    return config.channel(cfg or config.load(), ch)
+
+
+def chan_label(ch, cfg=None):
+    """How WhatsApp names the channel; empty while there is only one channel."""
+    cfg = cfg or config.load()
+    if len(config.channel_ids(cfg)) < 2:
+        return ""
+    return config.channel(cfg, ch)["channel"].get("label") or ch
+
+
 def gh_output(**kv):
     path = os.environ.get("GITHUB_OUTPUT")
     if path:
@@ -96,9 +117,9 @@ def make_preview(final_path, preview_path):
 def build(eid, log=log, voice_file=None):
     """Voice + render an episode whose episode.json already exists. Returns meta."""
     from . import voice
-    cfg = config.load()
     d = ep_dir(eid)
     ep = load_json(os.path.join(d, "episode.json"))
+    cfg = chan_cfg(config.ep_channel(ep))  # the channel's voice (Alvaro for Spanish, Asad for Urdu…)
     m = meta(eid)
     m.update(status="building", build_started=now())
     save_meta(eid, m)
@@ -114,7 +135,7 @@ def build(eid, log=log, voice_file=None):
         log(f"[{eid}] render")
         seconds = video.render_episode(d, log=log)
     m.update(status="pending", title=ep.get("title", ""), format=ep.get("format", ""), flags=flags,
-             seconds=round(seconds, 1), rendered=now())
+             seconds=round(seconds, 1), rendered=now(), channel=config.ep_channel(ep))
     save_meta(eid, m)
     with open(os.path.join(d, "notes.md"), "w", encoding="utf-8") as f:
         f.write(f"**{ep.get('title', '')}**\n\n{ep.get('captions', {}).get('description', '')}\n\n")
@@ -186,7 +207,22 @@ def cmd_add(args):
     ep = load_json(args.path)
     if ep is None:
         raise SystemExit(f"cannot read {args.path}")
+    ch = config.ep_channel(ep)
+    if ch not in config.channel_ids(config.load()):
+        raise SystemExit(f"unknown channel '{ch}' in episode.json (see config.yaml → channels)")
     probs = check_episode(ep)
+    translated = ch != config.DEFAULT_CHANNEL
+    if translated and ep.get("source_episode"):
+        src = load_json(os.path.join(ep_dir(ep["source_episode"]), "episode.json"))
+        if src is None:
+            probs.append(f"source_episode {ep['source_episode']} not found in episodes/")
+        elif len(src.get("lines", [])) != len(ep.get("lines", [])):
+            probs.append(f"{len(ep.get('lines', []))} lines but the Spanish episode has {len(src['lines'])}: "
+                         "translate line by line (one line for each Spanish line)")
+        else:
+            for i, (a, b) in enumerate(zip(src["lines"], ep["lines"])):
+                if " ".join(str(b.get("src", "")).split()) != " ".join(a.get("text", "").split()):
+                    probs.append(f"line {i + 1}: 'src' must be exactly the Spanish line: {a.get('text', '')!r}")
     if is_b5(ep) and not args.stage:
         probs.append("B5 episodes need their animation: --stage path/to/stage.cjs")
     if is_b5(ep) and args.stage and not probs:
@@ -197,6 +233,10 @@ def cmd_add(args):
             shutil.copy(args.stage, os.path.join(tmp, "stage.cjs"))
             try:
                 b5_render(tmp, config.load(), ["--check"])
+                if translated:  # every label on the stage needs its translation in episode.json → labels
+                    rep = b5_render(tmp, config.load(), ["--translate-report"])
+                    probs += [f"stage label {x!r} has no translation in 'labels'" for x in rep["missing_labels"]]
+                    probs += [f"anchor: {x}" for x in rep["anchor_errors"]]
             except Exception as e:  # noqa: BLE001
                 probs.append(f"stage.cjs: {e}")
     if probs:
@@ -226,8 +266,9 @@ def cmd_add(args):
         shutil.copy(args.stage, os.path.join(ep_dir(eid), "stage.cjs"))
     save_meta(eid, {"id": eid, "status": "scripted", "created": now(), "written_by": args.by,
                     "topic_id": args.topic_id, "topic": (topic or {}).get("topic", ep.get("topic", "")),
-                    "title": ep.get("title", "")})
-    if topic is not None:
+                    "title": ep.get("title", ""), "channel": ch,
+                    **({"source_episode": ep["source_episode"]} if ep.get("source_episode") else {})})
+    if topic is not None and not translated:  # a translation reuses the topic its Spanish video already used
         script.mark_topic(rows, args.topic_id, "used", eid)
     log(eid)
 
@@ -253,7 +294,7 @@ def cmd_notify(args):
     from .whatsapp import WA
     m = meta(args.id)
     WA().approval(args.id, m.get("title", args.id), m.get("format", ""), m.get("flags", []),
-                  os.path.join(ep_dir(args.id), "preview.mp4"))
+                  os.path.join(ep_dir(args.id), "preview.mp4"), label=chan_label(ep_chan(args.id)))
     m["notified"] = now()
     save_meta(args.id, m)
     log("approval message sent")
@@ -293,9 +334,13 @@ def purge_api_data(days=30):
 
 def publish(eid):
     from .publish import instagram, youtube
-    cfg = config.load()
+    ch = ep_chan(eid)
+    cfg = chan_cfg(ch)
     ep = load_json(os.path.join(ep_dir(eid), "episode.json"))
     m = meta(eid)
+    if not config.ready_platforms(cfg):  # channel not set up yet: stays approved, goes out once the keys exist
+        log(f"{eid}: channel '{ch}' can't publish yet, missing secrets: {', '.join(config.missing_secrets(cfg))}")
+        return None
     path = fetch_video(eid)
     res = m.get("published", {})
     errors = []
@@ -335,7 +380,8 @@ def report(eid, ep, m, errors, path, cfg):
         log("WhatsApp not configured, skipping report")
         return
     res = m.get("published", {})
-    lines = [f"*{m.get('title', eid)}*"]
+    label = chan_label(config.ep_channel(ep))
+    lines = ([label] if label else []) + [f"*{m.get('title', eid)}*"]
     for k, v in res.items():
         lines.append(f"{k.capitalize()}: {v.get('url', '')}" + (" (privado)" if v.get("privacy") == "private" else ""))
     lines += [f"⚠️ {e[:300]}" for e in errors]
@@ -348,11 +394,13 @@ def report(eid, ep, m, errors, path, cfg):
         wa.document(path, caption="Video para TikTok", filename=f"{eid}.mp4")
 
 
-def too_soon(skip=None, now_utc=None):
-    """Return a Spanish message if the last published video is under MIN_GAP_HOURS old, else None."""
+def too_soon(skip=None, now_utc=None, channel=None):
+    """Return a Spanish message if the channel's last published video is under MIN_GAP_HOURS old, else None.
+    channel=None: the channel of `skip` (the video about to go out), else Spanish."""
+    channel = channel or (ep_chan(skip) if skip and os.path.isdir(ep_dir(skip)) else config.DEFAULT_CHANNEL)
     last = None
     for eid in os.listdir(EP) if os.path.isdir(EP) else []:
-        if eid == skip or not os.path.isdir(ep_dir(eid)):
+        if eid == skip or not os.path.isdir(ep_dir(eid)) or ep_chan(eid) != channel:
             continue
         m = meta(eid)
         if m.get("status") in ("published", "partial") and m.get("published_at"):
@@ -369,29 +417,59 @@ def too_soon(skip=None, now_utc=None):
     return None
 
 
-def next_approved():
+def next_approved(channel=config.DEFAULT_CHANNEL):
     items = []
     for eid in sorted(os.listdir(EP)):
+        if not os.path.isdir(ep_dir(eid)):
+            continue
         m = meta(eid)
-        if m.get("status") == "approved":
+        if m.get("status") == "approved" and ep_chan(eid) == channel:
             items.append((m.get("approved_at", ""), eid))
     return sorted(items)[0][1] if items else None
+
+
+def slot_channels(cfg, cron=None, now_utc=None):
+    """Channels whose publishing slot fired. GitHub puts the cron line in the schedule event
+    ("7 18 * * *" = slot 18:07); without it, the slots of the last 75 minutes (GitHub can start late)."""
+    chans = cfg.get("channels") or {config.DEFAULT_CHANNEL: {"publish_slots_utc": ["18:07", "00:07"]}}
+    if cron:
+        parts = cron.split()
+        if len(parts) >= 2 and parts[0].isdigit() and parts[1].isdigit():
+            slot = f"{int(parts[1]):02d}:{int(parts[0]):02d}"
+            hit = [c for c, v in chans.items() if slot in ((v or {}).get("publish_slots_utc") or [])]
+            if hit:
+                return hit
+    t = now_utc or dt.datetime.now(dt.timezone.utc)
+    hit = []
+    for c, v in chans.items():
+        for s_ in (v or {}).get("publish_slots_utc") or []:
+            h, mi = (int(x) for x in s_.split(":"))
+            slot_t = t.replace(hour=h, minute=mi, second=0, microsecond=0)
+            if slot_t > t:
+                slot_t -= dt.timedelta(days=1)
+            if t - slot_t <= dt.timedelta(minutes=75):
+                hit.append(c)
+                break
+    return hit
 
 
 def cmd_event(args):
     cfg = config.load()
     name = os.environ.get("GITHUB_EVENT_NAME", "")
     payload = load_json(os.environ.get("GITHUB_EVENT_PATH", ""), {}) or {}
-    action, eid = None, None
+    action, eid, chans = None, None, [config.DEFAULT_CHANNEL]
     if name == "repository_dispatch":
         action = payload.get("action")
         eid = (payload.get("client_payload") or {}).get("episode")
     elif name == "workflow_dispatch":
         inp = payload.get("inputs") or {}
         action, eid = inp.get("action"), inp.get("episode") or None
+        chans = [inp.get("channel") or config.DEFAULT_CHANNEL]
     elif name == "schedule":
         action = "publish_next"
-    log(f"event={name} action={action} episode={eid}")
+        chans = slot_channels(cfg, payload.get("schedule"))
+    log(f"event={name} action={action} episode={eid}" +
+        (f" channels={','.join(chans) or '-'}" if action in ("publish", "publish_next") and not eid else ""))
     purge_api_data()
 
     if action in ("approve", "skip"):
@@ -404,13 +482,21 @@ def cmd_event(args):
         m["status"] = "approved" if action == "approve" else "skipped"
         m[f"{m['status']}_at"] = now()
         save_meta(eid, m)
-        if action == "approve" and cfg["publish"].get("mode") == "immediate":
+        ch = ep_chan(eid)
+        ccfg = chan_cfg(ch, cfg)
+        missing = config.missing_secrets(ccfg) if action == "approve" and not config.ready_platforms(ccfg) else []
+        if action == "approve" and cfg["publish"].get("mode") == "immediate" and not missing:
             publish(eid)
         else:
+            label = chan_label(ch, cfg)
+            msg = ("✅ Aprobado. Sale en el próximo horario de publicación." if action == "approve"
+                   else "❌ Descartado. No se publicará.")
+            if missing:
+                msg = (f"✅ Aprobado. Este canal aún no puede publicar: faltan las claves {', '.join(missing)} "
+                       "(GitHub → Settings → Secrets). Queda aprobado y sale cuando las añadas.")
             try:
                 from .whatsapp import WA
-                WA().text("✅ Aprobado. Sale en el próximo horario de publicación." if action == "approve"
-                          else "❌ Descartado. No se publicará.")
+                WA().text((label + " · " if label else "") + msg)
             except (Exception, SystemExit) as e:  # noqa: BLE001
                 log(f"confirmation not sent: {e}")
     elif action == "notify":  # send the WhatsApp approval message (video + ✅/❌) again
@@ -421,22 +507,38 @@ def cmd_event(args):
             subprocess.run(["gh", "release", "download", eid, "-p", "preview.mp4", "-D", ep_dir(eid), "--clobber"],
                            check=True)
         cmd_notify(argparse.Namespace(id=eid))
+    elif action == "publish" and eid:
+        publish_one(eid, manual=name == "workflow_dispatch")
     elif action in ("publish", "publish_next"):
-        target = (eid or next_approved()) if action == "publish" else next_approved()
-        if not target:
-            log("nothing approved to publish")
-            return
-        wait = too_soon(skip=target)
-        if wait:
-            log(wait)
-            if name == "workflow_dispatch":
-                try:
-                    from .whatsapp import WA
-                    WA().text(wait)
-                except (Exception, SystemExit) as e:  # noqa: BLE001
-                    log(f"notice not sent: {e}")
-            return
-        publish(target)
+        for ch in chans:
+            target = next_approved(ch)
+            if not target:
+                log(f"{ch}: nothing approved to publish")
+                continue
+            publish_one(target, manual=name == "workflow_dispatch")
+
+
+def publish_one(eid, manual=False):
+    """Publish one approved video, unless its channel published less than MIN_GAP_HOURS ago or has no keys yet."""
+    def tell(msg):
+        log(msg)
+        if manual:
+            try:
+                from .whatsapp import WA
+                label = chan_label(ep_chan(eid))
+                WA().text((label + " · " if label else "") + msg)
+            except (Exception, SystemExit) as e:  # noqa: BLE001
+                log(f"notice not sent: {e}")
+    wait = too_soon(skip=eid)
+    if wait:
+        tell(wait)
+        return
+    ccfg = chan_cfg(ep_chan(eid))
+    if not config.ready_platforms(ccfg):
+        tell(f"⏸️ {eid} no se publica: faltan las claves {', '.join(config.missing_secrets(ccfg))} "
+             "(GitHub → Settings → Secrets).")
+        return
+    publish(eid)
 
 
 def cmd_publish(args):
@@ -475,11 +577,31 @@ def cmd_alert(args):
         log(f"alert not sent: {e}")
 
 
+def cmd_channels(args):
+    """Channels and what a translation needs to know (used by the daily task)."""
+    cfg = config.load()
+    out = {}
+    for ch in config.channel_ids(cfg):
+        c = config.channel(cfg, ch)
+        v = c["voice"]
+        lang = config.voice_language(v)
+        out[ch] = {"enabled": c["channel"].get("enabled", True), "name": c["channel"].get("name", ""),
+                   "label": c["channel"].get("label", ch), "captions_language": c["channel"].get("language", ch),
+                   "voice": (v.get(v.get("engine", "azure")) or {}).get("voice", ""), "voice_language": lang,
+                   "voice_script": {"ur": "Urdu (Nastaliq, Arabic letters)", "hi": "Hindi (Devanagari)",
+                                    "es": "Latin"}.get(lang, lang),
+                   "follow_line": c["channel"].get("follow_line", "") if ch != config.DEFAULT_CHANNEL else
+                   __import__("hangar.script", fromlist=["FOLLOW_LINE"]).FOLLOW_LINE,
+                   "publish_slots_utc": c["channel"].get("publish_slots_utc", []),
+                   "missing_secrets": config.missing_secrets(c)}
+    log(json.dumps(out, ensure_ascii=False, indent=1))
+
+
 def cmd_status(args):
     for eid in sorted(os.listdir(EP)):
         if os.path.isdir(ep_dir(eid)):
             m = meta(eid)
-            log(f"{eid:22} {m.get('status', '?'):10} {m.get('title', '')}")
+            log(f"{eid:22} {ep_chan(eid):3} {m.get('status', '?'):10} {m.get('title', '')}")
 
 
 def main(argv=None):
@@ -517,6 +639,7 @@ def main(argv=None):
     s.set_defaults(f=cmd_alert)
     sub.add_parser("event").set_defaults(f=cmd_event)
     sub.add_parser("status").set_defaults(f=cmd_status)
+    sub.add_parser("channels").set_defaults(f=cmd_channels)
     a = p.parse_args(argv)
     if getattr(a, "topic", None) == "":
         a.topic = None

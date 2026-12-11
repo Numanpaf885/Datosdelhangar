@@ -11,7 +11,7 @@ import time
 
 import requests
 
-from ..config import env
+from ..config import env, secret  # noqa: F401
 
 
 def _ffmpeg():
@@ -107,8 +107,8 @@ def _wait_and_publish(base, user, container, auth, log):
 
 
 def upload(video_path, ep, cfg, log=print):
-    token = env("IG_TOKEN", required=True)      # System-User tokens don't expire: nothing to refresh
-    user = env("IG_USER_ID", required=True)
+    token = secret("IG_TOKEN", cfg, required=True, shared=True)  # System-User token: one can serve both accounts
+    user = secret("IG_USER_ID", cfg, required=True)             # the channel's own account (IG_USER_ID_UR…)
     base = _base(cfg)
     auth = {"Authorization": f"Bearer {token}"}
     caption = ep.get("captions", {}).get("instagram") or ep.get("title", "")

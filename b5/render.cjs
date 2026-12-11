@@ -9,12 +9,17 @@
  * voice step narration.wav + words.json. Without them (--estimate, or before the
  * voice exists) word times are estimated so a stage can be previewed.
  * --check   loads the stage, resolves every anchor and draws 10 frames (no files).
- * --stills  writes PNGs + still/sheet.jpg to look at. Otherwise renders final.mp4. */
+ * --stills  writes PNGs + still/sheet.jpg to look at. Otherwise renders final.mp4.
+ * --translate-report  (translated episodes) lists every stage label and anchor problem as JSON.
+ *
+ * Translated episodes (another channel) reuse the Spanish stage.cjs as it is: anchors resolve through
+ * each line's "src"/"map" (see engine/words.cjs) and episode.json "labels" replaces every stage text
+ * ({"CABINA": "CABIN", "¿PARA QUÉ": "KYUN HAI"}) before it is drawn. */
 const fs = require('fs'), path = require('path'), { spawn, spawnSync } = require('child_process');
 const sharp = require('sharp');
 const lib = require('./engine/lib.cjs');
 const { tx, textWidth, resetMasks } = require('./engine/text.cjs');
-const { makeWords, scriptWords, estimate } = require('./engine/words.cjs');
+const { makeWords, makeSource, scriptWords, estimate } = require('./engine/words.cjs');
 const { makePresenter } = require('./engine/presenter.cjs');
 const { makeCaptions } = require('./engine/captions.cjs');
 const ROOT = __dirname, W = 1080, H = 1920, FPS = 30;
@@ -37,7 +42,13 @@ function load() {
   const real = !args.includes('--estimate') && fs.existsSync(wordsFile) && fs.existsSync(voice);
   const list = real ? readJSON(wordsFile).words : estimate(ep);
   if (real && list.length !== scriptWords(ep).length) throw Error('words.json does not match the script words; record the voice again');
-  const words = makeWords(list, { estimated: !real });
+  const reporting = args.includes('--translate-report'), misses = new Set();
+  const source = makeSource(ep, list);
+  const words = makeWords(list, { estimated: !real, source, onMiss: reporting ? m => misses.add(m) : null });
+  // stage texts: episode.json "labels" translates them (translated episodes); every text drawn is recorded
+  const labels = ep.labels || {}, used = new Set();
+  const L = s => { if (typeof s !== 'string') return s; used.add(s); return Object.prototype.hasOwnProperty.call(labels, s) ? String(labels[s]) : s; };
+  const txL = (text, ...r) => tx(L(text), ...r), twL = (text, ...r) => textWidth(L(text), ...r);
   const stagePath = path.join(dir, 'stage.cjs');
   if (!fs.existsSync(stagePath)) throw Error('stage.cjs missing in ' + dir);
   delete require.cache[require.resolve(stagePath)];
@@ -46,21 +57,22 @@ function load() {
   const pre = typeof mod === 'function' ? null : mod;
   const tail = (pre && pre.tail) ?? .6;
   let D = +(voiceDur + tail).toFixed(2);
-  const ctx = { lib, words, tx, textWidth, D, fps: FPS, episode: ep };
+  const ctx = { lib, words, tx: txL, textWidth: twL, D, fps: FPS, episode: ep };
   const st = typeof mod === 'function' ? mod(ctx) : mod;
   if (st.tail != null && typeof mod === 'function') { D = +(voiceDur + st.tail).toFixed(2); ctx.D = D; }
   if (typeof st.scene !== 'function') throw Error('stage.cjs must export scene(t) (or a function returning {scene, …})');
   if (st.front != null && typeof st.front !== 'function') throw Error('stage.cjs: front must be a function front(t) returning SVG');
   const tOf = (it, what) => { try { return (it.time != null ? it.time : words.start(it.at, it.n)) + (it.offset || 0); } catch (e) { throw Error(`${what}: ${e.message}`); } };
-  const titles = (st.titles || [{ time: 0, parts: [[String(ep.title || 'DATOS DEL HANGAR').toUpperCase(), 'ink']] }]).map(x => ({ ...x, from: tOf(x, 'title') })).sort((a, b) => a.from - b.from);
+  const titles = (st.titles ? st.titles.map(x => ({ ...x, parts: (x.parts || []).map(([text, color]) => [L(text), color]) }))
+    : [{ time: 0, parts: [[String(ep.title || 'DATOS DEL HANGAR').toUpperCase(), 'ink']] }]).map(x => ({ ...x, from: tOf(x, 'title') })).sort((a, b) => a.from - b.from);
   const keys = new Set((st.keys || []).map(k => words.idx(typeof k === 'object' ? k.at : k, typeof k === 'object' ? k.n : 1)));
   const punch = (st.punch || []).map(p => tOf(typeof p === 'object' ? p : { at: p }, 'punch'));
-  const counter = (st.counter || []).map(c => ({ ...c, from: tOf(c, 'counter') })).sort((a, b) => a.from - b.from);
+  const counter = (st.counter || []).map(c => ({ ...c, label: L(c.label), from: tOf(c, 'counter') })).sort((a, b) => a.from - b.from);
   const sfx = (st.sfx || []).map(c => { const f = path.join(SFX_DIR, c.sound + '.wav'); if (!fs.existsSync(f)) throw Error(`sfx "${c.sound}" not found; available: ${fs.readdirSync(SFX_DIR).map(x => x.replace('.wav', '')).join(', ')}`); return { file: f, t: Math.max(0, tOf(c, 'sfx ' + c.sound)), gain: c.gain ?? -14 }; });
   const emphasis = [...keys];
   const presenter = makePresenter({ words, levels: real ? speechLevels(voice, D) : null, fps: FPS, duration: D, gestures: (st.gestures || []).map(g => ({ kind: g.kind, t: tOf(g, 'gesture ' + g.kind) })), emphasis, moves: (st.moves || []).map(m => ({ to: m.to, t: tOf(m, 'move') })) });
   const captions = makeCaptions(words, D, keys);
-  return { ep, words, st, D, voice: real ? voice : null, titles, punch, counter, sfx, presenter, captions };
+  return { ep, words, st, D, voice: real ? voice : null, titles, punch, counter, sfx, presenter, captions, source, labels, used, misses };
 }
 function makeFrame(E) {
   const paper = 'data:image/png;base64,' + fs.readFileSync(path.join(ROOT, 'assets', 'paper.png')).toString('base64');
@@ -137,6 +149,13 @@ async function render(E, frame) {
     const times = Array.from({ length: 10 }, (_, i) => +(E.D * i / 9.5).toFixed(2));
     for (const t of times) await sharp(frame(t)).png().toBuffer();
     console.log(JSON.stringify({ ok: true, duration: E.D, estimated_timing: E.words.estimated, words: E.words.count, caption_groups: E.captions.groups.length, sfx: E.sfx.length, titles: E.titles.length }));
+    return;
+  }
+  if (args.includes('--translate-report')) { // draw the whole video at 15 fps (no pixels) and list what it used
+    for (let t = 0; t <= E.D; t += 1 / 15) { try { frame(t); } catch (e) { E.misses.add(e.message); } }
+    const words = /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ¿¡]{2,}/;
+    const missing = E.source ? [...E.used].filter(s => words.test(s) && !Object.prototype.hasOwnProperty.call(E.labels, s)) : [];
+    console.log(JSON.stringify({ translated: !!E.source, labels_used: [...E.used], missing_labels: missing, anchor_errors: [...E.misses] }));
     return;
   }
   if (opt('--stills')) return stills(E, frame, opt('--stills').split(',').map(Number));

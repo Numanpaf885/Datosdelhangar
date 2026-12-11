@@ -28,6 +28,11 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      YT_REFRESH_TOKEN_UR: ${{ secrets.YT_REFRESH_TOKEN_UR }}
+      YT_CLIENT_ID_UR: ${{ secrets.YT_CLIENT_ID_UR }}
+      YT_CLIENT_SECRET_UR: ${{ secrets.YT_CLIENT_SECRET_UR }}
+      IG_TOKEN_UR: ${{ secrets.IG_TOKEN_UR }}
+      IG_USER_ID_UR: ${{ secrets.IG_USER_ID_UR }}
     steps:
       - uses: actions/setup-python@v5
         with:
@@ -263,6 +268,43 @@ jobs:
                       print(f"PROBLEM: the IG_USER_ID secret can't be used. Replace it with: {usable[0]}")
                   else:
                       print("OK: the IG_USER_ID secret is right")
+
+          print("\n=== Urdu/Hindi channel (secrets ending in _UR) ===")
+          # Its own accounts. The OAuth client (YT_CLIENT_ID/SECRET) and IG_TOKEN are shared unless _UR ones exist.
+          cid, csec = env("YT_CLIENT_ID_UR") or env("YT_CLIENT_ID"), env("YT_CLIENT_SECRET_UR") or env("YT_CLIENT_SECRET")
+          if not env("YT_REFRESH_TOKEN_UR"):
+              print("YouTube: YT_REFRESH_TOKEN_UR not set yet (log in with the Urdu channel, README → Urdu/Hindi channel)")
+          elif not (cid and csec):
+              ok = False
+              print("YouTube: PROBLEM, YT_CLIENT_ID / YT_CLIENT_SECRET missing")
+          else:
+              code, j = call("https://oauth2.googleapis.com/token", data={
+                  "client_id": cid, "client_secret": csec,
+                  "refresh_token": env("YT_REFRESH_TOKEN_UR"), "grant_type": "refresh_token"})
+              if code == 200:
+                  print("YouTube: OK, the Urdu channel login works" + ("" if "youtube.upload" in j.get("scope", "") else
+                        " but WITHOUT the youtube.upload scope: redo the token with that scope"))
+              else:
+                  ok = False
+                  print(f"YouTube: PROBLEM ({code}): {err(j)}")
+          tok, uid = env("IG_TOKEN_UR") or env("IG_TOKEN"), env("IG_USER_ID_UR")
+          if not uid:
+              print("Instagram: IG_USER_ID_UR not set yet. Assign the Urdu Instagram account to the same system user, "
+                    "run this again and save its id (listed under === Instagram === above) as IG_USER_ID_UR")
+          elif uid == env("IG_USER_ID"):
+              ok = False
+              print("Instagram: PROBLEM, IG_USER_ID_UR is the Spanish account's id; use the Urdu account's id")
+          elif not tok:
+              ok = False
+              print("Instagram: PROBLEM, IG_TOKEN missing")
+          else:
+              code, q = call(f"https://graph.facebook.com/v23.0/{uid}/content_publishing_limit?fields=quota_usage",
+                             headers={"Authorization": "Bearer " + tok})
+              if code == 200:
+                  print("Instagram: OK, the token can publish to the Urdu account")
+              else:
+                  ok = False
+                  print(f"Instagram: PROBLEM, the token can't publish to IG_USER_ID_UR ({code}): {err(q)}")
 
           print("\nNo problems in the keys that are set." if ok else "\nSome keys need fixing (see PROBLEM lines above).")
           raise SystemExit(0 if ok else 1)

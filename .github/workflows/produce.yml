@@ -2,8 +2,8 @@ name: Produce video
 
 # The scripts and their B5 animations (stage.cjs) are written by a Claude scheduled task on your
 # Claude plan (see prompts/daily-task.md). When it pushes new episodes/*/episode.json files, this
-# workflow records the voice (Azure, Alvaro, one take), renders each video, stores it in a release
-# and sends it to you on WhatsApp for approval.
+# workflow records the voice (Azure, one take: Alvaro for Spanish, the Urdu/Hindi voice for the second
+# channel), renders each video, stores it in a release and sends it to you on WhatsApp for approval.
 on:
   push:
     branches: [main]

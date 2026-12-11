@@ -6,7 +6,9 @@ const { tx, textWidth } = require('./text.cjs');
 const { norm } = require('./words.cjs');
 const CAP = { x: 56, size: 54, lh: 72, gap: 13, maxW: 548, maxLines: 3 };
 const ink = '#1E1C1A', red = '#D7372C';
-const STOP = new Set('el la los las un una unos unas de del al a en y o u que se lo le les por para con sin su sus es son este esta esto ese esa como mas más pero muy ya hasta cuando donde porque si no ni tal cual qué'.split(' ').map(norm));
+const STOP = new Set(('el la los las un una unos unas de del al a en y o u que se lo le les por para con sin su sus es son este esta esto ese esa como mas más pero muy ya hasta cuando donde porque si no ni tal cual qué' +
+  // Roman Urdu / Hindi function words (translated channels): never the automatic red key word
+  ' ka ki ke ko se mein main me hai hain tha thi the aur ya bhi to yeh ye woh wo is us jo kya kyun nahi nahin na par pe ek liye lekin kyunke kyunki isliye agar jab tak wala wali wale apna apni apne hota hoti hote sakta sakti sakte raha rahi rahe karta karti karte').split(' ').map(norm));
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, u) => a + (b - a) * u, out = u => 1 - Math.pow(1 - clamp(u), 3);
 const wW = (w, key) => textWidth(w, 'body', CAP.size) + (key ? 22 : 0);
 function wrap(idxs, list) { // greedy lines by width

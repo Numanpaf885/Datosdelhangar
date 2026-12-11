@@ -5,9 +5,13 @@ on:
   repository_dispatch:
     types: [approve, skip]
   schedule:
-    # Publishing slots (UTC): 18:07 = evening in Spain, 00:07 = evening in Latin America
+    # Publishing slots (UTC), one video per channel per slot. They must match publish_slots_utc in config.yaml.
+    # Spanish: 18:07 = evening in Spain, 00:07 = evening in Latin America
     - cron: "7 18 * * *"
     - cron: "7 0 * * *"
+    # Urdu/Hindi: 07:07 = 12:07 Pakistan / 12:37 India, 14:07 = 19:07 Pakistan / 19:37 India
+    - cron: "7 7 * * *"
+    - cron: "7 14 * * *"
   workflow_dispatch:
     inputs:
       action:
@@ -18,6 +22,10 @@ on:
         description: "Episode id, e.g. ep-20261207-0537 (empty = oldest approved)"
         required: false
         default: ""
+      channel:
+        description: "Without an episode id: which channel's oldest approved video (es = Spanish, ur = Urdu/Hindi)"
+        required: false
+        default: "es"
 
 permissions:
   contents: write
@@ -42,6 +50,12 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      # Urdu/Hindi channel: its own accounts. The OAuth client and IG_TOKEN above are shared unless you add _UR ones.
+      YT_REFRESH_TOKEN_UR: ${{ secrets.YT_REFRESH_TOKEN_UR }}
+      YT_CLIENT_ID_UR: ${{ secrets.YT_CLIENT_ID_UR }}
+      YT_CLIENT_SECRET_UR: ${{ secrets.YT_CLIENT_SECRET_UR }}
+      IG_USER_ID_UR: ${{ secrets.IG_USER_ID_UR }}
+      IG_TOKEN_UR: ${{ secrets.IG_TOKEN_UR }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

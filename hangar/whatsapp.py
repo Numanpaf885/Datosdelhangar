@@ -47,11 +47,15 @@ class WA:
         return self._send({"type": "document", "document": {"id": mid, "caption": caption[:1024],
                                                             "filename": filename or os.path.basename(path)}})
 
-    def approval(self, ep_id, title, fmt, flags, preview_path):
-        """Interactive message with video + buttons; falls back to the approved template outside the 24 h window."""
+    def approval(self, ep_id, title, fmt, flags, preview_path, label=""):
+        """Interactive message with video + buttons; falls back to the approved template outside the 24 h window.
+        label: the channel (e.g. "🇵🇰 Canal Urdu") when there is more than one."""
         mid = self.upload(preview_path, "video/mp4")
         flag_txt = " · ".join(flags)[:600] if flags else "Sin avisos"
-        body = (f"*{title}*\nFormato: {fmt}\nRevisión de datos: {flag_txt}\n\n¿Lo publico?")[:1024]
+        body = ((f"{label}\n" if label else "") +
+                f"*{title}*\nFormato: {fmt}\nRevisión de datos: {flag_txt}\n\n¿Lo publico?")[:1024]
+        if label:
+            title = f"[{label}] {title}"
         buttons = [{"type": "reply", "reply": {"id": f"approve:{ep_id}", "title": "✅ Publicar"}},
                    {"type": "reply", "reply": {"id": f"skip:{ep_id}", "title": "❌ Saltar"}}]
         try:
