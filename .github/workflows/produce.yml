@@ -41,6 +41,8 @@ jobs:
       TQDM_DISABLE: "1"
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest state: a run queued behind another must not rebuild what that run already built
 
       - uses: actions/setup-python@v5
         with:
@@ -99,7 +101,8 @@ jobs:
           for ID in ${{ steps.plan.outputs.queued }}; do
             if python -m hangar build "$ID"; then
               gh release create "$ID" "episodes/$ID/final.mp4" "episodes/$ID/preview.mp4" \
-                --title "$ID" --notes-file "episodes/$ID/notes.md" --prerelease
+                --title "$ID" --notes-file "episodes/$ID/notes.md" --prerelease \
+                || gh release upload "$ID" "episodes/$ID/final.mp4" "episodes/$ID/preview.mp4" --clobber
               python -m hangar notify "$ID" || echo "::warning::WhatsApp message for $ID not sent"
             else
               FAILED="$FAILED $ID"
