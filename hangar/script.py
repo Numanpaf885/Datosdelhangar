@@ -21,7 +21,7 @@ def read_topics():
 
 def write_topics(rows):
     with open(TOPICS, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")  # the file is LF; CRLF rewrote every line
         w.writeheader()
         for r in rows:
             w.writerow({k: r.get(k, "") for k in FIELDS})
