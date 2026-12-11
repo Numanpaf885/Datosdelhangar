@@ -1,0 +1,103 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "¿Para qué sirve el agujerito de la ventanilla del avión?",
+ "title": "¿Para qué sirve este agujerito de la ventanilla?",
+ "lines": [
+  {
+   "text": "¿Para qué sirve este agujerito de la ventanilla?"
+  },
+  {
+   "text": "La ventanilla suele tener tres paneles de acrílico."
+  },
+  {
+   "text": "El de dentro solo protege a los otros de rayones."
+  },
+  {
+   "text": "El agujerito está en el panel del medio."
+  },
+  {
+   "text": "Deja pasar el aire, y la presión empuja solo al panel exterior."
+  },
+  {
+   "text": "Si el exterior se rompiera, el del medio resiste solo."
+  },
+  {
+   "text": "Y deja salir la humedad, así la ventanilla se empaña menos."
+  },
+  {
+   "text": "Un agujero diminuto para tener siempre un panel de reserva."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "captions": {
+  "youtube_title": "¿Para qué sirve el agujerito de la ventanilla del avión? ✈️",
+  "description": "La ventanilla de cabina de un avión comercial suele tener tres paneles de acrílico. El interior, el que tocas, solo protege a los demás de rayones y golpes. Los otros dos son estructurales: el exterior es el que normalmente aguanta la diferencia de presión, y el del medio es el de reserva (fail-safe), capaz de resistir solo si el exterior falla. El agujerito, llamado orificio de respiración o de purga (breather hole o bleed hole), está en el panel del medio: iguala la presión del hueco entre paneles con la de la cabina, para que la carga caiga sobre el panel exterior, y deja salir la humedad de ese hueco, así la ventanilla se empaña y se escarcha menos.\n\nSimplificado para el video: el diseño exacto cambia de un avión a otro y no todas las ventanillas son iguales; los paneles y sus límites de daño los define el fabricante. Manda siempre el manual del avión.\nFuentes: FAA AC 25.775-1 (ventanillas: panel principal y panel fail-safe separados por una cámara de aire); 14 CFR 25.775; Slate, «Why Do Airplane Windows Have Tiny Holes?» (Mark Vanhoenacker, 2015, con declaraciones de GKN Aerospace y de un ingeniero de Boeing).",
+  "instagram": "¿Para qué sirve el agujerito de la ventanilla del avión? ✈️\n\n🪟 La ventanilla tiene tres paneles de acrílico\n🛡️ El de dentro solo protege a los otros de rayones\n🕳️ El agujerito está en el panel del medio\n💨 Iguala la presión: el que empuja es el panel exterior\n🔁 Si el exterior fallara, el del medio resiste solo\n💧 Deja salir la humedad: se empaña menos\n\n¿Te habías fijado en el agujerito? 👇\n\nSimplificado para el video: cada avión tiene su diseño; manda el manual del fabricante.\nFuentes: FAA AC 25.775-1, 14 CFR 25.775, Slate (GKN Aerospace y Boeing).\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Para qué sirve el agujerito de la ventanilla del avión? Para que siempre haya un panel de reserva ✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Las ventanillas de cabina suelen tener tres paneles de acrílico; el interior (scratch pane) solo protege al siguiente.",
+   "source": "Slate, Mark Vanhoenacker, 29-5-2015 ('three panes, typically made of acrylic materials'; the inner one is there 'merely to protect the next one')"
+  },
+  {
+   "claim": "Las ventanillas de cabina tienen dos paneles estructurales, uno principal y otro fail-safe, separados por una cámara de aire; normalmente el fail-safe no recibe carga salvo que falle el principal.",
+   "source": "FAA AC 25.775-1, sección 6 ('two structural panes (a main load bearing pane and a fail-safe pane)'; 'the fail-safe pane is not loaded unless the main pane has failed')"
+  },
+  {
+   "claim": "Los paneles deben soportar la presión de cabina máxima tras cualquier fallo único de la instalación.",
+   "source": "14 CFR 25.775(d)"
+  },
+  {
+   "claim": "El agujerito (breather hole o bleed hole) está en el panel del medio, cerca de la parte de abajo, e iguala la presión del hueco entre paneles con la de la cabina, de modo que en vuelo la presión se aplica solo al panel exterior; si este falla, el del medio toma la carga.",
+   "source": "Slate, Mark Vanhoenacker, 2015, citando a Marlowe Moncur, director de tecnología de GKN Aerospace (fabricante de ventanillas de cabina)"
+  },
+  {
+   "claim": "El agujero deja salir la humedad de la cámara de aire y evita que se forme la mayor parte del vaho o la escarcha.",
+   "source": "Slate, 2015, citando a Bret Jensen, de Boeing Commercial Airplanes"
+  }
+ ],
+ "sources": [
+  "FAA AC 25.775-1, Windows and Windshields (2003)",
+  "14 CFR 25.775, Windshields and windows",
+  "Slate: Why Do Airplane Windows Have Tiny Holes? (Mark Vanhoenacker, 2015)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 25.775-1, Windows and Windshields",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_775-1.pdf"
+   },
+   {
+    "title": "14 CFR 25.775 Windshields and windows (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.775"
+   },
+   {
+    "title": "Slate: Why Do Airplane Windows Have Tiny Holes? (Mark Vanhoenacker, 2015)",
+    "url": "https://slate.com/human-interest/2015/05/whats-that-thing-why-are-there-holes-in-airplane-windows.html"
+   },
+   {
+    "title": "Fortune: Here's the perfectly logical reason airplane windows have holes (2015)",
+    "url": "https://fortune.com/2015/06/01/airplane-window-holes/"
+   },
+   {
+    "title": "FAA AD 2022-16-01, Embraer passenger windows: fail-safe if the outer pane fails",
+    "url": "https://downloads.regulations.gov/FAA-2022-0976-0001/content.htm"
+   }
+  ]
+ },
+ "id": "ep-20261211-0927",
+ "flags": []
+}

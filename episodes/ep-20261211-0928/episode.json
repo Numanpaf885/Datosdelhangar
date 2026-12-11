@@ -1,0 +1,101 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "topic": "A un avión le cayó un rayo. ¿Puede volver a despegar?",
+ "title": "A este avión le cayó un rayo. ¿Despega otra vez?",
+ "lines": [
+  {
+   "text": "A este avión le cayó un rayo. ¿Despega otra vez?"
+  },
+  {
+   "text": "Se estima que cada avión recibe, de media, un rayo al año."
+  },
+  {
+   "text": "El rayo entra por una punta y sale por otra."
+  },
+  {
+   "text": "La corriente viaja por la piel del avión hasta la salida."
+  },
+  {
+   "text": "Antes de volver a volar, el técnico busca la entrada y la salida."
+  },
+  {
+   "text": "Busca quemaduras, picaduras y agujeritos en la piel."
+  },
+  {
+   "text": "Lo compara con los límites del manual."
+  },
+  {
+   "text": "¿Dentro de límites? Despega."
+  },
+  {
+   "text": "¿Fuera de límites? Se repara antes de volar."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "captions": {
+  "youtube_title": "A un avión le cayó un rayo: ¿puede volver a despegar? ⚡",
+  "description": "¿Despega o no? Dilo en los comentarios 👇\n\nLos rayos a aviones son relativamente frecuentes: se estima que un avión de transporte recibe uno cada 1000 horas de vuelo, más o menos uno al año. El rayo se engancha en una punta (morro, puntas de ala, cola, góndolas de los motores) y sale por otra, y la corriente recorre la piel y la estructura conductoras del avión. Tras un impacto se hace una inspección condicional para encontrar la entrada y la salida: quemaduras, picaduras, pequeños agujeros, daños en los descargadores de estática o en el radomo. El daño se compara con los límites del manual de mantenimiento y del manual de reparaciones estructurales: dentro de límites, el avión puede seguir volando; si no, se repara.\n\nSimplificado para el video: Boeing recomienda hacer la inspección completa antes del siguiente vuelo; a veces la tripulación ni nota el rayo. Según el daño y lo que diga el manual, puede haber más pruebas de sistemas o una reparación temporal aprobada. Manda siempre el manual del avión.\nFuentes: Boeing AERO, «Lightning Strikes: Protection, Inspection, and Repair» (2012); SKYbrary, «Lightning Protection Certification of Aircraft».",
+  "instagram": "A un avión le cayó un rayo: ¿puede volver a despegar? ⚡\n\n⚡ Se estima que cada avión recibe, de media, un rayo al año\n➡️ Entra por una punta y sale por otra\n🔎 Antes de volver a volar se buscan la entrada y la salida\n🔥 Quemaduras, picaduras, agujeritos\n📘 Se compara con los límites del manual\n✅ Dentro de límites: despega · 🔧 Fuera: se repara antes\n\n¿Tú lo dejarías despegar? 👇\n\nSimplificado para el video: cada avión tiene su inspección; manda el manual.\nFuentes: Boeing AERO (2012), SKYbrary.\n\n#aviones #aviacion #rayos #datoscuriosos #avgeek",
+  "tiktok": "A un avión le cayó un rayo. ¿Despega otra vez? Depende de lo que encuentre el técnico ⚡ #aviones #aviacion #rayos #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#rayos",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Se estima que, de media, un avión de transporte recibe un rayo cada 1000 horas de vuelo, aproximadamente uno al año en aviones comerciales.",
+   "source": "SKYbrary, Lightning Protection Certification of Aircraft ('Researchers estimate that on average, any given transport aircraft gets hit by lightning once in every 1,000 flight hours. For commercial airliners, that equates roughly to once every year')"
+  },
+  {
+   "claim": "El rayo se engancha primero en una extremidad del avión y sale por otra (radomo, fuselaje delantero, góndola, empenaje o punta de ala).",
+   "source": "Boeing AERO Q4 2012 ('Lightning initially attaches to an airplane extremity at one spot and exits from another')"
+  },
+  {
+   "claim": "La corriente recorre la piel exterior y la estructura conductoras del avión y sale por otra extremidad.",
+   "source": "Boeing AERO Q4 2012 ('Current travels through the airplane's conductive exterior skin and structure and exits out another extremity')"
+  },
+  {
+   "claim": "Tras un rayo hay que hacer una inspección condicional para localizar los puntos de entrada y salida; Boeing recomienda la inspección completa antes del siguiente vuelo.",
+   "source": "Boeing AERO Q4 2012 ('a lightning-strike conditional inspection must be performed to locate the lightning-strike entrance and exit points'; 'Boeing recommends ... prior to the next flight')"
+  },
+  {
+   "claim": "En estructura metálica el daño suele verse como picaduras, marcas de quemado o pequeños agujeros circulares; también se revisan los descargadores de estática.",
+   "source": "Boeing AERO Q4 2012 ('lightning damage usually shows as pits, burn marks, or small circular holes'; 'Examine the static dischargers')"
+  },
+  {
+   "claim": "Los límites de daño admisible y las reparaciones están en el manual de mantenimiento (capítulo 5) y en el manual de reparaciones estructurales de cada modelo.",
+   "source": "Boeing AERO Q4 2012 ('consult chapter five of the Aircraft Maintenance Manual'; 'lightning allowable damage limits and applicable rework or repairs can be found in the structural repair manual (SRM)')"
+  },
+  {
+   "claim": "El resultado puede ir de ningún daño a daños serios que requieren reparaciones extensas; los casos graves son raros gracias a la protección contra rayos.",
+   "source": "Boeing AERO Q4 2012"
+  }
+ ],
+ "sources": [
+  "Boeing AERO Quarterly Q4 2012: Lightning Strikes: Protection, Inspection, and Repair (Sweers, Birch, Gokcen)",
+  "SKYbrary: Lightning Protection Certification of Aircraft"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "Boeing AERO Q4 2012: Lightning Strikes: Protection, Inspection, and Repair",
+    "url": "https://skybrary.aero/sites/default/files/bookshelf/3354.pdf"
+   },
+   {
+    "title": "SKYbrary: Lightning Protection Certification of Aircraft",
+    "url": "https://skybrary.aero/articles/lightning-protection-certification-aircraft"
+   }
+  ]
+ },
+ "id": "ep-20261211-0928",
+ "flags": []
+}
