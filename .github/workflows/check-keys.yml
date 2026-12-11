@@ -288,9 +288,39 @@ jobs:
                   ok = False
                   print(f"YouTube: PROBLEM ({code}): {err(j)}")
           tok, uid = env("IG_TOKEN_UR") or env("IG_TOKEN"), env("IG_USER_ID_UR")
-          if not uid:
-              print("Instagram: IG_USER_ID_UR not set yet. Assign the Urdu Instagram account to the same system user, "
-                    "run this again and save its id (listed under === Instagram === above) as IG_USER_ID_UR")
+          if tok and not uid:  # list the accounts this token can publish to, so the Urdu one's id can be saved
+              G = "https://graph.facebook.com/v23.0"
+              auth = {"Authorization": "Bearer " + tok}
+              print("Instagram token used: " + ("IG_TOKEN_UR (its own)" if env("IG_TOKEN_UR") else "IG_TOKEN (shared)"))
+              code, j = call(f"{G}/me?fields=id,name", headers=auth)
+              if code != 200:
+                  ok = False
+                  print(f"Instagram: PROBLEM, the token doesn't work ({code}): {err(j)}")
+              else:
+                  ids = []
+                  c1, a = call(f"{G}/me/assigned_instagram_accounts?fields=id,username", headers=auth)
+                  if c1 == 200:
+                      ids += [(str(x["id"]), x.get("username")) for x in a.get("data", []) if x.get("id")]
+                  c2, pg = call(f"{G}/me/accounts?fields=name,instagram_business_account%7Bid,username%7D", headers=auth)
+                  if c2 == 200:
+                      ids += [(str(p["instagram_business_account"]["id"]), p["instagram_business_account"].get("username"))
+                              for p in pg.get("data", []) if (p.get("instagram_business_account") or {}).get("id")]
+                  can = []
+                  for iid, name in dict(ids).items():
+                      if iid == env("IG_USER_ID"):
+                          continue  # the Spanish account
+                      c3, q = call(f"{G}/{iid}/content_publishing_limit?fields=quota_usage", headers=auth)
+                      print(f"  @{name} (id {iid}): " + ("can publish" if c3 == 200 else f"cannot publish ({c3}): {err(q)}"))
+                      if c3 == 200:
+                          can.append(iid)
+                  if can:
+                      print(f"IG_USER_ID_UR = {can[0]}   <- save this number as the IG_USER_ID_UR secret")
+                  else:
+                      print("Instagram: IG_USER_ID_UR not set yet, and this token can't publish to any other account. "
+                            "Assign the Urdu Instagram account (and its Page) to the system user with full control, "
+                            "then generate its token again with the Instagram content-publishing permissions.")
+          elif not uid:
+              print("Instagram: no token for the Urdu channel yet (IG_TOKEN_UR or IG_TOKEN)")
           elif uid == env("IG_USER_ID"):
               ok = False
               print("Instagram: PROBLEM, IG_USER_ID_UR is the Spanish account's id; use the Urdu account's id")
