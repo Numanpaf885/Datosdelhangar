@@ -11,7 +11,7 @@ Work unattended: do not ask questions, make the reasonable choice and say what y
 
 ## 2. Pick the topics
 - Run `python -m hangar topics 2`. It prints how many topics are waiting and the next two (`id`, `format`, `topic`, `angle`).
-- If fewer than 10 are waiting, add 10 new rows to `topics.csv` in the same CSV format: new ids continuing the numbering, status `todo`, a mix of the six formats, real and verifiable subjects, none repeating an existing row.
+- If fewer than 10 are waiting, add 10 new rows to `topics.csv` in the same CSV format: new ids continuing the numbering, status `todo`, a mix of the six formats with at least 3 apto_no_apto, mostly questions passengers actually search for, phrased the way they search ("¿Por qué los aviones…?", "¿Qué pasa si un avión…?"), real and verifiable subjects, none repeating an existing row.
 
 ## 3. Write each script
 - Read `prompts/writer.md` completely and follow it exactly: neutral Spanish, the accuracy rules, length (55–90 words, 5–10 lines), every line something that can be shown, and the output JSON (`"style": "b5"`).

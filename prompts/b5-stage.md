@@ -41,6 +41,7 @@ module.exports = ({ lib, words, tx, textWidth, D }) => {
 8. **Sound follows the picture.** Add an effect for each visible event (entry whoosh, pop, tool click, rubbing, crack, stamp, sparkle) at gains −10 to −20 dB; skip silence-fillers.
 9. **End on the result**, not on a recap. The script's last line is always "Sigue para el dato de mañana.": keep the result on screen with a small final change (a shine, sparkles, a settle), switch the title to something like [['MAÑANA,', 'ink'], ['OTRO DATO', 'red']], and give El Técnico a gesture on "Sigue" (point or palms). No new lead visual for that line.
 10. **The title at time 0 is the hook** in 1–3 words, a question or the stakes (¿DESPEGA?, ¿POR QUÉ MORADO?, ¿SE AFLOJA?), never the part's name (not TUERCA AUTOBLOCANTE). Later titles can name things.
+11. **¿Despega? videos (format apto_no_apto) invite a guess.** From time 0 until line 2 starts, show the stage label ¿TÚ QUÉ DICES? (Anton, red) with a small red arrow pointing down (`lib.arrow`), placed where it does not cover the defect; it clears when line 2 starts. No emoji on the stage (the font has none).
 
 ## Library (`lib`)
 
