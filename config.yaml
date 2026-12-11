@@ -73,8 +73,9 @@ channels:
 
   ur:
     enabled: true             # true = the daily task also makes an Urdu/Hindi version of each video
-    name: "Hangar Ki Baat"    # change it to the name you give the YouTube channel
-    label: "🇵🇰 Canal Urdu/Hindi"   # how WhatsApp tells you which channel a video is for
+    name: "Hangar Ke Raaz"    # YouTube @hangarkeraaz, Instagram, TikTok
+    handle: "@hangarkeraaz"
+    label: "🇵🇰 Hangar Ke Raaz"   # how WhatsApp tells you which channel a video is for
     language: "ur"            # language of the captions and titles: Roman Urdu (Urdu in Latin letters)
     follow_line: "Kal ke naye fact ke liye follow karein."   # the fixed last line (captions)
     publish_slots_utc: ["07:07", "14:07"]     # 12:07 / 19:07 Pakistan, 12:37 / 19:37 India
