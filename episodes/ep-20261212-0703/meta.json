@@ -1,6 +1,6 @@
 {
  "id": "ep-20261212-0703",
- "status": "approved",
+ "status": "published",
  "created": "2026-12-12T07:03:59Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t023",
@@ -13,5 +13,18 @@
  "seconds": 27.9,
  "rendered": "2026-12-12T07:08:01Z",
  "notified": "2026-12-12T07:08:08Z",
- "approved_at": "2026-12-12T09:33:17Z"
+ "approved_at": "2026-12-12T09:33:17Z",
+ "published": {
+  "youtube": {
+   "id": "t2p77oRc0Iw",
+   "url": "https://youtube.com/shorts/t2p77oRc0Iw",
+   "privacy": "public",
+   "channel": "Datos del Hangar"
+  },
+  "instagram": {
+   "id": "18113701901264225",
+   "url": "https://www.instagram.com/reel/Dg2iv0KROjA/"
+  }
+ },
+ "published_at": "2026-12-12T14:42:31Z"
 }
