@@ -1,0 +1,86 @@
+name: A8 media (narration and clip fetch)
+
+# Working media for A8 (painted style) videos made in Google Flow. Nothing here is published.
+#   narrate: the channel voice reads a8/<project>/lines.json → narration.wav/.mp3 + words.json (word timings)
+#   fetch:   downloads finished Flow clips from their links (name=url pairs) so they can be edited
+# Results go to the prerelease "a8-<project>".
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Folder under a8/ (e.g. ventanilla)"
+        required: true
+      job:
+        description: "narrate or fetch"
+        required: true
+        default: "narrate"
+      urls:
+        description: "fetch only: space-separated name=url pairs"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      GH_TOKEN: ${{ github.token }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      TQDM_DISABLE: "1"
+      PROJECT: ${{ inputs.project }}
+      URLS: ${{ inputs.urls }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Check the project name
+        run: |
+          case "$PROJECT" in ""|*[!a-z0-9-]*) echo "project must be lowercase letters, digits and dashes"; exit 1;; esac
+          mkdir -p out
+
+      - name: Cache the speech-check model
+        if: inputs.job == 'narrate'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-models-v1
+
+      - name: Narrate
+        if: inputs.job == 'narrate'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+          python - <<'EOF'
+          import json, os
+          from hangar import config, voice
+          ep = json.load(open(f"a8/{os.environ['PROJECT']}/lines.json", encoding="utf-8"))
+          cfg = config.channel(config.load(), ep.get("channel", "es"))
+          for flag in voice.make_narration_b5(ep, "out", cfg):
+              print("::warning::" + flag)
+          EOF
+          ffmpeg -v error -y -i out/narration.wav -c:a libmp3lame -q:a 2 out/narration.mp3
+
+      - name: Fetch
+        if: inputs.job == 'fetch'
+        run: |
+          for pair in $URLS; do
+            name="${pair%%=*}"; url="${pair#*=}"
+            case "$name" in ""|*[!A-Za-z0-9._-]*) echo "bad file name: $name"; exit 1;; esac
+            curl -fsSL --max-filesize 300000000 -o "out/$name" "$url"
+            ls -la "out/$name"
+          done
+
+      - name: Save to the working release
+        run: |
+          TAG="a8-$PROJECT"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "A8 working media (not for publishing)" --prerelease
+          gh release upload "$TAG" out/* --clobber
