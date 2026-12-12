@@ -383,7 +383,8 @@ def report(eid, ep, m, errors, path, cfg):
     label = chan_label(config.ep_channel(ep))
     lines = ([label] if label else []) + [f"*{m.get('title', eid)}*"]
     for k, v in res.items():
-        lines.append(f"{k.capitalize()}: {v.get('url', '')}" + (" (privado)" if v.get("privacy") == "private" else ""))
+        lines.append(f"{k.capitalize()}" + (f" ({v['channel']})" if v.get("channel") else "") + f": {v.get('url', '')}"
+                     + (" (privado)" if v.get("privacy") == "private" else ""))
     lines += [f"⚠️ {e[:300]}" for e in errors]
     cap = ep.get("captions", {})
     if cfg["publish"]["tiktok"].get("mode") == "manual":

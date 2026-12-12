@@ -68,6 +68,7 @@ publish:
 channels:
   es:
     label: "🇪🇸 Datos del Hangar"
+    youtube_channel: "Datos del Hangar"       # uploads refuse to go to any other channel (when the login can tell)
     publish_slots_utc: ["18:07", "00:07"]     # must match the crons in .github/workflows/publish.yml
     secrets_suffix: ""                        # YT_REFRESH_TOKEN, IG_USER_ID…
 
@@ -75,6 +76,7 @@ channels:
     enabled: true             # true = the daily task also makes an Urdu/Hindi version of each video
     name: "Hangar Ke Raaz"    # YouTube @hangarkeraaz, Instagram, TikTok
     handle: "@hangarkeraaz"
+    youtube_channel: "Hangar Ke Raaz"         # uploads refuse to go to any other channel (when the login can tell)
     label: "🇵🇰 Hangar Ke Raaz"   # how WhatsApp tells you which channel a video is for
     language: "ur"            # language of the captions and titles: Roman Urdu (Urdu in Latin letters)
     follow_line: "Kal ke naye fact ke liye follow karein."   # the fixed last line (captions)

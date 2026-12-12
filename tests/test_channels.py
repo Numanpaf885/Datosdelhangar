@@ -114,6 +114,34 @@ def test_natural_pauses():
     assert abs(len(nat) / sr - (2.0 + (.22 + .38 * .35) + (.22 + .08 * .35) + .45)) < .05
 
 
+def test_youtube_channel_guard():
+    from hangar.publish.youtube import check_channel
+
+    class Svc:
+        def __init__(self, title=None, fail=False):
+            self.title, self.fail = title, fail
+
+        def channels(self):
+            return self
+
+        def list(self, **kw):
+            return self
+
+        def execute(self):
+            if self.fail:
+                raise RuntimeError("403 insufficient authentication scopes")
+            return {"items": [{"snippet": {"title": self.title}}]}
+
+    ur = config.channel(config.load(), "ur")
+    assert check_channel(Svc("Hangar Ke Raaz"), ur, log=lambda *_: None) == "Hangar Ke Raaz"
+    try:
+        check_channel(Svc("Datos del Hangar"), ur, log=lambda *_: None)
+        raise AssertionError("an Urdu video went to the Spanish channel")
+    except RuntimeError as e:
+        assert "Datos del Hangar" in str(e)
+    assert check_channel(Svc(fail=True), ur, log=lambda *_: None) is None   # upload-only login: can't tell
+
+
 def test_alignment_helpers():
     from hangar.voice import _fuzzy_pairs, _norm, _spread_gaps
     A = ["".join(_norm(w, "ur")) for w in "کھڑکی کے اس چھوٹے سے سوراخ".split()]
