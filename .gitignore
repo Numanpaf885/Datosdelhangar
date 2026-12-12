@@ -11,3 +11,7 @@ token*.json
 .vercel
 node_modules/
 episodes/*/lines/
+# A8 working media (clips, narration, renders) stay out of git
+a8/*/*.mp4
+a8/*/*.wav
+a8/*/work/

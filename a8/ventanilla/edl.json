@@ -1,0 +1,68 @@
+{
+ "duration": 13.48,
+ "shots": [
+  {
+   "src": "A2.mp4",
+   "in": 0.0,
+   "out": 2.24,
+   "note": "medium: notices the hole, taps the pane (contact ~1.95)"
+  },
+  {
+   "src": "A2.mp4",
+   "in": 2.5,
+   "out": 6.1,
+   "note": "close-up: frost ring grows around the hole (source cut at 2.458)"
+  },
+  {
+   "src": "Bclip.mp4",
+   "in": 0.0,
+   "out": 2.6,
+   "note": "exterior: plane over clouds, camera glides to the windows (traveller tiny)"
+  },
+  {
+   "src": "A2.mp4",
+   "in": 6.99,
+   "out": 12.03,
+   "note": "medium: settles back, pulls shade halfway, smiles (source cut at 6.958)"
+  }
+ ],
+ "beds": [
+  {
+   "kind": "cabin",
+   "start": 0,
+   "end": 5.84
+  },
+  {
+   "kind": "wind",
+   "start": 5.84,
+   "end": 8.44
+  },
+  {
+   "kind": "cabin",
+   "start": 8.44,
+   "end": 13.48
+  }
+ ],
+ "sfx": [
+  {
+   "t": 1.95,
+   "sound": "tick",
+   "gain": -13
+  },
+  {
+   "t": 2.7,
+   "sound": "sparkle",
+   "gain": -17
+  },
+  {
+   "t": 5.8,
+   "sound": "whoosh-soft",
+   "gain": -15
+  },
+  {
+   "t": 9.85,
+   "sound": "rub1",
+   "gain": -17
+  }
+ ]
+}
