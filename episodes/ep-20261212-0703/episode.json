@@ -1,0 +1,126 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "¿Por qué los aviones comerciales casi siempre son blancos?",
+ "title": "¿Por qué los aviones suelen ser blancos?",
+ "lines": [
+  {
+   "text": "¿Por qué los aviones suelen ser blancos?"
+  },
+  {
+   "text": "El blanco refleja la mayor parte de la luz del sol."
+  },
+  {
+   "text": "Un avión oscuro, al sol, se calienta mucho más."
+  },
+  {
+   "text": "En aviones de fibra de carbono, el manual limita los colores que más calientan."
+  },
+  {
+   "text": "Sobre blanco, el técnico ve antes una fuga o una grieta."
+  },
+  {
+   "text": "Los colores se destiñen al sol; el blanco aguanta más."
+  },
+  {
+   "text": "Y si cambia de aerolínea, un avión blanco se repinta más barato."
+  },
+  {
+   "text": "Fresco, fácil de revisar y barato: por eso, blanco."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "captions": {
+  "youtube_title": "¿Por qué los aviones son casi siempre blancos? ✈️",
+  "description": "El blanco refleja la mayor parte de la luz del sol (una superficie blanca refleja entre el 60 y el 90 %), así que un avión blanco se calienta mucho menos en tierra que uno oscuro. En los aviones con estructura de material compuesto, como la fibra de carbono, el calor importa todavía más: la FAA pide que las instrucciones de mantenimiento incluyan las restricciones de los colores de pintura que aumentan la temperatura de la estructura. Además, sobre blanco se ven antes las fugas de combustible, aceite o líquido hidráulico y daños como grietas o abolladuras; los colores se destiñen con el sol antes que el blanco; y como muchos aviones son alquilados, un fuselaje blanco es más fácil y barato de repintar cuando el avión pasa a otra aerolínea.\n\nSimplificado para el video: no todos los aviones son blancos, y cada fabricante fija sus propios límites de color y de pintura; qué se puede pintar y cómo lo decide el manual de cada avión. Manda siempre el manual.\nFuentes: FAA AC 20-107B, Composite Aircraft Structure (párr. 10.b); Berkeley Lab Heat Island Group, «About Cool Surfaces»; Flightradar24, «Why are aircraft white?» (2023); IFLScience, «Why are most planes painted white?» (2023).",
+  "instagram": "¿Por qué los aviones son casi siempre blancos? ✈️\n\n☀️ El blanco refleja la mayor parte de la luz del sol\n🌡️ Un avión oscuro, al sol, se calienta mucho más\n📘 En aviones de fibra de carbono, el manual limita los colores que más calientan\n🔍 Sobre blanco se ve antes una fuga o una grieta\n🎨 Los colores se destiñen; el blanco aguanta más\n💸 Si cambia de aerolínea, se repinta más barato\n\nSi tuvieras un avión, ¿de qué color lo pintarías? 👇\n\nSimplificado para el video: cada avión tiene sus límites de pintura; manda su manual.\nFuentes: FAA AC 20-107B, Berkeley Lab, Flightradar24.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Por qué los aviones son casi siempre blancos? Sol, inspecciones y dinero ✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Una superficie blanca refleja la mayor parte de la luz del sol (reflectancia solar de 0,60 a 0,90); la luz que no se refleja se absorbe como calor.",
+   "source": "Berkeley Lab Heat Island Group, «About Cool Surfaces» ('White roofs can have a solar reflectance of 0.60-0.90'; 'Sunlight that is not reflected is absorbed as heat')"
+  },
+  {
+   "claim": "Una superficie oscura al sol se calienta mucho más que una reflectante (una cubierta reflectante puede quedar más de 28 °C más fría).",
+   "source": "Berkeley Lab, «About Cool Surfaces» ('Dark roofs absorb more heat from sunlight'); US DOE Energy Saver, «Cool Roofs»"
+  },
+  {
+   "claim": "El blanco mantiene el avión más fresco al reflejar el sol.",
+   "source": "Flightradar24, «Why are aircraft white?» (C. Lomas, 2023): 'White is a color that reflects sunlight, which has the result of keeping the aircraft cool'"
+  },
+  {
+   "claim": "En estructuras de material compuesto, las instrucciones de mantenimiento deben incluir las restricciones de colores de pintura que aumentan la temperatura de la estructura.",
+   "source": "FAA AC 20-107B, párr. 10.b, p. 20 ('repainting instructions (including restrictions for paint colors that increase structural temperatures)')"
+  },
+  {
+   "claim": "Sobre una superficie blanca es más fácil ver fugas de combustible, aceite o líquido hidráulico, y grietas o abolladuras; la inspección visual de compuestos debe tener en cuenta el color y el acabado de la superficie.",
+   "source": "Flightradar24 (2023); IFLScience (2023); FAA AC 20-107B, párr. 10.b(1)(b) ('the color, finish, and cleanliness of part surfaces')"
+  },
+  {
+   "claim": "La pintura blanca se destiñe más despacio que los colores oscuros, así que hay que repintar menos.",
+   "source": "Flightradar24 (2023): 'White paint fades slower than darker colors'; IFLScience (2023)"
+  },
+  {
+   "claim": "Alrededor de la mitad de los aviones comerciales son alquilados (leasing), y una decoración mayormente blanca es más fácil y barata de cambiar para otra aerolínea.",
+   "source": "Flightradar24 (2023): 'Around half of commercial aircraft in the world are leased'; 'a predominantly white livery is easier and cheaper to rebrand'"
+  }
+ ],
+ "sources": [
+  "FAA AC 20-107B, Composite Aircraft Structure (2009), par. 10.b",
+  "Berkeley Lab Heat Island Group: About Cool Surfaces",
+  "US DOE Energy Saver: Cool Roofs",
+  "Flightradar24 blog: Why are aircraft white? (2023)",
+  "IFLScience: Why are most planes painted white? (2023)",
+  "The Points Guy: Why are most aircraft painted predominantly white? (2019)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 20-107B, Composite Aircraft Structure",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC20-107B.pdf"
+   },
+   {
+    "title": "FAA AC 43-214, Repairs and Alterations to Composite and Bonded Aircraft Structure (nothing on paint colour)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-214.pdf"
+   },
+   {
+    "title": "Berkeley Lab Heat Island Group: About Cool Surfaces",
+    "url": "https://heatisland.lbl.gov/node/35"
+   },
+   {
+    "title": "US DOE Energy Saver: Cool Roofs",
+    "url": "https://www.energy.gov/energysaver/cool-roofs"
+   },
+   {
+    "title": "Flightradar24: Why are aircraft white? (2023)",
+    "url": "https://www.flightradar24.com/blog/aviation-explainer-series/why-are-aircraft-white/"
+   },
+   {
+    "title": "IFLScience: Why are most planes painted white? (2023)",
+    "url": "https://www.iflscience.com/why-are-most-planes-painted-white-67298"
+   },
+   {
+    "title": "The Points Guy: Why are most aircraft painted predominantly white? (2019)",
+    "url": "https://thepointsguy.com/airline/why-are-most-aircraft-painted-predominantly-white/"
+   },
+   {
+    "title": "Corendon Airlines blog: Why are planes white? (2026)",
+    "url": "https://blog.corendonairlines.com/general/why-are-planes-white"
+   }
+  ]
+ },
+ "id": "ep-20261212-0703",
+ "flags": []
+}

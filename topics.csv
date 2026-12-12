@@ -16,8 +16,8 @@ t014,caso_real,Japan Airlines 123 (1985): una reparación mal hecha en el mampar
 t015,asi_se_hace,Cómo se prueba en tierra la turbina de aire de impacto (RAT),"Qué es, cuándo sale y cómo se comprueba sin volar",used,ep-20261211-0903
 t056,pieza_pequena,¿Para qué sirve el agujerito de la ventanilla del avión?,El orificio del panel intermedio: iguala la presión entre paneles y evita el vaho; la carga la soporta el panel exterior,used,ep-20261211-0927
 t057,apto_no_apto,A un avión le cayó un rayo. ¿Puede volver a despegar?,"Inspección tras un impacto de rayo: puntos de entrada y salida, descargadores de estática; el manual decide",used,ep-20261211-0928
-t023,por_que,¿Por qué los aviones comerciales casi siempre son blancos?,"Calor del sol, inspecciones visuales y peso de la pintura",todo,
-t058,caso_real,¿Qué pasa si un avión se queda sin motores? Air Canada 143 (1983),El «planeador de Gimli»: indicador de combustible averiado y un error de cálculo con las unidades; planeó hasta una pista en desuso,todo,
+t023,por_que,¿Por qué los aviones comerciales casi siempre son blancos?,"Calor del sol, inspecciones visuales y peso de la pintura",used,ep-20261212-0703
+t058,caso_real,¿Qué pasa si un avión se queda sin motores? Air Canada 143 (1983),El «planeador de Gimli»: indicador de combustible averiado y un error de cálculo con las unidades; planeó hasta una pista en desuso,used,ep-20261212-0704
 t059,pieza_pequena,¿Qué pasa si se despresuriza el avión? Las mascarillas de oxígeno,El generador químico de oxígeno sobre tu asiento: cómo funciona y cómo se revisa,todo,
 t060,por_que,¿Por qué un avión de dos motores no puede cruzar el océano por cualquier ruta?,ETOPS: tiempo máximo hasta un aeropuerto alternativo y un programa de mantenimiento especial,todo,
 t020,cada_cuanto,¿Por qué los aviones son tan seguros? La revisión A y cada cuánto se hace,La revisión ligera de cada pocas semanas: qué se mira,todo,
