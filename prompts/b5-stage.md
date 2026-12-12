@@ -46,6 +46,11 @@ module.exports = ({ lib, words, tx, textWidth, D }) => {
 11. **¿Despega? videos (format apto_no_apto) invite a guess.** From time 0 until line 2 starts, show the stage label ¿TÚ QUÉ DICES? (Anton, red) with a small red arrow pointing down (`lib.arrow`), placed where it does not cover the defect; it clears when line 2 starts. No emoji on the stage (the font has none).
 12. **El Técnico is part of the show.** Plan where he is for every line: in the corner while the drawing explains, in the scene for the key moment (standing beside it, pointing, or sitting in a seat when the topic is about passengers or pilots), and a `wow` or `palms` on the hook. See "El Técnico acts in the scene".
 
+13. **Show the open loop** (the script's `loop`, see prompts/writer.md → Open loop):
+   - **Hold the answer back on screen too.** Until the payoff line, the thing that answers the hook is hidden, turned away, covered by a big red "?" or under a cloth/panel, or only half drawn. Never draw the answer (the verdict, the main reason, how it ended) before its words are spoken.
+   - **Re-hook line** (`loop.rehook`): mark it so the eye feels the turn: switch the title to a short tease such as [['ESPERA…', 'red']], [['OJO', 'red']] or [['LA TRAMPA', 'red']], add a punch-in and a sound (whoosh-drop, tick or switch) on its first strong word, and give El Técnico `stop`, `up` or `point`.
+   - **Payoff line** (`loop.payoff`): the reveal is the biggest visual change of the video: uncover the answer on its key word, with a burst/sparkle, a reveal sound (pop, confirm or stamp-like hit), a punch-in, El Técnico's `wow` or `point`, and the title switches to the answer word in red.
+
 ## El Técnico acts in the scene
 
 He is never frozen: breathing, weight shifts, a small hand beat on each new line and a pop at second 0 are automatic. On top of that, **every video sends him into the scene at least once for its key moment** (the reveal, the verdict, the thing to look at), so the viewer follows him.

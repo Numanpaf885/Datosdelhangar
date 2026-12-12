@@ -31,6 +31,7 @@ Copy the Spanish episode.json, then change it like this:
   - `instagram`: hook line, a blank line, 3–6 short lines (emoji bullets fine), a comment question with 👇, the "simple kiya gaya" note and sources, then the 5 hashtags.
   - `tiktok`: max 150 characters including 3–5 hashtags.
   - `hashtags`: 5 for the general public, e.g. #aviation #airplane #facts #pilot #hindi (swap one for the topic, e.g. #engine).
+- `"loop"`: copy `rehook` and `payoff` unchanged (the lines are one for one) and write `open` in Roman Urdu. Keep the open loop working in the translation: the re-hook line stays a tease ("Lekin asal masla kuch aur tha.", "Ab aata hai asli raaz…"), and no line before the payoff gives the answer away.
 - `"claims"`, `"sources"`, `"fact_check"`, `"format"`: copy them unchanged. **Never add a fact** that is not in the Spanish script or its checked description.
 - Remove `"id"` and `"flags"` (they are set when it is queued).
 

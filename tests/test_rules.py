@@ -21,6 +21,21 @@ def test_follow_line():
     assert [p for p in script.problems_b5(bad) if "last line" in p]
 
 
+def test_open_loop():
+    lines = [{"text": f"línea {i}"} for i in range(1, 9)] + [{"text": script.FOLLOW_LINE}]   # 9 lines
+    ok = {"style": "b5", "lines": lines, "loop": {"open": "¿Despega?", "rehook": 4, "payoff": 7}}
+    assert script.problems_loop(ok) == [], script.problems_loop(ok)
+    assert script.problems_loop({**ok, "loop": {**ok["loop"], "payoff": 8}}) == []
+    assert "missing" in script.problems_loop({"style": "b5", "lines": lines})[0]
+    early = script.problems_loop({**ok, "loop": {"open": "x", "rehook": 2, "payoff": 3}})
+    assert any("payoff is line 3" in p for p in early) and any("rehook is line 2" in p for p in early), early
+    assert any("follow line" in p for p in script.problems_loop({**ok, "loop": {"open": "x", "rehook": 4, "payoff": 9}}))
+    assert any("before the payoff" in p for p in script.problems_loop({**ok, "loop": {"open": "x", "rehook": 7,
+                                                                                         "payoff": 7}}))
+    assert main_mod.check_episode({**ok, "captions": {}})  # check_episode (hangar add) applies the loop rule
+    assert not [p for p in main_mod.check_episode(ok) if "loop" in p]
+
+
 def test_too_soon():
     saved = main_mod.EP
     with tempfile.TemporaryDirectory() as tmp:

@@ -193,6 +193,8 @@ def check_episode(ep):
         out.append("fact_check.verdict must be 'ok' (or 'fix' with the remaining issues listed)")
     if fc and not fc.get("sources"):
         out.append("fact_check.sources is empty: list the pages you checked")
+    if is_b5(ep):  # new scripts only: older episodes and the examples predate the open-loop rule
+        out += script.problems_loop(ep)
     return out + script.problems(ep)
 
 

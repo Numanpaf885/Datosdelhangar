@@ -169,6 +169,28 @@ def problems_b5(ep):
     return out
 
 
+def problems_loop(ep):
+    """New B5 scripts are one open loop (prompts/writer.md → Open loop): the hook opens it, a re-hook after line 2
+    renews it, and the payoff closes it in the last three lines before the follow line."""
+    loop = ep.get("loop")
+    see = " (see prompts/writer.md → Open loop)"
+    if not isinstance(loop, dict):
+        return ['missing "loop": {"open": "...", "rehook": <line>, "payoff": <line>}' + see]
+    out = []
+    n = len(ep.get("lines") or [])  # the follow line is line n
+    if not str(loop.get("open", "")).strip():
+        out.append('loop.open is empty: the question line 1 opens' + see)
+    rh, po = loop.get("rehook"), loop.get("payoff")
+    if not all(isinstance(v, int) and not isinstance(v, bool) for v in (rh, po)):
+        return out + ["loop.rehook and loop.payoff must be line numbers (counted from 1)" + see]
+    if not max(1, n - 3) <= po <= n - 1:
+        out.append(f"loop.payoff is line {po}: the answer must start in one of the last three lines before the "
+                   f"follow line (lines {max(1, n - 3)}–{n - 1})" + see)
+    if not 3 <= rh < po:
+        out.append(f"loop.rehook is line {rh}: the re-hook goes after line 2 and before the payoff (line {po})" + see)
+    return out
+
+
 def problems(ep):
     """Structural problems the renderer can't handle."""
     if ep.get("style") == "b5":
