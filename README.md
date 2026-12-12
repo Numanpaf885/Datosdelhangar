@@ -24,6 +24,7 @@ It also makes an **Urdu/Hindi version of each video** for a second channel (Urdu
 - **Voice:** Azure neural voice **es-ES-AlvaroNeural** (the same voice as TTSMaker's "alvaro – Spain male"), free tier (500,000 characters a month; you use ~5,000). The whole script is recorded in ONE take, pauses longer than 0.25 s are cut to ~0.18 s, and Whisper gives every word its time.
 - **Animation (B5 style):** `b5/render.cjs` draws a stickman explainer by code: El Técnico presents at the bottom right, the idea is acted out above him, word-by-word captions, camera punch-ins, sound effects (no music by default). 1080×1920, 30 fps, about 20–30 s.
 - **Approval:** WhatsApp message with the video and two buttons. Approved videos go out at the next publishing slot (18:07 UTC for Spain, 00:07 UTC for Latin America).
+- **Publishing clock:** Vercel Schedules (`webhook/vercel.json`, free Hobby plan) call `webhook/api/slot.js` 15 min before every slot; it sends a `slot` event to GitHub, the *Approve and publish* workflow waits for the exact minute and publishes. GitHub's own cron isn't the clock because it started this repo's runs hours late or skipped them (Dec 2026); it only runs an hourly safety net that publishes a slot missed in the last 100 min. Changing a slot = `config.yaml → publish_slots_utc` **and** the hours in `webhook/vercel.json` (15 min earlier); `tests/test_channels.py` checks they match. Optional: a `CRON_SECRET` environment variable (16+ random characters) in Vercel → Project → Settings makes the route refuse every caller except Vercel's scheduler.
 
 The push of new `episodes/*/episode.json` files is what starts the **Produce video** workflow, so voice, render and the WhatsApp message happen on GitHub's free machines.
 
@@ -124,7 +125,7 @@ What happens every day once the Spanish scripts are pushed:
 - Approved Urdu videos go out at **07:07 and 14:07 UTC** (12:07 / 19:07 in Pakistan, 12:37 / 19:37 in India), one per slot, at least 4 h apart. The Spanish slots don't change.
 - Until the Urdu channel's keys exist, approved Urdu videos simply wait (WhatsApp tells you which keys are missing). Nothing can go out on the wrong channel: the Urdu channel never uses the Spanish channel's login or account id.
 
-Settings in `config.yaml → channels.ur`: `name` (put the name you give the channel), `enabled: false` to pause it, the voice (any voice from Actions → Voice samples; with an Urdu one such as `ur-PK-AsadNeural` the daily task writes the voice text in Urdu script), the pauses (`voice.b5`), `publish_slots_utc` (change the crons in `.github/workflows/publish.yml` to match), `follow_line`.
+Settings in `config.yaml → channels.ur`: `name` (put the name you give the channel), `enabled: false` to pause it, the voice (any voice from Actions → Voice samples; with an Urdu one such as `ur-PK-AsadNeural` the daily task writes the voice text in Urdu script), the pauses (`voice.b5`), `publish_slots_utc` (change the hours in `webhook/vercel.json` to match, 15 min earlier), `follow_line`.
 
 ### Keys for the Urdu channel
 They go in GitHub → Settings → Secrets and variables → Actions, like the others.

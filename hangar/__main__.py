@@ -6,7 +6,8 @@
   python -m hangar build <id>                voice + render one queued script
   python -m hangar produce [--topic "..."]   write (Claude API) + voice + render a new episode
   python -m hangar notify <id>               send the WhatsApp approval message
-  python -m hangar event                     handle a GitHub Actions event (approve/skip/schedule)
+  python -m hangar event                     handle a GitHub Actions event (approve/skip/slot/schedule)
+  python -m hangar gate                      publish workflow: wait for the slot minute, say if anything is due
   python -m hangar publish <id>              publish one approved episode now
   python -m hangar channels                  the channels (Spanish, Urdu…) and their settings
   python -m hangar voice <id> | render <id> | stills <id> <t> [t...] | status
@@ -429,29 +430,102 @@ def next_approved(channel=config.DEFAULT_CHANNEL):
     return sorted(items)[0][1] if items else None
 
 
-def slot_channels(cfg, cron=None, now_utc=None):
-    """Channels whose publishing slot fired. GitHub puts the cron line in the schedule event
-    ("7 18 * * *" = slot 18:07); without it, the slots of the last 75 minutes (GitHub can start late)."""
-    chans = cfg.get("channels") or {config.DEFAULT_CHANNEL: {"publish_slots_utc": ["18:07", "00:07"]}}
-    if cron:
-        parts = cron.split()
-        if len(parts) >= 2 and parts[0].isdigit() and parts[1].isdigit():
-            slot = f"{int(parts[1]):02d}:{int(parts[0]):02d}"
-            hit = [c for c, v in chans.items() if slot in ((v or {}).get("publish_slots_utc") or [])]
-            if hit:
-                return hit
+# Publishing slots. GitHub's own cron starts this repo's runs hours late or not at all (Dec 2026: the
+# 18:07 slot ran the next day at 14:41, the Urdu slots never ran), so the clock is Vercel Schedules
+# (webhook/vercel.json): SLOT_LEAD_MIN before each slot it sends a "slot" event, the workflow waits for the
+# exact minute and publishes. The hourly GitHub cron only catches up a slot that was missed.
+SLOT_LEAD_MIN = 15     # Vercel Hobby starts a schedule within 15 min of its time, so it fires 15 min early
+CATCH_UP_MIN = 100     # a missed slot can still go out this long after it (under 2 h: Spanish slots are 6 h apart)
+SERVED_MARGIN_MIN = 30  # a video published up to this long before a slot counts for that slot
+
+
+def slot_times(cfg, ch):
+    """The channel's slots as (hour, minute) in UTC."""
+    chans = cfg.get("channels") or {}
+    slots = ((chans.get(ch) or {}).get("publish_slots_utc") or
+             (["18:07", "00:07"] if ch == config.DEFAULT_CHANNEL else []))
+    return [tuple(int(x) for x in s.split(":")) for s in slots]
+
+
+def last_slot(cfg, ch, now_utc):
+    """The most recent slot of the channel at or before now_utc (a datetime), or None."""
+    best = None
+    for h, mi in slot_times(cfg, ch):
+        t = now_utc.replace(hour=h, minute=mi, second=0, microsecond=0)
+        if t > now_utc:
+            t -= dt.timedelta(days=1)
+        best = t if best is None or t > best else best
+    return best
+
+
+def next_slot(cfg, now_utc, within_min=SLOT_LEAD_MIN + 10):
+    """The first slot of any channel in (now, now + within_min], or None (the "slot" event waits for it)."""
+    best = None
+    for ch in config.channel_ids(cfg):
+        for h, mi in slot_times(cfg, ch):
+            t = now_utc.replace(hour=h, minute=mi, second=0, microsecond=0)
+            if t <= now_utc:
+                t += dt.timedelta(days=1)
+            if t - now_utc <= dt.timedelta(minutes=within_min):
+                best = t if best is None or t < best else best
+    return best
+
+
+def last_published(ch):
+    """When the channel last published (datetime, UTC) or None."""
+    last = None
+    for eid in os.listdir(EP) if os.path.isdir(EP) else []:
+        if not os.path.isdir(ep_dir(eid)) or ep_chan(eid) != ch:
+            continue
+        m = meta(eid)
+        if m.get("status") in ("published", "partial") and m.get("published_at"):
+            t = dt.datetime.strptime(m["published_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+            last = t if last is None or t > last else last
+    return last
+
+
+def due_channels(cfg, now_utc=None):
+    """Channels whose latest slot has passed within CATCH_UP_MIN and has not been served yet.
+    Safe to call any number of times: once a slot's video is out, the slot is served."""
     t = now_utc or dt.datetime.now(dt.timezone.utc)
-    hit = []
-    for c, v in chans.items():
-        for s_ in (v or {}).get("publish_slots_utc") or []:
-            h, mi = (int(x) for x in s_.split(":"))
-            slot_t = t.replace(hour=h, minute=mi, second=0, microsecond=0)
-            if slot_t > t:
-                slot_t -= dt.timedelta(days=1)
-            if t - slot_t <= dt.timedelta(minutes=75):
-                hit.append(c)
-                break
-    return hit
+    due = []
+    for ch in config.channel_ids(cfg):
+        if not chan_cfg(ch, cfg)["channel"].get("enabled", True):
+            continue
+        s = last_slot(cfg, ch, t)
+        if s is None or t - s > dt.timedelta(minutes=CATCH_UP_MIN):
+            continue
+        pub = last_published(ch)
+        if pub is not None and pub >= s - dt.timedelta(minutes=SERVED_MARGIN_MIN):
+            continue
+        due.append(ch)
+    return due
+
+
+def cmd_gate(args):
+    """First job of the publish workflow for automatic events. "slot" (from Vercel, ~15 min early): wait for the
+    exact slot minute. Then, for slot and schedule events alike: go=true only if a channel's slot is due and it has
+    an approved video, so idle catch-up runs never hold the publish queue."""
+    import time
+    cfg = config.load()
+    payload = load_json(os.environ.get("GITHUB_EVENT_PATH", ""), {}) or {}
+    t = dt.datetime.now(dt.timezone.utc)
+    if payload.get("action") == "slot":
+        s = next_slot(cfg, t)
+        if s is not None:
+            wait = (s - t).total_seconds() + 3
+            log(f"slot {s:%H:%M} UTC: waiting {int(wait // 60)} min {int(wait % 60)} s")
+            time.sleep(wait)
+            t = dt.datetime.now(dt.timezone.utc)
+        else:
+            log("no slot in the next minutes: checking for a missed one")
+    due = due_channels(cfg, t)
+    ready = [ch for ch in due if next_approved(ch)]
+    log(f"due: {','.join(due) or '-'}; with an approved video: {','.join(ready) or '-'}")
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as f:
+            f.write(f"go={'true' if ready else 'false'}\n")
 
 
 def cmd_event(args):
@@ -466,9 +540,9 @@ def cmd_event(args):
         inp = payload.get("inputs") or {}
         action, eid = inp.get("action"), inp.get("episode") or None
         chans = [inp.get("channel") or config.DEFAULT_CHANNEL]
-    elif name == "schedule":
-        action = "publish_next"
-        chans = slot_channels(cfg, payload.get("schedule"))
+    if name == "schedule" or (name == "repository_dispatch" and action == "slot"):
+        action = "publish_next"   # the slot that has just passed (or was missed), per channel
+        chans = due_channels(cfg)
     log(f"event={name} action={action} episode={eid}" +
         (f" channels={','.join(chans) or '-'}" if action in ("publish", "publish_next") and not eid else ""))
     purge_api_data()
@@ -614,6 +688,8 @@ def main(argv=None):
     s = sub.add_parser("topics")
     s.add_argument("n", nargs="?", type=int, default=2)
     s.set_defaults(f=cmd_topics)
+    s = sub.add_parser("gate", help="publish workflow: wait for the slot, say whether anything is due")
+    s.set_defaults(f=cmd_gate)
     s = sub.add_parser("add", help="check a finished script (JSON) and queue it for voice + video")
     s.add_argument("path")
     s.add_argument("--topic-id", required=True)

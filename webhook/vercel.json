@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "publishing-slots": {
+      "schedule": "52 6,13,17,23 * * *",
+      "path": "/api/slot",
+      "requestMethod": "GET"
+    }
+  }
+}

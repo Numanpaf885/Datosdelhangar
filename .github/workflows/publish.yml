@@ -1,17 +1,17 @@
 name: Approve and publish
 
 on:
-  # Your ✅ / ❌ taps on WhatsApp arrive here through the Vercel webhook
+  # Through the Vercel function in webhook/:
+  #   approve / skip: your ✅ / ❌ taps on WhatsApp
+  #   slot:           the publishing clock. Vercel Schedules (webhook/vercel.json) send it 15 min before each slot
+  #                   in config.yaml → publish_slots_utc; the gate job waits for the exact minute, then publishes.
+  #   publish:        publish one episode now (client_payload.episode)
   repository_dispatch:
-    types: [approve, skip]
+    types: [approve, skip, slot, publish]
   schedule:
-    # Publishing slots (UTC), one video per channel per slot. They must match publish_slots_utc in config.yaml.
-    # Spanish: 18:07 = evening in Spain, 00:07 = evening in Latin America
-    - cron: "7 18 * * *"
-    - cron: "7 0 * * *"
-    # Urdu/Hindi: 07:07 = 12:07 Pakistan / 12:37 India, 14:07 = 19:07 Pakistan / 19:37 India
-    - cron: "7 7 * * *"
-    - cron: "7 14 * * *"
+    # Safety net only: GitHub's cron starts this repo's runs hours late, so it can't be the clock. Every hour it
+    # checks for a slot missed in the last 100 min (e.g. a Vercel outage); otherwise it ends in a few seconds.
+    - cron: "41 * * * *"
   workflow_dispatch:
     inputs:
       action:
@@ -30,14 +30,37 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: hangar-publish
-  cancel-in-progress: false
-
 jobs:
+  gate:
+    # Automatic runs (slot clock, hourly safety net) only start once the repository variable HANGAR_ENABLED = true.
+    # Outside the publish queue, so waiting for the slot never holds back a ✅ tap.
+    if: (github.event_name == 'schedule' || github.event.action == 'slot') && vars.HANGAR_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    outputs:
+      go: ${{ steps.gate.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Wait for the slot, check what is due
+        id: gate
+        run: |
+          pip install -q pyyaml
+          python -m hangar gate
+
   run:
-    # Scheduled runs only start once you create the repository variable HANGAR_ENABLED = true
-    if: github.event_name != 'schedule' || vars.HANGAR_ENABLED == 'true'
+    needs: gate
+    # Taps and manual runs go straight here; slot and safety-net runs only when the gate found a video to publish
+    if: >-
+      !cancelled() && (
+        (needs.gate.result == 'success' && needs.gate.outputs.go == 'true') ||
+        (needs.gate.result == 'skipped' && github.event_name != 'schedule' && github.event.action != 'slot')
+      )
+    concurrency:
+      group: hangar-publish
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:

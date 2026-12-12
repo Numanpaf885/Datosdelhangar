@@ -72,12 +72,43 @@ def test_translated_script_rules():
 
 def test_slots():
     cfg = config.load()
-    assert main_mod.slot_channels(cfg, "7 18 * * *") == ["es"]
-    assert main_mod.slot_channels(cfg, "7 7 * * *") == ["ur"]
-    late = dt.datetime(2026, 12, 12, 14, 50, tzinfo=UTC)                   # GitHub started 43 min late
-    assert main_mod.slot_channels(cfg, None, now_utc=late) == ["ur"]
-    assert main_mod.slot_channels(cfg, None, now_utc=dt.datetime(2026, 12, 12, 0, 20, tzinfo=UTC)) == ["es"]
-    assert main_mod.slot_channels(cfg, None, now_utc=dt.datetime(2026, 12, 12, 10, 0, tzinfo=UTC)) == []
+    at = lambda h, m: dt.datetime(2026, 12, 12, h, m, tzinfo=UTC)  # noqa: E731
+    # the Vercel clock fires 15 min early: the gate waits for the first slot in the next minutes
+    assert main_mod.next_slot(cfg, at(17, 52)) == at(18, 7)
+    assert main_mod.next_slot(cfg, at(23, 55)) == at(0, 7) + dt.timedelta(days=1)
+    assert main_mod.next_slot(cfg, at(10, 0)) is None
+    saved = main_mod.EP
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            main_mod.EP = tmp
+            assert main_mod.due_channels(cfg, at(18, 7)) == ["es"]
+            assert main_mod.due_channels(cfg, at(14, 50)) == ["ur"]           # 43 min late: still caught up
+            assert main_mod.due_channels(cfg, at(16, 0)) == []                # 113 min late: too late, next slot
+            assert main_mod.due_channels(cfg, at(10, 0)) == []
+            os.makedirs(os.path.join(tmp, "ep-20261212-1800"))
+            with open(os.path.join(tmp, "ep-20261212-1800", "meta.json"), "w", encoding="utf-8") as f:
+                json.dump({"status": "published", "published_at": "2026-12-12T18:08:00Z"}, f)
+            assert main_mod.due_channels(cfg, at(18, 30)) == []               # slot served: no second video
+            assert main_mod.due_channels(cfg, at(0, 10) + dt.timedelta(days=1)) == ["es"]
+        finally:
+            main_mod.EP = saved
+
+
+def test_vercel_clock_matches_slots():
+    """webhook/vercel.json must fire SLOT_LEAD_MIN before every slot of every channel, and at no other time."""
+    vj = json.load(open(os.path.join(config.ROOT, "webhook", "vercel.json"), encoding="utf-8"))
+    fires = set()
+    for s in vj["schedules"].values():
+        assert s["path"] == "/api/slot" and s.get("requestMethod") == "GET", s
+        minute, hours = s["schedule"].split()[:2]
+        fires |= {(int(h), int(minute)) for h in hours.split(",")}
+    cfg = config.load()
+    want = set()
+    for ch in config.channel_ids(cfg):
+        for h, m in main_mod.slot_times(cfg, ch):
+            t = dt.datetime(2026, 1, 2, h, m) - dt.timedelta(minutes=main_mod.SLOT_LEAD_MIN)
+            want.add((t.hour, t.minute))
+    assert fires == want, (sorted(fires), sorted(want))
 
 
 def test_queue_per_channel():
