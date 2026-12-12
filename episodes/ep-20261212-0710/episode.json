@@ -1,0 +1,264 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Jahaz ke engine band ho jayein to kya hoga? Air Canada 143 (1983)",
+ "title": "Jahaz ke engine band ho jayein to kya hoga?",
+ "lines": [
+  {
+   "src": "¿Qué pasa si un avión se queda sin motores?",
+   "text": "Jahaz ke engine band ho jayein to kya hoga?",
+   "say": "जहाज़ के इंजन बंद हो जाएँ तो क्या होगा?",
+   "map": [
+    7,
+    8,
+    6,
+    0,
+    0,
+    4,
+    5,
+    3,
+    3
+   ]
+  },
+  {
+   "src": "No cae: planea. Le pasó a este Boeing 767 en 1983.",
+   "text": "Nahi girta, glide karta hai: 1983 mein Boeing 767 ke saath hua.",
+   "say": "नहीं गिरता, ग्लाइड करता है: उन्नीस सौ तिरासी में बोइंग सात सौ सड़सठ के साथ हुआ।",
+   "map": [
+    0,
+    1,
+    2,
+    11,
+    11,
+    9,
+    7,
+    7,
+    8,
+    6,
+    5
+   ]
+  },
+  {
+   "src": "Salió con los indicadores de combustible apagados, contra las normas.",
+   "text": "Fuel gauge band the, phir bhi ud gaya: rules ke khilaf.",
+   "say": "फ़्यूल गेज बंद थे, फिर भी उड़ गया: रूल्स के ख़िलाफ़।",
+   "map": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    2,
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "src": "El combustible se midió a mano y se pasó a kilos…",
+   "text": "Fuel haath se naapa gaya aur kilo mein badla gaya…",
+   "say": "फ़्यूल हाथ से नापा गया और किलो में बदला गया…",
+   "map": [
+    0,
+    0,
+    2,
+    1,
+    2,
+    3,
+    5,
+    8,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "con el factor de las libras: llevaba la mitad de lo que creían.",
+   "text": "lekin pound ka factor laga: jahaz mein soche se aadha fuel tha.",
+   "say": "लेकिन पाउंड का फ़ैक्टर लगा: जहाज़ में सोचे से आधा फ़्यूल था।",
+   "map": [
+    0,
+    3,
+    3,
+    2,
+    1,
+    1,
+    5,
+    9,
+    9,
+    8,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "A más de 10 000 metros, se apagaron los dos motores.",
+   "text": "10 000 meter se upar, dono engine band ho gaye.",
+   "say": "दस हज़ार मीटर से ऊपर, दोनों इंजन बंद हो गए।",
+   "map": [
+    0,
+    0,
+    3,
+    0,
+    1,
+    2,
+    8,
+    7,
+    5,
+    8,
+    6
+   ]
+  },
+  {
+   "src": "El capitán, piloto de planeador, planeó hasta una antigua base militar.",
+   "text": "Captain glider pilot tha: glide karke purane military base tak pahuncha.",
+   "say": "कैप्टन ग्लाइडर पायलट था: ग्लाइड करके पुराने मिलिट्री बेस तक पहुँचा।",
+   "map": [
+    0,
+    0,
+    2,
+    1,
+    1,
+    4,
+    9,
+    6,
+    6,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "Aterrizó, y las 69 personas sobrevivieron.",
+   "text": "Jahaz utra, sabhi 69 log bach gaye.",
+   "say": "जहाज़ उतरा, सभी उनहत्तर लोग बच गए।",
+   "map": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "captions": {
+  "youtube_title": "Jahaz ke dono engine band ho jayein to kya hoga? Air Canada 143 ✈️",
+  "description": "23 July 1983 ko Air Canada ki flight 143, ek Boeing 767 jo Montreal se Ottawa hote hue Edmonton ja rahi thi, udte hue fuel khatam ho gaya. Processor ki kharabi se fuel gauge band the, aur jahaz phir bhi ud gaya, jabke minimum equipment list (MEL) iski ijazat nahi deti thi. Fuel drip sticks se haath se naapa gaya aur litre se kilo mein badalte waqt pound wala factor laga (lagbhag 0.8 ki jagah 1.77): jahaz mein crew ke soche se sirf aadha fuel tha. Dono engine band ho gaye aur Captain Pearson, jo glider pilot bhi the, jahaz ko glide karke Gimli (Manitoba) ke ek purane military base tak le gaye, jahan us din racing ho rahi thi. Jahaz mein sawar sabhi 69 log (61 passenger aur 8 crew) bach gaye.\n\nVideo ke liye simple kiya gaya: final report kehti hai ke ise sirf units ki galti kehna adhoora aur galat hai; training, procedures aur fuel calculation ki zimmedari mein bhi kamiyan thi. Sabak: MEL jaisi likhi hai waise hi follow hoti hai, aur fuel jahaz ki units mein check hota hai. Hamesha manual pehle.\nSources: Final Report of the Board of Inquiry, Boeing 767 C-GAUN, Gimli (G. H. Lockwood, 1985), FAA ki website par; FAA Lessons Learned, Air Canada Flight 143, C-GAUN.",
+  "instagram": "Jahaz ke engine band ho jayein to kya hoga? ✈️\n\n🛬 Girta nahi, glide karta hai\n⛽ 1983: ek Boeing 767 fuel gauge band hone ke bawajood ud gaya\n📏 Fuel haath se naapa gaya…\n⚖️ …aur kilo ki jagah pound ka factor laga: sirf aadha fuel\n🔇 10 000 meter se upar dono engine band\n🪂 Glider pilot captain jahaz ko purane military base tak le gaye\n✅ Sabhi 69 log bach gaye\n\nKya aap jaante the ke engine ke bina bhi jahaz glide kar sakta hai? 👇\n\nVideo ke liye simple kiya gaya: report ke mutabiq yeh kai galtiyon ki chain thi, sirf units ki nahi; MEL aur manual hamesha pehle.\nSources: Final Report (Lockwood, 1985), FAA Lessons Learned (C-GAUN).\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Jahaz ke engine band ho jayein to kya hoga? Air Canada 143 ki kahani, 1983 ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 23 de julio de 1983, un Boeing 767-233 de Air Canada (C-GAUN), vuelo 143 de Montreal a Edmonton con escala en Ottawa, se quedó sin combustible en vuelo y aterrizó de emergencia en Gimli, Manitoba.",
+   "source": "FAA Lessons Learned, Air Canada Flight 143 C-GAUN; Informe final (Lockwood, 1985), p. 9"
+  },
+  {
+   "claim": "Los tres indicadores de combustible estaban en blanco (fallo del procesador digital de dos canales) y el avión salió de Montreal y de Ottawa así, en contra de la MEL, que exigía al menos dos de los tres indicadores funcionando.",
+   "source": "Informe final, pp. 25, 27-28 ('left Montreal and later left Ottawa with blank fuel gauges, contrary to the provisions of the MEL')"
+  },
+  {
+   "claim": "El combustible se midió con varillas (drip sticks) calibradas en centímetros y se convirtió a litros y luego a kilos.",
+   "source": "Informe final, pp. 27 y 38"
+  },
+  {
+   "claim": "Para pasar de litros a kilos se usó 1,77 (libras por litro) en lugar de unos 0,8, y el avión salió con solo la mitad del combustible que la tripulación creía llevar.",
+   "source": "Informe final, p. 28 ('the aircraft left each airport in turn with only half the amount of fuel the flight crew thought they had')"
+  },
+  {
+   "claim": "Tras iniciar el descenso desde 41 000 pies, fallaron el motor izquierdo y luego el derecho; el avión estaba entonces a 35 000 pies (unos 10 700 m, más de 10 000 m).",
+   "source": "Informe final, pp. 28-29; FAA Lessons Learned ('flamed out as the aircraft descended through 35,000 feet')"
+  },
+  {
+   "claim": "El capitán Pearson era piloto de planeador; planeó hasta Gimli, una antigua base militar donde ese día había carreras de aceleración, e hizo un resbale (side-slip) para perder altura y velocidad.",
+   "source": "Informe final, p. 29 ('one of Captain Pearson's skills is gliding'; 'The airfield at Gimli is a disused military base'); FAA Lessons Learned"
+  },
+  {
+   "claim": "A bordo iban 2 pilotos, 6 tripulantes de cabina y 61 pasajeros (69 personas), y no hubo víctimas mortales.",
+   "source": "Informe final, p. 9 ('there was no loss of life'); FAA Lessons Learned"
+  },
+  {
+   "claim": "El informe dice que atribuir el accidente solo a una confusión de unidades es simplista e inexacto; la responsabilidad del cálculo de combustible recaía en la tripulación y en el personal de mantenimiento.",
+   "source": "Informe final, pp. 35-38 ('To suggest that the accident was the result of a metric mix-up is simplistic and inaccurate')"
+  }
+ ],
+ "sources": [
+  "Final Report of the Board of Inquiry, Air Canada Boeing 767 C-GAUN, Gimli, Manitoba, 23 July 1983 (Commissioner G. H. Lockwood, 1985), FAA Lessons Learned library",
+  "FAA Lessons Learned: Air Canada Flight 143, Boeing 767-233 C-GAUN"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA Lessons Learned: Air Canada Flight 143, C-GAUN",
+    "url": "https://www.faa.gov/lessonslearned/transportairplane/accidents/CGAUN"
+   },
+   {
+    "title": "Final Report of the Board of Inquiry (Lockwood, 1985), front matter and Part I",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf"
+   },
+   {
+    "title": "Final Report, Parts II and III (findings)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/Findings_PartII_PartIII.pdf"
+   },
+   {
+    "title": "Final Report, Part V (recommendations)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/Recommendations_PartV.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261212-0704",
+ "labels": {
+  "¿SIN": "ENGINE",
+  "MOTORES?": "BAND?",
+  "NO CAE:": "GIRTA NAHI:",
+  "PLANEA": "GLIDE",
+  "INDICADORES": "FUEL GAUGE",
+  "APAGADOS": "BAND",
+  "MEDIDO": "HAATH SE",
+  "A MANO": "NAAPA",
+  "SOLO": "SIRF",
+  "LA MITAD": "AADHA",
+  "SIN": "ENGINE",
+  "MOTORES": "BAND",
+  "PILOTO DE": "GLIDER",
+  "PLANEADOR": "PILOT",
+  "UNA ANTIGUA": "PURANA",
+  "BASE": "BASE",
+  "SOBREVIVIERON": "BACH GAYE",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "NORMAS": "RULES",
+  "KILOS": "KILO",
+  "LIBRAS": "POUND",
+  "LLEVABA": "ASAL MEIN",
+  "CREÍAN": "SOCHA",
+  "10 000 M": "10 000 M",
+  "CAPITÁN": "CAPTAIN"
+ },
+ "id": "ep-20261212-0710",
+ "flags": []
+}

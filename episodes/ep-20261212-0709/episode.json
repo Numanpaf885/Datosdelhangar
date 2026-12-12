@@ -1,0 +1,276 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "Hawai jahaz aksar safed kyun hote hain?",
+ "title": "Hawai jahaz aksar safed kyun hote hain?",
+ "lines": [
+  {
+   "src": "¿Por qué los aviones suelen ser blancos?",
+   "text": "Hawai jahaz aksar safed kyun hote hain?",
+   "say": "हवाई जहाज़ अक्सर सफ़ेद क्यों होते हैं?",
+   "map": [
+    4,
+    4,
+    0,
+    1,
+    2,
+    5,
+    3
+   ]
+  },
+  {
+   "src": "El blanco refleja la mayor parte de la luz del sol.",
+   "text": "Safed rang dhoop ki zyadatar roshni lauta deta hai.",
+   "say": "सफ़ेद रंग धूप की ज़्यादातर रोशनी लौटा देता है।",
+   "map": [
+    0,
+    0,
+    6,
+    4,
+    4,
+    7,
+    5,
+    5,
+    5,
+    2,
+    2
+   ]
+  },
+  {
+   "src": "Un avión oscuro, al sol, se calienta mucho más.",
+   "text": "Gehre rang ka jahaz dhoop mein bahut zyada garam hota hai.",
+   "say": "गहरे रंग का जहाज़ धूप में बहुत ज़्यादा गरम होता है।",
+   "map": [
+    3,
+    3,
+    0,
+    4,
+    4,
+    6,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "En aviones de fibra de carbono, el manual limita los colores que más calientan.",
+   "text": "Carbon fibre ke jahaz mein, manual zyada garam hone wale rang limit karta hai.",
+   "say": "कार्बन फ़ाइबर के जहाज़ में, मैनुअल ज़्यादा गरम होने वाले रंग लिमिट करता है।",
+   "map": [
+    4,
+    3,
+    2,
+    1,
+    1,
+    0,
+    5,
+    5,
+    6,
+    10,
+    10,
+    9,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Sobre blanco, el técnico ve antes una fuga o una grieta.",
+   "text": "Safed par technician leak ya crack jaldi dekh leta hai.",
+   "say": "सफ़ेद पर टेक्नीशियन लीक या क्रैक जल्दी देख लेता है।",
+   "map": [
+    0,
+    0,
+    2,
+    2,
+    7,
+    6,
+    3,
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Los colores se destiñen al sol; el blanco aguanta más.",
+   "text": "Rang dhoop mein feeke padte hain; safed zyada tikta hai.",
+   "say": "रंग धूप में फीके पड़ते हैं; सफ़ेद ज़्यादा टिकता है।",
+   "map": [
+    0,
+    0,
+    4,
+    3,
+    2,
+    1,
+    6,
+    6,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "Y si cambia de aerolínea, un avión blanco se repinta más barato.",
+   "text": "Airline badle to safed jahaz ka naya paint sasta padta hai.",
+   "say": "एयरलाइन बदले तो सफ़ेद जहाज़ का नया पेंट सस्ता पड़ता है।",
+   "map": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    4,
+    4,
+    3,
+    7,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Fresco, fácil de revisar y barato: por eso, blanco.",
+   "text": "Thanda, check karna aasan, aur sasta: is liye safed.",
+   "say": "ठंडा, चेक करना आसान, और सस्ता: इस लिए सफ़ेद।",
+   "map": [
+    0,
+    3,
+    2,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "captions": {
+  "youtube_title": "Hawai jahaz aksar safed kyun hote hain? ✈️",
+  "description": "Safed rang dhoop ki zyadatar roshni lauta deta hai (safed surface 60 se 90 % tak dhoop lautati hai), is liye safed jahaz zameen par gehre rang wale jahaz se kaafi kam garam hota hai. Carbon fibre jaise composite structure wale jahazon mein garmi aur bhi zaroori hai: FAA kehta hai ke maintenance instructions mein un paint rangon ki limit likhi ho jo structure ka temperature badhate hain. Safed par fuel, oil ya hydraulic fluid ka leak aur crack ya dent jaldi dikhte hain; rang dhoop mein safed se pehle feeke pad jaate hain; aur bahut se jahaz lease par hote hain, is liye doosri airline mein jaane par safed jahaz ko naya paint karna aasan aur sasta hai.\n\nVideo ke liye simple kiya gaya: har jahaz safed nahi hota, aur har manufacturer apni paint aur rang ki limits tay karta hai. Hamesha jahaz ka manual follow hota hai.\nSources: FAA AC 20-107B, Composite Aircraft Structure (par. 10.b); Berkeley Lab Heat Island Group, \"About Cool Surfaces\"; Flightradar24, \"Why are aircraft white?\" (2023); IFLScience, \"Why are most planes painted white?\" (2023).",
+  "instagram": "Hawai jahaz aksar safed kyun hote hain? ✈️\n\n☀️ Safed rang dhoop ki zyadatar roshni lauta deta hai\n🌡️ Gehre rang ka jahaz dhoop mein bahut zyada garam hota hai\n📘 Carbon fibre wale jahaz mein manual zyada garam hone wale rang limit karta hai\n🔍 Safed par leak ya crack jaldi dikhta hai\n🎨 Rang feeke padte hain, safed zyada tikta hai\n💸 Airline badle to naya paint sasta padta hai\n\nAgar aapka jahaz hota, to aap use kis rang mein paint karte? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ki apni paint limits hain; manual hamesha pehle.\nSources: FAA AC 20-107B, Berkeley Lab, Flightradar24.\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Hawai jahaz aksar safed kyun hote hain? Dhoop, inspection aur paisa ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Una superficie blanca refleja la mayor parte de la luz del sol (reflectancia solar de 0,60 a 0,90); la luz que no se refleja se absorbe como calor.",
+   "source": "Berkeley Lab Heat Island Group, «About Cool Surfaces» ('White roofs can have a solar reflectance of 0.60-0.90'; 'Sunlight that is not reflected is absorbed as heat')"
+  },
+  {
+   "claim": "Una superficie oscura al sol se calienta mucho más que una reflectante (una cubierta reflectante puede quedar más de 28 °C más fría).",
+   "source": "Berkeley Lab, «About Cool Surfaces» ('Dark roofs absorb more heat from sunlight'); US DOE Energy Saver, «Cool Roofs»"
+  },
+  {
+   "claim": "El blanco mantiene el avión más fresco al reflejar el sol.",
+   "source": "Flightradar24, «Why are aircraft white?» (C. Lomas, 2023): 'White is a color that reflects sunlight, which has the result of keeping the aircraft cool'"
+  },
+  {
+   "claim": "En estructuras de material compuesto, las instrucciones de mantenimiento deben incluir las restricciones de colores de pintura que aumentan la temperatura de la estructura.",
+   "source": "FAA AC 20-107B, párr. 10.b, p. 20 ('repainting instructions (including restrictions for paint colors that increase structural temperatures)')"
+  },
+  {
+   "claim": "Sobre una superficie blanca es más fácil ver fugas de combustible, aceite o líquido hidráulico, y grietas o abolladuras; la inspección visual de compuestos debe tener en cuenta el color y el acabado de la superficie.",
+   "source": "Flightradar24 (2023); IFLScience (2023); FAA AC 20-107B, párr. 10.b(1)(b) ('the color, finish, and cleanliness of part surfaces')"
+  },
+  {
+   "claim": "La pintura blanca se destiñe más despacio que los colores oscuros, así que hay que repintar menos.",
+   "source": "Flightradar24 (2023): 'White paint fades slower than darker colors'; IFLScience (2023)"
+  },
+  {
+   "claim": "Alrededor de la mitad de los aviones comerciales son alquilados (leasing), y una decoración mayormente blanca es más fácil y barata de cambiar para otra aerolínea.",
+   "source": "Flightradar24 (2023): 'Around half of commercial aircraft in the world are leased'; 'a predominantly white livery is easier and cheaper to rebrand'"
+  }
+ ],
+ "sources": [
+  "FAA AC 20-107B, Composite Aircraft Structure (2009), par. 10.b",
+  "Berkeley Lab Heat Island Group: About Cool Surfaces",
+  "US DOE Energy Saver: Cool Roofs",
+  "Flightradar24 blog: Why are aircraft white? (2023)",
+  "IFLScience: Why are most planes painted white? (2023)",
+  "The Points Guy: Why are most aircraft painted predominantly white? (2019)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 20-107B, Composite Aircraft Structure",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC20-107B.pdf"
+   },
+   {
+    "title": "FAA AC 43-214, Repairs and Alterations to Composite and Bonded Aircraft Structure (nothing on paint colour)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-214.pdf"
+   },
+   {
+    "title": "Berkeley Lab Heat Island Group: About Cool Surfaces",
+    "url": "https://heatisland.lbl.gov/node/35"
+   },
+   {
+    "title": "US DOE Energy Saver: Cool Roofs",
+    "url": "https://www.energy.gov/energysaver/cool-roofs"
+   },
+   {
+    "title": "Flightradar24: Why are aircraft white? (2023)",
+    "url": "https://www.flightradar24.com/blog/aviation-explainer-series/why-are-aircraft-white/"
+   },
+   {
+    "title": "IFLScience: Why are most planes painted white? (2023)",
+    "url": "https://www.iflscience.com/why-are-most-planes-painted-white-67298"
+   },
+   {
+    "title": "The Points Guy: Why are most aircraft painted predominantly white? (2019)",
+    "url": "https://thepointsguy.com/airline/why-are-most-aircraft-painted-predominantly-white/"
+   },
+   {
+    "title": "Corendon Airlines blog: Why are planes white? (2026)",
+    "url": "https://blog.corendonairlines.com/general/why-are-planes-white"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261212-0703",
+ "labels": {
+  "¿POR QUÉ": "KYUN",
+  "BLANCOS?": "SAFED?",
+  "EL BLANCO": "SAFED",
+  "REFLEJA": "DHOOP LAUTAYE",
+  "OSCURO,": "GEHRA RANG,",
+  "MÁS CALOR": "ZYADA GARMI",
+  "EL MANUAL": "MANUAL",
+  "LIMITA": "LIMIT KARE",
+  "SOBRE BLANCO,": "SAFED PAR",
+  "SE VE": "SAAF DIKHE",
+  "EL COLOR": "RANG",
+  "SE DESTIÑE": "FEEKA PADE",
+  "SE REPINTA": "NAYA PAINT",
+  "MÁS BARATO": "SASTA",
+  "POR ESO,": "IS LIYE,",
+  "BLANCO": "SAFED",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "MANUAL": "MANUAL",
+  "FIBRA DE CARBONO": "CARBON FIBRE",
+  "BARATO": "SASTA"
+ },
+ "id": "ep-20261212-0709",
+ "flags": []
+}
