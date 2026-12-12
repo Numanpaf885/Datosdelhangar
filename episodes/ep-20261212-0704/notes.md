@@ -1,0 +1,7 @@
+**¿Qué pasa si un avión se queda sin motores?**
+
+El 23 de julio de 1983, el vuelo 143 de Air Canada, un Boeing 767 que iba de Montreal a Edmonton con escala en Ottawa, se quedó sin combustible en pleno vuelo. Los indicadores de combustible estaban en blanco por una avería en su procesador, y el avión salió así aunque la lista de equipo mínimo (MEL) lo impedía. El combustible se midió a mano con varillas (drip sticks) y, al pasarlo de litros a kilos, se usó el factor de las libras (1,77 en lugar de unos 0,8): el avión salió con la mitad del combustible que la tripulación creía llevar. Se apagaron los dos motores y el capitán Pearson, piloto de planeador, planeó hasta Gimli (Manitoba), una antigua base militar donde ese día había carreras de aceleración; para perder altura hizo un resbale (side-slip). Nadie murió: las 61 personas que viajaban como pasajeros y los 8 tripulantes salieron con vida.
+
+Simplificado para el video: el informe final dice que reducirlo a una confusión de unidades es simplista e inexacto; hubo fallos de formación, de procedimientos y en el reparto de la responsabilidad del cálculo de combustible entre la tripulación y mantenimiento. La lección: la MEL se cumple tal como está escrita, y el combustible se comprueba en las unidades del avión. Manda siempre el manual.
+Fuentes: Informe final de la Junta de Investigación sobre el Boeing 767 C-GAUN en Gimli (comisionado G. H. Lockwood, 1985), publicado por la FAA; FAA Lessons Learned, Air Canada Flight 143, C-GAUN.
+

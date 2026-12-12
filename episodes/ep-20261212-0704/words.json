@@ -1,0 +1,533 @@
+{
+ "duration": 28.59,
+ "words": [
+  {
+   "text": "¿Qué",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "pasa",
+   "line": 0,
+   "start": 0.12,
+   "end": 0.36
+  },
+  {
+   "text": "si",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.56
+  },
+  {
+   "text": "un",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.68
+  },
+  {
+   "text": "avión",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.9
+  },
+  {
+   "text": "se",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.08
+  },
+  {
+   "text": "queda",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.26
+  },
+  {
+   "text": "sin",
+   "line": 0,
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "text": "motores?",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.84
+  },
+  {
+   "text": "No",
+   "line": 1,
+   "start": 2.12,
+   "end": 2.476
+  },
+  {
+   "text": "cae:",
+   "line": 1,
+   "start": 2.476,
+   "end": 2.831
+  },
+  {
+   "text": "planea.",
+   "line": 1,
+   "start": 2.831,
+   "end": 3.187
+  },
+  {
+   "text": "Le",
+   "line": 1,
+   "start": 3.187,
+   "end": 3.542
+  },
+  {
+   "text": "pasó",
+   "line": 1,
+   "start": 3.542,
+   "end": 3.898
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 3.898,
+   "end": 4.253
+  },
+  {
+   "text": "este",
+   "line": 1,
+   "start": 4.253,
+   "end": 4.609
+  },
+  {
+   "text": "Boeing",
+   "line": 1,
+   "start": 4.609,
+   "end": 4.964
+  },
+  {
+   "text": "767",
+   "line": 1,
+   "start": 4.964,
+   "end": 5.676
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 5.676,
+   "end": 6.031
+  },
+  {
+   "text": "1983.",
+   "line": 1,
+   "start": 6.031,
+   "end": 6.92
+  },
+  {
+   "text": "Salió",
+   "line": 2,
+   "start": 7.2,
+   "end": 7.58
+  },
+  {
+   "text": "con",
+   "line": 2,
+   "start": 7.58,
+   "end": 7.7
+  },
+  {
+   "text": "los",
+   "line": 2,
+   "start": 7.7,
+   "end": 7.82
+  },
+  {
+   "text": "indicadores",
+   "line": 2,
+   "start": 7.82,
+   "end": 8.38
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 8.38,
+   "end": 8.56
+  },
+  {
+   "text": "combustible",
+   "line": 2,
+   "start": 8.56,
+   "end": 9.14
+  },
+  {
+   "text": "apagados,",
+   "line": 2,
+   "start": 9.14,
+   "end": 9.66
+  },
+  {
+   "text": "contra",
+   "line": 2,
+   "start": 9.86,
+   "end": 10.08
+  },
+  {
+   "text": "las",
+   "line": 2,
+   "start": 10.08,
+   "end": 10.3
+  },
+  {
+   "text": "normas.",
+   "line": 2,
+   "start": 10.3,
+   "end": 10.72
+  },
+  {
+   "text": "El",
+   "line": 3,
+   "start": 10.96,
+   "end": 11.06
+  },
+  {
+   "text": "combustible",
+   "line": 3,
+   "start": 11.06,
+   "end": 11.68
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 11.68,
+   "end": 11.86
+  },
+  {
+   "text": "midió",
+   "line": 3,
+   "start": 11.86,
+   "end": 12.12
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 12.12,
+   "end": 12.22
+  },
+  {
+   "text": "mano",
+   "line": 3,
+   "start": 12.22,
+   "end": 12.42
+  },
+  {
+   "text": "y",
+   "line": 3,
+   "start": 12.42,
+   "end": 12.56
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 12.56,
+   "end": 12.66
+  },
+  {
+   "text": "pasó",
+   "line": 3,
+   "start": 12.66,
+   "end": 12.9
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 12.9,
+   "end": 13.04
+  },
+  {
+   "text": "kilos…",
+   "line": 3,
+   "start": 13.04,
+   "end": 13.6
+  },
+  {
+   "text": "con",
+   "line": 4,
+   "start": 13.6,
+   "end": 13.7
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 13.7,
+   "end": 13.8
+  },
+  {
+   "text": "factor",
+   "line": 4,
+   "start": 13.8,
+   "end": 14.06
+  },
+  {
+   "text": "de",
+   "line": 4,
+   "start": 14.06,
+   "end": 14.24
+  },
+  {
+   "text": "las",
+   "line": 4,
+   "start": 14.24,
+   "end": 14.38
+  },
+  {
+   "text": "libras:",
+   "line": 4,
+   "start": 14.38,
+   "end": 15.1
+  },
+  {
+   "text": "llevaba",
+   "line": 4,
+   "start": 15.1,
+   "end": 15.38
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 15.38,
+   "end": 15.52
+  },
+  {
+   "text": "mitad",
+   "line": 4,
+   "start": 15.52,
+   "end": 15.74
+  },
+  {
+   "text": "de",
+   "line": 4,
+   "start": 15.74,
+   "end": 15.92
+  },
+  {
+   "text": "lo",
+   "line": 4,
+   "start": 15.92,
+   "end": 16.02
+  },
+  {
+   "text": "que",
+   "line": 4,
+   "start": 16.02,
+   "end": 16.14
+  },
+  {
+   "text": "creían.",
+   "line": 4,
+   "start": 16.14,
+   "end": 16.52
+  },
+  {
+   "text": "A",
+   "line": 5,
+   "start": 16.82,
+   "end": 16.92
+  },
+  {
+   "text": "más",
+   "line": 5,
+   "start": 16.92,
+   "end": 17.04
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 17.04,
+   "end": 17.2
+  },
+  {
+   "text": "10",
+   "line": 5,
+   "start": 17.2,
+   "end": 17.36
+  },
+  {
+   "text": "000",
+   "line": 5,
+   "start": 17.36,
+   "end": 17.6
+  },
+  {
+   "text": "metros,",
+   "line": 5,
+   "start": 17.6,
+   "end": 17.94
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 18.22,
+   "end": 18.4
+  },
+  {
+   "text": "apagaron",
+   "line": 5,
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "text": "los",
+   "line": 5,
+   "start": 18.8,
+   "end": 18.96
+  },
+  {
+   "text": "dos",
+   "line": 5,
+   "start": 18.96,
+   "end": 19.12
+  },
+  {
+   "text": "motores.",
+   "line": 5,
+   "start": 19.12,
+   "end": 19.56
+  },
+  {
+   "text": "El",
+   "line": 6,
+   "start": 19.9,
+   "end": 20.02
+  },
+  {
+   "text": "capitán,",
+   "line": 6,
+   "start": 20.02,
+   "end": 20.5
+  },
+  {
+   "text": "piloto",
+   "line": 6,
+   "start": 20.74,
+   "end": 21.02
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 21.02,
+   "end": 21.16
+  },
+  {
+   "text": "planeador,",
+   "line": 6,
+   "start": 21.16,
+   "end": 21.68
+  },
+  {
+   "text": "planeó",
+   "line": 6,
+   "start": 21.84,
+   "end": 22.16
+  },
+  {
+   "text": "hasta",
+   "line": 6,
+   "start": 22.16,
+   "end": 22.36
+  },
+  {
+   "text": "una",
+   "line": 6,
+   "start": 22.36,
+   "end": 22.56
+  },
+  {
+   "text": "antigua",
+   "line": 6,
+   "start": 22.56,
+   "end": 22.98
+  },
+  {
+   "text": "base",
+   "line": 6,
+   "start": 22.98,
+   "end": 23.22
+  },
+  {
+   "text": "militar.",
+   "line": 6,
+   "start": 23.22,
+   "end": 23.6
+  },
+  {
+   "text": "Aterrizó,",
+   "line": 7,
+   "start": 24.0,
+   "end": 24.412
+  },
+  {
+   "text": "y",
+   "line": 7,
+   "start": 24.412,
+   "end": 24.825
+  },
+  {
+   "text": "las",
+   "line": 7,
+   "start": 24.825,
+   "end": 25.237
+  },
+  {
+   "text": "69",
+   "line": 7,
+   "start": 25.237,
+   "end": 25.855
+  },
+  {
+   "text": "personas",
+   "line": 7,
+   "start": 25.855,
+   "end": 26.268
+  },
+  {
+   "text": "sobrevivieron.",
+   "line": 7,
+   "start": 26.268,
+   "end": 26.68
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 27.0,
+   "end": 27.3
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 27.3,
+   "end": 27.54
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 27.54,
+   "end": 27.66
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 27.66,
+   "end": 27.86
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 27.86,
+   "end": 27.98
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 27.98,
+   "end": 28.18
+  }
+ ]
+}

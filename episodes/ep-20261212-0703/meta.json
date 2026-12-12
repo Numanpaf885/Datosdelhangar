@@ -1,10 +1,16 @@
 {
  "id": "ep-20261212-0703",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-12T07:03:59Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t023",
  "topic": "¿Por qué los aviones comerciales casi siempre son blancos?",
  "title": "¿Por qué los aviones suelen ser blancos?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-12T07:05:29Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 27.9,
+ "rendered": "2026-12-12T07:08:01Z",
+ "notified": "2026-12-12T07:08:08Z"
 }
