@@ -1,11 +1,17 @@
 {
  "id": "ep-20261212-0710",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-12T07:09:29Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t058",
  "topic": "¿Qué pasa si un avión se queda sin motores? Air Canada 143 (1983)",
  "title": "Jahaz ke engine band ho jayein to kya hoga?",
  "channel": "ur",
- "source_episode": "ep-20261212-0704"
+ "source_episode": "ep-20261212-0704",
+ "build_started": "2026-12-12T07:19:26Z",
+ "format": "caso_real",
+ "flags": [],
+ "seconds": 34.2,
+ "rendered": "2026-12-12T07:26:52Z",
+ "notified": "2026-12-12T07:26:58Z"
 }

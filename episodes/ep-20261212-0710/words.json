@@ -1,0 +1,545 @@
+{
+ "duration": 33.52,
+ "words": [
+  {
+   "text": "Jahaz",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "text": "ke",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.58
+  },
+  {
+   "text": "engine",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.94
+  },
+  {
+   "text": "band",
+   "line": 0,
+   "start": 0.94,
+   "end": 1.12
+  },
+  {
+   "text": "ho",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.26
+  },
+  {
+   "text": "jayein",
+   "line": 0,
+   "start": 1.26,
+   "end": 1.52
+  },
+  {
+   "text": "to",
+   "line": 0,
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "text": "kya",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "text": "hoga?",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.06
+  },
+  {
+   "text": "Nahi",
+   "line": 1,
+   "start": 2.52,
+   "end": 2.969
+  },
+  {
+   "text": "girta,",
+   "line": 1,
+   "start": 2.969,
+   "end": 3.53
+  },
+  {
+   "text": "glide",
+   "line": 1,
+   "start": 3.53,
+   "end": 4.091
+  },
+  {
+   "text": "karta",
+   "line": 1,
+   "start": 4.091,
+   "end": 4.653
+  },
+  {
+   "text": "hai:",
+   "line": 1,
+   "start": 4.653,
+   "end": 4.989
+  },
+  {
+   "text": "1983",
+   "line": 1,
+   "start": 4.989,
+   "end": 5.438
+  },
+  {
+   "text": "mein",
+   "line": 1,
+   "start": 5.438,
+   "end": 5.887
+  },
+  {
+   "text": "Boeing",
+   "line": 1,
+   "start": 5.887,
+   "end": 6.561
+  },
+  {
+   "text": "767",
+   "line": 1,
+   "start": 6.561,
+   "end": 6.898
+  },
+  {
+   "text": "ke",
+   "line": 1,
+   "start": 6.898,
+   "end": 7.122
+  },
+  {
+   "text": "saath",
+   "line": 1,
+   "start": 7.122,
+   "end": 7.683
+  },
+  {
+   "text": "hua.",
+   "line": 1,
+   "start": 7.683,
+   "end": 8.02
+  },
+  {
+   "text": "Fuel",
+   "line": 2,
+   "start": 8.02,
+   "end": 8.58
+  },
+  {
+   "text": "gauge",
+   "line": 2,
+   "start": 8.58,
+   "end": 8.86
+  },
+  {
+   "text": "band",
+   "line": 2,
+   "start": 8.86,
+   "end": 9.1
+  },
+  {
+   "text": "the,",
+   "line": 2,
+   "start": 9.1,
+   "end": 9.34
+  },
+  {
+   "text": "phir",
+   "line": 2,
+   "start": 9.72,
+   "end": 9.9
+  },
+  {
+   "text": "bhi",
+   "line": 2,
+   "start": 9.9,
+   "end": 10.04
+  },
+  {
+   "text": "ud",
+   "line": 2,
+   "start": 10.04,
+   "end": 10.216
+  },
+  {
+   "text": "gaya:",
+   "line": 2,
+   "start": 10.216,
+   "end": 10.48
+  },
+  {
+   "text": "rules",
+   "line": 2,
+   "start": 10.68,
+   "end": 11.08
+  },
+  {
+   "text": "ke",
+   "line": 2,
+   "start": 11.08,
+   "end": 11.24
+  },
+  {
+   "text": "khilaf.",
+   "line": 2,
+   "start": 11.24,
+   "end": 11.7
+  },
+  {
+   "text": "Fuel",
+   "line": 3,
+   "start": 11.7,
+   "end": 12.38
+  },
+  {
+   "text": "haath",
+   "line": 3,
+   "start": 12.38,
+   "end": 12.7
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 12.7,
+   "end": 12.9
+  },
+  {
+   "text": "naapa",
+   "line": 3,
+   "start": 12.9,
+   "end": 13.24
+  },
+  {
+   "text": "gaya",
+   "line": 3,
+   "start": 13.24,
+   "end": 13.7
+  },
+  {
+   "text": "aur",
+   "line": 3,
+   "start": 13.7,
+   "end": 14.14
+  },
+  {
+   "text": "kilo",
+   "line": 3,
+   "start": 14.14,
+   "end": 14.44
+  },
+  {
+   "text": "mein",
+   "line": 3,
+   "start": 14.44,
+   "end": 14.66
+  },
+  {
+   "text": "badla",
+   "line": 3,
+   "start": 14.66,
+   "end": 14.96
+  },
+  {
+   "text": "gaya…",
+   "line": 3,
+   "start": 14.96,
+   "end": 15.26
+  },
+  {
+   "text": "lekin",
+   "line": 4,
+   "start": 15.26,
+   "end": 15.96
+  },
+  {
+   "text": "pound",
+   "line": 4,
+   "start": 15.96,
+   "end": 16.24
+  },
+  {
+   "text": "ka",
+   "line": 4,
+   "start": 16.24,
+   "end": 16.42
+  },
+  {
+   "text": "factor",
+   "line": 4,
+   "start": 16.42,
+   "end": 16.84
+  },
+  {
+   "text": "laga:",
+   "line": 4,
+   "start": 16.84,
+   "end": 17.1
+  },
+  {
+   "text": "jahaz",
+   "line": 4,
+   "start": 17.1,
+   "end": 17.9
+  },
+  {
+   "text": "mein",
+   "line": 4,
+   "start": 17.9,
+   "end": 18.1
+  },
+  {
+   "text": "soche",
+   "line": 4,
+   "start": 18.1,
+   "end": 18.46
+  },
+  {
+   "text": "se",
+   "line": 4,
+   "start": 18.46,
+   "end": 18.72
+  },
+  {
+   "text": "aadha",
+   "line": 4,
+   "start": 18.72,
+   "end": 19.08
+  },
+  {
+   "text": "fuel",
+   "line": 4,
+   "start": 19.08,
+   "end": 19.44
+  },
+  {
+   "text": "tha.",
+   "line": 4,
+   "start": 19.44,
+   "end": 19.64
+  },
+  {
+   "text": "10",
+   "line": 5,
+   "start": 19.64,
+   "end": 20.32
+  },
+  {
+   "text": "000",
+   "line": 5,
+   "start": 20.32,
+   "end": 20.64
+  },
+  {
+   "text": "meter",
+   "line": 5,
+   "start": 20.64,
+   "end": 21.0
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 21.0,
+   "end": 21.18
+  },
+  {
+   "text": "upar,",
+   "line": 5,
+   "start": 21.18,
+   "end": 21.52
+  },
+  {
+   "text": "dono",
+   "line": 5,
+   "start": 21.52,
+   "end": 22.26
+  },
+  {
+   "text": "engine",
+   "line": 5,
+   "start": 22.26,
+   "end": 22.66
+  },
+  {
+   "text": "band",
+   "line": 5,
+   "start": 22.66,
+   "end": 23.02
+  },
+  {
+   "text": "ho",
+   "line": 5,
+   "start": 23.02,
+   "end": 23.16
+  },
+  {
+   "text": "gaye.",
+   "line": 5,
+   "start": 23.16,
+   "end": 23.3
+  },
+  {
+   "text": "Captain",
+   "line": 6,
+   "start": 23.3,
+   "end": 24.02
+  },
+  {
+   "text": "glider",
+   "line": 6,
+   "start": 24.02,
+   "end": 24.54
+  },
+  {
+   "text": "pilot",
+   "line": 6,
+   "start": 24.54,
+   "end": 24.92
+  },
+  {
+   "text": "tha:",
+   "line": 6,
+   "start": 24.92,
+   "end": 25.04
+  },
+  {
+   "text": "glide",
+   "line": 6,
+   "start": 25.04,
+   "end": 26.0
+  },
+  {
+   "text": "karke",
+   "line": 6,
+   "start": 26.0,
+   "end": 26.16
+  },
+  {
+   "text": "purane",
+   "line": 6,
+   "start": 26.16,
+   "end": 26.78
+  },
+  {
+   "text": "military",
+   "line": 6,
+   "start": 26.78,
+   "end": 27.2
+  },
+  {
+   "text": "base",
+   "line": 6,
+   "start": 27.2,
+   "end": 27.5
+  },
+  {
+   "text": "tak",
+   "line": 6,
+   "start": 27.5,
+   "end": 27.64
+  },
+  {
+   "text": "pahuncha.",
+   "line": 6,
+   "start": 27.64,
+   "end": 27.98
+  },
+  {
+   "text": "Jahaz",
+   "line": 7,
+   "start": 27.98,
+   "end": 28.8
+  },
+  {
+   "text": "utra,",
+   "line": 7,
+   "start": 28.8,
+   "end": 29.14
+  },
+  {
+   "text": "sabhi",
+   "line": 7,
+   "start": 29.14,
+   "end": 29.9
+  },
+  {
+   "text": "69",
+   "line": 7,
+   "start": 29.9,
+   "end": 30.42
+  },
+  {
+   "text": "log",
+   "line": 7,
+   "start": 30.42,
+   "end": 30.7
+  },
+  {
+   "text": "bach",
+   "line": 7,
+   "start": 30.7,
+   "end": 30.93
+  },
+  {
+   "text": "gaye.",
+   "line": 7,
+   "start": 30.93,
+   "end": 31.16
+  },
+  {
+   "text": "Kal",
+   "line": 8,
+   "start": 31.16,
+   "end": 31.72
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 31.72,
+   "end": 31.9
+  },
+  {
+   "text": "naye",
+   "line": 8,
+   "start": 31.9,
+   "end": 32.22
+  },
+  {
+   "text": "fact",
+   "line": 8,
+   "start": 32.22,
+   "end": 32.46
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 32.46,
+   "end": 32.6
+  },
+  {
+   "text": "liye",
+   "line": 8,
+   "start": 32.6,
+   "end": 32.74
+  },
+  {
+   "text": "follow",
+   "line": 8,
+   "start": 32.74,
+   "end": 33.12
+  },
+  {
+   "text": "karein.",
+   "line": 8,
+   "start": 33.12,
+   "end": 33.38
+  }
+ ]
+}

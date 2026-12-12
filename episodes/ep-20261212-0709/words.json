@@ -1,0 +1,539 @@
+{
+ "duration": 32.468,
+ "words": [
+  {
+   "text": "Hawai",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "text": "jahaz",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.74
+  },
+  {
+   "text": "aksar",
+   "line": 0,
+   "start": 0.74,
+   "end": 1.18
+  },
+  {
+   "text": "safed",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.58
+  },
+  {
+   "text": "kyun",
+   "line": 0,
+   "start": 1.58,
+   "end": 1.82
+  },
+  {
+   "text": "hote",
+   "line": 0,
+   "start": 1.82,
+   "end": 2.06
+  },
+  {
+   "text": "hain?",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.4
+  },
+  {
+   "text": "Safed",
+   "line": 1,
+   "start": 2.58,
+   "end": 2.96
+  },
+  {
+   "text": "rang",
+   "line": 1,
+   "start": 2.96,
+   "end": 3.22
+  },
+  {
+   "text": "dhoop",
+   "line": 1,
+   "start": 3.22,
+   "end": 3.54
+  },
+  {
+   "text": "ki",
+   "line": 1,
+   "start": 3.54,
+   "end": 3.72
+  },
+  {
+   "text": "zyadatar",
+   "line": 1,
+   "start": 3.72,
+   "end": 4.32
+  },
+  {
+   "text": "roshni",
+   "line": 1,
+   "start": 4.32,
+   "end": 4.72
+  },
+  {
+   "text": "lauta",
+   "line": 1,
+   "start": 4.72,
+   "end": 5.2
+  },
+  {
+   "text": "deta",
+   "line": 1,
+   "start": 5.2,
+   "end": 5.5
+  },
+  {
+   "text": "hai.",
+   "line": 1,
+   "start": 5.5,
+   "end": 5.92
+  },
+  {
+   "text": "Gehre",
+   "line": 2,
+   "start": 5.92,
+   "end": 6.36
+  },
+  {
+   "text": "rang",
+   "line": 2,
+   "start": 6.36,
+   "end": 6.62
+  },
+  {
+   "text": "ka",
+   "line": 2,
+   "start": 6.62,
+   "end": 6.74
+  },
+  {
+   "text": "jahaz",
+   "line": 2,
+   "start": 6.74,
+   "end": 7.18
+  },
+  {
+   "text": "dhoop",
+   "line": 2,
+   "start": 7.18,
+   "end": 7.78
+  },
+  {
+   "text": "mein",
+   "line": 2,
+   "start": 7.78,
+   "end": 8.04
+  },
+  {
+   "text": "bahut",
+   "line": 2,
+   "start": 8.04,
+   "end": 8.36
+  },
+  {
+   "text": "zyada",
+   "line": 2,
+   "start": 8.36,
+   "end": 8.72
+  },
+  {
+   "text": "garam",
+   "line": 2,
+   "start": 8.72,
+   "end": 8.98
+  },
+  {
+   "text": "hota",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.26
+  },
+  {
+   "text": "hai.",
+   "line": 2,
+   "start": 9.26,
+   "end": 9.66
+  },
+  {
+   "text": "Carbon",
+   "line": 3,
+   "start": 9.66,
+   "end": 10.08
+  },
+  {
+   "text": "fibre",
+   "line": 3,
+   "start": 10.08,
+   "end": 10.46
+  },
+  {
+   "text": "ke",
+   "line": 3,
+   "start": 10.46,
+   "end": 10.6
+  },
+  {
+   "text": "jahaz",
+   "line": 3,
+   "start": 10.6,
+   "end": 11.02
+  },
+  {
+   "text": "mein,",
+   "line": 3,
+   "start": 11.02,
+   "end": 11.46
+  },
+  {
+   "text": "manual",
+   "line": 3,
+   "start": 11.46,
+   "end": 11.96
+  },
+  {
+   "text": "zyada",
+   "line": 3,
+   "start": 11.96,
+   "end": 12.36
+  },
+  {
+   "text": "garam",
+   "line": 3,
+   "start": 12.36,
+   "end": 12.66
+  },
+  {
+   "text": "hone",
+   "line": 3,
+   "start": 12.66,
+   "end": 12.92
+  },
+  {
+   "text": "wale",
+   "line": 3,
+   "start": 12.92,
+   "end": 13.28
+  },
+  {
+   "text": "rang",
+   "line": 3,
+   "start": 13.28,
+   "end": 13.52
+  },
+  {
+   "text": "limit",
+   "line": 3,
+   "start": 13.52,
+   "end": 13.78
+  },
+  {
+   "text": "karta",
+   "line": 3,
+   "start": 13.78,
+   "end": 14.06
+  },
+  {
+   "text": "hai.",
+   "line": 3,
+   "start": 14.06,
+   "end": 14.5
+  },
+  {
+   "text": "Safed",
+   "line": 4,
+   "start": 14.5,
+   "end": 14.94
+  },
+  {
+   "text": "par",
+   "line": 4,
+   "start": 14.94,
+   "end": 15.16
+  },
+  {
+   "text": "technician",
+   "line": 4,
+   "start": 15.16,
+   "end": 15.78
+  },
+  {
+   "text": "leak",
+   "line": 4,
+   "start": 15.78,
+   "end": 16.08
+  },
+  {
+   "text": "ya",
+   "line": 4,
+   "start": 16.08,
+   "end": 16.54
+  },
+  {
+   "text": "crack",
+   "line": 4,
+   "start": 16.54,
+   "end": 16.96
+  },
+  {
+   "text": "jaldi",
+   "line": 4,
+   "start": 16.96,
+   "end": 17.32
+  },
+  {
+   "text": "dekh",
+   "line": 4,
+   "start": 17.32,
+   "end": 17.56
+  },
+  {
+   "text": "leta",
+   "line": 4,
+   "start": 17.56,
+   "end": 17.84
+  },
+  {
+   "text": "hai.",
+   "line": 4,
+   "start": 17.84,
+   "end": 17.98
+  },
+  {
+   "text": "Rang",
+   "line": 5,
+   "start": 17.98,
+   "end": 18.56
+  },
+  {
+   "text": "dhoop",
+   "line": 5,
+   "start": 18.56,
+   "end": 18.78
+  },
+  {
+   "text": "mein",
+   "line": 5,
+   "start": 18.78,
+   "end": 18.98
+  },
+  {
+   "text": "feeke",
+   "line": 5,
+   "start": 18.98,
+   "end": 19.3
+  },
+  {
+   "text": "padte",
+   "line": 5,
+   "start": 19.3,
+   "end": 19.62
+  },
+  {
+   "text": "hain;",
+   "line": 5,
+   "start": 19.62,
+   "end": 20.14
+  },
+  {
+   "text": "safed",
+   "line": 5,
+   "start": 20.14,
+   "end": 20.7
+  },
+  {
+   "text": "zyada",
+   "line": 5,
+   "start": 20.7,
+   "end": 21.34
+  },
+  {
+   "text": "tikta",
+   "line": 5,
+   "start": 21.34,
+   "end": 21.7
+  },
+  {
+   "text": "hai.",
+   "line": 5,
+   "start": 21.7,
+   "end": 21.86
+  },
+  {
+   "text": "Airline",
+   "line": 6,
+   "start": 21.86,
+   "end": 22.44
+  },
+  {
+   "text": "badle",
+   "line": 6,
+   "start": 22.44,
+   "end": 22.82
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 22.82,
+   "end": 23.0
+  },
+  {
+   "text": "safed",
+   "line": 6,
+   "start": 23.0,
+   "end": 23.48
+  },
+  {
+   "text": "jahaz",
+   "line": 6,
+   "start": 23.48,
+   "end": 23.9
+  },
+  {
+   "text": "ka",
+   "line": 6,
+   "start": 23.9,
+   "end": 24.08
+  },
+  {
+   "text": "naya",
+   "line": 6,
+   "start": 24.08,
+   "end": 24.42
+  },
+  {
+   "text": "paint",
+   "line": 6,
+   "start": 24.42,
+   "end": 24.8
+  },
+  {
+   "text": "sasta",
+   "line": 6,
+   "start": 24.8,
+   "end": 25.1
+  },
+  {
+   "text": "padta",
+   "line": 6,
+   "start": 25.1,
+   "end": 25.42
+  },
+  {
+   "text": "hai.",
+   "line": 6,
+   "start": 25.42,
+   "end": 25.54
+  },
+  {
+   "text": "Thanda,",
+   "line": 7,
+   "start": 25.54,
+   "end": 26.12
+  },
+  {
+   "text": "check",
+   "line": 7,
+   "start": 26.38,
+   "end": 26.92
+  },
+  {
+   "text": "karna",
+   "line": 7,
+   "start": 26.92,
+   "end": 27.26
+  },
+  {
+   "text": "aasan,",
+   "line": 7,
+   "start": 27.26,
+   "end": 27.78
+  },
+  {
+   "text": "aur",
+   "line": 7,
+   "start": 28.08,
+   "end": 28.34
+  },
+  {
+   "text": "sasta:",
+   "line": 7,
+   "start": 28.34,
+   "end": 28.78
+  },
+  {
+   "text": "is",
+   "line": 7,
+   "start": 29.1,
+   "end": 29.284
+  },
+  {
+   "text": "liye",
+   "line": 7,
+   "start": 29.284,
+   "end": 29.56
+  },
+  {
+   "text": "safed.",
+   "line": 7,
+   "start": 29.56,
+   "end": 30.06
+  },
+  {
+   "text": "Kal",
+   "line": 8,
+   "start": 30.06,
+   "end": 30.7
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 30.7,
+   "end": 30.88
+  },
+  {
+   "text": "naye",
+   "line": 8,
+   "start": 30.88,
+   "end": 31.16
+  },
+  {
+   "text": "fact",
+   "line": 8,
+   "start": 31.16,
+   "end": 31.42
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 31.42,
+   "end": 31.58
+  },
+  {
+   "text": "liye",
+   "line": 8,
+   "start": 31.58,
+   "end": 31.72
+  },
+  {
+   "text": "follow",
+   "line": 8,
+   "start": 31.72,
+   "end": 32.08
+  },
+  {
+   "text": "karein.",
+   "line": 8,
+   "start": 32.08,
+   "end": 32.32
+  }
+ ]
+}
