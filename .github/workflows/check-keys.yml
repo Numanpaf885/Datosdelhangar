@@ -191,6 +191,16 @@ jobs:
                           ok = False
                           print(f"Webhook: PROBLEM subscribing ({code}): {err(j)}")
 
+          def yt_channel(access):
+              """Name and id of the YouTube channel a login uploads to, or why it can't be read."""
+              c, ch = call("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true",
+                           headers={"Authorization": "Bearer " + access})
+              items = (ch or {}).get("items") or [] if c == 200 else []
+              if items:
+                  return items[0]["id"], items[0]["snippet"].get("title"), ""
+              return None, None, f"({c}) {err(ch)}" if c != 200 else "(no channel on this login)"
+
+          yt_ids = {}
           print("\n=== YouTube ===")
           if not (env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("YT_REFRESH_TOKEN")):
               print("one of YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN missing")
@@ -202,6 +212,10 @@ jobs:
                   scopes = j.get("scope", "")
                   print("OK: login works" + ("" if "youtube.upload" in scopes else
                         " but WITHOUT the youtube.upload scope: redo the token with that scope"))
+                  cid_es, title, why = yt_channel(j.get("access_token", ""))
+                  print(f"Uploads go to the channel: {title} ({cid_es})" if cid_es else
+                        f"Channel name: can't be read with this login {why}")
+                  yt_ids["es"] = cid_es
                   if "refresh_token_expires_in" in j:
                       print(f"WARNING: this login expires in {int(j['refresh_token_expires_in']) // 86400} days."
                             " The login screen is still in Testing: publish it (Google Auth Platform → Audience),"
@@ -284,6 +298,13 @@ jobs:
               if code == 200:
                   print("YouTube: OK, the Urdu channel login works" + ("" if "youtube.upload" in j.get("scope", "") else
                         " but WITHOUT the youtube.upload scope: redo the token with that scope"))
+                  cid_ur, title, why = yt_channel(j.get("access_token", ""))
+                  print(f"YouTube: Urdu uploads go to the channel: {title} ({cid_ur})" if cid_ur else
+                        f"YouTube: channel name can't be read with this login {why}")
+                  if cid_ur and cid_ur == yt_ids.get("es"):
+                      ok = False
+                      print("YouTube: PROBLEM, the Urdu login is the SAME channel as Datos del Hangar. Make "
+                            "YT_REFRESH_TOKEN_UR again and pick Hangar Ke Raaz when Google asks for the channel.")
               else:
                   ok = False
                   print(f"YouTube: PROBLEM ({code}): {err(j)}")
