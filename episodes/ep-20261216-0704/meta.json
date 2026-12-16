@@ -1,10 +1,16 @@
 {
  "id": "ep-20261216-0704",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-16T07:04:42Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t059",
  "topic": "¿Qué pasa si se despresuriza el avión? Las mascarillas de oxígeno",
  "title": "¿Por qué hay que tirar de la mascarilla de oxígeno?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-16T07:05:59Z",
+ "format": "pieza_pequena",
+ "flags": [],
+ "seconds": 27.0,
+ "rendered": "2026-12-16T07:09:55Z",
+ "notified": "2026-12-16T07:10:02Z"
 }

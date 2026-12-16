@@ -1,0 +1,7 @@
+**¿Por qué este avión no cruza océanos por cualquier ruta?**
+
+Un avión de dos motores puede seguir volando con uno solo, pero entonces tiene que desviarse a un aeropuerto. Por eso, en EE. UU., un bimotor de línea aérea sin aprobación ETOPS no puede volar por una ruta que lo aleje más de 60 minutos de un aeropuerto adecuado, calculados a la velocidad de crucero con un motor parado y sin viento. Con ETOPS (operaciones extendidas), la FAA aprueba tiempos mayores: 120 o 180 minutos, y en algunas zonas aún más. Esos tiempos se dibujan como círculos alrededor de los aeropuertos, y la ruta tiene que ir por dentro. ETOPS también exige un mantenimiento especial: una revisión firmada justo antes de cada vuelo ETOPS, control del consumo de aceite y del estado de los motores, y no hacer la misma tarea en los dos motores en la misma parada (si no se puede evitar, la hacen técnicos distintos o con supervisión, y se verifica), para que un mismo error humano no alcance a los dos.
+
+Simplificado para el video: los 60 minutos son la norma de la FAA (14 CFR 121.161) para bimotores de transporte; la EASA y otras autoridades fijan su propio umbral, y más allá de él exigen aprobación ETOPS. Los tiempos aprobados dependen del avión, de la aerolínea y de la zona. Manda siempre el manual y la aprobación de cada operador.
+Fuentes: 14 CFR 121.161 y Apéndice P de la Parte 121; 14 CFR 121.374; FAA AC 120-42B (ETOPS y operaciones polares); EASA SPA.ETOPS.100.
+

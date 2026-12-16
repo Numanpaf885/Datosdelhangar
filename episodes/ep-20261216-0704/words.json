@@ -1,0 +1,539 @@
+{
+ "duration": 26.32,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.3
+  },
+  {
+   "text": "hay",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.42
+  },
+  {
+   "text": "que",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.54
+  },
+  {
+   "text": "tirar",
+   "line": 0,
+   "start": 0.54,
+   "end": 0.88
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "la",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.06
+  },
+  {
+   "text": "mascarilla",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.56
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.66
+  },
+  {
+   "text": "oxígeno?",
+   "line": 0,
+   "start": 1.66,
+   "end": 2.2
+  },
+  {
+   "text": "Si",
+   "line": 1,
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 2.48,
+   "end": 2.6
+  },
+  {
+   "text": "cabina",
+   "line": 1,
+   "start": 2.6,
+   "end": 2.92
+  },
+  {
+   "text": "pierde",
+   "line": 1,
+   "start": 2.92,
+   "end": 3.26
+  },
+  {
+   "text": "presión,",
+   "line": 1,
+   "start": 3.26,
+   "end": 3.72
+  },
+  {
+   "text": "caen",
+   "line": 1,
+   "start": 3.92,
+   "end": 4.22
+  },
+  {
+   "text": "solas.",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.68
+  },
+  {
+   "text": "A",
+   "line": 2,
+   "start": 4.84,
+   "end": 4.98
+  },
+  {
+   "text": "11",
+   "line": 2,
+   "start": 4.98,
+   "end": 5.18
+  },
+  {
+   "text": "000",
+   "line": 2,
+   "start": 5.18,
+   "end": 5.38
+  },
+  {
+   "text": "metros,",
+   "line": 2,
+   "start": 5.38,
+   "end": 5.78
+  },
+  {
+   "text": "sin",
+   "line": 2,
+   "start": 6.04,
+   "end": 6.26
+  },
+  {
+   "text": "oxígeno,",
+   "line": 2,
+   "start": 6.26,
+   "end": 6.92
+  },
+  {
+   "text": "tienes",
+   "line": 2,
+   "start": 7.04,
+   "end": 7.32
+  },
+  {
+   "text": "menos",
+   "line": 2,
+   "start": 7.32,
+   "end": 7.48
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 7.48,
+   "end": 7.68
+  },
+  {
+   "text": "un",
+   "line": 2,
+   "start": 7.68,
+   "end": 7.8
+  },
+  {
+   "text": "minuto",
+   "line": 2,
+   "start": 7.8,
+   "end": 8.16
+  },
+  {
+   "text": "para",
+   "line": 2,
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "text": "actuar.",
+   "line": 2,
+   "start": 8.32,
+   "end": 8.72
+  },
+  {
+   "text": "Pero",
+   "line": 3,
+   "start": 8.94,
+   "end": 9.08
+  },
+  {
+   "text": "en",
+   "line": 3,
+   "start": 9.08,
+   "end": 9.2
+  },
+  {
+   "text": "muchos",
+   "line": 3,
+   "start": 9.2,
+   "end": 9.4
+  },
+  {
+   "text": "aviones,",
+   "line": 3,
+   "start": 9.4,
+   "end": 9.86
+  },
+  {
+   "text": "no",
+   "line": 3,
+   "start": 10.18,
+   "end": 10.34
+  },
+  {
+   "text": "sale",
+   "line": 3,
+   "start": 10.34,
+   "end": 10.52
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 10.52,
+   "end": 10.68
+  },
+  {
+   "text": "una",
+   "line": 3,
+   "start": 10.68,
+   "end": 10.82
+  },
+  {
+   "text": "botella.",
+   "line": 3,
+   "start": 10.82,
+   "end": 11.22
+  },
+  {
+   "text": "Lo",
+   "line": 4,
+   "start": 11.54,
+   "end": 11.64
+  },
+  {
+   "text": "fabrica",
+   "line": 4,
+   "start": 11.64,
+   "end": 12.04
+  },
+  {
+   "text": "una",
+   "line": 4,
+   "start": 12.04,
+   "end": 12.16
+  },
+  {
+   "text": "lata",
+   "line": 4,
+   "start": 12.16,
+   "end": 12.4
+  },
+  {
+   "text": "sobre",
+   "line": 4,
+   "start": 12.4,
+   "end": 12.64
+  },
+  {
+   "text": "tu",
+   "line": 4,
+   "start": 12.64,
+   "end": 12.88
+  },
+  {
+   "text": "fila:",
+   "line": 4,
+   "start": 12.88,
+   "end": 13.2
+  },
+  {
+   "text": "un",
+   "line": 4,
+   "start": 13.36,
+   "end": 13.5
+  },
+  {
+   "text": "generador",
+   "line": 4,
+   "start": 13.5,
+   "end": 13.94
+  },
+  {
+   "text": "químico.",
+   "line": 4,
+   "start": 13.94,
+   "end": 14.4
+  },
+  {
+   "text": "Al",
+   "line": 5,
+   "start": 14.62,
+   "end": 14.76
+  },
+  {
+   "text": "tirar,",
+   "line": 5,
+   "start": 14.76,
+   "end": 15.14
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 15.28,
+   "end": 15.4
+  },
+  {
+   "text": "cordón",
+   "line": 5,
+   "start": 15.4,
+   "end": 15.74
+  },
+  {
+   "text": "quita",
+   "line": 5,
+   "start": 15.74,
+   "end": 16.02
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 16.02,
+   "end": 16.14
+  },
+  {
+   "text": "pasador",
+   "line": 5,
+   "start": 16.14,
+   "end": 16.5
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 16.5,
+   "end": 16.64
+  },
+  {
+   "text": "salta",
+   "line": 5,
+   "start": 16.64,
+   "end": 16.92
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 16.92,
+   "end": 17.04
+  },
+  {
+   "text": "percutor…",
+   "line": 5,
+   "start": 17.04,
+   "end": 17.6
+  },
+  {
+   "text": "que",
+   "line": 6,
+   "start": 17.74,
+   "end": 17.84
+  },
+  {
+   "text": "enciende",
+   "line": 6,
+   "start": 17.84,
+   "end": 18.22
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 18.22,
+   "end": 18.34
+  },
+  {
+   "text": "reacción:",
+   "line": 6,
+   "start": 18.34,
+   "end": 18.72
+  },
+  {
+   "text": "oxígeno",
+   "line": 6,
+   "start": 19.22,
+   "end": 19.62
+  },
+  {
+   "text": "para",
+   "line": 6,
+   "start": 19.62,
+   "end": 19.8
+  },
+  {
+   "text": "unos",
+   "line": 6,
+   "start": 19.8,
+   "end": 20.02
+  },
+  {
+   "text": "10",
+   "line": 6,
+   "start": 20.02,
+   "end": 20.32
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 20.32,
+   "end": 20.46
+  },
+  {
+   "text": "20",
+   "line": 6,
+   "start": 20.46,
+   "end": 20.7
+  },
+  {
+   "text": "minutos.",
+   "line": 6,
+   "start": 20.7,
+   "end": 21.02
+  },
+  {
+   "text": "Por",
+   "line": 7,
+   "start": 21.44,
+   "end": 21.62
+  },
+  {
+   "text": "eso",
+   "line": 7,
+   "start": 21.62,
+   "end": 21.78
+  },
+  {
+   "text": "hay",
+   "line": 7,
+   "start": 21.78,
+   "end": 21.94
+  },
+  {
+   "text": "que",
+   "line": 7,
+   "start": 21.94,
+   "end": 22.04
+  },
+  {
+   "text": "tirar:",
+   "line": 7,
+   "start": 22.04,
+   "end": 22.44
+  },
+  {
+   "text": "sin",
+   "line": 7,
+   "start": 22.62,
+   "end": 22.82
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 22.82,
+   "end": 22.96
+  },
+  {
+   "text": "tirón,",
+   "line": 7,
+   "start": 22.96,
+   "end": 23.28
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 23.52,
+   "end": 23.62
+  },
+  {
+   "text": "lata",
+   "line": 7,
+   "start": 23.62,
+   "end": 23.84
+  },
+  {
+   "text": "no",
+   "line": 7,
+   "start": 23.84,
+   "end": 24.06
+  },
+  {
+   "text": "arranca.",
+   "line": 7,
+   "start": 24.06,
+   "end": 24.52
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 24.72,
+   "end": 25.04
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 25.04,
+   "end": 25.28
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 25.28,
+   "end": 25.4
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 25.4,
+   "end": 25.6
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 25.6,
+   "end": 25.72
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 25.72,
+   "end": 25.94
+  }
+ ]
+}

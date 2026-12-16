@@ -1,0 +1,545 @@
+{
+ "duration": 25.92,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.28
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "text": "avión",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.74
+  },
+  {
+   "text": "no",
+   "line": 0,
+   "start": 0.74,
+   "end": 0.88
+  },
+  {
+   "text": "cruza",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.16
+  },
+  {
+   "text": "océanos",
+   "line": 0,
+   "start": 1.16,
+   "end": 1.54
+  },
+  {
+   "text": "por",
+   "line": 0,
+   "start": 1.54,
+   "end": 1.74
+  },
+  {
+   "text": "cualquier",
+   "line": 0,
+   "start": 1.74,
+   "end": 2.04
+  },
+  {
+   "text": "ruta?",
+   "line": 0,
+   "start": 2.04,
+   "end": 2.4
+  },
+  {
+   "text": "Tiene",
+   "line": 1,
+   "start": 2.64,
+   "end": 2.84
+  },
+  {
+   "text": "dos",
+   "line": 1,
+   "start": 2.84,
+   "end": 3.02
+  },
+  {
+   "text": "motores,",
+   "line": 1,
+   "start": 3.02,
+   "end": 3.46
+  },
+  {
+   "text": "y",
+   "line": 1,
+   "start": 3.68,
+   "end": 3.84
+  },
+  {
+   "text": "puede",
+   "line": 1,
+   "start": 3.84,
+   "end": 4.06
+  },
+  {
+   "text": "volar",
+   "line": 1,
+   "start": 4.06,
+   "end": 4.42
+  },
+  {
+   "text": "con",
+   "line": 1,
+   "start": 4.42,
+   "end": 4.58
+  },
+  {
+   "text": "uno",
+   "line": 1,
+   "start": 4.58,
+   "end": 4.74
+  },
+  {
+   "text": "solo.",
+   "line": 1,
+   "start": 4.74,
+   "end": 5.02
+  },
+  {
+   "text": "Para",
+   "line": 2,
+   "start": 5.28,
+   "end": 5.42
+  },
+  {
+   "text": "cruzar",
+   "line": 2,
+   "start": 5.42,
+   "end": 5.76
+  },
+  {
+   "text": "océanos",
+   "line": 2,
+   "start": 5.76,
+   "end": 6.16
+  },
+  {
+   "text": "necesita",
+   "line": 2,
+   "start": 6.16,
+   "end": 6.5
+  },
+  {
+   "text": "un",
+   "line": 2,
+   "start": 6.5,
+   "end": 6.86
+  },
+  {
+   "text": "permiso",
+   "line": 2,
+   "start": 6.86,
+   "end": 7.26
+  },
+  {
+   "text": "especial:",
+   "line": 2,
+   "start": 7.26,
+   "end": 7.62
+  },
+  {
+   "text": "ETOPS.",
+   "line": 2,
+   "start": 7.9,
+   "end": 8.24
+  },
+  {
+   "text": "Y",
+   "line": 3,
+   "start": 8.46,
+   "end": 8.6
+  },
+  {
+   "text": "un",
+   "line": 3,
+   "start": 8.6,
+   "end": 8.72
+  },
+  {
+   "text": "mantenimiento",
+   "line": 3,
+   "start": 8.72,
+   "end": 9.32
+  },
+  {
+   "text": "especial,",
+   "line": 3,
+   "start": 9.32,
+   "end": 9.66
+  },
+  {
+   "text": "para",
+   "line": 3,
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "text": "que",
+   "line": 3,
+   "start": 10.2,
+   "end": 10.36
+  },
+  {
+   "text": "un",
+   "line": 3,
+   "start": 10.36,
+   "end": 10.5
+  },
+  {
+   "text": "error",
+   "line": 3,
+   "start": 10.5,
+   "end": 10.72
+  },
+  {
+   "text": "no",
+   "line": 3,
+   "start": 10.72,
+   "end": 10.94
+  },
+  {
+   "text": "llegue",
+   "line": 3,
+   "start": 10.94,
+   "end": 11.22
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 11.22,
+   "end": 11.28
+  },
+  {
+   "text": "ambos",
+   "line": 3,
+   "start": 11.28,
+   "end": 11.48
+  },
+  {
+   "text": "motores.",
+   "line": 3,
+   "start": 11.48,
+   "end": 11.98
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 12.24,
+   "end": 12.42
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 12.42,
+   "end": 12.56
+  },
+  {
+   "text": "ruta",
+   "line": 4,
+   "start": 12.56,
+   "end": 12.84
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 12.84,
+   "end": 12.94
+  },
+  {
+   "text": "decide",
+   "line": 4,
+   "start": 12.94,
+   "end": 13.24
+  },
+  {
+   "text": "un",
+   "line": 4,
+   "start": 13.24,
+   "end": 13.48
+  },
+  {
+   "text": "reloj.",
+   "line": 4,
+   "start": 13.48,
+   "end": 13.94
+  },
+  {
+   "text": "Si",
+   "line": 5,
+   "start": 14.06,
+   "end": 14.22
+  },
+  {
+   "text": "falla",
+   "line": 5,
+   "start": 14.22,
+   "end": 14.5
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 14.5,
+   "end": 14.58
+  },
+  {
+   "text": "motor,",
+   "line": 5,
+   "start": 14.58,
+   "end": 14.9
+  },
+  {
+   "text": "debe",
+   "line": 5,
+   "start": 15.12,
+   "end": 15.32
+  },
+  {
+   "text": "llegar",
+   "line": 5,
+   "start": 15.32,
+   "end": 15.58
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 15.58,
+   "end": 15.8
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 15.8,
+   "end": 15.94
+  },
+  {
+   "text": "otro",
+   "line": 5,
+   "start": 15.94,
+   "end": 16.1
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 16.1,
+   "end": 16.22
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 16.22,
+   "end": 16.34
+  },
+  {
+   "text": "aeropuerto…",
+   "line": 5,
+   "start": 16.34,
+   "end": 17.14
+  },
+  {
+   "text": "en",
+   "line": 6,
+   "start": 17.14,
+   "end": 17.3
+  },
+  {
+   "text": "un",
+   "line": 6,
+   "start": 17.3,
+   "end": 17.4
+  },
+  {
+   "text": "tiempo",
+   "line": 6,
+   "start": 17.4,
+   "end": 17.68
+  },
+  {
+   "text": "máximo:",
+   "line": 6,
+   "start": 17.68,
+   "end": 18.06
+  },
+  {
+   "text": "60",
+   "line": 6,
+   "start": 18.4,
+   "end": 18.84
+  },
+  {
+   "text": "minutos,",
+   "line": 6,
+   "start": 18.84,
+   "end": 19.14
+  },
+  {
+   "text": "o",
+   "line": 6,
+   "start": 19.52,
+   "end": 19.66
+  },
+  {
+   "text": "más",
+   "line": 6,
+   "start": 19.66,
+   "end": 19.8
+  },
+  {
+   "text": "si",
+   "line": 6,
+   "start": 19.8,
+   "end": 19.98
+  },
+  {
+   "text": "tiene",
+   "line": 6,
+   "start": 19.98,
+   "end": 20.18
+  },
+  {
+   "text": "ETOPS.",
+   "line": 6,
+   "start": 20.18,
+   "end": 20.56
+  },
+  {
+   "text": "Por",
+   "line": 7,
+   "start": 20.8,
+   "end": 20.94
+  },
+  {
+   "text": "eso",
+   "line": 7,
+   "start": 20.94,
+   "end": 21.12
+  },
+  {
+   "text": "su",
+   "line": 7,
+   "start": 21.12,
+   "end": 21.3
+  },
+  {
+   "text": "ruta",
+   "line": 7,
+   "start": 21.3,
+   "end": 21.6
+  },
+  {
+   "text": "nunca",
+   "line": 7,
+   "start": 21.6,
+   "end": 21.78
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 21.78,
+   "end": 22.06
+  },
+  {
+   "text": "aleja",
+   "line": 7,
+   "start": 22.06,
+   "end": 22.36
+  },
+  {
+   "text": "más",
+   "line": 7,
+   "start": 22.36,
+   "end": 22.54
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 22.54,
+   "end": 22.72
+  },
+  {
+   "text": "ese",
+   "line": 7,
+   "start": 22.72,
+   "end": 22.86
+  },
+  {
+   "text": "tiempo",
+   "line": 7,
+   "start": 22.86,
+   "end": 23.2
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 23.2,
+   "end": 23.36
+  },
+  {
+   "text": "un",
+   "line": 7,
+   "start": 23.36,
+   "end": 23.52
+  },
+  {
+   "text": "aeropuerto.",
+   "line": 7,
+   "start": 23.52,
+   "end": 24.08
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 24.32,
+   "end": 24.64
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 24.64,
+   "end": 24.88
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 24.88,
+   "end": 25.0
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 25.0,
+   "end": 25.18
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 25.18,
+   "end": 25.32
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 25.32,
+   "end": 25.54
+  }
+ ]
+}

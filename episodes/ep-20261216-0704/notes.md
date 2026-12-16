@@ -1,0 +1,7 @@
+**¿Por qué hay que tirar de la mascarilla de oxígeno?**
+
+Si la cabina pierde presión, se abren los paneles que hay sobre los asientos y caen las mascarillas, solas o porque la tripulación las suelta. A unos 11 000 metros (unos 36 000 pies), sin oxígeno quedan entre 30 segundos y un minuto de consciencia útil, y aún menos tras una descompresión rápida. En la mayoría de los aviones de pasajeros, ese oxígeno no está guardado en botellas: lo fabrica un generador químico de clorato de sodio, uno por cada grupo de asientos, dentro del panel que hay sobre tu fila. Al tirar de la mascarilla, un cordón suelta el mecanismo de disparo: un percutor con muelle golpea un fulminante que enciende la reacción, y ya no se puede apagar. Da oxígeno durante unos 10 a 20 minutos, el tiempo calculado para que el avión baje a una altura donde se respira sin ayuda. Para el técnico, cada generador tiene fecha de caducidad, se cambia si se ha usado y se transporta como mercancía peligrosa, con el iniciador desactivado.
+
+Simplificado para el video: no todos los aviones usan generadores químicos (algunos llevan el oxígeno de los pasajeros en botellas), algunos generadores se encienden con una corriente eléctrica en lugar de un percutor, y el tiempo de oxígeno depende del avión y del generador. Manda siempre el manual del avión.
+Fuentes: FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe, vol. 2, cap. 16 (Chemical Oxygen Systems); FAA AC 61-107B CHG 1, fig. 2-3 (tiempos de consciencia útil); SKYbrary, «Chemical Oxygen Generators»; 14 CFR 25.1450.
+
