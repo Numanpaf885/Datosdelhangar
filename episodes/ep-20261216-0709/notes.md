@@ -1,0 +1,7 @@
+**Oxygen mask ko kheenchna kyun padta hai?**
+
+Agar cabin ka pressure chala jaye, to seat ke upar wale panel khul jaate hain aur oxygen mask apne aap gir jaate hain, ya crew unhein gira deta hai. Lagbhag 11 000 meter (36 000 feet) par oxygen ke bina sirf 30 second se 1 minute tak hosh mein kaam kar sakte hain, aur tezi se pressure jaye to is se bhi kam. Zyada tar passenger jahazon mein yeh oxygen cylinder mein rakhi nahi hoti: seat ke upar panel mein ek chemical generator (sodium chlorate wala) use banata hai, har seat group ka apna. Mask kheenchne par ek dori pin nikaalti hai, spring wala hammer ek cap par lagta hai aur reaction shuru ho jata hai, jo phir band nahi hota. Yeh lagbhag 10 se 20 minute oxygen deta hai, itna waqt ki jahaz neeche aa jaye jahan bina madad ke saans li ja sake. Technician ke liye: har generator ki expiry date hoti hai, istemal ke baad badla jata hai, aur use dangerous goods ki tarah, igniter band karke bheja jata hai.
+
+Video ke liye simple kiya gaya: sab jahaz chemical generator use nahi karte (kuch mein passenger oxygen cylinder mein hoti hai), kuch generator bijli se chalu hote hain, aur oxygen ka waqt jahaz aur generator par depend karta hai. Har jahaz ka manual hi final hai.
+Sources: FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe, vol. 2, ch. 16 (Chemical Oxygen Systems); FAA AC 61-107B CHG 1, fig. 2-3 (Times of Useful Consciousness); SKYbrary, Chemical Oxygen Generators; 14 CFR 25.1450.
+

@@ -1,0 +1,7 @@
+**Yeh jahaz kisi bhi raste se samundar paar kyun nahi karta?**
+
+Do engine wala jahaz ek engine par bhi ud sakta hai, lekin tab use kisi airport par utarna padta hai. Isi liye America mein (FAA) ETOPS approval ke bina do engine wala airline jahaz aise raste par nahi ud sakta jo use kisi theek airport se 60 minute se zyada door le jaye, yeh waqt ek engine band hone wali cruise speed par, bina hawa ke gina jata hai. ETOPS (extended operations) ke saath FAA zyada waqt approve karti hai: 120 ya 180 minute, aur kuch ilaaqon mein is se bhi zyada. Yeh waqt airports ke charon taraf circle ki tarah banta hai, aur rasta un ke andar rehna chahiye. ETOPS khaas maintenance bhi mangta hai: har ETOPS flight se theek pehle sign ki hui check, oil ki khapat aur engine ki halat par nazar, aur ek hi visit mein dono engine par same kaam na karna (agar zaroori ho to alag technician karte hain ya supervision mein, aur check kiya jata hai), taake ek hi insani galti dono tak na pahunche.
+
+Video ke liye simple kiya gaya: 60 minute FAA (America) ka rule hai do engine wale transport jahazon ke liye (14 CFR 121.161); EASA aur doosri authorities apni had tay karti hain, aur us se aage ETOPS approval maangti hain. Approve kiya gaya waqt jahaz, airline aur ilaaqe par depend karta hai. Manual aur har operator ka approval hi final hai.
+Sources: 14 CFR 121.161 aur Part 121 Appendix P; 14 CFR 121.374; FAA AC 120-42B (ETOPS and Polar Operations); EASA SPA.ETOPS.100.
+
