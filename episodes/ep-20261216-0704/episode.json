@@ -1,0 +1,119 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "¿Qué pasa si se despresuriza el avión? Las mascarillas de oxígeno",
+ "title": "¿Por qué hay que tirar de la mascarilla de oxígeno?",
+ "lines": [
+  {
+   "text": "¿Por qué hay que tirar de la mascarilla de oxígeno?"
+  },
+  {
+   "text": "Si la cabina pierde presión, caen solas."
+  },
+  {
+   "text": "A 11 000 metros, sin oxígeno, tienes menos de un minuto para actuar.",
+   "say": "A once mil metros, sin oxígeno, tienes menos de un minuto para actuar."
+  },
+  {
+   "text": "Pero en muchos aviones, no sale de una botella."
+  },
+  {
+   "text": "Lo fabrica una lata sobre tu fila: un generador químico."
+  },
+  {
+   "text": "Al tirar, un cordón quita un pasador y salta un percutor…"
+  },
+  {
+   "text": "que enciende la reacción: oxígeno para unos 10 a 20 minutos.",
+   "say": "que enciende la reacción: oxígeno para unos diez a veinte minutos."
+  },
+  {
+   "text": "Por eso hay que tirar: sin el tirón, la lata no arranca."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué hay que tirar de la mascarilla de oxígeno",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Por qué hay que tirar de la mascarilla de oxígeno? ✈️",
+  "description": "Si la cabina pierde presión, se abren los paneles que hay sobre los asientos y caen las mascarillas, solas o porque la tripulación las suelta. A unos 11 000 metros (unos 36 000 pies), sin oxígeno quedan entre 30 segundos y un minuto de consciencia útil, y aún menos tras una descompresión rápida. En la mayoría de los aviones de pasajeros, ese oxígeno no está guardado en botellas: lo fabrica un generador químico de clorato de sodio, uno por cada grupo de asientos, dentro del panel que hay sobre tu fila. Al tirar de la mascarilla, un cordón suelta el mecanismo de disparo: un percutor con muelle golpea un fulminante que enciende la reacción, y ya no se puede apagar. Da oxígeno durante unos 10 a 20 minutos, el tiempo calculado para que el avión baje a una altura donde se respira sin ayuda. Para el técnico, cada generador tiene fecha de caducidad, se cambia si se ha usado y se transporta como mercancía peligrosa, con el iniciador desactivado.\n\nSimplificado para el video: no todos los aviones usan generadores químicos (algunos llevan el oxígeno de los pasajeros en botellas), algunos generadores se encienden con una corriente eléctrica en lugar de un percutor, y el tiempo de oxígeno depende del avión y del generador. Manda siempre el manual del avión.\nFuentes: FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe, vol. 2, cap. 16 (Chemical Oxygen Systems); FAA AC 61-107B CHG 1, fig. 2-3 (tiempos de consciencia útil); SKYbrary, «Chemical Oxygen Generators»; 14 CFR 25.1450.",
+  "instagram": "¿Por qué hay que tirar de la mascarilla de oxígeno? ✈️\n\n⬇️ Si la cabina pierde presión, las mascarillas caen solas\n⏱️ A 11 000 metros, sin oxígeno tienes menos de un minuto para actuar\n🥫 En muchos aviones, el oxígeno lo fabrica una lata sobre tu fila: un generador químico\n🔩 Al tirar, un cordón quita un pasador y un percutor enciende la reacción\n🫁 Da oxígeno unos 10 a 20 minutos, lo justo para bajar a una altura segura\n\n¿Sabías que tu oxígeno se fabrica en el momento? 👇\n\nSimplificado para el video: algunos aviones usan botellas o encendido eléctrico; manda el manual de cada avión.\nFuentes: FAA-H-8083-31B (cap. 16), FAA AC 61-107B, SKYbrary.\n\n#aviones #aviacion #curiosidades #avgeek #oxigeno",
+  "tiktok": "¿Por qué hay que tirar de la mascarilla de oxígeno? La respuesta está sobre tu asiento 😮 #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#avgeek",
+   "#oxigeno"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Si hay una despresurización (o la tripulación lo activa), se abre una tapa del panel sobre los asientos y caen las mascarillas.",
+   "source": "FAA-H-8083-31B, vol. 2, cap. 16, Chemical Oxygen Systems ('When a depressurization occurs, or the flight crew activates a switch, a compartment door opens, and the masks and hoses fall out in front of the passengers'); SKYbrary, Chemical Oxygen Generators (14 000 ft de altitud de cabina como estándar)"
+  },
+  {
+   "claim": "A 35 000 pies el tiempo de consciencia útil es de 30 segundos a 1 minuto (15–30 s tras una descompresión rápida); 11 000 m son unos 36 000 pies, así que es menos de un minuto.",
+   "source": "FAA AC 61-107B CHG 1, Figure 2-3 'Times of Useful Consciousness Versus Altitude' (35,000: 30 s–1 min; 40,000: 15–20 s)"
+  },
+  {
+   "claim": "Los generadores químicos son el sistema más común para los pasajeros en los aviones de línea; no todos los aviones los usan.",
+   "source": "FAA-H-8083-31B, cap. 16 ('This latter use of solid chemical oxygen generators is most common on airliners'); SKYbrary ('the majority of transport aircraft use chemical oxygen generators')"
+  },
+  {
+   "claim": "Los generadores van en el panel de servicio sobre los asientos; cada grupo de una fila tiene su propio generador independiente.",
+   "source": "FAA-H-8083-31B, cap. 16 ('The generators are stored in the overhead PSU'; 'Each passenger row grouping has its own fully independent chemical oxygen generator')"
+  },
+  {
+   "claim": "El generador contiene clorato de sodio, que al encenderse produce oxígeno.",
+   "source": "FAA-H-8083-31B, cap. 16 ('Sodium chlorate has a unique characteristic. When ignited, it produces oxygen as it burns'); SKYbrary"
+  },
+  {
+   "claim": "Al tirar de la mascarilla, el cordón suelta el mecanismo: un percutor con muelle golpea un fulminante y enciende la reacción (también existe encendido eléctrico).",
+   "source": "FAA-H-8083-31B, cap. 16 ('spring-loaded firing pin that when pulled, releases a hammer that smashes a cap creating a spark to light the candle'; 'pulling the mask down to a usable position actuates an electric current, or ignition hammer'); SKYbrary ('released by a pull on the lanyard')"
+  },
+  {
+   "claim": "Una vez encendido no se puede apagar; da oxígeno unos 10 a 20 minutos, tiempo calculado para que el avión baje a una altura segura.",
+   "source": "FAA-H-8083-31B, cap. 16 ('cannot be extinguished'; 'Typically, 10 to 20 minutes of oxygen is available for each user. This is calculated to be enough time for the aircraft to descend to a safe altitude'); SKYbrary ('12 to 20 minutes')"
+  },
+  {
+   "claim": "Los generadores tienen fecha de caducidad, se cambian si se usan y se transportan como mercancía peligrosa con el encendido desactivado.",
+   "source": "FAA-H-8083-31B, cap. 16 ('until their expiration date is reached'; 'The generators must be replaced if used'; 'their ignition devices deactivated')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe, Volume 2, chapter 16 (Cabin Environmental Control Systems: Chemical Oxygen Systems)",
+  "FAA AC 61-107B CHG 1, Aircraft Operations at Altitudes Above 25,000 Feet MSL, Figure 2-3",
+  "SKYbrary: Chemical Oxygen Generators",
+  "14 CFR 25.1450, Chemical oxygen generators"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-31B Airframe Handbook, Volume 2 (ch. 16, Chemical Oxygen Systems)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/amt_airframe_hb_vol_2.pdf"
+   },
+   {
+    "title": "FAA AC 61-107B CHG 1 (Figure 2-3, Times of Useful Consciousness Versus Altitude)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1.pdf"
+   },
+   {
+    "title": "SKYbrary: Chemical Oxygen Generators",
+    "url": "https://skybrary.aero/articles/chemical-oxygen-generators"
+   },
+   {
+    "title": "14 CFR 25.1450 Chemical oxygen generators",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.1450"
+   }
+  ]
+ },
+ "id": "ep-20261216-0704",
+ "flags": []
+}

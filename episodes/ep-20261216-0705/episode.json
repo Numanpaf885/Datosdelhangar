@@ -1,0 +1,124 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "¿Por qué un avión de dos motores no puede cruzar el océano por cualquier ruta?",
+ "title": "¿Por qué este avión no cruza océanos por cualquier ruta?",
+ "lines": [
+  {
+   "text": "¿Por qué este avión no cruza océanos por cualquier ruta?"
+  },
+  {
+   "text": "Tiene dos motores, y puede volar con uno solo."
+  },
+  {
+   "text": "Para cruzar océanos necesita un permiso especial: ETOPS.",
+   "say": "Para cruzar océanos necesita un permiso especial: etops."
+  },
+  {
+   "text": "Y un mantenimiento especial, para que un error no llegue a ambos motores."
+  },
+  {
+   "text": "Pero la ruta la decide un reloj."
+  },
+  {
+   "text": "Si falla un motor, debe llegar con el otro a un aeropuerto…"
+  },
+  {
+   "text": "en un tiempo máximo: 60 minutos, o más si tiene ETOPS.",
+   "say": "en un tiempo máximo: sesenta minutos, o más si tiene etops."
+  },
+  {
+   "text": "Por eso su ruta nunca se aleja más de ese tiempo de un aeropuerto."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué un avión de dos motores no cruza el océano por cualquier ruta",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Por qué este avión no cruza océanos por cualquier ruta? ✈️",
+  "description": "Un avión de dos motores puede seguir volando con uno solo, pero entonces tiene que desviarse a un aeropuerto. Por eso, en EE. UU., un bimotor de línea aérea sin aprobación ETOPS no puede volar por una ruta que lo aleje más de 60 minutos de un aeropuerto adecuado, calculados a la velocidad de crucero con un motor parado y sin viento. Con ETOPS (operaciones extendidas), la FAA aprueba tiempos mayores: 120 o 180 minutos, y en algunas zonas aún más. Esos tiempos se dibujan como círculos alrededor de los aeropuertos, y la ruta tiene que ir por dentro. ETOPS también exige un mantenimiento especial: una revisión firmada justo antes de cada vuelo ETOPS, control del consumo de aceite y del estado de los motores, y no hacer la misma tarea en los dos motores en la misma parada (si no se puede evitar, la hacen técnicos distintos o con supervisión, y se verifica), para que un mismo error humano no alcance a los dos.\n\nSimplificado para el video: los 60 minutos son la norma de la FAA (14 CFR 121.161) para bimotores de transporte; la EASA y otras autoridades fijan su propio umbral, y más allá de él exigen aprobación ETOPS. Los tiempos aprobados dependen del avión, de la aerolínea y de la zona. Manda siempre el manual y la aprobación de cada operador.\nFuentes: 14 CFR 121.161 y Apéndice P de la Parte 121; 14 CFR 121.374; FAA AC 120-42B (ETOPS y operaciones polares); EASA SPA.ETOPS.100.",
+  "instagram": "¿Por qué este avión no cruza océanos por cualquier ruta? ✈️\n\n✌️ Tiene dos motores y puede volar con uno solo\n📜 Para cruzar océanos necesita un permiso especial: ETOPS\n🔧 Mantenimiento especial: que un error no llegue a los dos motores\n⏱️ Si falla un motor, debe llegar a un aeropuerto en un tiempo máximo\n🗺️ Por eso su ruta nunca se aleja más de ese tiempo de un aeropuerto\n\n¿Lo sabías antes de cruzar el charco? 👇\n\nSimplificado para el video: 60 minutos es la norma de la FAA; cada autoridad y cada aerolínea tienen sus tiempos aprobados.\nFuentes: 14 CFR 121.161, 14 CFR 121.374, FAA AC 120-42B.\n\n#aviones #aviacion #curiosidades #avgeek #viajar",
+  "tiktok": "¿Por qué este avión no cruza océanos por cualquier ruta? Todo depende de un reloj ⏱️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#avgeek",
+   "#viajar"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Sin aprobación ETOPS, un bimotor de turbina no puede volar una ruta con algún punto a más de 60 minutos de un aeropuerto adecuado, a velocidad de crucero con un motor parado, en condiciones estándar y sin viento.",
+   "source": "14 CFR 121.161(a)(1) ('60 minutes for a two-engine airplane', 'at a one-engine-inoperative cruise speed under standard conditions in still air')"
+  },
+  {
+   "claim": "Con aprobación ETOPS se autorizan tiempos de desvío mayores: 120, 138, 180 minutos y, en zonas concretas, 207, 240 o más.",
+   "source": "14 CFR Part 121, Appendix P, Section I(d)–(k)"
+  },
+  {
+   "claim": "Un bimotor puede seguir volando con un motor: los tiempos se calculan a la velocidad de crucero con un motor inoperativo y la ruta debe tener un aeropuerto alternativo al que desviarse tras un fallo.",
+   "source": "14 CFR 121.161(a); FAA AC 120-42B, 206.a (ETOPS alternate: 'where an airplane can divert following a single failure')"
+  },
+  {
+   "claim": "El área de operación ETOPS está limitada por círculos de distancia alrededor de los aeropuertos alternativos, que representan el tiempo aprobado a la velocidad con un motor inoperativo.",
+   "source": "FAA AC 120-42B, 205.c(1) ('The ETOPS area of operation is the area bounded by distance circles')"
+  },
+  {
+   "claim": "ETOPS exige un programa de mantenimiento propio: revisión previa al vuelo firmada, control del consumo de aceite, vigilancia del estado de los motores y límites al mantenimiento doble (la misma tarea en sistemas iguales en la misma parada).",
+   "source": "14 CFR 121.374(b), (c), (j), (k)"
+  },
+  {
+   "claim": "El límite al mantenimiento doble busca evitar fallos humanos de causa común que afecten a los dos sistemas (por ejemplo, los dos motores); si no se puede evitar, lo hacen técnicos distintos o con supervisión, y se verifica.",
+   "source": "FAA AC 120-42B, 301.d(1) ('to recognize and preclude common cause human failure modes'); 14 CFR 121.374(c)(2)"
+  },
+  {
+   "claim": "En Europa, los bimotores de transporte comercial solo pueden operar más allá de la distancia umbral de CAT.OP.MPA.140 con una aprobación operacional ETOPS.",
+   "source": "EASA Air OPS, SPA.ETOPS.100"
+  }
+ ],
+ "sources": [
+  "14 CFR 121.161, Airplane limitations: Type of route",
+  "14 CFR Part 121, Appendix P, Requirements for ETOPS and Polar Operations",
+  "14 CFR 121.374, Continuous airworthiness maintenance program (CAMP) for two-engine ETOPS",
+  "FAA AC 120-42B, Extended Operations (ETOPS and Polar Operations)",
+  "EASA Easy Access Rules for Air Operations, SPA.ETOPS.100"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "14 CFR 121.161 Airplane limitations: Type of route",
+    "url": "https://www.law.cornell.edu/cfr/text/14/121.161"
+   },
+   {
+    "title": "14 CFR Appendix P to Part 121 – Requirements for ETOPS and Polar Operations",
+    "url": "https://www.law.cornell.edu/cfr/text/14/appendix-P_to_part_121"
+   },
+   {
+    "title": "14 CFR 121.374 CAMP for two-engine ETOPS",
+    "url": "https://www.law.cornell.edu/cfr/text/14/121.374"
+   },
+   {
+    "title": "FAA AC 120-42B Extended Operations (ETOPS and Polar Operations)",
+    "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/120-42b.pdf"
+   },
+   {
+    "title": "ICAO EDTO workshop, Module 5: Maintenance considerations",
+    "url": "https://www.icao.int/sites/default/files/sp-files/SAM/Documents/2014-EDTO/EDTO%20Module%20%205%20%E2%80%93Maintenance%20considerations.pdf"
+   },
+   {
+    "title": "EASA Easy Access Rules for Air Operations (SPA.ETOPS.100)",
+    "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?page=46"
+   }
+  ]
+ },
+ "id": "ep-20261216-0705",
+ "flags": []
+}
