@@ -1,0 +1,274 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "Do engine wala jahaz kisi bhi raste se samundar paar kyun nahi kar sakta?",
+ "title": "Yeh jahaz kisi bhi raste se samundar paar kyun nahi karta?",
+ "lines": [
+  {
+   "src": "¿Por qué este avión no cruza océanos por cualquier ruta?",
+   "text": "Yeh jahaz kisi bhi raste se samundar paar kyun nahi karta?",
+   "say": "यह जहाज़ किसी भी रास्ते से समुंदर पार क्यों नहीं करता?",
+   "map": [
+    8,
+    8,
+    0,
+    1,
+    9,
+    7,
+    6,
+    5,
+    2,
+    4
+   ]
+  },
+  {
+   "src": "Tiene dos motores, y puede volar con uno solo.",
+   "text": "Do engine hain, aur yeh ek par bhi ud sakta hai.",
+   "say": "दो इंजन हैं, और यह एक पर भी उड़ सकता है।",
+   "map": [
+    0,
+    0,
+    1,
+    3,
+    9,
+    8,
+    6,
+    5,
+    7
+   ]
+  },
+  {
+   "src": "Para cruzar océanos necesita un permiso especial: ETOPS.",
+   "text": "Samundar paar karne ko khaas permission chahiye: ETOPS.",
+   "say": "समुंदर पार करने को ख़ास परमिशन चाहिए: ईटॉप्स।",
+   "map": [
+    0,
+    1,
+    0,
+    6,
+    4,
+    5,
+    4,
+    7
+   ]
+  },
+  {
+   "src": "Y un mantenimiento especial, para que un error no llegue a ambos motores.",
+   "text": "Aur khaas maintenance, taake ek galti dono engine tak na pahunche.",
+   "say": "और ख़ास मेंटेनेंस, ताकि एक ग़लती दोनों इंजन तक न पहुँचे।",
+   "map": [
+    0,
+    1,
+    2,
+    1,
+    3,
+    3,
+    4,
+    5,
+    9,
+    6,
+    8,
+    10,
+    7
+   ]
+  },
+  {
+   "src": "Pero la ruta la decide un reloj.",
+   "text": "Lekin rasta ek ghadi tay karti hai.",
+   "say": "लेकिन रास्ता एक घड़ी तय करती है।",
+   "map": [
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "src": "Si falla un motor, debe llegar con el otro a un aeropuerto…",
+   "text": "Ek engine band ho, to doosre se airport tak pahunchna hoga…",
+   "say": "एक इंजन बंद हो, तो दूसरे से एयरपोर्ट तक पहुँचना होगा…",
+   "map": [
+    0,
+    2,
+    0,
+    1,
+    10,
+    5,
+    6,
+    5,
+    5,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "en un tiempo máximo: 60 minutos, o más si tiene ETOPS.",
+   "text": "maximum waqt mein: 60 minute, ya ETOPS ho to zyada.",
+   "say": "मैक्सिमम वक़्त में: साठ मिनट, या ईटॉप्स हो तो ज़्यादा।",
+   "map": [
+    2,
+    0,
+    1,
+    0,
+    3,
+    4,
+    5,
+    9,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Por eso su ruta nunca se aleja más de ese tiempo de un aeropuerto.",
+   "text": "Isi liye rasta kabhi airport se us waqt se zyada door nahi jata.",
+   "say": "इसी लिए रास्ता कभी एयरपोर्ट से उस वक़्त से ज़्यादा दूर नहीं जाता।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    10,
+    4,
+    9,
+    5,
+    6,
+    7,
+    8,
+    4,
+    12
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "do engine wala jahaz kisi bhi raste se samundar paar kyun nahi karta",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Yeh jahaz kisi bhi raste se samundar paar kyun nahi karta? ✈️",
+  "description": "Do engine wala jahaz ek engine par bhi ud sakta hai, lekin tab use kisi airport par utarna padta hai. Isi liye America mein (FAA) ETOPS approval ke bina do engine wala airline jahaz aise raste par nahi ud sakta jo use kisi theek airport se 60 minute se zyada door le jaye, yeh waqt ek engine band hone wali cruise speed par, bina hawa ke gina jata hai. ETOPS (extended operations) ke saath FAA zyada waqt approve karti hai: 120 ya 180 minute, aur kuch ilaaqon mein is se bhi zyada. Yeh waqt airports ke charon taraf circle ki tarah banta hai, aur rasta un ke andar rehna chahiye. ETOPS khaas maintenance bhi mangta hai: har ETOPS flight se theek pehle sign ki hui check, oil ki khapat aur engine ki halat par nazar, aur ek hi visit mein dono engine par same kaam na karna (agar zaroori ho to alag technician karte hain ya supervision mein, aur check kiya jata hai), taake ek hi insani galti dono tak na pahunche.\n\nVideo ke liye simple kiya gaya: 60 minute FAA (America) ka rule hai do engine wale transport jahazon ke liye (14 CFR 121.161); EASA aur doosri authorities apni had tay karti hain, aur us se aage ETOPS approval maangti hain. Approve kiya gaya waqt jahaz, airline aur ilaaqe par depend karta hai. Manual aur har operator ka approval hi final hai.\nSources: 14 CFR 121.161 aur Part 121 Appendix P; 14 CFR 121.374; FAA AC 120-42B (ETOPS and Polar Operations); EASA SPA.ETOPS.100.",
+  "instagram": "Yeh jahaz kisi bhi raste se samundar paar kyun nahi karta? ✈️\n\n✌️ Do engine hain, aur yeh ek engine par bhi ud sakta hai\n📜 Samundar paar karne ke liye khaas permission chahiye: ETOPS\n🔧 Khaas maintenance, taake ek galti dono engine tak na pahunche\n⏱️ Engine band ho to ek maximum waqt mein airport tak pahunchna hai\n🗺️ Isi liye rasta kabhi airport se us waqt se zyada door nahi jata\n\nKya aap ko yeh pata tha? 👇\n\nVideo ke liye simple kiya gaya: 60 minute FAA ka rule hai; har authority aur airline ka apna approved waqt hota hai.\nSources: 14 CFR 121.161, 14 CFR 121.374, FAA AC 120-42B.\n\n#aviation #airplane #facts #hindi #travel",
+  "tiktok": "Yeh jahaz kisi bhi raste se samundar paar kyun nahi karta? Sab ek ghadi par depend hai ⏱️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#hindi",
+   "#travel"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Sin aprobación ETOPS, un bimotor de turbina no puede volar una ruta con algún punto a más de 60 minutos de un aeropuerto adecuado, a velocidad de crucero con un motor parado, en condiciones estándar y sin viento.",
+   "source": "14 CFR 121.161(a)(1) ('60 minutes for a two-engine airplane', 'at a one-engine-inoperative cruise speed under standard conditions in still air')"
+  },
+  {
+   "claim": "Con aprobación ETOPS se autorizan tiempos de desvío mayores: 120, 138, 180 minutos y, en zonas concretas, 207, 240 o más.",
+   "source": "14 CFR Part 121, Appendix P, Section I(d)–(k)"
+  },
+  {
+   "claim": "Un bimotor puede seguir volando con un motor: los tiempos se calculan a la velocidad de crucero con un motor inoperativo y la ruta debe tener un aeropuerto alternativo al que desviarse tras un fallo.",
+   "source": "14 CFR 121.161(a); FAA AC 120-42B, 206.a (ETOPS alternate: 'where an airplane can divert following a single failure')"
+  },
+  {
+   "claim": "El área de operación ETOPS está limitada por círculos de distancia alrededor de los aeropuertos alternativos, que representan el tiempo aprobado a la velocidad con un motor inoperativo.",
+   "source": "FAA AC 120-42B, 205.c(1) ('The ETOPS area of operation is the area bounded by distance circles')"
+  },
+  {
+   "claim": "ETOPS exige un programa de mantenimiento propio: revisión previa al vuelo firmada, control del consumo de aceite, vigilancia del estado de los motores y límites al mantenimiento doble (la misma tarea en sistemas iguales en la misma parada).",
+   "source": "14 CFR 121.374(b), (c), (j), (k)"
+  },
+  {
+   "claim": "El límite al mantenimiento doble busca evitar fallos humanos de causa común que afecten a los dos sistemas (por ejemplo, los dos motores); si no se puede evitar, lo hacen técnicos distintos o con supervisión, y se verifica.",
+   "source": "FAA AC 120-42B, 301.d(1) ('to recognize and preclude common cause human failure modes'); 14 CFR 121.374(c)(2)"
+  },
+  {
+   "claim": "En Europa, los bimotores de transporte comercial solo pueden operar más allá de la distancia umbral de CAT.OP.MPA.140 con una aprobación operacional ETOPS.",
+   "source": "EASA Air OPS, SPA.ETOPS.100"
+  }
+ ],
+ "sources": [
+  "14 CFR 121.161, Airplane limitations: Type of route",
+  "14 CFR Part 121, Appendix P, Requirements for ETOPS and Polar Operations",
+  "14 CFR 121.374, Continuous airworthiness maintenance program (CAMP) for two-engine ETOPS",
+  "FAA AC 120-42B, Extended Operations (ETOPS and Polar Operations)",
+  "EASA Easy Access Rules for Air Operations, SPA.ETOPS.100"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "14 CFR 121.161 Airplane limitations: Type of route",
+    "url": "https://www.law.cornell.edu/cfr/text/14/121.161"
+   },
+   {
+    "title": "14 CFR Appendix P to Part 121 – Requirements for ETOPS and Polar Operations",
+    "url": "https://www.law.cornell.edu/cfr/text/14/appendix-P_to_part_121"
+   },
+   {
+    "title": "14 CFR 121.374 CAMP for two-engine ETOPS",
+    "url": "https://www.law.cornell.edu/cfr/text/14/121.374"
+   },
+   {
+    "title": "FAA AC 120-42B Extended Operations (ETOPS and Polar Operations)",
+    "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/120-42b.pdf"
+   },
+   {
+    "title": "ICAO EDTO workshop, Module 5: Maintenance considerations",
+    "url": "https://www.icao.int/sites/default/files/sp-files/SAM/Documents/2014-EDTO/EDTO%20Module%20%205%20%E2%80%93Maintenance%20considerations.pdf"
+   },
+   {
+    "title": "EASA Easy Access Rules for Air Operations (SPA.ETOPS.100)",
+    "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?page=46"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261216-0705",
+ "labels": {
+  "¿CUALQUIER": "KOI BHI",
+  "RUTA?": "RASTA?",
+  "DOS": "DO",
+  "MOTORES": "ENGINE",
+  "PERMISO": "PERMISSION",
+  "ETOPS": "ETOPS",
+  "MANTENIMIENTO": "KHAAS",
+  "ESPECIAL": "MAINTENANCE",
+  "OJO": "DHYAN SE",
+  "UN": "EK",
+  "RELOJ": "GHADI",
+  "SI FALLA": "AGAR ENGINE",
+  "UN MOTOR…": "BAND HO…",
+  "A UN": "KISI",
+  "AEROPUERTO": "AIRPORT TAK",
+  "TIEMPO": "MAXIMUM",
+  "MÁXIMO": "WAQT",
+  "CERCA DE": "AIRPORT KE",
+  "UN AEROPUERTO": "PAAS HI",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "60 MIN": "60 MINUTE"
+ },
+ "id": "ep-20261216-0710",
+ "flags": []
+}

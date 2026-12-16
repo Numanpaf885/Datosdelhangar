@@ -1,0 +1,272 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "Jahaz mein pressure chala jaye to kya hota hai? Oxygen mask",
+ "title": "Oxygen mask ko kheenchna kyun padta hai?",
+ "lines": [
+  {
+   "src": "¿Por qué hay que tirar de la mascarilla de oxígeno?",
+   "text": "Oxygen mask ko kheenchna kyun padta hai?",
+   "say": "ऑक्सीजन मास्क को खींचना क्यों पड़ता है?",
+   "map": [
+    4,
+    4,
+    5,
+    5,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "src": "Si la cabina pierde presión, caen solas.",
+   "text": "Cabin ka pressure jaye, to mask khud gir jaate hain.",
+   "say": "केबिन का प्रेशर जाए, तो मास्क ख़ुद गिर जाते हैं।",
+   "map": [
+    0,
+    0,
+    0,
+    3,
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "A 11 000 metros, sin oxígeno, tienes menos de un minuto para actuar.",
+   "text": "11 000 meter par bina oxygen, sambhalne ko minute bhar bhi nahi.",
+   "say": "ग्यारह हज़ार मीटर पर बिना ऑक्सीजन, संभलने को मिनट भर भी नहीं।",
+   "map": [
+    0,
+    0,
+    1,
+    2,
+    4,
+    5,
+    11,
+    7,
+    8,
+    8,
+    9,
+    6,
+    11
+   ]
+  },
+  {
+   "src": "Pero en muchos aviones, no sale de una botella.",
+   "text": "Lekin kai jahazon mein yeh cylinder se nahi aata.",
+   "say": "लेकिन कई जहाज़ों में यह सिलेंडर से नहीं आता।",
+   "map": [
+    0,
+    3,
+    1,
+    2,
+    7,
+    8,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Lo fabrica una lata sobre tu fila: un generador químico.",
+   "text": "Ise seat ke upar ek dabba banata hai: chemical generator.",
+   "say": "इसे सीट के ऊपर एक डब्बा बनाता है: केमिकल जनरेटर।",
+   "map": [
+    0,
+    6,
+    4,
+    5,
+    3,
+    1,
+    1,
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Al tirar, un cordón quita un pasador y salta un percutor…",
+   "text": "Kheenchte hi dori se pin nikalti hai, aur hammer uchhalta hai…",
+   "say": "खींचते ही डोरी से पिन निकलती है, और हैमर उछलता है…",
+   "map": [
+    0,
+    0,
+    2,
+    2,
+    4,
+    4,
+    5,
+    7,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "que enciende la reacción: oxígeno para unos 10 a 20 minutos.",
+   "text": "jo reaction shuru karta hai: oxygen milti hai, lagbhag 10 se 20 minute.",
+   "say": "जो रिएक्शन शुरू करता है: ऑक्सीजन मिलती है, लगभग दस से बीस मिनट।",
+   "map": [
+    0,
+    1,
+    1,
+    2,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "src": "Por eso hay que tirar: sin el tirón, la lata no arranca.",
+   "text": "Isi liye kheenchiye: bina kheenche, dabba chalu nahi hota.",
+   "say": "इसी लिए खींचिए: बिना खींचे, डब्बा चालू नहीं होता।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "oxygen mask ko kheenchna kyun padta hai",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Oxygen mask ko kheenchna kyun padta hai? ✈️",
+  "description": "Agar cabin ka pressure chala jaye, to seat ke upar wale panel khul jaate hain aur oxygen mask apne aap gir jaate hain, ya crew unhein gira deta hai. Lagbhag 11 000 meter (36 000 feet) par oxygen ke bina sirf 30 second se 1 minute tak hosh mein kaam kar sakte hain, aur tezi se pressure jaye to is se bhi kam. Zyada tar passenger jahazon mein yeh oxygen cylinder mein rakhi nahi hoti: seat ke upar panel mein ek chemical generator (sodium chlorate wala) use banata hai, har seat group ka apna. Mask kheenchne par ek dori pin nikaalti hai, spring wala hammer ek cap par lagta hai aur reaction shuru ho jata hai, jo phir band nahi hota. Yeh lagbhag 10 se 20 minute oxygen deta hai, itna waqt ki jahaz neeche aa jaye jahan bina madad ke saans li ja sake. Technician ke liye: har generator ki expiry date hoti hai, istemal ke baad badla jata hai, aur use dangerous goods ki tarah, igniter band karke bheja jata hai.\n\nVideo ke liye simple kiya gaya: sab jahaz chemical generator use nahi karte (kuch mein passenger oxygen cylinder mein hoti hai), kuch generator bijli se chalu hote hain, aur oxygen ka waqt jahaz aur generator par depend karta hai. Har jahaz ka manual hi final hai.\nSources: FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe, vol. 2, ch. 16 (Chemical Oxygen Systems); FAA AC 61-107B CHG 1, fig. 2-3 (Times of Useful Consciousness); SKYbrary, Chemical Oxygen Generators; 14 CFR 25.1450.",
+  "instagram": "Oxygen mask ko kheenchna kyun padta hai? ✈️\n\n⬇️ Cabin ka pressure jaye to mask apne aap girte hain\n⏱️ 11 000 meter par oxygen ke bina sambhalne ko ek minute se kam milta hai\n🥫 Kai jahazon mein oxygen seat ke upar ek dabba banata hai: chemical generator\n🔩 Kheenchne par dori pin nikaalti hai aur hammer reaction chalu karta hai\n🫁 Lagbhag 10 se 20 minute oxygen, jab tak jahaz neeche aaye\n\nKya aap ko pata tha ki oxygen usi waqt banti hai? 👇\n\nVideo ke liye simple kiya gaya: kuch jahaz cylinder ya bijli wala system use karte hain; har jahaz ka manual final hai.\nSources: FAA-H-8083-31B (ch. 16), FAA AC 61-107B, SKYbrary.\n\n#aviation #airplane #facts #hindi #oxygen",
+  "tiktok": "Oxygen mask ko kheenchna kyun padta hai? Jawab aap ki seat ke upar hai 😮 #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#hindi",
+   "#oxygen"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Si hay una despresurización (o la tripulación lo activa), se abre una tapa del panel sobre los asientos y caen las mascarillas.",
+   "source": "FAA-H-8083-31B, vol. 2, cap. 16, Chemical Oxygen Systems ('When a depressurization occurs, or the flight crew activates a switch, a compartment door opens, and the masks and hoses fall out in front of the passengers'); SKYbrary, Chemical Oxygen Generators (14 000 ft de altitud de cabina como estándar)"
+  },
+  {
+   "claim": "A 35 000 pies el tiempo de consciencia útil es de 30 segundos a 1 minuto (15–30 s tras una descompresión rápida); 11 000 m son unos 36 000 pies, así que es menos de un minuto.",
+   "source": "FAA AC 61-107B CHG 1, Figure 2-3 'Times of Useful Consciousness Versus Altitude' (35,000: 30 s–1 min; 40,000: 15–20 s)"
+  },
+  {
+   "claim": "Los generadores químicos son el sistema más común para los pasajeros en los aviones de línea; no todos los aviones los usan.",
+   "source": "FAA-H-8083-31B, cap. 16 ('This latter use of solid chemical oxygen generators is most common on airliners'); SKYbrary ('the majority of transport aircraft use chemical oxygen generators')"
+  },
+  {
+   "claim": "Los generadores van en el panel de servicio sobre los asientos; cada grupo de una fila tiene su propio generador independiente.",
+   "source": "FAA-H-8083-31B, cap. 16 ('The generators are stored in the overhead PSU'; 'Each passenger row grouping has its own fully independent chemical oxygen generator')"
+  },
+  {
+   "claim": "El generador contiene clorato de sodio, que al encenderse produce oxígeno.",
+   "source": "FAA-H-8083-31B, cap. 16 ('Sodium chlorate has a unique characteristic. When ignited, it produces oxygen as it burns'); SKYbrary"
+  },
+  {
+   "claim": "Al tirar de la mascarilla, el cordón suelta el mecanismo: un percutor con muelle golpea un fulminante y enciende la reacción (también existe encendido eléctrico).",
+   "source": "FAA-H-8083-31B, cap. 16 ('spring-loaded firing pin that when pulled, releases a hammer that smashes a cap creating a spark to light the candle'; 'pulling the mask down to a usable position actuates an electric current, or ignition hammer'); SKYbrary ('released by a pull on the lanyard')"
+  },
+  {
+   "claim": "Una vez encendido no se puede apagar; da oxígeno unos 10 a 20 minutos, tiempo calculado para que el avión baje a una altura segura.",
+   "source": "FAA-H-8083-31B, cap. 16 ('cannot be extinguished'; 'Typically, 10 to 20 minutes of oxygen is available for each user. This is calculated to be enough time for the aircraft to descend to a safe altitude'); SKYbrary ('12 to 20 minutes')"
+  },
+  {
+   "claim": "Los generadores tienen fecha de caducidad, se cambian si se usan y se transportan como mercancía peligrosa con el encendido desactivado.",
+   "source": "FAA-H-8083-31B, cap. 16 ('until their expiration date is reached'; 'The generators must be replaced if used'; 'their ignition devices deactivated')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe, Volume 2, chapter 16 (Cabin Environmental Control Systems: Chemical Oxygen Systems)",
+  "FAA AC 61-107B CHG 1, Aircraft Operations at Altitudes Above 25,000 Feet MSL, Figure 2-3",
+  "SKYbrary: Chemical Oxygen Generators",
+  "14 CFR 25.1450, Chemical oxygen generators"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-31B Airframe Handbook, Volume 2 (ch. 16, Chemical Oxygen Systems)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/amt_airframe_hb_vol_2.pdf"
+   },
+   {
+    "title": "FAA AC 61-107B CHG 1 (Figure 2-3, Times of Useful Consciousness Versus Altitude)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1.pdf"
+   },
+   {
+    "title": "SKYbrary: Chemical Oxygen Generators",
+    "url": "https://skybrary.aero/articles/chemical-oxygen-generators"
+   },
+   {
+    "title": "14 CFR 25.1450 Chemical oxygen generators",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.1450"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261216-0704",
+ "labels": {
+  "¿POR QUÉ": "KYUN",
+  "TIRAR?": "KHEENCHNA?",
+  "CAEN": "APNE AAP",
+  "SOLAS": "GIRTE HAIN",
+  "MENOS DE": "EK MINUTE",
+  "UN MINUTO": "SE KAM",
+  "ESPERA…": "RUKIYE…",
+  "UNA LATA": "EK DABBA",
+  "SOBRE TI": "AAP KE UPAR",
+  "GENERADOR": "GENERATOR",
+  "QUÍMICO": "CHEMICAL WALA",
+  "AL": "KHEENCHTE",
+  "TIRAR…": "HI…",
+  "EL TIRÓN": "KHEENCHNE SE",
+  "LO ENCIENDE": "CHALU",
+  "OXÍGENO": "OXYGEN",
+  "10 A 20 MIN": "10-20 MINUTE",
+  "SIN TIRÓN,": "BINA KHEENCHE,",
+  "NO ARRANCA": "CHALU NAHI",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "O2": "O2",
+  "11 000 M": "11 000 M",
+  "< 1 MIN": "< 1 MIN",
+  "TIRÓN": "KHEENCHA",
+  "SIN TIRÓN": "BINA KHEENCHE"
+ },
+ "id": "ep-20261216-0709",
+ "flags": []
+}
