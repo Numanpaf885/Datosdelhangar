@@ -1,0 +1,114 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "topic": "El nivel de aceite del motor más bajo de lo habitual",
+ "title": "A este motor le falta aceite. ¿Despega?",
+ "lines": [
+  {
+   "text": "A este motor le falta aceite. ¿Despega?"
+  },
+  {
+   "text": "Un motor a reacción gasta un poco de aceite en cada vuelo."
+  },
+  {
+   "text": "Una parte sale como neblina, por el respiradero."
+  },
+  {
+   "text": "El técnico mide el nivel poco después de apagarlo."
+  },
+  {
+   "text": "Rellena, y apunta cuánto añade, día tras día."
+  },
+  {
+   "text": "Pero la clave no es el nivel: es la tendencia."
+  },
+  {
+   "text": "¿Gasta lo de siempre, sin fugas? Despega."
+  },
+  {
+   "text": "¿Sube de golpe o pasa del límite? No despega hasta encontrar la causa."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "si despega un motor con menos aceite",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "A este motor le falta aceite. ¿Despega? ✈️",
+  "description": "¿Despega o no? Dilo en los comentarios 👇\n\nLos motores a reacción consumen un poco de aceite de forma normal: parte se va como neblina con el aire que sale por el respiradero del sistema de aceite, y los sellos se desgastan con los años. Por eso el técnico comprueba el nivel poco después de apagar el motor, lo rellena y anota cuánto ha añadido. Lo que importa es la tendencia: el consumo se compara con la media de los vuelos anteriores y con el límite que fija el fabricante. Si gasta lo de siempre y no hay fugas, se rellena y vuela. Si el consumo sube de golpe o pasa del límite, se investiga y se corrige antes de volar: fugas, sellos, el filtro y los detectores de partículas metálicas.\n\nSimplificado para el video: cuándo medir el nivel, el límite de consumo y qué hacer al superarlo los fija el manual de cada motor y el programa de cada aerolínea. En los vuelos ETOPS (bimotores lejos de aeropuertos, por ejemplo sobre océanos), la FAA exige además seguir la tendencia en cada salida e investigar y corregir un aumento brusco antes del vuelo. Manda siempre el manual.\nFuentes: 14 CFR 121.374(k); FAA AC 120-42B, párrafo 301.l; FAA-H-8083-32, Aviation Maintenance Technician Handbook – Powerplant, cap. 6; ExxonMobil Aviation, «Jet engine oil consumption»; OACI, curso EDTO, módulo 5 (mantenimiento).",
+  "instagram": "A este motor le falta aceite. ¿Despega? ✈️\n\n🛢️ Un motor a reacción gasta un poco de aceite en cada vuelo\n💨 Una parte sale como neblina por el respiradero\n📏 El técnico mide el nivel poco después de apagarlo\n📝 Rellena y apunta cuánto añade\n📈 La clave es la tendencia\n\n¿Tú lo dejarías despegar? 👇\n\nSimplificado para el video: el límite de consumo y qué hacer al superarlo los fija el manual de cada motor; manda siempre el manual.\nFuentes: 14 CFR 121.374(k), FAA AC 120-42B, FAA-H-8083-32 cap. 6.\n\n#aviones #aviacion #curiosidades #avgeek #motores",
+  "tiktok": "A este motor le falta aceite. ¿Despega? Dilo en los comentarios 👇 #aviones #aviacion #motores #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#avgeek",
+   "#motores"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Los motores a reacción consumen algo de aceite de forma normal; los sistemas se rellenan con aceite nuevo, normalmente cada día.",
+   "source": "ExxonMobil Aviation, Jet engine oil consumption ('Engine designers strive for balance in oil consumption rates'; 'topped off with fresh oil (typically every day)')"
+  },
+  {
+   "claim": "Parte del aceite se pierde como neblina: el aire arrastra niebla de aceite a través de los sellos hasta un separador (deoiler), que recupera el aceite y expulsa el aire por la ventilación.",
+   "source": "ExxonMobil Aviation, Jet engine oil consumption ('The deoiler recovers oil and directs air overboard'; high consumption due to inefficient deoilers)"
+  },
+  {
+   "claim": "En los motores de turbina, el nivel de aceite se comprueba justo después de apagar el motor.",
+   "source": "FAA-H-8083-32, Powerplant Handbook, cap. 6, Turbine Engine Oil System Maintenance ('Turbine engines must be checked just after shutdown')"
+  },
+  {
+   "claim": "El consumo de aceite se sigue como tendencia: el aceite añadido se compara con la media del consumo para detectar aumentos bruscos, y el límite del operador no puede superar la recomendación del fabricante.",
+   "source": "14 CFR 121.374(k); FAA AC 120-42B, 301.l ('it must trend oil consumption'; 'running average consumption'; 'consumption limit must not exceed the manufacturer's recommendations')"
+  },
+  {
+   "claim": "Un aumento brusco del consumo merece investigación y acción correctora antes del vuelo (norma ETOPS); al superar el consumo máximo se inicia la búsqueda de averías antes de liberar el avión.",
+   "source": "FAA AC 120-42B, 301.l ('a sudden increase which would merit investigation and corrective action prior to the ETOPS flight'); ICAO EDTO course, module 5 ('Max engine Oil consumption permissible (Trouble-shooting initiated)'; 'Determine the serviceability and/or actions required to permit release')"
+  },
+  {
+   "claim": "En las inspecciones se buscan fugas de aceite y se revisan el filtro y los detectores de partículas metálicas.",
+   "source": "FAA-H-8083-32, cap. 6 ('checks for oil leaks'; 'the chip detectors are removed from the engine and inspected for metal'; 'The oil filter should be removed at every regular inspection')"
+  }
+ ],
+ "sources": [
+  "14 CFR 121.374(k), Oil-consumption monitoring",
+  "FAA AC 120-42B, Extended Operations (ETOPS and Polar Operations), 301.l",
+  "FAA-H-8083-32, Aviation Maintenance Technician Handbook – Powerplant, chapter 6 (Lubrication and Cooling Systems)",
+  "ExxonMobil Aviation, Tech Topics: Jet engine oil consumption",
+  "ICAO EDTO course (2014), Module 5: Maintenance considerations"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "14 CFR 121.374 – CAMP for two-engine ETOPS, (k) Oil-consumption monitoring",
+    "url": "https://www.law.cornell.edu/cfr/text/14/121.374"
+   },
+   {
+    "title": "FAA AC 120-42B Extended Operations (ETOPS and Polar Operations)",
+    "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/120-42b.pdf"
+   },
+   {
+    "title": "FAA Aviation Maintenance Technician Handbook – Powerplant, ch. 6",
+    "url": "https://www.faa.gov/sites/faa.gov/files/08_amtp_ch6.pdf"
+   },
+   {
+    "title": "ExxonMobil Aviation – Jet engine oil consumption",
+    "url": "https://www.exxonmobil.com/aviation/-/media/Files/global/us/aviation/Knowledge-Library/learningandresources_tech-topics_jet-engine-oil-consumption.pdf"
+   },
+   {
+    "title": "ICAO EDTO course, Module 5 – Maintenance considerations",
+    "url": "https://www.icao.int/sites/default/files/sp-files/SAM/Documents/2014-EDTO/EDTO%20Module%20%205%20%E2%80%93Maintenance%20considerations.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261217-0702",
+ "flags": []
+}
