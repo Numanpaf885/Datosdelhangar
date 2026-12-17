@@ -1,0 +1,246 @@
+{
+ "style": "b5",
+ "channel": "ur",
+ "source_episode": "ep-20261217-0701",
+ "format": "cada_cuanto",
+ "topic": "Hawai jahaz itne mehfooz kyun hain? A check aur woh kitni baar hota hai",
+ "title": "Aap ke jahaz ki hangar mein appointment hai. Har kitne waqt baad?",
+ "lines": [
+  {
+   "src": "Tu avión tiene una cita en el hangar. ¿Cada cuánto?",
+   "text": "Aap ke jahaz ki hangar mein appointment hai. Har kitne waqt baad?",
+   "say": "आप के जहाज़ की हैंगर में अपॉइंटमेंट है। हर कितने वक़्त बाद?",
+   "map": [
+    0,
+    2,
+    7,
+    6,
+    6,
+    5,
+    4,
+    4,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Cada día, alguien le da una vuelta y lo mira.",
+   "text": "Har din koi uske charon taraf ghoom kar use dekhta hai.",
+   "say": "हर दिन कोई उसके चारों तरफ़ घूम कर उसे देखता है।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Pero la cita es otra: la revisión A, una noche en el hangar.",
+   "text": "Lekin appointment kuch aur hai: A check, ek raat hangar mein.",
+   "say": "लेकिन अपॉइंटमेंट कुछ और है: ए चेक, एक रात हैंगर में।",
+   "map": [
+    0,
+    1,
+    1,
+    4,
+    3,
+    5,
+    6,
+    5,
+    7,
+    8,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Los técnicos inspeccionan muchas zonas y hacen los arreglos pendientes.",
+   "text": "Technician bahut si jagah dekhte hain aur pending kaam theek karte hain.",
+   "say": "टेक्निशियन बहुत सी जगह देखते हैं और पेंडिंग काम ठीक करते हैं।",
+   "map": [
+    0,
+    0,
+    1,
+    1,
+    4,
+    6,
+    10,
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Y aquí está el truco: tres relojes.",
+   "text": "Aur yahan hai asli raaz: teen ghadiyan.",
+   "say": "और यहाँ है असली राज़: तीन घड़ियाँ।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "src": "Horas de vuelo, despegues y meses: manda el que llegue antes.",
+   "text": "Flying hours, takeoff aur mahine: jo pehle pura ho, wohi tay karta hai.",
+   "say": "फ़्लाइंग आवर्स, टेकऑफ़ और महीने: जो पहले पूरा हो, वही तय करता है।",
+   "map": [
+    1,
+    0,
+    0,
+    2,
+    3,
+    4,
+    5,
+    5,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "En un A320 típico, eso es cada 3 o 4 meses.",
+   "text": "Ek aam A320 mein, yeh har 3 ya 4 mahine hota hai.",
+   "say": "एक आम ए थ्री ट्वेंटी में, यह हर तीन या चार महीने होता है।",
+   "map": [
+    0,
+    0,
+    2,
+    1,
+    4,
+    10,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿CADA": "HAR KITNE",
+  "CUÁNTO?": "WAQT BAAD?",
+  "CADA": "HAR",
+  "DÍA": "DIN",
+  "LA": "YEH HAI",
+  "REVISIÓN A": "A CHECK",
+  "MIRAR Y": "DEKHNA AUR",
+  "ARREGLAR": "THEEK KARNA",
+  "EL TRUCO": "ASLI RAAZ",
+  "MANDA EL": "JO PEHLE",
+  "PRIMERO": "PURA HO",
+  "3–4 MESES": "3–4 MAHINE",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "A": "A",
+  "3–4": "3–4",
+  "MESES": "MAHINE",
+  "HORAS": "HOURS",
+  "DESPEGUES": "TAKEOFF",
+  "!": "!",
+  "?": "?"
+ },
+ "loop": {
+  "open": "jahaz ki hangar wali appointment kitne waqt baad aati hai",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "Hawai jahaz ka check kitni baar hota hai? ✈️",
+  "description": "Har din koi jahaz ke charon taraf ghoom kar use nazar se check karta hai. Lekin jahaz ki hangar mein fixed appointments bhi hoti hain, aur sab se zyada aane wali A check hai: ek halki inspection jo aksar raat ko hoti hai, taake udne ka waqt kam na ho. Is mein bahut si jagah visual inspection hoti hai aur jo kharabiyan baad ke liye chhodi gayi thin, un ki repair hoti hai. Yeh kab aayegi, ek ghadi tay nahi karti: har kaam ka interval flying hours, cycles (ek takeoff aur ek landing) ya calendar ke waqt mein hota hai, aur jo pehle pura ho wahi lagu hota hai. A320 mein Airbus ka maintenance program A check ke kaam 750 flying hours ya 750 cycles par rakhta hai, mahinon ki ek had ke saath; aam istemal mein yeh saal mein lagbhag 3 ya 4 A check banta hai. Bahut kam baar is se bari checks aati hain, jaise C check.\n\nVideo ke liye simple kiya gaya: har airline ka apna approved maintenance program hota hai; intervals jahaz ki type, manufacturer ke program (MPD) ke revision aur kaam ko kaise baanta gaya hai, is par depend karte hain (kai airlines kaam ko chhote packages mein baant deti hain). Har jahaz ka approved program hi final hai.\nSources: Aircraft Commerce no. 111 (2017), A320 family maintenance (MPD rev. 42); Aircraft Commerce no. 44 (2006), A320 maintenance; Leeham News, Bjorn's Corner part 48 (2024), A320/A321 maintenance program; SKYbrary, Maintenance Programme; FAA AC 120-16G.",
+  "instagram": "Aap ke jahaz ki hangar mein appointment hai. Har kitne waqt baad? ✈️\n\n🔦 Har din koi uske charon taraf ghoom kar dekhta hai\n🌙 A check: ek raat hangar mein\n🔧 Bahut si jagah inspection aur pending kaam theek\n⏱️ Teen ghadiyan: flying hours, takeoff aur mahine\n📅 Jo pehle pura ho, wohi tay karta hai\n\nKya aap ne socha tha itni jaldi? 👇\n\nVideo ke liye simple kiya gaya: har jahaz aur airline ka apna approved maintenance program hota hai; intervals type aur program par depend karte hain.\nSources: Aircraft Commerce (2017), Leeham News (2024), SKYbrary.\n\n#aviation #airplane #facts #hindi #maintenance",
+  "tiktok": "Aap ke jahaz ki hangar mein appointment hai. Har kitne waqt baad? ⏱️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#hindi",
+   "#maintenance"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Además de las revisiones grandes, los aviones de línea tienen revisiones diarias: alguien da una vuelta al avión y lo revisa a la vista.",
+   "source": "Aircraft Commerce n.º 44 (2006), A320 maintenance (daily and weekly checks); SKYbrary, Maintenance Programme"
+  },
+  {
+   "claim": "La revisión A es una revisión ligera que suele hacerse de noche (a menudo en el hangar).",
+   "source": "Leeham News, Bjorn's Corner part 48 ('a shorter (typically overnight) hangar event (often called A checks)'); Aircraft Commerce n.º 111 (2017) ('usually performed by line maintenance people overnight')"
+  },
+  {
+   "claim": "En la revisión A se hacen inspecciones visuales generales de muchas zonas y se atienden defectos aplazados y anotaciones pendientes.",
+   "source": "Aircraft Commerce n.º 111 (2017): GVI tasks; 'deferred defects, non-airworthy logbook items'"
+  },
+  {
+   "claim": "Los intervalos de las tareas se expresan en horas de vuelo, ciclos de vuelo o tiempo de calendario, y manda el que se cumpla primero.",
+   "source": "SKYbrary, Maintenance Programme; Aircraft Commerce n.º 111 (2017) ('whichever interval is reached first'); Leeham News (2024) ('whichever was reached first')"
+  },
+  {
+   "claim": "En el A320, el MPD agrupa la revisión A en 750 horas de vuelo, 750 ciclos o un límite de meses (4 meses en la rev. 42; 6 meses en la rev. 45).",
+   "source": "Aircraft Commerce n.º 111 (2017), MPD rev. 42; Leeham News (2024), MPD rev. 45"
+  },
+  {
+   "claim": "Con un uso normal, un A320 pasa unas tres o cuatro revisiones A al año (cada 3 o 4 meses).",
+   "source": "Aircraft Commerce n.º 111 (2017): 'Operators performing normal utilisation of an A320 will typically carry out three to four A checks per year'"
+  }
+ ],
+ "sources": [
+  "Aircraft Commerce, n.º 111 (abril/mayo 2017), A320 family maintenance (MPD rev. 42)",
+  "Aircraft Commerce, n.º 44 (febrero/marzo 2006), A320 maintenance",
+  "Leeham News, Bjorn's Corner: New aircraft technologies, part 48: Maintenance Program for the A320/A321 (2024)",
+  "SKYbrary, Maintenance Programme",
+  "FAA AC 120-16G, Air Carrier Maintenance Programs"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "Aircraft Commerce n.º 111 (2017) – A320 family maintenance",
+    "url": "https://www.aircraft-commerce.com/wp-content/uploads/aircraft-commerce-docs/Maintenance/2017/111_MTCE_A.pdf"
+   },
+   {
+    "title": "Aircraft Commerce n.º 44 (2006) – A320 maintenance",
+    "url": "https://aircraft-commerce.com/wp-content/uploads/aircraft-commerce-docs/Aircraft%20guides/A320%20FAMILY/ISSUE%2044-A320%20MTCE.pdf"
+   },
+   {
+    "title": "Leeham News – Bjorn's Corner part 48: Maintenance Program for the A320/A321",
+    "url": "https://leehamnews.com/2024/03/01/bjorn-s-corner-new-aircraft-technologies-part-48-maintenance-program-for-the-a320-a321/"
+   },
+   {
+    "title": "SKYbrary – Maintenance Programme",
+    "url": "https://skybrary.aero/articles/maintenance-programme"
+   },
+   {
+    "title": "FAA AC 120-16G Air Carrier Maintenance Programs",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-16G.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261217-0704",
+ "flags": []
+}
