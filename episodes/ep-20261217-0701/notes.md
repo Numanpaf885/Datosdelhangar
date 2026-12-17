@@ -1,0 +1,7 @@
+**Tu avión tiene una cita en el hangar. ¿Cada cuánto?**
+
+Cada día alguien le da una vuelta al avión y lo revisa a la vista. Pero además tiene citas fijas en el hangar, y la más frecuente es la revisión A: una revisión ligera que suele hacerse de noche, para no quitarle horas de vuelo. Ahí se hacen inspecciones visuales de muchas zonas y se reparan los defectos que quedaron aplazados. Cuándo toca no lo marca un solo reloj: cada tarea tiene un intervalo en horas de vuelo, en ciclos (un despegue y un aterrizaje) o en tiempo de calendario, y manda el que se cumpla antes. En el A320, el programa de mantenimiento de Airbus agrupa las tareas de la revisión A en 750 horas de vuelo o 750 ciclos, con un límite de meses; con un uso normal, eso da unas 3 o 4 revisiones A al año. Con mucha menos frecuencia llegan revisiones más grandes, como la C.
+
+Simplificado para el video: cada aerolínea tiene su propio programa de mantenimiento aprobado; los intervalos cambian con el tipo de avión, con la revisión del programa del fabricante (MPD) y con cómo se reparten las tareas (muchas aerolíneas las dividen en paquetes más pequeños). Manda siempre el programa aprobado de cada avión.
+Fuentes: Aircraft Commerce n.º 111 (2017), mantenimiento de la familia A320 (MPD rev. 42); Aircraft Commerce n.º 44 (2006), mantenimiento del A320; Leeham News, «Bjorn's Corner», parte 48 (2024), programa de mantenimiento del A320/A321; SKYbrary, «Maintenance Programme»; FAA AC 120-16G (programas de mantenimiento de aerolíneas).
+

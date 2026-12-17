@@ -1,0 +1,473 @@
+{
+ "duration": 23.17,
+ "words": [
+  {
+   "text": "Tu",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "text": "avión",
+   "line": 0,
+   "start": 0.1,
+   "end": 0.38
+  },
+  {
+   "text": "tiene",
+   "line": 0,
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "text": "una",
+   "line": 0,
+   "start": 0.6,
+   "end": 0.8
+  },
+  {
+   "text": "cita",
+   "line": 0,
+   "start": 0.8,
+   "end": 1.1
+  },
+  {
+   "text": "en",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.2
+  },
+  {
+   "text": "el",
+   "line": 0,
+   "start": 1.2,
+   "end": 1.3
+  },
+  {
+   "text": "hangar.",
+   "line": 0,
+   "start": 1.3,
+   "end": 1.64
+  },
+  {
+   "text": "¿Cada",
+   "line": 0,
+   "start": 1.84,
+   "end": 1.98
+  },
+  {
+   "text": "cuánto?",
+   "line": 0,
+   "start": 1.98,
+   "end": 2.36
+  },
+  {
+   "text": "Cada",
+   "line": 1,
+   "start": 2.54,
+   "end": 2.68
+  },
+  {
+   "text": "día,",
+   "line": 1,
+   "start": 2.68,
+   "end": 2.98
+  },
+  {
+   "text": "alguien",
+   "line": 1,
+   "start": 3.26,
+   "end": 3.5
+  },
+  {
+   "text": "le",
+   "line": 1,
+   "start": 3.5,
+   "end": 3.66
+  },
+  {
+   "text": "da",
+   "line": 1,
+   "start": 3.66,
+   "end": 3.78
+  },
+  {
+   "text": "una",
+   "line": 1,
+   "start": 3.78,
+   "end": 3.96
+  },
+  {
+   "text": "vuelta",
+   "line": 1,
+   "start": 3.96,
+   "end": 4.24
+  },
+  {
+   "text": "y",
+   "line": 1,
+   "start": 4.24,
+   "end": 4.38
+  },
+  {
+   "text": "lo",
+   "line": 1,
+   "start": 4.38,
+   "end": 4.46
+  },
+  {
+   "text": "mira.",
+   "line": 1,
+   "start": 4.46,
+   "end": 4.66
+  },
+  {
+   "text": "Pero",
+   "line": 2,
+   "start": 4.94,
+   "end": 5.1
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 5.1,
+   "end": 5.24
+  },
+  {
+   "text": "cita",
+   "line": 2,
+   "start": 5.24,
+   "end": 5.5
+  },
+  {
+   "text": "es",
+   "line": 2,
+   "start": 5.5,
+   "end": 5.66
+  },
+  {
+   "text": "otra:",
+   "line": 2,
+   "start": 5.66,
+   "end": 5.86
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 6.22,
+   "end": 6.32
+  },
+  {
+   "text": "revisión",
+   "line": 2,
+   "start": 6.32,
+   "end": 6.82
+  },
+  {
+   "text": "A,",
+   "line": 2,
+   "start": 6.82,
+   "end": 6.92
+  },
+  {
+   "text": "una",
+   "line": 2,
+   "start": 7.16,
+   "end": 7.3
+  },
+  {
+   "text": "noche",
+   "line": 2,
+   "start": 7.3,
+   "end": 7.58
+  },
+  {
+   "text": "en",
+   "line": 2,
+   "start": 7.58,
+   "end": 7.76
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 7.76,
+   "end": 7.86
+  },
+  {
+   "text": "hangar.",
+   "line": 2,
+   "start": 7.86,
+   "end": 8.2
+  },
+  {
+   "text": "Los",
+   "line": 3,
+   "start": 8.38,
+   "end": 8.52
+  },
+  {
+   "text": "técnicos",
+   "line": 3,
+   "start": 8.52,
+   "end": 8.92
+  },
+  {
+   "text": "inspeccionan",
+   "line": 3,
+   "start": 8.92,
+   "end": 9.58
+  },
+  {
+   "text": "muchas",
+   "line": 3,
+   "start": 9.58,
+   "end": 9.8
+  },
+  {
+   "text": "zonas",
+   "line": 3,
+   "start": 9.8,
+   "end": 10.22
+  },
+  {
+   "text": "y",
+   "line": 3,
+   "start": 10.22,
+   "end": 10.42
+  },
+  {
+   "text": "hacen",
+   "line": 3,
+   "start": 10.42,
+   "end": 10.6
+  },
+  {
+   "text": "los",
+   "line": 3,
+   "start": 10.6,
+   "end": 10.74
+  },
+  {
+   "text": "arreglos",
+   "line": 3,
+   "start": 10.74,
+   "end": 11.18
+  },
+  {
+   "text": "pendientes.",
+   "line": 3,
+   "start": 11.18,
+   "end": 11.66
+  },
+  {
+   "text": "Y",
+   "line": 4,
+   "start": 12.04,
+   "end": 12.16
+  },
+  {
+   "text": "aquí",
+   "line": 4,
+   "start": 12.16,
+   "end": 12.34
+  },
+  {
+   "text": "está",
+   "line": 4,
+   "start": 12.34,
+   "end": 12.6
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 12.6,
+   "end": 12.74
+  },
+  {
+   "text": "truco:",
+   "line": 4,
+   "start": 12.74,
+   "end": 13.08
+  },
+  {
+   "text": "tres",
+   "line": 4,
+   "start": 13.3,
+   "end": 13.48
+  },
+  {
+   "text": "relojes.",
+   "line": 4,
+   "start": 13.48,
+   "end": 14.02
+  },
+  {
+   "text": "Horas",
+   "line": 5,
+   "start": 14.3,
+   "end": 14.56
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 14.56,
+   "end": 14.64
+  },
+  {
+   "text": "vuelo,",
+   "line": 5,
+   "start": 14.64,
+   "end": 15.04
+  },
+  {
+   "text": "despegues",
+   "line": 5,
+   "start": 15.22,
+   "end": 15.76
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 15.76,
+   "end": 15.86
+  },
+  {
+   "text": "meses:",
+   "line": 5,
+   "start": 15.86,
+   "end": 16.12
+  },
+  {
+   "text": "manda",
+   "line": 5,
+   "start": 16.44,
+   "end": 16.8
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 16.8,
+   "end": 16.84
+  },
+  {
+   "text": "que",
+   "line": 5,
+   "start": 16.84,
+   "end": 16.96
+  },
+  {
+   "text": "llegue",
+   "line": 5,
+   "start": 16.96,
+   "end": 17.22
+  },
+  {
+   "text": "antes.",
+   "line": 5,
+   "start": 17.22,
+   "end": 17.4
+  },
+  {
+   "text": "En",
+   "line": 6,
+   "start": 17.78,
+   "end": 18.074
+  },
+  {
+   "text": "un",
+   "line": 6,
+   "start": 18.074,
+   "end": 18.368
+  },
+  {
+   "text": "A320",
+   "line": 6,
+   "start": 18.368,
+   "end": 18.809
+  },
+  {
+   "text": "típico,",
+   "line": 6,
+   "start": 18.809,
+   "end": 19.103
+  },
+  {
+   "text": "eso",
+   "line": 6,
+   "start": 19.103,
+   "end": 19.397
+  },
+  {
+   "text": "es",
+   "line": 6,
+   "start": 19.397,
+   "end": 19.69
+  },
+  {
+   "text": "cada",
+   "line": 6,
+   "start": 19.69,
+   "end": 19.984
+  },
+  {
+   "text": "3",
+   "line": 6,
+   "start": 19.984,
+   "end": 20.278
+  },
+  {
+   "text": "o",
+   "line": 6,
+   "start": 20.278,
+   "end": 20.572
+  },
+  {
+   "text": "4",
+   "line": 6,
+   "start": 20.572,
+   "end": 20.866
+  },
+  {
+   "text": "meses.",
+   "line": 6,
+   "start": 20.866,
+   "end": 21.16
+  },
+  {
+   "text": "Sigue",
+   "line": 7,
+   "start": 21.56,
+   "end": 21.88
+  },
+  {
+   "text": "para",
+   "line": 7,
+   "start": 21.88,
+   "end": 22.12
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 22.12,
+   "end": 22.24
+  },
+  {
+   "text": "dato",
+   "line": 7,
+   "start": 22.24,
+   "end": 22.42
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 22.42,
+   "end": 22.56
+  },
+  {
+   "text": "mañana.",
+   "line": 7,
+   "start": 22.56,
+   "end": 22.76
+  }
+ ]
+}

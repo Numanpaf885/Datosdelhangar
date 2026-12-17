@@ -1,0 +1,485 @@
+{
+ "duration": 24.64,
+ "words": [
+  {
+   "text": "A",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.12,
+   "end": 0.3
+  },
+  {
+   "text": "motor",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.6
+  },
+  {
+   "text": "le",
+   "line": 0,
+   "start": 0.6,
+   "end": 0.82
+  },
+  {
+   "text": "falta",
+   "line": 0,
+   "start": 0.82,
+   "end": 1.08
+  },
+  {
+   "text": "aceite.",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.42
+  },
+  {
+   "text": "¿Despega?",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.28
+  },
+  {
+   "text": "Un",
+   "line": 1,
+   "start": 2.5,
+   "end": 2.64
+  },
+  {
+   "text": "motor",
+   "line": 1,
+   "start": 2.64,
+   "end": 2.9
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.02
+  },
+  {
+   "text": "reacción",
+   "line": 1,
+   "start": 3.02,
+   "end": 3.38
+  },
+  {
+   "text": "gasta",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.78
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 3.78,
+   "end": 3.96
+  },
+  {
+   "text": "poco",
+   "line": 1,
+   "start": 3.96,
+   "end": 4.14
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 4.14,
+   "end": 4.34
+  },
+  {
+   "text": "aceite",
+   "line": 1,
+   "start": 4.34,
+   "end": 4.64
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 4.64,
+   "end": 4.86
+  },
+  {
+   "text": "cada",
+   "line": 1,
+   "start": 4.86,
+   "end": 5.02
+  },
+  {
+   "text": "vuelo.",
+   "line": 1,
+   "start": 5.02,
+   "end": 5.44
+  },
+  {
+   "text": "Una",
+   "line": 2,
+   "start": 5.6,
+   "end": 5.74
+  },
+  {
+   "text": "parte",
+   "line": 2,
+   "start": 5.74,
+   "end": 6.0
+  },
+  {
+   "text": "sale",
+   "line": 2,
+   "start": 6.0,
+   "end": 6.26
+  },
+  {
+   "text": "como",
+   "line": 2,
+   "start": 6.26,
+   "end": 6.5
+  },
+  {
+   "text": "neblina,",
+   "line": 2,
+   "start": 6.5,
+   "end": 6.96
+  },
+  {
+   "text": "por",
+   "line": 2,
+   "start": 7.18,
+   "end": 7.32
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 7.32,
+   "end": 7.42
+  },
+  {
+   "text": "respiradero.",
+   "line": 2,
+   "start": 7.42,
+   "end": 8.0
+  },
+  {
+   "text": "El",
+   "line": 3,
+   "start": 8.26,
+   "end": 8.4
+  },
+  {
+   "text": "técnico",
+   "line": 3,
+   "start": 8.4,
+   "end": 8.82
+  },
+  {
+   "text": "mide",
+   "line": 3,
+   "start": 8.82,
+   "end": 9.08
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 9.08,
+   "end": 9.18
+  },
+  {
+   "text": "nivel",
+   "line": 3,
+   "start": 9.18,
+   "end": 9.38
+  },
+  {
+   "text": "poco",
+   "line": 3,
+   "start": 9.38,
+   "end": 9.66
+  },
+  {
+   "text": "después",
+   "line": 3,
+   "start": 9.66,
+   "end": 9.98
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 9.98,
+   "end": 10.22
+  },
+  {
+   "text": "apagarlo.",
+   "line": 3,
+   "start": 10.22,
+   "end": 10.72
+  },
+  {
+   "text": "Rellena,",
+   "line": 4,
+   "start": 10.96,
+   "end": 11.42
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 11.64,
+   "end": 11.72
+  },
+  {
+   "text": "apunta",
+   "line": 4,
+   "start": 11.72,
+   "end": 12.08
+  },
+  {
+   "text": "cuánto",
+   "line": 4,
+   "start": 12.08,
+   "end": 12.44
+  },
+  {
+   "text": "añade,",
+   "line": 4,
+   "start": 12.44,
+   "end": 12.78
+  },
+  {
+   "text": "día",
+   "line": 4,
+   "start": 13.0,
+   "end": 13.2
+  },
+  {
+   "text": "tras",
+   "line": 4,
+   "start": 13.2,
+   "end": 13.48
+  },
+  {
+   "text": "día.",
+   "line": 4,
+   "start": 13.48,
+   "end": 13.68
+  },
+  {
+   "text": "Pero",
+   "line": 5,
+   "start": 13.96,
+   "end": 14.1
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 14.1,
+   "end": 14.24
+  },
+  {
+   "text": "clave",
+   "line": 5,
+   "start": 14.24,
+   "end": 14.54
+  },
+  {
+   "text": "no",
+   "line": 5,
+   "start": 14.54,
+   "end": 14.68
+  },
+  {
+   "text": "es",
+   "line": 5,
+   "start": 14.68,
+   "end": 14.84
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 14.84,
+   "end": 14.94
+  },
+  {
+   "text": "nivel:",
+   "line": 5,
+   "start": 14.94,
+   "end": 15.2
+  },
+  {
+   "text": "es",
+   "line": 5,
+   "start": 15.46,
+   "end": 15.6
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 15.6,
+   "end": 15.72
+  },
+  {
+   "text": "tendencia.",
+   "line": 5,
+   "start": 15.72,
+   "end": 16.24
+  },
+  {
+   "text": "¿Gasta",
+   "line": 6,
+   "start": 16.52,
+   "end": 16.82
+  },
+  {
+   "text": "lo",
+   "line": 6,
+   "start": 16.82,
+   "end": 16.94
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 16.94,
+   "end": 17.1
+  },
+  {
+   "text": "siempre,",
+   "line": 6,
+   "start": 17.1,
+   "end": 17.36
+  },
+  {
+   "text": "sin",
+   "line": 6,
+   "start": 17.66,
+   "end": 17.84
+  },
+  {
+   "text": "fugas?",
+   "line": 6,
+   "start": 17.84,
+   "end": 18.3
+  },
+  {
+   "text": "Despega.",
+   "line": 6,
+   "start": 18.5,
+   "end": 18.98
+  },
+  {
+   "text": "¿Sube",
+   "line": 7,
+   "start": 19.16,
+   "end": 19.46
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 19.46,
+   "end": 19.6
+  },
+  {
+   "text": "golpe",
+   "line": 7,
+   "start": 19.6,
+   "end": 19.8
+  },
+  {
+   "text": "o",
+   "line": 7,
+   "start": 19.8,
+   "end": 20.04
+  },
+  {
+   "text": "pasa",
+   "line": 7,
+   "start": 20.04,
+   "end": 20.28
+  },
+  {
+   "text": "del",
+   "line": 7,
+   "start": 20.28,
+   "end": 20.44
+  },
+  {
+   "text": "límite?",
+   "line": 7,
+   "start": 20.44,
+   "end": 20.88
+  },
+  {
+   "text": "No",
+   "line": 7,
+   "start": 21.06,
+   "end": 21.24
+  },
+  {
+   "text": "despega",
+   "line": 7,
+   "start": 21.24,
+   "end": 21.66
+  },
+  {
+   "text": "hasta",
+   "line": 7,
+   "start": 21.66,
+   "end": 21.82
+  },
+  {
+   "text": "encontrar",
+   "line": 7,
+   "start": 21.82,
+   "end": 22.2
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 22.2,
+   "end": 22.42
+  },
+  {
+   "text": "causa.",
+   "line": 7,
+   "start": 22.42,
+   "end": 22.68
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 23.06,
+   "end": 23.36
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 23.36,
+   "end": 23.58
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 23.58,
+   "end": 23.72
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 23.72,
+   "end": 23.9
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 23.9,
+   "end": 24.04
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 24.04,
+   "end": 24.22
+  }
+ ]
+}

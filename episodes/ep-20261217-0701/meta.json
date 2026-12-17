@@ -1,10 +1,16 @@
 {
  "id": "ep-20261217-0701",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-17T07:01:01Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t020",
  "topic": "¿Por qué los aviones son tan seguros? La revisión A y cada cuánto se hace",
  "title": "Tu avión tiene una cita en el hangar. ¿Cada cuánto?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-17T07:02:25Z",
+ "format": "cada_cuanto",
+ "flags": [],
+ "seconds": 23.9,
+ "rendered": "2026-12-17T07:06:07Z",
+ "notified": "2026-12-17T07:06:14Z"
 }
