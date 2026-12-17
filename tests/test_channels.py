@@ -132,6 +132,64 @@ def test_queue_per_channel():
             main_mod.EP = saved
 
 
+def test_whatsapp_window():
+    """Outside WhatsApp's 24 h window the approval must go out as the template (the interactive message is
+    accepted with 200 and silently dropped). The window is judged from your last ✅/❌ tap."""
+    saved = main_mod.EP
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            def put(eid, **m):
+                os.makedirs(os.path.join(tmp, eid))
+                with open(os.path.join(tmp, eid, "meta.json"), "w", encoding="utf-8") as f:
+                    json.dump(m, f)
+            main_mod.EP = tmp
+            morning = dt.datetime(2026, 12, 16, 7, 10, tzinfo=UTC)
+            assert not main_mod.wa_window_open(morning)                     # no tap at all
+            put("ep-20261212-0703", status="published", approved_at="2026-12-12T09:33:17Z")
+            put("ep-20261212-0710", status="published", approved_at="2026-12-12T09:35:15Z")
+            assert main_mod.last_owner_tap() == "2026-12-12T09:35:15Z"
+            assert not main_mod.wa_window_open(morning)                     # 4 days later: the Dec 16 case
+            put("ep-20261215-0900", status="skipped", skipped_at="2026-12-15T09:00:00Z")
+            assert main_mod.wa_window_open(morning)                         # tapped ❌ 22 h earlier
+        finally:
+            main_mod.EP = saved
+
+    from hangar.whatsapp import WA, WAError
+    wa = object.__new__(WA)
+    wa.template, wa.lang = "video_listo", "es"
+    wa.upload = lambda path, mime: "MEDIA"
+    sent = []
+
+    def ok(p):
+        sent.append(p["type"])
+        return {}
+    wa._send = ok
+    assert wa.approval("ep-1", "T", "por_que", [], "p.mp4", window_open=False) == "template" and sent == ["template"]
+    sent.clear()
+    assert wa.approval("ep-1", "T", "por_que", [], "p.mp4", window_open=True) == "interactive"
+    assert sent == ["interactive"]
+
+    def no_template(p):
+        sent.append(p["type"])
+        if p["type"] == "template":
+            raise WAError(132001, "Template name does not exist in the translation")
+        return {}
+    sent.clear()
+    wa._send = no_template
+    assert wa.approval("ep-1", "T", "por_que", [], "p.mp4", window_open=False) == "interactive"
+    assert sent == ["template", "interactive"]
+
+    def outside(p):
+        sent.append(p["type"])
+        if p["type"] == "interactive":
+            raise WAError(131047, "Re-engagement message")
+        return {}
+    sent.clear()
+    wa._send = outside
+    assert wa.approval("ep-1", "T", "por_que", [], "p.mp4", window_open=True) == "template"
+    assert sent == ["interactive", "template"]
+
+
 def test_natural_pauses():
     import numpy as np
     from hangar.voice import trim_pauses

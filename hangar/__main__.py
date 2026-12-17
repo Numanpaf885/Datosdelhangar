@@ -293,14 +293,40 @@ def cmd_build(args):
         raise SystemExit(1)
 
 
+WA_WINDOW_HOURS = 23  # WhatsApp delivers free-form messages only within 24 h of your last message (1 h margin)
+
+
+def last_owner_tap():
+    """Time of your latest ✅/❌ tap on WhatsApp (approved_at / skipped_at in any meta.json), or None.
+    Taps are the only messages of yours the repo sees. Anything else you write also opens WhatsApp's 24 h window,
+    but then the template goes out, which arrives either way."""
+    last = None
+    for eid in os.listdir(EP) if os.path.isdir(EP) else []:
+        m = meta(eid)
+        for k in ("approved_at", "skipped_at"):
+            if m.get(k) and (last is None or m[k] > last):
+                last = m[k]
+    return last
+
+
+def wa_window_open(now_utc=None):
+    last = last_owner_tap()
+    if not last:
+        return False
+    t = dt.datetime.strptime(last, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+    return (now_utc or dt.datetime.now(dt.timezone.utc)) - t < dt.timedelta(hours=WA_WINDOW_HOURS)
+
+
 def cmd_notify(args):
     from .whatsapp import WA
     m = meta(args.id)
-    WA().approval(args.id, m.get("title", args.id), m.get("format", ""), m.get("flags", []),
-                  os.path.join(ep_dir(args.id), "preview.mp4"), label=chan_label(ep_chan(args.id)))
+    window = wa_window_open()
+    kind = WA().approval(args.id, m.get("title", args.id), m.get("format", ""), m.get("flags", []),
+                         os.path.join(ep_dir(args.id), "preview.mp4"), label=chan_label(ep_chan(args.id)),
+                         window_open=window)
     m["notified"] = now()
     save_meta(args.id, m)
-    log("approval message sent")
+    log(f"approval message sent ({kind}; last tap {last_owner_tap() or 'never'})")
 
 
 # ------------------------------------------------------------------ approve / publish
