@@ -1,11 +1,12 @@
 {
  "id": "ep-20261217-0704",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-17T07:04:52Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t020",
  "topic": "¿Por qué los aviones son tan seguros? La revisión A y cada cuánto se hace",
  "title": "Aap ke jahaz ki hangar mein appointment hai. Har kitne waqt baad?",
  "channel": "ur",
- "source_episode": "ep-20261217-0701"
+ "source_episode": "ep-20261217-0701",
+ "approved_at": "2026-12-17T07:16:56Z"
 }
