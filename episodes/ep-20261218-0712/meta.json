@@ -1,11 +1,12 @@
 {
  "id": "ep-20261218-0712",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-18T07:11:32Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t018",
  "topic": "Alaska 261 (2000): un tornillo sin fin del estabilizador sin engrasar",
  "title": "Kya grease ki kami se jahaz gir sakta hai?",
  "channel": "ur",
- "source_episode": "ep-20261218-0707"
+ "source_episode": "ep-20261218-0707",
+ "approved_at": "2026-12-18T07:43:17Z"
 }
