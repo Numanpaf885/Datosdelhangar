@@ -1,6 +1,6 @@
 {
  "id": "ep-20261217-0705",
- "status": "approved",
+ "status": "published",
  "created": "2026-12-17T07:05:00Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t016",
@@ -8,5 +8,18 @@
  "title": "Is engine mein oil kam hai. Kya yeh udega?",
  "channel": "ur",
  "source_episode": "ep-20261217-0702",
- "approved_at": "2026-12-17T10:00:37Z"
+ "approved_at": "2026-12-17T10:00:37Z",
+ "published": {
+  "youtube": {
+   "id": "VRNl-qkNYjU",
+   "url": "https://youtube.com/shorts/VRNl-qkNYjU",
+   "privacy": "public",
+   "channel": "Hangar Ke Raaz"
+  },
+  "instagram": {
+   "id": "17973755133191971",
+   "url": "https://www.instagram.com/reel/DhF7telRcgX/"
+  }
+ },
+ "published_at": "2026-12-18T14:09:34Z"
 }
