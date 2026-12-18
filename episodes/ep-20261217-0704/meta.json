@@ -1,6 +1,6 @@
 {
  "id": "ep-20261217-0704",
- "status": "approved",
+ "status": "published",
  "created": "2026-12-17T07:04:52Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t020",
@@ -8,5 +8,18 @@
  "title": "Aap ke jahaz ki hangar mein appointment hai. Har kitne waqt baad?",
  "channel": "ur",
  "source_episode": "ep-20261217-0701",
- "approved_at": "2026-12-17T07:16:56Z"
+ "approved_at": "2026-12-17T07:16:56Z",
+ "published": {
+  "youtube": {
+   "id": "PHL1v234bf0",
+   "url": "https://youtube.com/shorts/PHL1v234bf0",
+   "privacy": "public",
+   "channel": "Hangar Ke Raaz"
+  },
+  "instagram": {
+   "id": "17961772158288954",
+   "url": "https://www.instagram.com/reel/DhFLn6_KKND/"
+  }
+ },
+ "published_at": "2026-12-18T07:10:04Z"
 }
