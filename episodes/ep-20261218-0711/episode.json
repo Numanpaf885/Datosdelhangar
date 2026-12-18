@@ -1,0 +1,277 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "Kuch rivet freezer mein kyun rakhe jaate hain?",
+ "title": "Yeh rivet freezer mein kyun rakhe jaate hain?",
+ "lines": [
+  {
+   "src": "¿Por qué guardan estos remaches en el congelador?",
+   "text": "Yeh rivet freezer mein kyun rakhe jaate hain?",
+   "say": "ये रिवेट फ़्रीज़र में क्यों रखे जाते हैं?",
+   "map": [
+    4,
+    4,
+    5,
+    0,
+    1,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "src": "Un remache une dos chapas: se aplasta y queda fijo.",
+   "text": "Rivet do sheet jorta hai: dab kar pakka ho jaata hai.",
+   "say": "रिवेट दो शीट जोड़ता है: दब कर पक्का हो जाता है।",
+   "map": [
+    0,
+    0,
+    3,
+    1,
+    2,
+    5,
+    5,
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "La mayoría se pone tal cual, recién sacada de la caja.",
+   "text": "Zyada tar rivet waise hi lagte hain, dabbe se nikaal kar.",
+   "say": "ज़्यादा तर रिवेट वैसे ही लगते हैं, डब्बे से निकाल कर।",
+   "map": [
+    0,
+    0,
+    5,
+    5,
+    3,
+    4,
+    9,
+    9,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Pero los más fuertes tienen un problema.",
+   "text": "Lekin sabse mazboot rivet mein ek problem hai.",
+   "say": "लेकिन सबसे मज़बूत रिवेट में एक प्रॉब्लम है।",
+   "map": [
+    0,
+    1,
+    1,
+    2,
+    7,
+    5,
+    6
+   ]
+  },
+  {
+   "src": "Recién tratados con calor, están blandos…",
+   "text": "Garam karne ke turant baad, yeh naram hote hain…",
+   "say": "गरम करने के तुरंत बाद, ये नरम होते हैं…",
+   "map": [
+    3,
+    1,
+    0,
+    0,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "pero se endurecen solos, a temperatura ambiente.",
+   "text": "lekin khud hi sakht ho jaate hain, room temperature par.",
+   "say": "लेकिन ख़ुद ही सख़्त हो जाते हैं, रूम टेम्परेचर पर।",
+   "map": [
+    0,
+    3,
+    3,
+    1,
+    9,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "Y si están duros, pueden agrietarse al remacharlos.",
+   "text": "Sakht hon, to lagane par crack ho sakte hain.",
+   "say": "सख़्त हों, तो लगाने पर क्रैक हो सकते हैं।",
+   "map": [
+    0,
+    0,
+    1,
+    0,
+    3,
+    5,
+    4,
+    8
+   ]
+  },
+  {
+   "src": "El frío frena ese endurecimiento: por eso van al congelador.",
+   "text": "Thand sakht hona dheema karti hai: isi liye freezer mein rakhte hain.",
+   "say": "ठंड सख़्त होना धीमा करती है: इसी लिए फ़्रीज़र में रखते हैं।",
+   "map": [
+    0,
+    0,
+    3,
+    1,
+    2,
+    6,
+    7,
+    10,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Al sacarlos, hay que ponerlos enseguida.",
+   "text": "Bahar nikaalte hi, inhein foran lagana padta hai.",
+   "say": "बाहर निकालते ही, इन्हें फ़ौरन लगाना पड़ता है।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "rivet freezer mein kyun rakhe jaate hain",
+  "rehook": 4,
+  "payoff": 8
+ },
+ "captions": {
+  "youtube_title": "Yeh rivet freezer mein kyun rakhe jaate hain? ❄️",
+  "description": "Jahaz ke zyada tar aluminium rivet (2117 alloy, \"AD\") waise hi lagaye jaate hain, koi treatment nahi. Lekin jahan zyada mazbooti chahiye, wahan 2017 (\"D\") aur 2024 (\"DD\") alloy ke rivet lagte hain, jinhein technician \"icebox rivet\" kehte hain. Lagane se pehle inhein garam karke paani mein jaldi thanda kiya jaata hai: tab yeh naram hote hain, lekin room temperature par khud hi sakht hone lagte hain, aur zyada sakht ho jayein to theek se nahi lagte aur crack ho sakte hain. Thand (0 °C ya us se kam, ya dry ice) is sakht hone ko dheema karti hai, is liye inhein freezer mein rakha jaata hai, aur bahar nikaalte hi foran lagana padta hai; waqt nikal jaye to phir se heat treatment hota hai.\n\nVideo ke liye simple kiya gaya: waqt aur temperature alloy aur manual ke hisaab se badalte hain (jaise US Air Force ka manual quench ke baad zyada se zyada 20 minute mein lagane, ya 0 °C ya us se kam par refrigerate karne ko kehta hai), aur har jahaz ka manual batata hai ki kahan kaunsa rivet lagega. Hamesha manual follow hota hai.\nSources: FAA AC 43.13-1B (par. 4-57 d aur 7-2); USAF T.O. 1-1A-9 (par. 3-37 aur 3-154 se 3-167); FAA AC 65-15A (Airframe Handbook, rivets); FAA-H-8083-31 (Airframe Handbook, ch. 4).",
+  "instagram": "Yeh rivet freezer mein kyun rakhe jaate hain? ❄️\n\n🔩 Zyada tar rivet waise hi lagte hain\n💪 Sabse mazboot (2017 aur 2024) ko pehle garmi chahiye\n🔥 Garam karne ke baad yeh naram hote hain…\n⏱️ …lekin room temperature par khud sakht ho jaate hain\n💥 Sakht hon to lagate waqt crack ho sakte hain\n🧊 Thand sakht hona dheema karti hai\n\nKya aapko yeh pata tha? 👇\n\nVideo ke liye simple kiya gaya: waqt aur temperature alloy aur manual ke hisaab se; har jahaz ka manual pehle.\nSources: FAA AC 43.13-1B, USAF T.O. 1-1A-9.\n\n#aviation #airplane #facts #engineering #hindi",
+  "tiktok": "Yeh rivet freezer mein kyun rakhe jaate hain? 🧊 #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engineering",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Los remaches de aleación 2117-T4 («AD») son los más usados en estructuras de aluminio y se ponen tal cual se reciben, sin más tratamiento.",
+   "source": "FAA AC 43.13-1B, par. 7-2a ('the most commonly used rivets in aluminum alloy structures'; 'may be used in the condition received without further treatment') y par. 4-57(d) ('The 2117 rivets may be driven in the condition received')"
+  },
+  {
+   "claim": "Los remaches 2017 y 2024 se usan donde hace falta más resistencia que la del 2117.",
+   "source": "FAA AC 43.13-1B, par. 7-2b; FAA AC 65-15A, p. 166 ('The 2024-T rivet is the strongest of the aluminum alloy rivets')"
+  },
+  {
+   "claim": "Los remaches 2017 (D) y 2024 (DD), llamados 'ice box rivets', requieren tratamiento térmico antes de usarlos: se calientan y se templan en agua.",
+   "source": "USAF T.O. 1-1A-9, par. 3-37 (heat treat prior to installation… and quench in water) y par. 3-154 a 3-167 ('often referred to as \"Ice Box Rivets\" require heat treatment prior to use')"
+  },
+  {
+   "claim": "Para remacharlos tienen que estar blandos, en estado templado; si no, quedan demasiado duros para un remachado correcto.",
+   "source": "FAA AC 43.13-1B, par. 4-57(d) ('kept packed in dry ice or refrigerated in the \"quenched\" condition until driven… as they would otherwise be too hard for satisfactory riveting'); AC 65-15A, p. 166 ('it must be soft when driven')"
+  },
+  {
+   "claim": "A temperatura ambiente se endurecen solos (envejecimiento natural), por lo que deben ponerse poco después del temple.",
+   "source": "USAF T.O. 1-1A-9, par. 3-154 a 3-167 ('should be driven immediately after quenching with a maximum delay of 20 minutes or refrigerated to delay aging'); FAA-H-8083-31, cap. 4 (begin to age harden within a few minutes at room temperature)"
+  },
+  {
+   "claim": "Si se remachan con el tiempo excedido hay que revisarlos por grietas; los agrietados se quitan.",
+   "source": "USAF T.O. 1-1A-9, par. 3-166 ('Rivets utilized with extended driving time should be closely inspected after upsetting for cracks')"
+  },
+  {
+   "claim": "El frío (0 °C / 32 °F o menos, o hielo seco) retrasa el envejecimiento; por eso se guardan refrigerados o congelados hasta ponerlos.",
+   "source": "USAF T.O. 1-1A-9, par. 3-154 a 3-167 ('Cooling to 32° F will retard natural aging'; a −10 °F o menos se pueden guardar indefinidamente); FAA AC 43.13-1B, par. 4-57(d) ('kept packed in dry ice or refrigerated')"
+  },
+  {
+   "claim": "Al sacarlos del frío hay que ponerlos enseguida (2024: 10–20 minutos; 2017: cerca de 1 hora, según el manual de la FAA; la USAF pide retratar los que pasan 30 minutos fuera); si se excede, se vuelven a tratar con calor.",
+   "source": "FAA-H-8083-31, cap. 4 (texto reproducido en aircraftsystemstech.com); USAF T.O. 1-1A-9, par. 3-37"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair (par. 4-57 y 7-2)",
+  "USAF T.O. 1-1A-9 / TM 43-0106, Aerospace Metals – General Data and Usage Factors (par. 3-37, 3-154 a 3-167)",
+  "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook (remaches)",
+  "FAA-H-8083-31, Aviation Maintenance Technician Handbook – Airframe, cap. 4"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B (full), par. 4-57(d) p. 4-19, Table 4-8, par. 7-2 p. 7-1",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_Full.pdf"
+   },
+   {
+    "title": "FAA AC 65-15A Airframe Handbook, p. 166 (rivets)",
+    "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_65-15a.pdf"
+   },
+   {
+    "title": "USAF T.O. 1-1A-9 (TM 43-0106), par. 3-154 a 3-167: Ice Box Rivets, refrigeración, grietas",
+    "url": "https://aviationandaccessories.tpub.com/TM-43-0106/css/TM-43-0106_181.htm"
+   },
+   {
+    "title": "USAF T.O. 1-1A-9 (TM 43-0106), par. 3-37: tratamiento térmico de remaches 2017/2024",
+    "url": "https://aviationandaccessories.tpub.com/TM-43-0106/css/TM-43-0106_163.htm"
+   },
+   {
+    "title": "Aviation Structural Mechanic (US Navy): Alloy 2017 and 2024 rivets",
+    "url": "https://tpub.com/air/2-2.htm"
+   },
+   {
+    "title": "Aircraft Systems Tech: Aircraft rivets (texto del FAA-H-8083-31: icebox rivets, 1 h / 10–20 min)",
+    "url": "https://aircraftsystemstech.com/2024/11/aircraft-rivets.html"
+   },
+   {
+    "title": "Aircraft Systems Tech: Heat treatment of aluminum alloy rivets",
+    "url": "https://www.aircraftsystemstech.com/2022/11/heat-treatment-of-aluminum-alloy-rivets.html"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261218-0706",
+ "labels": {
+  "¿REMACHES": "RIVET",
+  "CONGELADOS?": "FREEZER MEIN?",
+  "UNE": "JORTA",
+  "CHAPAS": "SHEET",
+  "TAL": "WAISE",
+  "CUAL": "HI",
+  "OJO": "DHYAN",
+  "CON": "PEHLE",
+  "CALOR": "GARMI",
+  "SE": "KHUD",
+  "ENDURECEN": "SAKHT",
+  "DURO": "SAKHT",
+  "SE AGRIETA": "CRACK",
+  "EL FRÍO": "THAND",
+  "LOS FRENA": "DHEEMA",
+  "FUERA,": "BAHAR,",
+  "ENSEGUIDA": "FORAN",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "TAL CUAL": "WAISE HI",
+  "FUERTE": "MAZBOOT",
+  "BLANDO": "NARAM"
+ },
+ "id": "ep-20261218-0711",
+ "flags": []
+}

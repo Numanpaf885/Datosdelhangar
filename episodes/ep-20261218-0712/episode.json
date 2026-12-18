@@ -1,0 +1,276 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Alaska 261 (2000): stabilizer ka jackscrew bina grease ke",
+ "title": "Kya grease ki kami se jahaz gir sakta hai?",
+ "lines": [
+  {
+   "src": "¿Puede un avión caer por falta de grasa?",
+   "text": "Kya grease ki kami se jahaz gir sakta hai?",
+   "say": "क्या ग्रीस की कमी से जहाज़ गिर सकता है?",
+   "map": [
+    7,
+    5,
+    5,
+    6,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "src": "En la cola, un tornillo gira dentro de una tuerca…",
+   "text": "Tail mein ek screw ghoomta hai, ek nut ke andar…",
+   "say": "टेल में एक स्क्रू घूमता है, एक नट के अंदर…",
+   "map": [
+    1,
+    0,
+    0,
+    2,
+    3,
+    4,
+    9,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "y mueve el estabilizador: así el morro sube o baja.",
+   "text": "aur stabilizer hilata hai: nose upar ya neeche hota hai.",
+   "say": "और स्टेबलाइज़र हिलाता है: नोज़ ऊपर या नीचे होता है।",
+   "map": [
+    0,
+    2,
+    1,
+    1,
+    4,
+    4,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Sin grasa, la rosca de la tuerca se gasta.",
+   "text": "Grease ke bina, nut ki thread ghis jaati hai.",
+   "say": "ग्रीस के बिना, नट की थ्रेड घिस जाती है।",
+   "map": [
+    0,
+    0,
+    5,
+    5,
+    4,
+    3,
+    3,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "La trampa: si esa rosca fallaba, no había respaldo.",
+   "text": "Asli khatra: agar thread fail hoti, to backup nahi tha.",
+   "say": "असली ख़तरा: अगर थ्रेड फ़ेल होती, तो बैकअप नहीं था।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    3,
+    4,
+    7,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "En 2000, a un MD-83 le faltaba esa grasa.",
+   "text": "Saal 2000 mein, ek MD-83 mein yeh grease kam thi.",
+   "say": "साल दो हज़ार में, एक एमडी तिरासी में ये ग्रीस कम थी।",
+   "map": [
+    0,
+    1,
+    3,
+    3,
+    4,
+    5,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Sus engrases y sus revisiones se habían espaciado.",
+   "text": "Greasing aur inspection ka gap badha diya gaya tha.",
+   "say": "ग्रीसिंग और इंस्पेक्शन का गैप बढ़ा दिया गया था।",
+   "map": [
+    0,
+    0,
+    1,
+    2,
+    2,
+    5,
+    8,
+    5
+   ]
+  },
+  {
+   "src": "En pleno vuelo, la rosca cedió y el morro se hundió.",
+   "text": "Udaan ke beech, thread toot gayi aur nose neeche gir gaya.",
+   "say": "उड़ान के बीच, थ्रेड टूट गई और नोज़ नीचे गिर गया।",
+   "map": [
+    0,
+    0,
+    0,
+    3,
+    3,
+    4,
+    6,
+    7,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Cayó al mar: murieron las 88 personas a bordo.",
+   "text": "Jahaz samundar mein gira: sabhi 88 logon ki jaan chali gayi.",
+   "say": "जहाज़ समुंदर में गिरा: सभी अठासी लोगों की जान चली गई।",
+   "map": [
+    3,
+    2,
+    1,
+    4,
+    4,
+    5,
+    6,
+    10,
+    10
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "kya grease ki kami se jahaz gir sakta hai",
+  "rehook": 5,
+  "payoff": 8
+ },
+ "captions": {
+  "youtube_title": "Kya grease ki kami se jahaz gir sakta hai? Sachchi kahani ✈️",
+  "description": "Kai jahazon ki tail mein horizontal stabilizer ek lambe screw (jackscrew) se hilta hai, jo ek fixed nut ke andar ghoomta hai: isi se nose upar ya neeche set hota hai. Nut jaan boojh kar woh hissa hai jo ghista hai, is liye use grease aur regular inspection chahiye. 31 January 2000 ko Alaska Airlines ki flight 261, ek MD-83 jo Puerto Vallarta se San Francisco aur Seattle ja rahi thi, California mein Anacapa island ke paas Pacific Ocean mein gir gayi. NTSB ki final report ke hisaab se nut ki thread grease ki kami se zyada ghis kar fail hui; airline ne greasing aur ghisaai naapne wali inspection ke beech ka waqt badha diya tha (FAA ki approval ke saath), aur design mein us thread ke poori tarah fail hone par koi backup nahi tha. Jahaz mein sawar sabhi 88 logon ki jaan chali gayi. Baad mein FAA ne us type ke jahazon mein is hisse ki inspection zaroori ki.\n\nVideo ke liye simple kiya gaya: jahaz mein pehle trim ki problem hui, phir ek pehla dive jis se pilots ne use sambhal liya, aur phir aakhri dive; system, intervals aur inspections har jahaz type aur uske approved maintenance program ke hisaab se hote hain. Hamesha manual follow hota hai.\nSources: NTSB report AAR-02/01 (Alaska Airlines 261); FAA Lessons Learned: McDonnell Douglas MD-83 N963AS; FAA AD 2000-15-15.",
+  "instagram": "Kya grease ki kami se jahaz gir sakta hai? ✈️\n\n🔩 Tail mein ek screw nut ke andar ghoomta hai\n↕️ Woh stabilizer hilata hai: nose upar ya neeche\n🛢️ Grease ke bina nut ki thread ghis jaati hai\n📅 Alaska 261, saal 2000: greasing aur inspection ka gap badha hua tha\n⚠️ Thread fail hone par koi backup nahi tha\n\nUnki yaad mein: 88 log. Kya aapne yeh case suna tha? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ka apna system aur approved maintenance program hai; manual hamesha pehle.\nSources: NTSB AAR-02/01, FAA Lessons Learned (N963AS).\n\n#aviation #airplane #facts #airsafety #hindi",
+  "tiktok": "Kya grease ki kami se jahaz gir sakta hai? Flight 261 ki sachchi kahani 🔩 #aviation #airplane #airsafety #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#airsafety",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En el MD-80, la tuerca (acme nut) está fija y el tornillo sin fin (jackscrew) gira a través de ella para mover el estabilizador horizontal y compensar el avión en cabeceo (morro arriba/abajo).",
+   "source": "FAA Lessons Learned, MD-83 N963AS ('The jackscrew nut (Acme nut) is fixed, and rotation of the jackscrew through the Acme nut moves the horizontal stabilizer to trim the airplane')"
+  },
+  {
+   "claim": "La tuerca es el punto de desgaste del sistema y necesita engrase e inspección periódicos; sin engrase suficiente, su rosca se desgasta.",
+   "source": "FAA Lessons Learned, N963AS ('The Acme nut is intended as the \"wear point\" in the system and requires regular lubrication and inspection'); NTSB AAR-02/01, causa probable"
+  },
+  {
+   "claim": "El MD-80 no tenía un mecanismo de respaldo (fail-safe) que evitara las consecuencias catastróficas de una pérdida total de la rosca de la tuerca.",
+   "source": "NTSB AAR-02/01, factores contribuyentes ('the absence on the McDonnell Douglas MD-80 of a fail-safe mechanism to prevent the catastrophic effects of total acme nut thread loss')"
+  },
+  {
+   "claim": "El 31 de enero de 2000, el vuelo 261 de Alaska Airlines, un McDonnell Douglas MD-83 (N963AS), sufrió el accidente; el conjunto del tornillo estaba prácticamente sin engrasar.",
+   "source": "NTSB DCA00MA023 / AAR-02/01; FAA Lessons Learned ('a jackscrew assembly on the accident airplane that was essentially unlubricated')"
+  },
+  {
+   "claim": "La aerolínea había alargado el intervalo de engrase y el de la medición del desgaste (end play check), con la aprobación de la FAA.",
+   "source": "NTSB AAR-02/01, factores contribuyentes ('Alaska Airlines' extended lubrication interval…' y 'extended end play check interval and the FAA's approval of that extension')"
+  },
+  {
+   "claim": "En vuelo, la rosca de la tuerca falló; el estabilizador se movió con el borde de ataque hacia arriba hasta el tope y el avión entró en picado (morro abajo).",
+   "source": "NTSB AAR-02/01, causa probable ('in-flight failure of the horizontal stabilizer trim system jackscrew assembly's acme nut threads'); FAA Lessons Learned ('allowing the horizontal stabilizer to move leading edge up until it reached the lower mechanical stop, initiating a dive')"
+  },
+  {
+   "claim": "El avión cayó al océano Pacífico cerca de la isla Anacapa (California) y murieron las 88 personas a bordo (2 pilotos, 3 tripulantes de cabina y 83 pasajeros).",
+   "source": "NTSB DCA00MA023 ('The 2 pilots, 3 cabin crewmembers, and 83 passengers on board were killed'); FAA Lessons Learned ('All 88 people on board were killed')"
+  },
+  {
+   "claim": "Tras el accidente, la FAA emitió directivas de aeronavegabilidad (AD 2000-03-51, sustituida por la AD 2000-15-15) con inspecciones de ese conjunto.",
+   "source": "FAA Lessons Learned, N963AS"
+  }
+ ],
+ "sources": [
+  "NTSB, Aircraft Accident Report AAR-02/01: Loss of Control and Impact with Pacific Ocean, Alaska Airlines Flight 261, McDonnell Douglas MD-83, N963AS (2002)",
+  "FAA, Lessons Learned from Transport Airplane Accidents: McDonnell Douglas MD-83, N963AS",
+  "FAA AD 2000-15-15"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB: Loss of Control and Impact with Pacific Ocean, Alaska Airlines Flight 261 (DCA00MA023, probable cause)",
+    "url": "https://www.ntsb.gov/investigations/Pages/DCA00MA023.aspx"
+   },
+   {
+    "title": "FAA Lessons Learned: McDonnell Douglas MD-83, N963AS",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N963AS"
+   },
+   {
+    "title": "NTSB AAR-02/01 full report (PDF, FAA copy)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/NTSBReport.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261218-0707",
+ "labels": {
+  "¿SIN": "BINA",
+  "GRASA?": "GREASE?",
+  "EN LA": "JAHAZ KI",
+  "COLA": "TAIL",
+  "SUBE O": "UPAR YA",
+  "BAJA": "NEECHE",
+  "SE": "THREAD",
+  "GASTA": "GHISTI",
+  "LA": "ASLI",
+  "TRAMPA": "KHATRA",
+  "AÑO": "SAAL",
+  "2000": "2000",
+  "MÁS": "ZYADA",
+  "ESPACIADOS": "GAP",
+  "EN": "UDAAN KE",
+  "VUELO": "BEECH",
+  "LA ROSCA": "THREAD",
+  "CEDIÓ": "TOOT GAYI",
+  "88": "88",
+  "PERSONAS": "LOG",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "MORRO": "NOSE",
+  "GRASA": "GREASE",
+  "SE GASTA": "GHIS GAYI",
+  "RESPALDO": "BACKUP",
+  "ENGRASES": "GREASING",
+  "REVISIONES": "INSPECTION"
+ },
+ "id": "ep-20261218-0712",
+ "flags": []
+}
