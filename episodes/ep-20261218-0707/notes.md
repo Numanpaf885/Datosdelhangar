@@ -1,0 +1,7 @@
+**¿Puede un avión caer por falta de grasa?**
+
+En la cola de muchos aviones, el estabilizador horizontal se mueve con un tornillo sin fin (jackscrew) que gira dentro de una tuerca fija: así se ajusta el morro arriba o abajo (el compensador de profundidad). La tuerca está pensada para ser la pieza que se desgasta, y por eso necesita engrase e inspecciones periódicas. El 31 de enero de 2000, el vuelo 261 de Alaska Airlines, un MD-83 de Puerto Vallarta a San Francisco y Seattle, cayó al océano Pacífico cerca de la isla Anacapa (California). Según el informe final de la NTSB, la rosca de la tuerca falló por un desgaste excesivo causado por un engrase insuficiente; contribuyeron que la aerolínea había alargado los intervalos de engrase y de la medición del desgaste (con la aprobación de la FAA) y que el diseño no tenía un mecanismo de respaldo para una pérdida total de esa rosca. Murieron las 88 personas a bordo. Después, la FAA ordenó inspecciones de ese conjunto en los aviones de ese tipo.
+
+Simplificado para el video: el avión tuvo primero problemas con el compensador, un primer picado del que los pilotos lo recuperaron, y un picado final; el sistema, los intervalos y las inspecciones son propios de cada tipo de avión y de su programa de mantenimiento aprobado. Manda siempre el manual.
+Fuentes: NTSB, informe AAR-02/01 (Alaska Airlines 261); FAA, Lessons Learned: McDonnell Douglas MD-83 N963AS; FAA AD 2000-15-15.
+

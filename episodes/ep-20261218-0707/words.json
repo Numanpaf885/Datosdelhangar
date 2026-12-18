@@ -1,0 +1,539 @@
+{
+ "duration": 27.96,
+ "words": [
+  {
+   "text": "¿Puede",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "text": "un",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.34
+  },
+  {
+   "text": "avión",
+   "line": 0,
+   "start": 0.34,
+   "end": 0.58
+  },
+  {
+   "text": "caer",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.9
+  },
+  {
+   "text": "por",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.06
+  },
+  {
+   "text": "falta",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.32
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "text": "grasa?",
+   "line": 0,
+   "start": 1.52,
+   "end": 1.82
+  },
+  {
+   "text": "En",
+   "line": 1,
+   "start": 2.04,
+   "end": 2.16
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 2.16,
+   "end": 2.28
+  },
+  {
+   "text": "cola,",
+   "line": 1,
+   "start": 2.28,
+   "end": 2.52
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 2.86,
+   "end": 2.98
+  },
+  {
+   "text": "tornillo",
+   "line": 1,
+   "start": 2.98,
+   "end": 3.38
+  },
+  {
+   "text": "gira",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.68
+  },
+  {
+   "text": "dentro",
+   "line": 1,
+   "start": 3.68,
+   "end": 3.94
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 3.94,
+   "end": 4.12
+  },
+  {
+   "text": "una",
+   "line": 1,
+   "start": 4.12,
+   "end": 4.28
+  },
+  {
+   "text": "tuerca…",
+   "line": 1,
+   "start": 4.28,
+   "end": 4.94
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 4.94,
+   "end": 5.06
+  },
+  {
+   "text": "mueve",
+   "line": 2,
+   "start": 5.06,
+   "end": 5.32
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 5.32,
+   "end": 5.42
+  },
+  {
+   "text": "estabilizador:",
+   "line": 2,
+   "start": 5.42,
+   "end": 6.08
+  },
+  {
+   "text": "así",
+   "line": 2,
+   "start": 6.32,
+   "end": 6.52
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 6.52,
+   "end": 6.7
+  },
+  {
+   "text": "morro",
+   "line": 2,
+   "start": 6.7,
+   "end": 6.98
+  },
+  {
+   "text": "sube",
+   "line": 2,
+   "start": 6.98,
+   "end": 7.32
+  },
+  {
+   "text": "o",
+   "line": 2,
+   "start": 7.32,
+   "end": 7.38
+  },
+  {
+   "text": "baja.",
+   "line": 2,
+   "start": 7.38,
+   "end": 7.62
+  },
+  {
+   "text": "Sin",
+   "line": 3,
+   "start": 8.0,
+   "end": 8.14
+  },
+  {
+   "text": "grasa,",
+   "line": 3,
+   "start": 8.14,
+   "end": 8.56
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 8.86,
+   "end": 8.96
+  },
+  {
+   "text": "rosca",
+   "line": 3,
+   "start": 8.96,
+   "end": 9.3
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 9.3,
+   "end": 9.38
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 9.38,
+   "end": 9.48
+  },
+  {
+   "text": "tuerca",
+   "line": 3,
+   "start": 9.48,
+   "end": 9.82
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 9.82,
+   "end": 9.94
+  },
+  {
+   "text": "gasta.",
+   "line": 3,
+   "start": 9.94,
+   "end": 10.26
+  },
+  {
+   "text": "La",
+   "line": 4,
+   "start": 10.56,
+   "end": 10.68
+  },
+  {
+   "text": "trampa:",
+   "line": 4,
+   "start": 10.68,
+   "end": 11.02
+  },
+  {
+   "text": "si",
+   "line": 4,
+   "start": 11.38,
+   "end": 11.5
+  },
+  {
+   "text": "esa",
+   "line": 4,
+   "start": 11.5,
+   "end": 11.7
+  },
+  {
+   "text": "rosca",
+   "line": 4,
+   "start": 11.7,
+   "end": 12.06
+  },
+  {
+   "text": "fallaba,",
+   "line": 4,
+   "start": 12.06,
+   "end": 12.48
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 12.76,
+   "end": 12.86
+  },
+  {
+   "text": "había",
+   "line": 4,
+   "start": 12.86,
+   "end": 13.08
+  },
+  {
+   "text": "respaldo.",
+   "line": 4,
+   "start": 13.08,
+   "end": 13.56
+  },
+  {
+   "text": "En",
+   "line": 5,
+   "start": 13.84,
+   "end": 14.182
+  },
+  {
+   "text": "2000,",
+   "line": 5,
+   "start": 14.182,
+   "end": 14.524
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 14.524,
+   "end": 14.866
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 14.866,
+   "end": 15.208
+  },
+  {
+   "text": "MD-83",
+   "line": 5,
+   "start": 15.208,
+   "end": 15.892
+  },
+  {
+   "text": "le",
+   "line": 5,
+   "start": 15.892,
+   "end": 16.234
+  },
+  {
+   "text": "faltaba",
+   "line": 5,
+   "start": 16.234,
+   "end": 16.576
+  },
+  {
+   "text": "esa",
+   "line": 5,
+   "start": 16.576,
+   "end": 16.918
+  },
+  {
+   "text": "grasa.",
+   "line": 5,
+   "start": 16.918,
+   "end": 17.26
+  },
+  {
+   "text": "Sus",
+   "line": 6,
+   "start": 17.58,
+   "end": 17.68
+  },
+  {
+   "text": "engrases",
+   "line": 6,
+   "start": 17.68,
+   "end": 18.2
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 18.2,
+   "end": 18.36
+  },
+  {
+   "text": "sus",
+   "line": 6,
+   "start": 18.36,
+   "end": 18.48
+  },
+  {
+   "text": "revisiones",
+   "line": 6,
+   "start": 18.48,
+   "end": 19.1
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 19.1,
+   "end": 19.22
+  },
+  {
+   "text": "habían",
+   "line": 6,
+   "start": 19.22,
+   "end": 19.42
+  },
+  {
+   "text": "espaciado.",
+   "line": 6,
+   "start": 19.42,
+   "end": 19.98
+  },
+  {
+   "text": "En",
+   "line": 7,
+   "start": 20.24,
+   "end": 20.38
+  },
+  {
+   "text": "pleno",
+   "line": 7,
+   "start": 20.38,
+   "end": 20.66
+  },
+  {
+   "text": "vuelo,",
+   "line": 7,
+   "start": 20.66,
+   "end": 21.02
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 21.24,
+   "end": 21.38
+  },
+  {
+   "text": "rosca",
+   "line": 7,
+   "start": 21.38,
+   "end": 21.7
+  },
+  {
+   "text": "cedió",
+   "line": 7,
+   "start": 21.7,
+   "end": 22.02
+  },
+  {
+   "text": "y",
+   "line": 7,
+   "start": 22.02,
+   "end": 22.14
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 22.14,
+   "end": 22.26
+  },
+  {
+   "text": "morro",
+   "line": 7,
+   "start": 22.26,
+   "end": 22.54
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 22.54,
+   "end": 22.72
+  },
+  {
+   "text": "hundió.",
+   "line": 7,
+   "start": 22.72,
+   "end": 23.0
+  },
+  {
+   "text": "Cayó",
+   "line": 8,
+   "start": 23.22,
+   "end": 23.523
+  },
+  {
+   "text": "al",
+   "line": 8,
+   "start": 23.523,
+   "end": 23.826
+  },
+  {
+   "text": "mar:",
+   "line": 8,
+   "start": 23.826,
+   "end": 24.129
+  },
+  {
+   "text": "murieron",
+   "line": 8,
+   "start": 24.129,
+   "end": 24.433
+  },
+  {
+   "text": "las",
+   "line": 8,
+   "start": 24.433,
+   "end": 24.736
+  },
+  {
+   "text": "88",
+   "line": 8,
+   "start": 24.736,
+   "end": 25.191
+  },
+  {
+   "text": "personas",
+   "line": 8,
+   "start": 25.191,
+   "end": 25.494
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 25.494,
+   "end": 25.797
+  },
+  {
+   "text": "bordo.",
+   "line": 8,
+   "start": 25.797,
+   "end": 26.1
+  },
+  {
+   "text": "Sigue",
+   "line": 9,
+   "start": 26.38,
+   "end": 26.66
+  },
+  {
+   "text": "para",
+   "line": 9,
+   "start": 26.66,
+   "end": 26.92
+  },
+  {
+   "text": "el",
+   "line": 9,
+   "start": 26.92,
+   "end": 27.04
+  },
+  {
+   "text": "dato",
+   "line": 9,
+   "start": 27.04,
+   "end": 27.22
+  },
+  {
+   "text": "de",
+   "line": 9,
+   "start": 27.22,
+   "end": 27.36
+  },
+  {
+   "text": "mañana.",
+   "line": 9,
+   "start": 27.36,
+   "end": 27.56
+  }
+ ]
+}
