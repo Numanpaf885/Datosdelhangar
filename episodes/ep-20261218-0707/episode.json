@@ -1,0 +1,117 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Alaska 261 (2000): un tornillo sin fin del estabilizador sin engrasar",
+ "title": "¿Puede un avión caer por falta de grasa?",
+ "lines": [
+  {
+   "text": "¿Puede un avión caer por falta de grasa?"
+  },
+  {
+   "text": "En la cola, un tornillo gira dentro de una tuerca…"
+  },
+  {
+   "text": "y mueve el estabilizador: así el morro sube o baja."
+  },
+  {
+   "text": "Sin grasa, la rosca de la tuerca se gasta."
+  },
+  {
+   "text": "La trampa: si esa rosca fallaba, no había respaldo."
+  },
+  {
+   "text": "En 2000, a un MD-83 le faltaba esa grasa.",
+   "say": "En el año dos mil, a un eme de ochenta y tres le faltaba esa grasa."
+  },
+  {
+   "text": "Sus engrases y sus revisiones se habían espaciado."
+  },
+  {
+   "text": "En pleno vuelo, la rosca cedió y el morro se hundió."
+  },
+  {
+   "text": "Cayó al mar: murieron las 88 personas a bordo.",
+   "say": "Cayó al mar: murieron las ochenta y ocho personas a bordo."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "si un avión puede caer por falta de grasa",
+  "rehook": 5,
+  "payoff": 8
+ },
+ "captions": {
+  "youtube_title": "¿Puede un avión caer por falta de grasa? Caso real ✈️",
+  "description": "En la cola de muchos aviones, el estabilizador horizontal se mueve con un tornillo sin fin (jackscrew) que gira dentro de una tuerca fija: así se ajusta el morro arriba o abajo (el compensador de profundidad). La tuerca está pensada para ser la pieza que se desgasta, y por eso necesita engrase e inspecciones periódicas. El 31 de enero de 2000, el vuelo 261 de Alaska Airlines, un MD-83 de Puerto Vallarta a San Francisco y Seattle, cayó al océano Pacífico cerca de la isla Anacapa (California). Según el informe final de la NTSB, la rosca de la tuerca falló por un desgaste excesivo causado por un engrase insuficiente; contribuyeron que la aerolínea había alargado los intervalos de engrase y de la medición del desgaste (con la aprobación de la FAA) y que el diseño no tenía un mecanismo de respaldo para una pérdida total de esa rosca. Murieron las 88 personas a bordo. Después, la FAA ordenó inspecciones de ese conjunto en los aviones de ese tipo.\n\nSimplificado para el video: el avión tuvo primero problemas con el compensador, un primer picado del que los pilotos lo recuperaron, y un picado final; el sistema, los intervalos y las inspecciones son propios de cada tipo de avión y de su programa de mantenimiento aprobado. Manda siempre el manual.\nFuentes: NTSB, informe AAR-02/01 (Alaska Airlines 261); FAA, Lessons Learned: McDonnell Douglas MD-83 N963AS; FAA AD 2000-15-15.",
+  "instagram": "¿Puede un avión caer por falta de grasa? ✈️\n\n🔩 En la cola, un tornillo gira dentro de una tuerca\n↕️ Mueve el estabilizador: el morro sube o baja\n🛢️ Sin grasa, la rosca de la tuerca se gasta\n📅 Alaska 261, año 2000: engrases y revisiones espaciados\n⚠️ Sin respaldo si esa rosca fallaba\n\nEn su memoria: 88 personas. ¿Conocías este caso? 👇\n\nSimplificado para el video: cada avión tiene su sistema y su programa de mantenimiento aprobado; manda el manual.\nFuentes: NTSB AAR-02/01, FAA Lessons Learned (N963AS).\n\n#aviones #aviacion #seguridadaerea #casoreal #avgeek",
+  "tiktok": "¿Puede un avión caer por falta de grasa? El caso del vuelo 261 🔩 #aviones #aviacion #seguridadaerea #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#seguridadaerea",
+   "#casoreal",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En el MD-80, la tuerca (acme nut) está fija y el tornillo sin fin (jackscrew) gira a través de ella para mover el estabilizador horizontal y compensar el avión en cabeceo (morro arriba/abajo).",
+   "source": "FAA Lessons Learned, MD-83 N963AS ('The jackscrew nut (Acme nut) is fixed, and rotation of the jackscrew through the Acme nut moves the horizontal stabilizer to trim the airplane')"
+  },
+  {
+   "claim": "La tuerca es el punto de desgaste del sistema y necesita engrase e inspección periódicos; sin engrase suficiente, su rosca se desgasta.",
+   "source": "FAA Lessons Learned, N963AS ('The Acme nut is intended as the \"wear point\" in the system and requires regular lubrication and inspection'); NTSB AAR-02/01, causa probable"
+  },
+  {
+   "claim": "El MD-80 no tenía un mecanismo de respaldo (fail-safe) que evitara las consecuencias catastróficas de una pérdida total de la rosca de la tuerca.",
+   "source": "NTSB AAR-02/01, factores contribuyentes ('the absence on the McDonnell Douglas MD-80 of a fail-safe mechanism to prevent the catastrophic effects of total acme nut thread loss')"
+  },
+  {
+   "claim": "El 31 de enero de 2000, el vuelo 261 de Alaska Airlines, un McDonnell Douglas MD-83 (N963AS), sufrió el accidente; el conjunto del tornillo estaba prácticamente sin engrasar.",
+   "source": "NTSB DCA00MA023 / AAR-02/01; FAA Lessons Learned ('a jackscrew assembly on the accident airplane that was essentially unlubricated')"
+  },
+  {
+   "claim": "La aerolínea había alargado el intervalo de engrase y el de la medición del desgaste (end play check), con la aprobación de la FAA.",
+   "source": "NTSB AAR-02/01, factores contribuyentes ('Alaska Airlines' extended lubrication interval…' y 'extended end play check interval and the FAA's approval of that extension')"
+  },
+  {
+   "claim": "En vuelo, la rosca de la tuerca falló; el estabilizador se movió con el borde de ataque hacia arriba hasta el tope y el avión entró en picado (morro abajo).",
+   "source": "NTSB AAR-02/01, causa probable ('in-flight failure of the horizontal stabilizer trim system jackscrew assembly's acme nut threads'); FAA Lessons Learned ('allowing the horizontal stabilizer to move leading edge up until it reached the lower mechanical stop, initiating a dive')"
+  },
+  {
+   "claim": "El avión cayó al océano Pacífico cerca de la isla Anacapa (California) y murieron las 88 personas a bordo (2 pilotos, 3 tripulantes de cabina y 83 pasajeros).",
+   "source": "NTSB DCA00MA023 ('The 2 pilots, 3 cabin crewmembers, and 83 passengers on board were killed'); FAA Lessons Learned ('All 88 people on board were killed')"
+  },
+  {
+   "claim": "Tras el accidente, la FAA emitió directivas de aeronavegabilidad (AD 2000-03-51, sustituida por la AD 2000-15-15) con inspecciones de ese conjunto.",
+   "source": "FAA Lessons Learned, N963AS"
+  }
+ ],
+ "sources": [
+  "NTSB, Aircraft Accident Report AAR-02/01: Loss of Control and Impact with Pacific Ocean, Alaska Airlines Flight 261, McDonnell Douglas MD-83, N963AS (2002)",
+  "FAA, Lessons Learned from Transport Airplane Accidents: McDonnell Douglas MD-83, N963AS",
+  "FAA AD 2000-15-15"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB: Loss of Control and Impact with Pacific Ocean, Alaska Airlines Flight 261 (DCA00MA023, probable cause)",
+    "url": "https://www.ntsb.gov/investigations/Pages/DCA00MA023.aspx"
+   },
+   {
+    "title": "FAA Lessons Learned: McDonnell Douglas MD-83, N963AS",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N963AS"
+   },
+   {
+    "title": "NTSB AAR-02/01 full report (PDF, FAA copy)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/NTSBReport.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261218-0707",
+ "flags": []
+}

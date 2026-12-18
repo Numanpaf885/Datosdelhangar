@@ -22,8 +22,8 @@ t059,pieza_pequena,¿Qué pasa si se despresuriza el avión? Las mascarillas de 
 t060,por_que,¿Por qué un avión de dos motores no puede cruzar el océano por cualquier ruta?,ETOPS: tiempo máximo hasta un aeropuerto alternativo y un programa de mantenimiento especial,used,ep-20261216-0705
 t020,cada_cuanto,¿Por qué los aviones son tan seguros? La revisión A y cada cuánto se hace,La revisión ligera de cada pocas semanas: qué se mira,used,ep-20261217-0701
 t016,apto_no_apto,El nivel de aceite del motor más bajo de lo habitual,"Consumo normal, tendencia y cuándo hay que investigar",used,ep-20261217-0702
-t017,por_que,¿Por qué hay remaches que se guardan en el congelador?,Remaches de aleación que endurecen con el tiempo y se mantienen blandos con frío,todo,
-t018,caso_real,Alaska 261 (2000): un tornillo sin fin del estabilizador sin engrasar,"Lubricación, desgaste de la rosca e intervalos de inspección",todo,
+t017,por_que,¿Por qué hay remaches que se guardan en el congelador?,Remaches de aleación que endurecen con el tiempo y se mantienen blandos con frío,used,ep-20261218-0706
+t018,caso_real,Alaska 261 (2000): un tornillo sin fin del estabilizador sin engrasar,"Lubricación, desgaste de la rosca e intervalos de inspección",used,ep-20261218-0707
 t019,pieza_pequena,Las tapas de los tubos pitot y su cinta roja,"Insectos, nidos y por qué se quitan antes de volar",todo,
 t021,asi_se_hace,Cómo se drena el agua del combustible,Por qué hay agua en los tanques y cómo se purgan los drenajes,todo,
 t022,caso_real,Helios 522 (2005): un selector de presurización olvidado en manual,"Tras una prueba en tierra, el sistema quedó en MANUAL; la lección de las listas de chequeo",todo,

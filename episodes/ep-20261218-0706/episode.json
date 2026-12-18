@@ -1,0 +1,132 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "¿Por qué hay remaches que se guardan en el congelador?",
+ "title": "¿Por qué guardan estos remaches en el congelador?",
+ "lines": [
+  {
+   "text": "¿Por qué guardan estos remaches en el congelador?"
+  },
+  {
+   "text": "Un remache une dos chapas: se aplasta y queda fijo."
+  },
+  {
+   "text": "La mayoría se pone tal cual, recién sacada de la caja."
+  },
+  {
+   "text": "Pero los más fuertes tienen un problema."
+  },
+  {
+   "text": "Recién tratados con calor, están blandos…"
+  },
+  {
+   "text": "pero se endurecen solos, a temperatura ambiente."
+  },
+  {
+   "text": "Y si están duros, pueden agrietarse al remacharlos."
+  },
+  {
+   "text": "El frío frena ese endurecimiento: por eso van al congelador."
+  },
+  {
+   "text": "Al sacarlos, hay que ponerlos enseguida."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué hay remaches guardados en el congelador",
+  "rehook": 4,
+  "payoff": 8
+ },
+ "captions": {
+  "youtube_title": "¿Por qué guardan estos remaches en el congelador? ❄️",
+  "description": "La mayoría de los remaches de aluminio de un avión (los de aleación 2117, marcados «AD») se ponen tal cual llegan, sin ningún tratamiento. Pero cuando hace falta más resistencia se usan remaches de aleación 2017 («D») y 2024 («DD»), que los técnicos llaman «remaches de nevera» (icebox rivets). Antes de ponerlos hay que tratarlos con calor y enfriarlos de golpe en agua: así quedan blandos, pero a temperatura ambiente se van endureciendo solos (envejecimiento natural), y demasiado duros ya no se remachan bien y pueden agrietarse. El frío (0 °C o menos, o hielo seco) frena ese endurecimiento, así que se guardan en el congelador y, al sacarlos, hay que ponerlos enseguida; si se pasa el tiempo, se vuelven a tratar con calor.\n\nSimplificado para el video: los tiempos y temperaturas cambian según la aleación y el manual (por ejemplo, el manual de la Fuerza Aérea de EE. UU. pide ponerlos en un máximo de 20 minutos tras el temple, o refrigerarlos a 0 °C o menos), y cada avión indica en su manual qué remache se usa en cada sitio. Manda siempre el manual.\nFuentes: FAA AC 43.13-1B (par. 4-57 d y 7-2); USAF T.O. 1-1A-9 (par. 3-37 y 3-154 a 3-167); FAA AC 65-15A (Airframe Handbook, remaches); FAA-H-8083-31 (Airframe Handbook, cap. 4).",
+  "instagram": "¿Por qué guardan estos remaches en el congelador? ❄️\n\n🔩 La mayoría de los remaches se ponen tal cual\n💪 Los más fuertes (2017 y 2024) necesitan calor antes\n🔥 Recién tratados están blandos…\n⏱️ …pero se endurecen solos a temperatura ambiente\n💥 Duros, pueden agrietarse al remacharlos\n🧊 El frío frena ese endurecimiento\n\n¿Lo sabías? 👇\n\nSimplificado para el video: tiempos y temperaturas según la aleación y el manual; manda el manual de cada avión.\nFuentes: FAA AC 43.13-1B, USAF T.O. 1-1A-9.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Por qué guardan estos remaches en el congelador? 🧊 #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Los remaches de aleación 2117-T4 («AD») son los más usados en estructuras de aluminio y se ponen tal cual se reciben, sin más tratamiento.",
+   "source": "FAA AC 43.13-1B, par. 7-2a ('the most commonly used rivets in aluminum alloy structures'; 'may be used in the condition received without further treatment') y par. 4-57(d) ('The 2117 rivets may be driven in the condition received')"
+  },
+  {
+   "claim": "Los remaches 2017 y 2024 se usan donde hace falta más resistencia que la del 2117.",
+   "source": "FAA AC 43.13-1B, par. 7-2b; FAA AC 65-15A, p. 166 ('The 2024-T rivet is the strongest of the aluminum alloy rivets')"
+  },
+  {
+   "claim": "Los remaches 2017 (D) y 2024 (DD), llamados 'ice box rivets', requieren tratamiento térmico antes de usarlos: se calientan y se templan en agua.",
+   "source": "USAF T.O. 1-1A-9, par. 3-37 (heat treat prior to installation… and quench in water) y par. 3-154 a 3-167 ('often referred to as \"Ice Box Rivets\" require heat treatment prior to use')"
+  },
+  {
+   "claim": "Para remacharlos tienen que estar blandos, en estado templado; si no, quedan demasiado duros para un remachado correcto.",
+   "source": "FAA AC 43.13-1B, par. 4-57(d) ('kept packed in dry ice or refrigerated in the \"quenched\" condition until driven… as they would otherwise be too hard for satisfactory riveting'); AC 65-15A, p. 166 ('it must be soft when driven')"
+  },
+  {
+   "claim": "A temperatura ambiente se endurecen solos (envejecimiento natural), por lo que deben ponerse poco después del temple.",
+   "source": "USAF T.O. 1-1A-9, par. 3-154 a 3-167 ('should be driven immediately after quenching with a maximum delay of 20 minutes or refrigerated to delay aging'); FAA-H-8083-31, cap. 4 (begin to age harden within a few minutes at room temperature)"
+  },
+  {
+   "claim": "Si se remachan con el tiempo excedido hay que revisarlos por grietas; los agrietados se quitan.",
+   "source": "USAF T.O. 1-1A-9, par. 3-166 ('Rivets utilized with extended driving time should be closely inspected after upsetting for cracks')"
+  },
+  {
+   "claim": "El frío (0 °C / 32 °F o menos, o hielo seco) retrasa el envejecimiento; por eso se guardan refrigerados o congelados hasta ponerlos.",
+   "source": "USAF T.O. 1-1A-9, par. 3-154 a 3-167 ('Cooling to 32° F will retard natural aging'; a −10 °F o menos se pueden guardar indefinidamente); FAA AC 43.13-1B, par. 4-57(d) ('kept packed in dry ice or refrigerated')"
+  },
+  {
+   "claim": "Al sacarlos del frío hay que ponerlos enseguida (2024: 10–20 minutos; 2017: cerca de 1 hora, según el manual de la FAA; la USAF pide retratar los que pasan 30 minutos fuera); si se excede, se vuelven a tratar con calor.",
+   "source": "FAA-H-8083-31, cap. 4 (texto reproducido en aircraftsystemstech.com); USAF T.O. 1-1A-9, par. 3-37"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair (par. 4-57 y 7-2)",
+  "USAF T.O. 1-1A-9 / TM 43-0106, Aerospace Metals – General Data and Usage Factors (par. 3-37, 3-154 a 3-167)",
+  "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook (remaches)",
+  "FAA-H-8083-31, Aviation Maintenance Technician Handbook – Airframe, cap. 4"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B (full), par. 4-57(d) p. 4-19, Table 4-8, par. 7-2 p. 7-1",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_Full.pdf"
+   },
+   {
+    "title": "FAA AC 65-15A Airframe Handbook, p. 166 (rivets)",
+    "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_65-15a.pdf"
+   },
+   {
+    "title": "USAF T.O. 1-1A-9 (TM 43-0106), par. 3-154 a 3-167: Ice Box Rivets, refrigeración, grietas",
+    "url": "https://aviationandaccessories.tpub.com/TM-43-0106/css/TM-43-0106_181.htm"
+   },
+   {
+    "title": "USAF T.O. 1-1A-9 (TM 43-0106), par. 3-37: tratamiento térmico de remaches 2017/2024",
+    "url": "https://aviationandaccessories.tpub.com/TM-43-0106/css/TM-43-0106_163.htm"
+   },
+   {
+    "title": "Aviation Structural Mechanic (US Navy): Alloy 2017 and 2024 rivets",
+    "url": "https://tpub.com/air/2-2.htm"
+   },
+   {
+    "title": "Aircraft Systems Tech: Aircraft rivets (texto del FAA-H-8083-31: icebox rivets, 1 h / 10–20 min)",
+    "url": "https://aircraftsystemstech.com/2024/11/aircraft-rivets.html"
+   },
+   {
+    "title": "Aircraft Systems Tech: Heat treatment of aluminum alloy rivets",
+    "url": "https://www.aircraftsystemstech.com/2022/11/heat-treatment-of-aluminum-alloy-rivets.html"
+   }
+  ]
+ },
+ "id": "ep-20261218-0706",
+ "flags": []
+}
