@@ -141,6 +141,7 @@ They go in GitHub → Settings → Secrets and variables → Actions, like the o
 - **Topics:** edit `topics.csv` (status `todo` = waiting). Keep 20+ waiting. You can ask Claude to add rows in the same format.
 - **Music:** off by default (`config.yaml → video.music: none`): voice + sound effects only. `soft` puts `b5/assets/music/` under the voice; then add its credit to the captions (see `b5/assets/CREDITS.md`).
 - **Change the voice:** `config.yaml → voice` (`azure` Alvaro by default; `chatterbox`, `kokoro`, `elevenlabs` also work).
+- **Upload calendar:** `https://<your-vercel-project>.vercel.app/api/calendar` (password protected) lists, for both channels, the videos still to go out with the slot each one is planned for, and every video already uploaded (time, result, links, length, timeline). It only reads the repo. One-time setup: on your computer, in this repo, run `node webhook/tools/hash-password.mjs`, type the password you want twice, and paste the line it prints (`scrypt$…`) into Vercel → Project → Settings → Environment Variables as `CALENDAR_PASSWORD_HASH`, then redeploy. Only that hash is stored, never the password; to change the password, make a new hash (every device is logged out). It reuses `GH_REPO` and `GH_TOKEN`. A login lasts 30 days.
 
 ## Files
 ```
@@ -154,6 +155,7 @@ hangar/render/           scenes, illustrations, subtitles, video
 hangar/whatsapp.py       approval and result messages
 hangar/publish/          YouTube and Instagram uploads
 webhook/api/whatsapp.js  Vercel function for your WhatsApp taps
+webhook/api/calendar.js  Vercel function: the upload calendar page (webhook/lib/: planning, login, HTML)
 episodes/<id>/           episode.json, meta.json, timing.json (videos are in GitHub Releases)
 ```
 

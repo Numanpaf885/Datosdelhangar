@@ -1,0 +1,202 @@
+// HTML for the upload calendar: the login form and the calendar itself (upcoming + uploaded tables).
+// Server-rendered; one small inline script (allowed by a per-response nonce) turns UTC times into the device's time.
+import { STATUS_TEXT } from "./calendar.js";
+
+export const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+const FORMATS = {
+  apto_no_apto: "¿Despega?", por_que: "¿Por qué?", caso_real: "Caso real",
+  pieza_pequena: "Pieza pequeña", asi_se_hace: "Así se hace", cada_cuanto: "Cada cuánto",
+};
+const fmtName = f => FORMATS[f] || f || "";
+const iso = t => new Date(t).toISOString();
+const utcText = t => iso(t).slice(0, 16).replace("T", " ") + " UTC";
+/** A time the browser rewrites into the device's time zone (the UTC text stays as the no-script fallback). */
+const time = (t, { rel = false } = {}) => t === null || t === undefined ? "—"
+  : `<time datetime="${iso(t)}" title="${utcText(t)}"${rel ? " data-rel" : ""}>${utcText(t)}</time>`;
+export function duration(msv) {
+  if (msv === null || msv === undefined || msv < 0) return "—";
+  const m = Math.round(msv / 60000), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), mi = m % 60;
+  if (d >= 2) return `${d} d ${h} h`;
+  if (m >= 60) return `${Math.floor(m / 60)} h ${mi} min`;
+  return `${m} min`;
+}
+const badge = (status, text) => `<span class="badge b-${esc(status)}">${esc(text || STATUS_TEXT[status] || status)}</span>`;
+const who = r => `<span class="num"><span class="flag">${esc(r.channelLabel.split(" ")[0])}</span>#${esc(r.number)}</span><span class="eid">${esc(r.id)}</span>`;
+const titleCell = r => `<span class="title">${esc(r.title)}</span>${r.format ? `<span class="fmt">${esc(fmtName(r.format))}</span>` : ""}`;
+
+function planned(r) {
+  if (r.note === "paused") return `<span class="muted">Channel paused in config.yaml</span>`;
+  if (r.note === "no-slots") return `<span class="muted">No publishing slots set</span>`;
+  if (r.status !== "approved") {
+    const why = { pending: "After you approve it", building: "After render + your approval", scripted: "After render + your approval", writing: "After render + your approval" };
+    return `<span class="muted">${esc(why[r.status] || "Not planned")}</span>`;
+  }
+  let s = r.planned !== null ? `${time(r.planned, { rel: true })}` : "—";
+  if (r.note === "due") s += ` <span class="due">publishing now</span>`;
+  if (r.late !== null) s += `<span class="late">Missed the ${time(r.late)} slot</span>`;
+  return s;
+}
+
+function upcomingTable(rows) {
+  if (!rows.length) return `<p class="empty">Nothing waiting. The next scripts arrive with the daily task.</p>`;
+  return `<table class="cal"><thead><tr><th>Video</th><th>Title</th><th>Status</th><th>Planned upload</th></tr></thead><tbody>
+${rows.map(r => `<tr>
+  <td data-label="Video"><div class="v">${who(r)}</div></td>
+  <td data-label="Title"><div class="v">${titleCell(r)}</div></td>
+  <td data-label="Status"><div class="v">${badge(r.status, r.statusText)}${r.flags.length ? `<span class="flagnote" title="${esc(r.flags.join(" | "))}">⚑ ${esc(r.flags.length)} note${r.flags.length > 1 ? "s" : ""}</span>` : ""}</div></td>
+  <td data-label="Planned upload"><div class="v">${planned(r)}</div></td>
+</tr>`).join("\n")}
+</tbody></table>`;
+}
+
+function linksCell(r) {
+  const out = [];
+  const yt = r.links.youtube, ig = r.links.instagram;
+  if (yt && yt.url) out.push(`<a href="${esc(yt.url)}" rel="noopener noreferrer" target="_blank">YouTube</a>${yt.privacy && yt.privacy !== "public" ? ` <span class="muted">(${esc(yt.privacy)})</span>` : ""}`);
+  else if (yt && yt.removed) out.push(`<span class="muted" title="Erased from meta.json 30 days after upload (YouTube API rule)">YouTube —</span>`);
+  if (ig && ig.url) out.push(`<a href="${esc(ig.url)}" rel="noopener noreferrer" target="_blank">Instagram</a>`);
+  return out.length ? out.join("<br>") : `<span class="muted">—</span>`;
+}
+
+function uploadedTable(rows) {
+  if (!rows.length) return `<p class="empty">No uploads yet.</p>`;
+  return `<table class="cal"><thead><tr><th>Video</th><th>Title</th><th>Uploaded</th><th>Result</th><th>Links</th><th>Length</th><th>Timeline</th></tr></thead><tbody>
+${rows.map(r => `<tr>
+  <td data-label="Video"><div class="v">${who(r)}</div></td>
+  <td data-label="Title"><div class="v">${titleCell(r)}</div></td>
+  <td data-label="Uploaded"><div class="v">${time(r.publishedAt)}</div></td>
+  <td data-label="Result"><div class="v">${badge(r.status, r.statusText)}${r.errors.map(e => `<span class="err">${esc(e.slice(0, 300))}</span>`).join("")}</div></td>
+  <td data-label="Links"><div class="v">${linksCell(r)}</div></td>
+  <td data-label="Length"><div class="v">${r.seconds !== null ? `${esc(r.seconds.toFixed(1))} s` : "—"}</div></td>
+  <td data-label="Timeline"><div class="v"><span class="tl">Created ${time(r.created)}</span>${r.approvedAt !== null ? `<span class="tl">Approved ${time(r.approvedAt)}</span>` : ""}${r.waitMs !== null ? `<span class="tl">Waited ${esc(duration(r.waitMs))} after approval</span>` : ""}</div></td>
+</tr>`).join("\n")}
+</tbody></table>`;
+}
+
+function otherList(rows) {
+  if (!rows.length) return "";
+  return `<details class="other"><summary>Skipped and failed (${rows.length})</summary><ul>
+${rows.map(r => `<li>${who(r)} ${badge(r.status, r.statusText)} <span class="title">${esc(r.title)}</span>${r.errors.length ? `<span class="err">${esc(r.errors[0].slice(0, 200))}</span>` : ""}</li>`).join("\n")}
+</ul></details>`;
+}
+
+function channelSummary(data) {
+  return data.channels.map(c => {
+    const queued = data.upcoming.filter(r => r.channel === c.id && r.status === "approved");
+    const next = queued.find(r => r.planned !== null);
+    const waiting = data.upcoming.filter(r => r.channel === c.id && r.status === "pending").length;
+    return `<div class="chan"><span class="chan-name">${esc(c.label)}</span>
+<span>${c.enabled ? `Next upload: ${next ? time(next.planned, { rel: true }) : "<span class=\"muted\">nothing approved</span>"}` : `<span class="muted">Paused</span>`}</span>
+<span class="muted">${queued.length} approved · ${waiting} waiting for you · slots ${esc(c.slots.join(", ") || "none")} UTC</span></div>`;
+  }).join("\n");
+}
+
+const CSS = `
+:root{--ink:#1E1C1A;--paper:#F4F1EB;--card:#FFFFFF;--red:#D7372C;--muted:#7A746C;--line:#E2DBD0;--ok:#2F7D4E;--warn:#B7791F;--blue:#3B6E9E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px}
+h1{font-size:26px;line-height:1.1;margin:0;letter-spacing:-.01em}
+h1 span{color:var(--red)}
+.meta{color:var(--muted);font-size:13px}
+.meta a{color:var(--muted)}
+h2{font-size:18px;margin:28px 0 10px;display:flex;align-items:center;gap:8px}
+h2 .count{font-size:13px;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:1px 9px}
+.chans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.chan{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.chan-name{font-weight:700}
+table.cal{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cal th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line);background:#FBFAF7}
+.cal td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.cal tr:last-child td{border-bottom:0}
+.num{display:block;font-weight:700;white-space:nowrap}
+.flag{margin-right:4px}
+.eid{display:block;color:var(--muted);font-size:11.5px;font-family:ui-monospace,Menlo,monospace;white-space:nowrap}
+time{white-space:nowrap}
+.title{display:block;font-weight:600}
+.fmt{display:inline-block;margin-top:3px;font-size:12px;color:var(--muted)}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.b-approved{color:var(--ink)}.b-pending{color:var(--warn)}.b-building,.b-scripted,.b-writing{color:var(--blue)}
+.b-published{color:var(--ok)}.b-partial{color:var(--warn)}.b-failed{color:var(--red)}.b-skipped{color:var(--muted)}
+time[data-rel]::after{content:attr(data-rel-text);display:block;color:var(--muted);font-size:12.5px}
+.due{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:var(--red)}
+.late{display:block;color:var(--red);font-size:12.5px;font-weight:600}
+.err{display:block;color:var(--red);font-size:12.5px;margin-top:4px;word-break:break-word}
+.flagnote{display:block;color:var(--warn);font-size:12px;margin-top:4px;cursor:help}
+.tl{display:block;font-size:12.5px;color:var(--muted)}
+.muted{color:var(--muted)}
+a{color:var(--red);font-weight:600}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:16px;color:var(--muted)}
+.other{margin-top:26px;color:var(--muted)}
+.other summary{cursor:pointer;font-weight:600}
+.other ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.other li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;opacity:.8}
+.other .num,.other .eid,.other .title{display:inline;margin-right:6px}
+.banner{background:#FDECEA;border:1px solid #F3B9B3;color:#8F2219;border-radius:10px;padding:10px 14px;margin:10px 0}
+@media (max-width:760px){
+  .cal thead{display:none}
+  table.cal,.cal tbody,.cal tr,.cal td{display:block;width:100%}
+  table.cal{background:none;border:0}
+  .cal tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:4px 0}
+  .cal td{border:0;padding:5px 14px;display:flex;gap:10px}
+  .cal td::before{content:attr(data-label);flex:0 0 84px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;padding-top:3px}
+  .cal td .v{flex:1;min-width:0}
+  .cal td[data-label="Video"] .v{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .cal td[data-label="Video"] .num,.cal td[data-label="Video"] .eid{display:inline}
+}`;
+
+const SCRIPT = `(function(){
+var tz;try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}
+var f=new Intl.DateTimeFormat(undefined,{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+function rel(ms){var m=Math.round(Math.abs(ms)/60000),d=Math.floor(m/1440),h=Math.floor(m%1440/60),mi=m%60;
+var s=d>=2?d+' d '+h+' h':m>=60?Math.floor(m/60)+' h '+mi+' min':m+' min';return ms>=0?'in '+s:s+' ago'}
+document.querySelectorAll('time[datetime]').forEach(function(t){var d=new Date(t.getAttribute('datetime'));if(isNaN(d))return;
+t.textContent=f.format(d);if(t.hasAttribute('data-rel'))t.setAttribute('data-rel-text',rel(d-Date.now()))});
+var z=document.getElementById('tz');if(z&&tz)z.textContent=tz;
+})();`;
+
+function shell(title, body, nonce) {
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>${esc(title)}</title><style>${CSS}</style></head>
+<body>${body}${nonce ? `<script nonce="${esc(nonce)}">${SCRIPT}</script>` : ""}</body></html>`;
+}
+
+export function renderCalendar(data, { nonce, error = null, path = "/api/calendar" } = {}) {
+  const body = `<main>
+<header><h1>Upload <span>calendar</span></h1>
+<div class="meta">Updated ${time(data.now)} · times in <span id="tz">UTC</span> · <a href="${esc(path)}?logout=1">Log out</a></div></header>
+${error ? `<div class="banner">${esc(error)}</div>` : ""}
+<div class="chans">${channelSummary(data)}</div>
+<h2>Coming up <span class="count">${data.upcoming.length}</span></h2>
+${upcomingTable(data.upcoming)}
+<h2>Uploaded <span class="count">${data.uploaded.length}</span></h2>
+${uploadedTable(data.uploaded)}
+${otherList(data.other)}
+</main>`;
+  return shell("Upload calendar · Datos del Hangar", body, nonce);
+}
+
+export function renderError(message, { nonce, path = "/api/calendar" } = {}) {
+  return shell("Upload calendar", `<main><header><h1>Upload <span>calendar</span></h1>
+<div class="meta"><a href="${esc(path)}?logout=1">Log out</a></div></header><div class="banner">${esc(message)}</div></main>`, nonce);
+}
+
+export function renderLogin({ error = null, configured = true, path = "/api/calendar" } = {}) {
+  const LOGIN_CSS = `.login{max-width:360px;margin:12vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.login h1{margin-bottom:6px}.login p{color:var(--muted);margin:0 0 18px}
+.login label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.login input{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#FBFAF7}
+.login input:focus{outline:2px solid var(--ink);outline-offset:1px}
+.login button{margin-top:14px;width:100%;font:inherit;font-weight:700;padding:11px;border:0;border-radius:10px;background:var(--ink);color:#fff;cursor:pointer}
+.login .banner{margin:0 0 14px}`;
+  const body = `<style>${LOGIN_CSS}</style><main><div class="login">
+<h1>Upload <span>calendar</span></h1><p>Datos del Hangar · Hangar Ke Raaz</p>
+${!configured ? `<div class="banner">Not set up yet: add CALENDAR_PASSWORD_HASH in Vercel → Project → Settings → Environment Variables, then redeploy.</div>`
+    : `${error ? `<div class="banner">${esc(error)}</div>` : ""}<form method="post" action="${esc(path)}">
+<label for="pw">Password</label><input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>
+<button type="submit">Open calendar</button></form>`}
+</div></main>`;
+  return shell("Upload calendar · log in", body, null);
+}
