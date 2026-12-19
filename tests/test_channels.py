@@ -212,6 +212,104 @@ def test_web_actions():
             os.environ.update(saved[4])
 
 
+def test_timed_uploads():
+    """A time chosen on the calendar website: stored (and approved) by "settime", out of the slot queue, published
+    by "publish_at" only if it's still that video's time; missing keys send it back; missed wake-ups are caught."""
+    import hangar.whatsapp as wa_mod
+    saved = (main_mod.EP, main_mod.publish, config.ready_platforms, wa_mod.WA, dict(os.environ))
+    sent, published = [], []
+
+    class FakeWA:
+        def text(self, body):
+            sent.append(body)
+
+    with tempfile.TemporaryDirectory() as tmp:
+        def put(eid, **m):
+            os.makedirs(os.path.join(tmp, eid), exist_ok=True)
+            with open(os.path.join(tmp, eid, "meta.json"), "w", encoding="utf-8") as f:
+                json.dump({"id": eid, **m}, f)
+
+        def event(action, **cp):
+            path = os.path.join(tmp, "event.json")
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump({"action": action, "client_payload": {"via": "web", **cp}}, f)
+            os.environ.update(GITHUB_EVENT_NAME="repository_dispatch", GITHUB_EVENT_PATH=path)
+            main_mod.cmd_event(None)
+
+        def gate(at):
+            path, outp = os.path.join(tmp, "event.json"), os.path.join(tmp, "out.txt")
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump({"action": "publish_at", "client_payload": {"episode": "x", "at": at}}, f)
+            open(outp, "w").close()
+            os.environ.update(GITHUB_EVENT_NAME="repository_dispatch", GITHUB_EVENT_PATH=path, GITHUB_OUTPUT=outp)
+            main_mod.cmd_gate(None)
+            return open(outp).read().strip()
+        try:
+            main_mod.EP = tmp
+            main_mod.publish = lambda eid, via=None: published.append((eid, via))
+            config.ready_platforms = lambda cfg: ["youtube"]
+            wa_mod.WA = FakeWA
+            assert main_mod.fmt_when("2026-12-20T15:30:00Z", "Europe/Madrid") == "dom 20 dic, 16:30 (Europe/Madrid)"
+            assert main_mod.fmt_when("2026-12-20T15:30:00Z", "Not/AZone") == "dom 20 dic, 15:30 UTC"
+
+            put("ep-20261219-0701", status="approved", approved_at="2026-12-19T08:00:00Z", title="Uno")
+            put("ep-20261219-0702", status="pending", title="Dos")
+            event("settime", episode="ep-20261219-0702", at="2026-12-20T15:30:00Z", tz="Europe/Madrid")
+            m = main_mod.meta("ep-20261219-0702")
+            assert m["status"] == "approved" and m["approved_via"] == "web"           # a time approves it
+            assert m["publish_at"] == "2026-12-20T15:30:00Z" and m["publish_tz"] == "Europe/Madrid"
+            assert "Programado desde la web: Dos. Sale el dom 20 dic, 16:30 (Europe/Madrid)." in sent[-1]
+            # approved earlier than #0701? doesn't matter: a timed video is out of the automatic queue
+            put("ep-20261219-0701", status="approved", approved_at="2026-12-19T23:00:00Z", title="Uno")
+            assert main_mod.next_approved("es") == "ep-20261219-0701"
+            event("settime", episode="ep-20261219-0702", at="2026-12-20 15:30")   # bad format: refused
+            assert main_mod.meta("ep-20261219-0702")["publish_at"] == "2026-12-20T15:30:00Z"
+
+            # back to automatic
+            event("settime", episode="ep-20261219-0702", at=None)
+            m = main_mod.meta("ep-20261219-0702")
+            assert "publish_at" not in m and m["status"] == "approved" and "Vuelve a los horarios automáticos" in sent[-1]
+            assert main_mod.next_approved("es") == "ep-20261219-0702"                 # approved first: queue again
+
+            # the wake-up: only for the time that is still set
+            event("settime", episode="ep-20261219-0702", at="2026-12-20T15:30:00Z")
+            event("publish_at", episode="ep-20261219-0702", at="2026-12-20T14:00:00Z")   # an old time: ignored
+            assert published == []
+            event("publish_at", episode="ep-20261219-0702", at="2026-12-20T15:30:00Z")
+            assert published == [("ep-20261219-0702", "web")]
+            m = main_mod.meta("ep-20261219-0702")
+            assert "publish_at" not in m and m["publish_at_chosen"] == "2026-12-20T15:30:00Z"
+
+            # missing keys: not published, back to the automatic slots, and WhatsApp says so
+            config.ready_platforms = lambda cfg: []
+            put("ep-20261219-0703", status="approved", approved_at="2026-12-19T08:00:00Z", title="Tres",
+                publish_at="2026-12-20T09:00:00Z")
+            event("publish_at", episode="ep-20261219-0703", at="2026-12-20T09:00:00Z")
+            assert published == [("ep-20261219-0702", "web")] and "publish_at" not in main_mod.meta("ep-20261219-0703")
+            assert "no salió a su hora" in sent[-1]
+            config.ready_platforms = lambda cfg: ["youtube"]
+
+            # a wake-up that never came: caught by the hourly safety net 20 min after the time
+            put("ep-20261219-0704", status="approved", publish_at="2026-12-19T10:00:00Z", title="Cuatro")
+            at = lambda h, mi: dt.datetime(2026, 12, 19, h, mi, tzinfo=UTC)  # noqa: E731
+            assert main_mod.overdue_timed(at(10, 15)) == [] and main_mod.overdue_timed(at(10, 25)) == ["ep-20261219-0704"]
+
+            # the gate: publishes now if the time has come, refuses a wake-up far too early
+            past = (dt.datetime.now(UTC) - dt.timedelta(minutes=1)).strftime("%Y-%m-%dT%H:%M:00Z")
+            future = (dt.datetime.now(UTC) + dt.timedelta(hours=2)).strftime("%Y-%m-%dT%H:%M:00Z")
+            assert gate(past) == "go=true" and gate(future) == "go=false" and gate("soon") == "go=false"
+
+            # the clock test: one WhatsApp line with the times, nothing else changes
+            n = len(published)
+            event("clocktest", at="2026-12-19T15:30:00Z", fired="2026-12-19T15:30:41Z", tz="Europe/Madrid")
+            assert "Prueba del reloj" in sent[-1] and "pedida para el sáb 19 dic, 16:30 (Europe/Madrid)" in sent[-1]
+            assert len(published) == n
+        finally:
+            main_mod.EP, main_mod.publish, config.ready_platforms, wa_mod.WA = saved[:4]
+            os.environ.clear()
+            os.environ.update(saved[4])
+
+
 def test_whatsapp_window():
     """Outside WhatsApp's 24 h window the approval must go out as the template (the interactive message is
     accepted with 200 and silently dropped). The window is judged from your last ✅/❌ tap."""

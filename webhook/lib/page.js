@@ -33,31 +33,43 @@ function planned(r) {
     return `<span class="muted">${esc(why[r.status] || "Not planned")}</span>`;
   }
   let s = r.planned !== null ? `${time(r.planned, { rel: true })}` : "—";
+  if (r.note === "chosen") s += `<span class="chosen">📅 Your time</span>`;
+  if (r.note === "chosen-missed") s += `<span class="late">Vercel's wake-up didn't arrive: the hourly check publishes it within the hour</span>`;
   if (r.note === "due") s += ` <span class="due">publishing now</span>`;
   if (r.late !== null) s += `<span class="late">Missed the ${time(r.late)} slot</span>`;
   return s;
 }
 
-const LABELS = { approve: "✅ Approve", skip: "❌ Skip", resend: "📨 Resend to WhatsApp", publish: "🚀 Publish now" };
+const LABELS = { approve: "✅ Approve", skip: "❌ Skip", resend: "📨 Resend to WhatsApp", publish: "🚀 Publish now", unschedule: "↩ Automatic time" };
 const CONFIRM = {
+  unschedule: r => `Give #${r.number} «${r.title}» back to the automatic upload times? It goes out at its channel's next free slot.`,
   skip: r => `Skip #${r.number} «${r.title}»? It won't be published.`,
   publish: r => `Publish #${r.number} «${r.title}» on YouTube and Instagram right now?` +
     (r.status !== "approved" ? " This also approves it." : "") +
     ` The 4-hour gap between ${r.channelLabel.replace(/^\S+\s/, "")} videos doesn't apply to it (the other channel never counts).`,
 };
 /** One small form per button: POST to the calendar with the hidden form check (csrf), the action and the episode. */
+const hidden = (o, a, r) => `<input type="hidden" name="csrf" value="${esc(o.csrf)}"><input type="hidden" name="action" value="${a}">` +
+  `<input type="hidden" name="episode" value="${esc(r.id)}">`;
+/** "📅 Set time": a small editor that opens in place. The browser turns your local date and time into UTC (at) and
+ *  adds your time zone (tz) for the WhatsApp confirmation; without JavaScript the time is read as UTC. */
+const setTimeForm = (r, o) => `<details class="settime"><summary class="btn btn-settime">📅 ${r.chosenAt !== null ? "Change time" : "Set time"}</summary>` +
+  `<form method="post" action="${esc(o.path)}" class="timeform">${hidden(o, "settime", r)}<input type="hidden" name="at" value=""><input type="hidden" name="tz" value="">` +
+  `<label>Upload on <input type="datetime-local" name="local" step="60" required${r.chosenAt !== null ? ` data-current="${iso(r.chosenAt)}"` : ""}></label>` +
+  `<button type="submit" class="btn btn-publish">Save time</button><span class="hint">Your time zone · at least 20 min from now · it approves the video</span></form></details>`;
+/** One small form per button: POST to the calendar with the hidden form check (csrf), the action and the episode. */
 function actionsCell(r, o) {
-  const acts = o.csrf ? allowedActions(r.status, { preview: o.preview }) : [];
+  const acts = o.csrf ? allowedActions(r.status, { preview: o.preview, chosen: r.chosenAt !== null }) : [];
   if (!acts.length) return `<span class="muted">—</span>`;
-  return `<div class="acts">${acts.map(a => `<form method="post" action="${esc(o.path)}"${CONFIRM[a] ? ` data-confirm="${esc(CONFIRM[a](r))}"` : ""}>` +
-    `<input type="hidden" name="csrf" value="${esc(o.csrf)}"><input type="hidden" name="action" value="${a}">` +
-    `<input type="hidden" name="episode" value="${esc(r.id)}"><button type="submit" class="btn btn-${a}">${LABELS[a]}</button></form>`).join("")}</div>`;
+  return `<div class="acts">${acts.map(a => a === "settime" ? setTimeForm(r, o)
+    : `<form method="post" action="${esc(o.path)}"${CONFIRM[a] ? ` data-confirm="${esc(CONFIRM[a](r))}"` : ""}>` +
+      `${hidden(o, a, r)}<button type="submit" class="btn btn-${a}">${LABELS[a]}</button></form>`).join("")}</div>`;
 }
 
 function upcomingTable(rows, o) {
   if (!rows.length) return `<p class="empty">Nothing waiting. The next scripts arrive with the daily task.</p>`;
   return `<table class="cal"><thead><tr><th>Video</th><th>Title</th><th>Status</th><th>Planned upload</th><th>Actions</th></tr></thead><tbody>
-${rows.map(r => `<tr data-id="${esc(r.id)}" data-status="${esc(r.status)}">
+${rows.map(r => `<tr data-id="${esc(r.id)}" data-status="${esc(r.status)}" data-chosen="${r.chosenAt !== null ? iso(r.chosenAt) : ""}">
   <td data-label="Video"><div class="v">${who(r)}</div></td>
   <td data-label="Title"><div class="v">${titleCell(r)}</div></td>
   <td data-label="Status"><div class="v">${badge(r.status, r.statusText)}${r.flags.length ? `<span class="flagnote" title="${esc(r.flags.join(" | "))}">⚑ ${esc(r.flags.length)} note${r.flags.length > 1 ? "s" : ""}</span>` : ""}</div></td>
@@ -170,6 +182,19 @@ a{color:var(--red);font-weight:600}
 .btn-publish{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn-skip{color:var(--red)}
 .other .acts{margin-top:6px}
+.chosen{display:inline-block;margin-top:3px;font-size:12px;font-weight:700;color:var(--blue)}
+.settime{display:inline-block}
+.settime>summary{list-style:none;display:inline-block}
+.settime>summary::-webkit-details-marker{display:none}
+.settime[open]{display:block;width:100%}
+.timeform{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 4px;padding:10px;border:1px solid var(--line);border-radius:10px;background:#FBFAF7}
+.timeform label{font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:6px}
+.timeform input[type=datetime-local]{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.timeform .hint{flex-basis:100%;font-size:12px;color:var(--muted)}
+.btn-settime{color:var(--blue)}
+.acts.clock{display:inline-flex}
+.locked{opacity:.55;pointer-events:none}
+.waiting{display:block;font-size:12px;font-weight:700;color:var(--blue);margin-top:4px}
 @media (max-width:760px){
   .cal thead{display:none}
   table.cal,.cal tbody,.cal tr,.cal td{display:block;width:100%}
@@ -198,20 +223,33 @@ var z=document.getElementById('tz');if(z&&tz)z.textContent=tz;
 if(main&&location.search&&history.replaceState)history.replaceState(null,'',PATH);
 var busy=false,sending=false,btn=document.getElementById('reload'),state=document.getElementById('refresh-state');
 var watch=document.querySelector('.notice[data-ep]'),fastUntil=watch?Date.now()+180000:0;
+function lstr(d){var p=function(n){return String(n).padStart(2,'0')};return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'T'+p(d.getHours())+':'+p(d.getMinutes())}
+document.addEventListener('toggle',function(e){var dt=e.target;if(!dt.classList||!dt.classList.contains('settime')||!dt.open)return;
+var i=dt.querySelector('[name=local]');if(!i)return;var soon=new Date(Date.now()+21*60000);i.min=lstr(soon);
+if(!i.value){var cur=i.getAttribute('data-current'),d=cur?new Date(cur):new Date(Math.ceil((Date.now()+3600000)/3600000)*3600000);i.value=lstr(d<soon?soon:d)}i.focus()},true);
 document.addEventListener('submit',function(e){var fm=e.target;if(!fm.closest||!fm.closest('.acts'))return;
+var loc=fm.querySelector('[name=local]');if(loc){var d=new Date(loc.value);
+if(isNaN(d)){e.preventDefault();alert('Pick a date and a time.');return}
+if(d-Date.now()<20*60000){e.preventDefault();alert('Choose a time at least 20 minutes from now. For sooner, use \u201cPublish now\u201d.');return}
+fm.querySelector('[name=at]').value=d.toISOString()}
+var tzf=fm.querySelector('[name=tz]');if(tzf&&!tzf.value)tzf.value=tz||'';
 var m=fm.getAttribute('data-confirm');if(m&&!confirm(m)){e.preventDefault();return}
 sending=true;var b=fm.querySelector('button');setTimeout(function(){document.querySelectorAll('.acts button').forEach(function(x){x.disabled=true});if(b)b.textContent='Sending\u2026'},0)});
 function check(){if(!watch)return;var el=document.querySelector('[data-id="'+watch.getAttribute('data-ep')+'"]'),st=el&&el.getAttribute('data-status');
-if(st&&watch.getAttribute('data-want').split(' ').indexOf(st)>=0){watch.textContent=watch.getAttribute('data-done-text');watch.classList.add('done');watch=null;fastUntil=0}}
+var wc=watch.getAttribute('data-want-chosen'),ok=wc!==null?(el&&el.getAttribute('data-chosen')===wc):(st&&watch.getAttribute('data-want').split(' ').indexOf(st)>=0);
+if(ok){watch.textContent=watch.getAttribute('data-done-text');watch.classList.add('done');watch=null;fastUntil=0;return}
+if(el&&Date.now()<fastUntil){el.querySelectorAll('.acts').forEach(function(a){a.classList.add('locked')});
+var v=el.querySelector('td[data-label=Actions] .v, .acts');if(v&&!el.querySelector('.waiting')){var w=document.createElement('span');w.className='waiting';w.textContent='Waiting for GitHub\u2026';v.appendChild(w)}}}
+function editing(){return !!document.querySelector('#content details.settime[open]')}
 function refresh(fresh){if(busy||sending)return;busy=true;if(btn)btn.classList.add('spin');
 fetch(PATH+'?part=content'+(fresh?'&fresh=1':''),{credentials:'same-origin',cache:'no-store'}).then(function(r){
 if(r.status===401){location.replace(PATH);return null}if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(h){
 if(h===null)return;var c=document.getElementById('content');if(c)c.outerHTML=h;times(document);stamp();check();if(state)state.textContent=''
 }).catch(function(){if(state)state.textContent='Couldn\u2019t reload, trying again soon'}).then(function(){busy=false;if(btn)btn.classList.remove('spin')})}
 if(btn)btn.addEventListener('click',function(e){e.preventDefault();refresh(true)});
-setInterval(function(){if(!document.hidden&&Date.now()<fastUntil)refresh(true)},10000);
-setInterval(function(){if(!document.hidden&&Date.now()>=fastUntil)refresh(false)},30000);
-document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh(false)});
+setInterval(function(){if(!document.hidden&&!editing()&&Date.now()<fastUntil)refresh(true)},10000);
+setInterval(function(){if(!document.hidden&&!editing()&&Date.now()>=fastUntil)refresh(false)},30000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&!editing())refresh(false)});
 check();
 })();`;
 
@@ -240,12 +278,17 @@ ${otherList(data.other, o)}
  *  reaches one of `want` (then it shows doneText), for up to 3 minutes. */
 export function renderCalendar(data, { nonce, error = null, warning = null, notice = null, csrf = null, preview = false, path = "/api/calendar" } = {}) {
   const n = typeof notice === "string" ? { text: notice } : notice;
-  const noticeHtml = !n ? "" : `<div class="notice"${n.episode && n.want && n.want.length ? ` data-ep="${esc(n.episode)}" data-want="${esc(n.want.join(" "))}" data-done-text="${esc(n.doneText || "")}"` : ""}>${esc(n.text)}</div>`;
+  const waits = n && n.episode && ((n.want && n.want.length) || typeof n.wantChosen === "string");
+  const noticeHtml = !n ? "" : `<div class="notice"${waits ? ` data-ep="${esc(n.episode)}" data-want="${esc((n.want || []).join(" "))}"` +
+    (typeof n.wantChosen === "string" ? ` data-want-chosen="${esc(n.wantChosen)}"` : "") + ` data-done-text="${esc(n.doneText || "")}"` : ""}>${esc(n.text)}</div>`;
+  const clock = csrf ? `<div class="acts clock"><form method="post" action="${esc(path)}" data-confirm="Test the clock: Vercel wakes up in 10 minutes and WhatsApp gets one test message saying when it arrived. Nothing is published or changed.">` +
+    `<input type="hidden" name="csrf" value="${esc(csrf)}"><input type="hidden" name="action" value="clocktest"><input type="hidden" name="tz" value="">` +
+    `<button type="submit" class="btn btn-clock">🧪 Test the clock</button></form></div>` : "";
   const body = `<main data-path="${esc(path)}">
 <header><h1>Upload <span>calendar</span></h1>
 <div class="meta"><a id="reload" class="btn reload" href="${esc(path)}" title="Load the latest state from GitHub"><span class="ico">↻</span> Reload</a>
 <span>Updated <span id="updated">${time(data.now)}</span> · refreshes every 30 s · times in <span id="tz">UTC</span> · <a href="${esc(path)}?logout=1">Log out</a></span>
-<span id="refresh-state" class="muted"></span></div></header>
+<span id="refresh-state" class="muted"></span>${clock}</div></header>
 ${error ? `<div class="banner">${esc(error)}</div>` : ""}${noticeHtml}
 ${renderContent(data, { csrf, preview, path, warning })}
 </main>`;

@@ -4,5 +4,9 @@
   "type": "module",
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "@vercel/queue": "^0.12.1",
+    "@vercel/schedules": "^0.1.0"
   }
 }

@@ -15,6 +15,7 @@
 import argparse
 import datetime as dt
 import json
+import re
 import os
 import subprocess
 import sys
@@ -464,9 +465,121 @@ def next_approved(channel=config.DEFAULT_CHANNEL):
         if not os.path.isdir(ep_dir(eid)):
             continue
         m = meta(eid)
-        if m.get("status") == "approved" and ep_chan(eid) == channel:
-            items.append((m.get("approved_at", ""), eid))
+        if m.get("status") == "approved" and ep_chan(eid) == channel and not m.get("publish_at"):
+            items.append((m.get("approved_at", ""), eid))   # a video with a time you chose isn't in the slot queue
     return sorted(items)[0][1] if items else None
+
+
+# ------------------------------------------------------------------ times chosen on the calendar website
+# The website stores your time as meta.json "publish_at" (event "settime") and asks Vercel for a one-time wake-up
+# 15 min before it. Vercel sends "publish_at"; the gate job waits for the exact minute and the run publishes it,
+# ignoring the 4-hour gap (as "Publish now" does). If the wake-up never arrives, the hourly safety net publishes it
+# late (OVERDUE_MIN after its time) and says so on WhatsApp.
+AT_FORMAT = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:00Z$")
+OVERDUE_MIN = 20
+_DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+_MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+def parse_utc(iso):
+    return dt.datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+
+
+def fmt_when(iso, tz=None):
+    """'sáb 20 dic, 15:30 (Europe/Madrid)' in your time zone (the browser's), else UTC."""
+    t = parse_utc(iso) if isinstance(iso, str) else iso
+    zone = None
+    if tz:
+        try:
+            from zoneinfo import ZoneInfo
+            zone = ZoneInfo(tz)
+        except Exception:  # noqa: BLE001
+            zone = None
+    lt = t.astimezone(zone) if zone else t
+    return f"{_DIAS[lt.weekday()]} {lt.day} {_MESES[lt.month - 1]}, {lt:%H:%M}" + (f" ({tz})" if zone else " UTC")
+
+
+def overdue_timed(now_utc=None):
+    """Approved videos whose chosen time passed more than OVERDUE_MIN ago: their wake-up never arrived."""
+    t = now_utc or dt.datetime.now(dt.timezone.utc)
+    out = []
+    for eid in sorted(os.listdir(EP)) if os.path.isdir(EP) else []:
+        if not os.path.isdir(ep_dir(eid)):
+            continue
+        m = meta(eid)
+        at = m.get("publish_at")
+        if m.get("status") == "approved" and at and AT_FORMAT.match(at) and \
+                t - parse_utc(at) > dt.timedelta(minutes=OVERDUE_MIN):
+            out.append(eid)
+    return out
+
+
+def wa_text(eid, msg):
+    log(msg)
+    try:
+        from .whatsapp import WA
+        label = chan_label(ep_chan(eid)) if eid and os.path.isdir(ep_dir(eid)) else ""
+        WA().text((label + " · " if label else "") + msg)
+    except (Exception, SystemExit) as e:  # noqa: BLE001
+        log(f"notice not sent: {e}")
+
+
+def set_time(eid, at, tz=None):
+    """Event "settime" from the website: store the chosen time (approving the video if needed), or clear it."""
+    if not eid or not os.path.isdir(ep_dir(eid)):
+        raise SystemExit(f"unknown episode {eid}")
+    m = meta(eid)
+    if m.get("status") in ("published", "partial") or (m.get("status") == "failed" and m.get("published_at")):
+        log("already published")
+        return
+    title = m.get("title", eid)
+    if not at:
+        if m.pop("publish_at", None):
+            m.pop("publish_tz", None)
+            save_meta(eid, m)
+            wa_text(eid, f"↩️ Vuelve a los horarios automáticos (desde la web): {title}.")
+        return
+    if not AT_FORMAT.match(str(at)):
+        log(f"bad time {at!r}: nothing changed")
+        return
+    if m.get("status") not in ("pending", "approved", "skipped"):
+        log(f"{eid}: status {m.get('status')}, can't be timed")
+        return
+    if m.get("status") != "approved":
+        m.update(status="approved", approved_at=now(), approved_via="web")
+    m["publish_at"] = at
+    if tz:
+        m["publish_tz"] = str(tz)[:64]
+    else:
+        m.pop("publish_tz", None)
+    save_meta(eid, m)
+    wa_text(eid, f"📅 Programado desde la web: {title}. Sale el {fmt_when(at, tz)}.")
+
+
+def publish_timed(eid, at, late=False):
+    """Publish a video at the time chosen on the website, if that is still its time and it's still approved."""
+    if not eid or not os.path.isdir(ep_dir(eid)):
+        raise SystemExit(f"unknown episode {eid}")
+    m = meta(eid)
+    if m.get("status") != "approved" or m.get("publish_at") != at:
+        log(f"{eid}: its time changed or it isn't approved any more (status {m.get('status')}, "
+            f"time {m.get('publish_at')}); nothing to do")
+        return None
+    ccfg = chan_cfg(ep_chan(eid))
+    if not config.ready_platforms(ccfg):
+        m.pop("publish_at", None)
+        save_meta(eid, m)
+        wa_text(eid, f"⏸️ {m.get('title', eid)} no salió a su hora: faltan las claves "
+                     f"{', '.join(config.missing_secrets(ccfg))}. Vuelve a los horarios automáticos.")
+        return None
+    tz = m.pop("publish_tz", None)
+    m.pop("publish_at", None)
+    m["publish_at_chosen"] = at
+    save_meta(eid, m)
+    if late:
+        wa_text(eid, f"⏰ Sale con retraso: {m.get('title', eid)} estaba programado para el {fmt_when(at, tz)} "
+                     "y el aviso de Vercel no llegó.")
+    return publish(eid, via="web")
 
 
 # Publishing slots. GitHub's own cron starts this repo's runs hours late or not at all (Dec 2026: the
@@ -549,6 +662,25 @@ def cmd_gate(args):
     cfg = config.load()
     payload = load_json(os.environ.get("GITHUB_EVENT_PATH", ""), {}) or {}
     t = dt.datetime.now(dt.timezone.utc)
+    out = os.environ.get("GITHUB_OUTPUT")
+    if payload.get("action") == "publish_at":   # a time chosen on the website: Vercel woke up ~15 min early
+        at = str((payload.get("client_payload") or {}).get("at") or "")
+        go = False
+        if AT_FORMAT.match(at):
+            wait = (parse_utc(at) - t).total_seconds()
+            if wait > 30 * 60:
+                log(f"woken {int(wait // 60)} min before {at}: too early; the hourly safety net will publish it")
+            else:
+                if wait > 0:
+                    log(f"chosen time {at}: waiting {int(wait // 60)} min {int(wait % 60)} s")
+                    time.sleep(wait + 2)
+                go = True
+        else:
+            log(f"bad time {at!r}")
+        if out:
+            with open(out, "a", encoding="utf-8") as f:
+                f.write(f"go={'true' if go else 'false'}\n")
+        return
     if payload.get("action") == "slot":
         s = next_slot(cfg, t)
         if s is not None:
@@ -560,22 +692,24 @@ def cmd_gate(args):
             log("no slot in the next minutes: checking for a missed one")
     due = due_channels(cfg, t)
     ready = [ch for ch in due if next_approved(ch)]
-    log(f"due: {','.join(due) or '-'}; with an approved video: {','.join(ready) or '-'}")
-    out = os.environ.get("GITHUB_OUTPUT")
+    late = overdue_timed(t)
+    log(f"due: {','.join(due) or '-'}; with an approved video: {','.join(ready) or '-'}" +
+        (f"; chosen times missed: {','.join(late)}" if late else ""))
     if out:
         with open(out, "a", encoding="utf-8") as f:
-            f.write(f"go={'true' if ready else 'false'}\n")
+            f.write(f"go={'true' if ready or late else 'false'}\n")
 
 
 def cmd_event(args):
     cfg = config.load()
     name = os.environ.get("GITHUB_EVENT_NAME", "")
     payload = load_json(os.environ.get("GITHUB_EVENT_PATH", ""), {}) or {}
-    action, eid, chans, via = None, None, [config.DEFAULT_CHANNEL], None
+    action, eid, chans, via, cp = None, None, [config.DEFAULT_CHANNEL], None, {}
     if name == "repository_dispatch":
         action = payload.get("action")
-        eid = (payload.get("client_payload") or {}).get("episode")
-        via = "web" if (payload.get("client_payload") or {}).get("via") == "web" else None  # the calendar website
+        cp = payload.get("client_payload") or {}
+        eid = cp.get("episode")
+        via = "web" if cp.get("via") == "web" else None  # the calendar website
     elif name == "workflow_dispatch":
         inp = payload.get("inputs") or {}
         action, eid = inp.get("action"), inp.get("episode") or None
@@ -632,11 +766,24 @@ def cmd_event(args):
             subprocess.run(["gh", "release", "download", eid, "-p", "preview.mp4", "-D", ep_dir(eid), "--clobber"],
                            check=True)
         cmd_notify(argparse.Namespace(id=eid))
+    elif action == "settime":            # the website set (or cleared, at = null) the upload time of a video
+        set_time(eid, cp.get("at"), cp.get("tz"))
+    elif action == "publish_at":         # Vercel's wake-up for a chosen time (the gate job waited for the minute)
+        publish_timed(eid, cp.get("at"))
+    elif action == "clocktest":          # the website's harmless test of the wake-up clock
+        at, fired, tz = str(cp.get("at") or ""), str(cp.get("fired") or ""), cp.get("tz")
+        ok = AT_FORMAT.match(at) and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$", fired)
+        wa_text(None, "🧪 Prueba del reloj (desde la web): " + (
+            f"pedida para el {fmt_when(at, tz)}; Vercel despertó el {fmt_when(fired, tz)} y GitHub envía este "
+            f"mensaje el {fmt_when(now(), tz)}." if ok else "llegó, pero sin hora válida."))
     elif action == "publish" and eid and via == "web":
         publish_from_web(eid)
     elif action == "publish" and eid:
         publish_one(eid, manual=name == "workflow_dispatch")
     elif action in ("publish", "publish_next"):
+        if name == "schedule" or (name == "repository_dispatch" and payload.get("action") == "slot"):
+            for late in overdue_timed():          # a chosen time whose Vercel wake-up never arrived
+                publish_timed(late, meta(late).get("publish_at"), late=True)
         for ch in chans:
             target = next_approved(ch)
             if not target:
