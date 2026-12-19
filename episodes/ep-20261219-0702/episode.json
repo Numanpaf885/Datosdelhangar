@@ -1,0 +1,147 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "Las tapas de los tubos pitot y su cinta roja",
+ "title": "¿Por qué cuelga esta cinta roja del avión?",
+ "lines": [
+  {
+   "text": "¿Por qué cuelga esta cinta roja del avión?"
+  },
+  {
+   "text": "Va atada a una tapa, en un tubito junto al morro."
+  },
+  {
+   "text": "Es el tubo pitot: con su aire se mide la velocidad."
+  },
+  {
+   "text": "La tapa lo protege: en tierra, una avispa podría anidar dentro."
+  },
+  {
+   "text": "Pero la tapa tiene su propia trampa."
+  },
+  {
+   "text": "Si se olvida puesta, el avión despega con el tubo tapado."
+  },
+  {
+   "text": "Y con el pitot tapado, el indicador de velocidad miente."
+  },
+  {
+   "text": "Por eso la cinta roja: que se vea y nadie la olvide."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué cuelga una cinta roja del avión",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "¿Por qué cuelga esta cinta roja del avión? ✈️",
+  "description": "Las cintas rojas que cuelgan de un avión en tierra marcan cosas que hay que quitar antes de volar (suelen llevar escrito, en inglés, «REMOVE BEFORE FLIGHT»). Una de las más importantes va en las tapas de los tubos pitot: unos tubitos junto al morro que reciben el aire con el que se mide la velocidad. En tierra, la tapa impide que entren agua, suciedad o insectos: en el aeropuerto de Brisbane (Australia), unas avispas que anidan en agujeros han llegado a tapar sondas pitot, y allí se recomienda poner las tapas incluso en escalas cortas. Pero la tapa también tiene su riesgo: si se queda puesta, el indicador de velocidad deja de marcar la velocidad real. En julio de 2018, un Airbus A330 despegó de Brisbane con las tres tapas pitot puestas; los pilotos volvieron a aterrizar y no hubo heridos (informe ATSB AO-2018-053).\n\nSimplificado para el video: cada avión tiene sus propias sondas, sus tapas aprobadas y su procedimiento (cuándo se ponen, cuándo se quitan y quién lo comprueba antes de salir); un pitot tapado puede marcar cero o una velocidad falsa según cómo se tape. Manda siempre el manual del avión.\nFuentes: FAA-H-8083-25 (Pilot's Handbook of Aeronautical Knowledge), cap. 8; FAA AC 91-43; ATSB AO-2018-053 (A330 9M-MTK, Brisbane, 2018); ATSB AO-2013-212 (A330 A6-EYJ, Brisbane, 2013); CASA AWB 02-052 (avispas); House et al., PLOS ONE, 2020.",
+  "instagram": "¿Por qué cuelga esta cinta roja del avión? ✈️\n\n🎗️ Va atada a una tapa, en un tubito junto al morro\n💨 Es el tubo pitot: con su aire se mide la velocidad\n🐝 En tierra, una avispa podría hacer su nido dentro\n⚠️ Pero si la tapa se olvida puesta…\n📉 …el indicador de velocidad miente\n\n¿Habías visto alguna de estas cintas desde la ventanilla? 👇\n\nSimplificado para el video: cada avión tiene sus tapas y su procedimiento; manda el manual del avión.\nFuentes: FAA PHAK cap. 8, ATSB AO-2018-053, CASA AWB 02-052.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Por qué cuelga esta cinta roja del avión? 🎗️✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Las cintas rojas con «REMOVE BEFORE FLIGHT» marcan elementos que solo se usan en tierra (tapas, pasadores) y hay que quitar antes de volar; las tapas de pitot llevan esa cinta.",
+   "source": "Aircraft Spruce, tapa de pitot Nelson 13-04394 ('REMOVE BEFORE FLIGHT on red banner'); ATSB AO-2018-053 (las tapas llevaban cintas, 'streamers'); Wikipedia, «Remove before flight» (cinta roja)"
+  },
+  {
+   "claim": "En los aviones de línea los tubos pitot están en el fuselaje delantero, junto al morro.",
+   "source": "ATSB AO-2018-053, fig. 5 (tapas de las sondas pitot visibles en el morro del A330 antes del remolque)"
+  },
+  {
+   "claim": "El tubo pitot capta la presión del aire de impacto (dinámica) que usa el indicador de velocidad; el indicador mide la diferencia entre la presión del pitot y la estática.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 8, pp. 8-2 y 8-9"
+  },
+  {
+   "claim": "Muchos aviones llevan tapas en el pitot cuando están parados para que no entren insectos u otros objetos; antes de volar hay que quitar la tapa.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 8, p. 8-2 y p. 8-10 ('During preflight, make sure the pitot tube cover is removed')"
+  },
+  {
+   "claim": "En tierra, avispas de barro pueden hacer su nido dentro de una sonda pitot y bloquearla; en Brisbane las tapas se usan para evitarlo.",
+   "source": "ATSB AO-2013-212 (A6-EYJ: sonda del comandante casi tapada por un nido de avispa tras 2 h 3 min en tierra); CASA AWB 02-052; House et al., PLOS ONE 15(11): e0242063 (2020); ATSB AO-2018-053 ('to prevent them from becoming blocked by wasp nests')"
+  },
+  {
+   "claim": "Las tapas de pitot introducen otro riesgo: que el avión empiece a despegar con ellas puestas.",
+   "source": "ATSB AO-2018-053, mensaje de seguridad ('it introduces another risk, which is the potential for aircraft to commence a take-off with pitot probe covers still fitted')"
+  },
+  {
+   "claim": "En julio de 2018 un Airbus A330 (9M-MTK) despegó de Brisbane con las tres tapas pitot puestas; volvió y aterrizó sin heridos.",
+   "source": "ATSB AO-2018-053 (18 de julio de 2018; 'There were no injuries reported among the 14 crew and 215 passengers'); ATSB, nota de prensa del 30-8-2018 ('the three pitot covers were in place ... as it accelerated down the runway')"
+  },
+  {
+   "claim": "Con el pitot tapado, el indicador de velocidad no marca la velocidad real: puede caer a cero o quedarse fijo y comportarse como un altímetro.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 8, p. 8-10 'Blocked Pitot System'; FAA AC 91-43, par. 3; ATSB AO-2018-053 ('could not calculate and display airspeed correctly due to the pitot probes being covered')"
+  },
+  {
+   "claim": "La cinta sirve para que la tapa se vea; el ATSB señaló que las cintas de aquel caso no eran lo bastante llamativas.",
+   "source": "ATSB AO-2018-053 (covers 'had streamers that were not prominent enough to be noticed by ground crews')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, cap. 8 Flight Instruments (pitot, Blocked Pitot System)",
+  "FAA AC 91-43, Unreliable Airspeed Indications",
+  "ATSB AO-2018-053, Airspeed indication failure on take-off, Airbus A330 9M-MTK, Brisbane, 18 July 2018",
+  "ATSB AO-2013-212, Air data system failure, Airbus A330-243 A6-EYJ, Brisbane, 21 November 2013",
+  "CASA Airworthiness Bulletin AWB 02-052, Wasp Nest Infestation – Alert",
+  "House A. et al., Inventive nesting behaviour in the keyhole wasp Pachodynerus nasidens…, PLOS ONE 15(11): e0242063, 2020"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA PHAK, cap. 8 Flight Instruments (pp. 8-2, 8-9, 8-10: pitot, tapas, Blocked Pitot System)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+   },
+   {
+    "title": "FAA AC 91-43 Unreliable Airspeed Indications (par. 3: pitot bloqueado)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-43.pdf"
+   },
+   {
+    "title": "ATSB AO-2018-053 informe final (A330 9M-MTK, Brisbane, 18-7-2018)",
+    "url": "https://www.atsb.gov.au/sites/default/files/media/5780947/ao-2018-053-final.pdf"
+   },
+   {
+    "title": "ATSB: Pitot probe covers the focus of safety advisory notice (30-8-2018)",
+    "url": "https://www.atsb.gov.au/node/11773"
+   },
+   {
+    "title": "ATSB AO-2018-053, página de la investigación",
+    "url": "https://atsb.gov.au/node/8345"
+   },
+   {
+    "title": "ATSB AO-2013-212: Air data system failure, A330 A6-EYJ, Brisbane, 21-11-2013",
+    "url": "https://www.atsb.gov.au/node/7854"
+   },
+   {
+    "title": "CASA AWB 02-052 Wasp Nest Infestation – Alert",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/wasp-nest-infestation-alert"
+   },
+   {
+    "title": "House et al. 2020, PLOS ONE: keyhole wasp and the risk to aviation safety",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703898"
+   },
+   {
+    "title": "Aircraft Spruce: Nelson pitot tube cover, REMOVE BEFORE FLIGHT on red banner",
+    "url": "https://aircraftspruce.com/catalog/pnpages/13-04394.php"
+   },
+   {
+    "title": "Wikipedia: Remove before flight (cinta roja)",
+    "url": "https://en.wikipedia.org/wiki/Remove_before_flight"
+   }
+  ]
+ },
+ "id": "ep-20261219-0702",
+ "flags": []
+}

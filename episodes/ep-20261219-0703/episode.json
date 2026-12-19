@@ -1,0 +1,123 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "topic": "Cómo se drena el agua del combustible",
+ "title": "¿Por qué sacan combustible del ala en un vaso?",
+ "lines": [
+  {
+   "text": "¿Por qué sacan combustible del ala en un vaso?"
+  },
+  {
+   "text": "Debajo, en el punto más bajo del tanque, hay una válvula."
+  },
+  {
+   "text": "Se abre y se recoge un poco en un vaso transparente."
+  },
+  {
+   "text": "Luego se mira el vaso, buscando algo que no se mezcla."
+  },
+  {
+   "text": "Pero eso que se busca puede apagar un motor."
+  },
+  {
+   "text": "Es agua: entra con la humedad, pesa más y se va al fondo."
+  },
+  {
+   "text": "Por eso se drena hasta que el vaso sale limpio."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué sacan combustible del ala en un vaso",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Por qué sacan combustible del ala en un vaso? ✈️",
+  "description": "Los tanques de combustible tienen un sumidero: un punto bajo con una válvula de drenaje por debajo. Se abre, se recoge un poco de combustible en un recipiente transparente y se mira. Lo que se busca, sobre todo, es agua: no se mezcla con el combustible, pesa más y se junta abajo, donde se ve como una gota o una capa en el fondo del vaso. Puede entrar por condensación de la humedad del aire dentro del tanque, con lluvia por un tapón que cierra mal o con combustible contaminado. Si llega al motor, puede hacer que pierda potencia o se pare, y en frío puede congelarse y tapar conductos. Por eso se sigue drenando hasta que la muestra sale limpia.\n\nSimplificado para el video: en avionetas suele hacerlo el piloto en la inspección antes de volar (antes del primer vuelo del día y después de repostar); en cada avión, cuándo, dónde y cómo se drena lo marcan el manual del fabricante y su programa de mantenimiento. Manda siempre el manual.\nFuentes: FAA-H-8083-25 (Pilot's Handbook of Aeronautical Knowledge), cap. 7, «Fuel Strainers, Sumps, and Drains» y «Fuel Contamination»; FAA AC 20-125, «Water in Aviation Fuels»; FAA SAIB CE-10-40R1; CASA AWB 28-008; 14 CFR 25.971 (sumidero y drenaje de los tanques).",
+  "instagram": "¿Por qué sacan combustible del ala en un vaso? ✈️\n\n🔧 Debajo del tanque, en su punto más bajo, hay una válvula\n🥤 Se abre y se recoge un poco en un vaso transparente\n👀 Se mira buscando algo que no se mezcla\n⚠️ Eso que se busca puede apagar un motor\n💧 Y se drena hasta que sale limpio\n\n¿Adivinas qué buscan? 👇\n\nSimplificado para el video: cuándo y cómo se drena lo marca el manual de cada avión.\nFuentes: FAA PHAK cap. 7, FAA AC 20-125, CASA AWB 28-008.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Por qué sacan combustible del ala en un vaso? 🥤✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Cada tanque tiene un sumidero en su punto bajo con un drenaje accesible que permite vaciarlo en tierra (en aviones de transporte es un requisito de certificación).",
+   "source": "14 CFR 25.971 (a)–(c); FAA-H-8083-25 (PHAK), cap. 7, p. 7-27 ('A sump is a low point in a fuel system and/or fuel tank')"
+  },
+  {
+   "claim": "Se drena una muestra de combustible de los sumideros a un recipiente transparente y se mira si hay agua o suciedad.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, pp. 7-27 y 7-28; FAA AC 20-125 ('drained into a transparent container'); CASA AWB 28-008"
+  },
+  {
+   "claim": "El agua no se mezcla con el combustible: se ve una separación entre los dos líquidos, o una gota en el fondo del vaso.",
+   "source": "CASA AWB 28-008 ('a visible surface of demarcation between the two fluids'); FAA SAIB CE-10-40R1 (agua como 'a blob, pea, or BB-shaped translucent mass found at the bottom of the sampler cup')"
+  },
+  {
+   "claim": "El agua en el combustible puede hacer que el motor pierda potencia o se pare.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-27 ('it can flow into the carburetor and stop the engine'); FAA AC 20-125A (borrador), 13.2 ('lose power or stop operating'); CASA AWB 28-008 ('loss of power, rough running and engine failure')"
+  },
+  {
+   "claim": "El agua entra, entre otras vías, por condensación de la humedad del aire dentro del tanque; también por tapones que cierran mal con lluvia o con combustible contaminado.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-28 (llenar los tanques 'to prevent moisture condensation within the tank'); FAA AC 20-125A (borrador), 7.2; CASA AWB 28-008"
+  },
+  {
+   "claim": "El agua y los contaminantes pesan más que el combustible y se depositan en el sumidero, el punto más bajo.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-27 ('Since these contaminants are heavier than aviation fuel, they settle in a sump'); FAA AC 20-125 ('Aircraft fuel tanks are constructed with sumps to trap water')"
+  },
+  {
+   "claim": "Si sale agua, se siguen sacando muestras hasta que no quede rastro.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-28 ('drain further samples until no trace appears'); FAA AC 20-125 ('Continue to drain fuel from the contaminated sump until certain the system is clear of all water')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, cap. 7 Aircraft Systems (Fuel Strainers, Sumps, and Drains; Fuel Contamination)",
+  "FAA AC 20-125, Water in Aviation Fuels (1985) y borrador AC 20-125A",
+  "FAA SAIB CE-10-40R1, contaminación del combustible con agua (2010)",
+  "CASA Airworthiness Bulletin AWB 28-008, Water Contamination of Aviation Fuel",
+  "14 CFR 25.971, Fuel tank sump"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA PHAK, cap. 7 Aircraft Systems (pp. 7-27 a 7-29: sumideros, drenaje, contaminación con agua)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+   },
+   {
+    "title": "FAA AC 20-125 Water in Aviation Fuels (1985)",
+    "url": "https://rosap.ntl.bts.gov/view/dot/70901/dot_70901_DS1.pdf"
+   },
+   {
+    "title": "FAA AC 20-125A (borrador de coordinación) Water in Aviation Fuels",
+    "url": "https://www.faa.gov/aircraft/draft_docs/afs_ac/AC_20-125A_Coord_Copy.pdf"
+   },
+   {
+    "title": "FAA SAIB CE-10-40R1 (copia en EASA)",
+    "url": "https://ad.easa.europa.eu/blob/CE1040R1.pdf/SIB_CE-10-40R1_1"
+   },
+   {
+    "title": "CASA AWB 28-008 Water contamination of aviation fuel (avgas/mogas)",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/water-contamination-aviation-fuel-avgas/mogas"
+   },
+   {
+    "title": "14 CFR 25.971 Fuel tank sump",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.971"
+   },
+   {
+    "title": "CFI Notebook: Aviation fuel systems (el agua, más densa, se va al fondo)",
+    "url": "https://www.cfinotebook.net/notebook/operation-of-aircraft-systems/aviation-fuel"
+   }
+  ]
+ },
+ "id": "ep-20261219-0703",
+ "flags": []
+}
