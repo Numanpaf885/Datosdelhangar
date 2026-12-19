@@ -1,0 +1,485 @@
+{
+ "duration": 21.4,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.28
+  },
+  {
+   "text": "sacan",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.6
+  },
+  {
+   "text": "combustible",
+   "line": 0,
+   "start": 0.6,
+   "end": 1.18
+  },
+  {
+   "text": "del",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.38
+  },
+  {
+   "text": "ala",
+   "line": 0,
+   "start": 1.38,
+   "end": 1.62
+  },
+  {
+   "text": "en",
+   "line": 0,
+   "start": 1.62,
+   "end": 1.7
+  },
+  {
+   "text": "un",
+   "line": 0,
+   "start": 1.7,
+   "end": 1.82
+  },
+  {
+   "text": "vaso?",
+   "line": 0,
+   "start": 1.82,
+   "end": 2.2
+  },
+  {
+   "text": "Debajo,",
+   "line": 1,
+   "start": 2.56,
+   "end": 2.96
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 3.16,
+   "end": 3.3
+  },
+  {
+   "text": "el",
+   "line": 1,
+   "start": 3.3,
+   "end": 3.4
+  },
+  {
+   "text": "punto",
+   "line": 1,
+   "start": 3.4,
+   "end": 3.64
+  },
+  {
+   "text": "más",
+   "line": 1,
+   "start": 3.64,
+   "end": 3.88
+  },
+  {
+   "text": "bajo",
+   "line": 1,
+   "start": 3.88,
+   "end": 4.14
+  },
+  {
+   "text": "del",
+   "line": 1,
+   "start": 4.14,
+   "end": 4.32
+  },
+  {
+   "text": "tanque,",
+   "line": 1,
+   "start": 4.32,
+   "end": 4.76
+  },
+  {
+   "text": "hay",
+   "line": 1,
+   "start": 4.94,
+   "end": 5.08
+  },
+  {
+   "text": "una",
+   "line": 1,
+   "start": 5.08,
+   "end": 5.22
+  },
+  {
+   "text": "válvula.",
+   "line": 1,
+   "start": 5.22,
+   "end": 5.66
+  },
+  {
+   "text": "Se",
+   "line": 2,
+   "start": 5.9,
+   "end": 6.06
+  },
+  {
+   "text": "abre",
+   "line": 2,
+   "start": 6.06,
+   "end": 6.26
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 6.26,
+   "end": 6.38
+  },
+  {
+   "text": "se",
+   "line": 2,
+   "start": 6.38,
+   "end": 6.48
+  },
+  {
+   "text": "recoge",
+   "line": 2,
+   "start": 6.48,
+   "end": 6.92
+  },
+  {
+   "text": "un",
+   "line": 2,
+   "start": 6.92,
+   "end": 7.06
+  },
+  {
+   "text": "poco",
+   "line": 2,
+   "start": 7.06,
+   "end": 7.26
+  },
+  {
+   "text": "en",
+   "line": 2,
+   "start": 7.26,
+   "end": 7.46
+  },
+  {
+   "text": "un",
+   "line": 2,
+   "start": 7.46,
+   "end": 7.56
+  },
+  {
+   "text": "vaso",
+   "line": 2,
+   "start": 7.56,
+   "end": 7.88
+  },
+  {
+   "text": "transparente.",
+   "line": 2,
+   "start": 7.88,
+   "end": 8.58
+  },
+  {
+   "text": "Luego",
+   "line": 3,
+   "start": 8.72,
+   "end": 8.94
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 8.94,
+   "end": 9.16
+  },
+  {
+   "text": "mira",
+   "line": 3,
+   "start": 9.16,
+   "end": 9.34
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 9.34,
+   "end": 9.48
+  },
+  {
+   "text": "vaso,",
+   "line": 3,
+   "start": 9.48,
+   "end": 9.9
+  },
+  {
+   "text": "buscando",
+   "line": 3,
+   "start": 10.08,
+   "end": 10.34
+  },
+  {
+   "text": "algo",
+   "line": 3,
+   "start": 10.34,
+   "end": 10.72
+  },
+  {
+   "text": "que",
+   "line": 3,
+   "start": 10.72,
+   "end": 10.9
+  },
+  {
+   "text": "no",
+   "line": 3,
+   "start": 10.9,
+   "end": 11.04
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 11.04,
+   "end": 11.18
+  },
+  {
+   "text": "mezcla.",
+   "line": 3,
+   "start": 11.18,
+   "end": 11.56
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 11.78,
+   "end": 11.92
+  },
+  {
+   "text": "eso",
+   "line": 4,
+   "start": 11.92,
+   "end": 12.14
+  },
+  {
+   "text": "que",
+   "line": 4,
+   "start": 12.14,
+   "end": 12.3
+  },
+  {
+   "text": "se",
+   "line": 4,
+   "start": 12.3,
+   "end": 12.44
+  },
+  {
+   "text": "busca",
+   "line": 4,
+   "start": 12.44,
+   "end": 12.74
+  },
+  {
+   "text": "puede",
+   "line": 4,
+   "start": 12.74,
+   "end": 12.98
+  },
+  {
+   "text": "apagar",
+   "line": 4,
+   "start": 12.98,
+   "end": 13.36
+  },
+  {
+   "text": "un",
+   "line": 4,
+   "start": 13.36,
+   "end": 13.52
+  },
+  {
+   "text": "motor.",
+   "line": 4,
+   "start": 13.52,
+   "end": 13.78
+  },
+  {
+   "text": "Es",
+   "line": 5,
+   "start": 14.06,
+   "end": 14.24
+  },
+  {
+   "text": "agua:",
+   "line": 5,
+   "start": 14.24,
+   "end": 14.48
+  },
+  {
+   "text": "entra",
+   "line": 5,
+   "start": 14.78,
+   "end": 15.0
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 15.0,
+   "end": 15.2
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 15.2,
+   "end": 15.34
+  },
+  {
+   "text": "humedad,",
+   "line": 5,
+   "start": 15.34,
+   "end": 15.72
+  },
+  {
+   "text": "pesa",
+   "line": 5,
+   "start": 15.84,
+   "end": 16.12
+  },
+  {
+   "text": "más",
+   "line": 5,
+   "start": 16.12,
+   "end": 16.26
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 16.26,
+   "end": 16.42
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 16.42,
+   "end": 16.52
+  },
+  {
+   "text": "va",
+   "line": 5,
+   "start": 16.52,
+   "end": 16.64
+  },
+  {
+   "text": "al",
+   "line": 5,
+   "start": 16.64,
+   "end": 16.76
+  },
+  {
+   "text": "fondo.",
+   "line": 5,
+   "start": 16.76,
+   "end": 17.0
+  },
+  {
+   "text": "Por",
+   "line": 6,
+   "start": 17.32,
+   "end": 17.44
+  },
+  {
+   "text": "eso",
+   "line": 6,
+   "start": 17.44,
+   "end": 17.64
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 17.64,
+   "end": 17.82
+  },
+  {
+   "text": "drena",
+   "line": 6,
+   "start": 17.82,
+   "end": 18.14
+  },
+  {
+   "text": "hasta",
+   "line": 6,
+   "start": 18.14,
+   "end": 18.34
+  },
+  {
+   "text": "que",
+   "line": 6,
+   "start": 18.34,
+   "end": 18.54
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 18.54,
+   "end": 18.64
+  },
+  {
+   "text": "vaso",
+   "line": 6,
+   "start": 18.64,
+   "end": 18.94
+  },
+  {
+   "text": "sale",
+   "line": 6,
+   "start": 18.94,
+   "end": 19.12
+  },
+  {
+   "text": "limpio.",
+   "line": 6,
+   "start": 19.12,
+   "end": 19.62
+  },
+  {
+   "text": "Sigue",
+   "line": 7,
+   "start": 19.82,
+   "end": 20.12
+  },
+  {
+   "text": "para",
+   "line": 7,
+   "start": 20.12,
+   "end": 20.36
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 20.36,
+   "end": 20.48
+  },
+  {
+   "text": "dato",
+   "line": 7,
+   "start": 20.48,
+   "end": 20.66
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 20.66,
+   "end": 20.8
+  },
+  {
+   "text": "mañana.",
+   "line": 7,
+   "start": 20.8,
+   "end": 21.0
+  }
+ ]
+}

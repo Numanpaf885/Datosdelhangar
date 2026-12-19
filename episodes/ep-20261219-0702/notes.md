@@ -1,0 +1,7 @@
+**¿Por qué cuelga esta cinta roja del avión?**
+
+Las cintas rojas que cuelgan de un avión en tierra marcan cosas que hay que quitar antes de volar (suelen llevar escrito, en inglés, «REMOVE BEFORE FLIGHT»). Una de las más importantes va en las tapas de los tubos pitot: unos tubitos junto al morro que reciben el aire con el que se mide la velocidad. En tierra, la tapa impide que entren agua, suciedad o insectos: en el aeropuerto de Brisbane (Australia), unas avispas que anidan en agujeros han llegado a tapar sondas pitot, y allí se recomienda poner las tapas incluso en escalas cortas. Pero la tapa también tiene su riesgo: si se queda puesta, el indicador de velocidad deja de marcar la velocidad real. En julio de 2018, un Airbus A330 despegó de Brisbane con las tres tapas pitot puestas; los pilotos volvieron a aterrizar y no hubo heridos (informe ATSB AO-2018-053).
+
+Simplificado para el video: cada avión tiene sus propias sondas, sus tapas aprobadas y su procedimiento (cuándo se ponen, cuándo se quitan y quién lo comprueba antes de salir); un pitot tapado puede marcar cero o una velocidad falsa según cómo se tape. Manda siempre el manual del avión.
+Fuentes: FAA-H-8083-25 (Pilot's Handbook of Aeronautical Knowledge), cap. 8; FAA AC 91-43; ATSB AO-2018-053 (A330 9M-MTK, Brisbane, 2018); ATSB AO-2013-212 (A330 A6-EYJ, Brisbane, 2013); CASA AWB 02-052 (avispas); House et al., PLOS ONE, 2020.
+

@@ -1,0 +1,527 @@
+{
+ "duration": 24.01,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.12,
+   "end": 0.28
+  },
+  {
+   "text": "cuelga",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.58
+  },
+  {
+   "text": "esta",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.78
+  },
+  {
+   "text": "cinta",
+   "line": 0,
+   "start": 0.78,
+   "end": 1.12
+  },
+  {
+   "text": "roja",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "text": "del",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.54
+  },
+  {
+   "text": "avión?",
+   "line": 0,
+   "start": 1.54,
+   "end": 1.86
+  },
+  {
+   "text": "Va",
+   "line": 1,
+   "start": 2.12,
+   "end": 2.26
+  },
+  {
+   "text": "atada",
+   "line": 1,
+   "start": 2.26,
+   "end": 2.58
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 2.58,
+   "end": 2.68
+  },
+  {
+   "text": "una",
+   "line": 1,
+   "start": 2.68,
+   "end": 2.76
+  },
+  {
+   "text": "tapa,",
+   "line": 1,
+   "start": 2.76,
+   "end": 3.1
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 3.34,
+   "end": 3.46
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 3.46,
+   "end": 3.58
+  },
+  {
+   "text": "tubito",
+   "line": 1,
+   "start": 3.58,
+   "end": 3.92
+  },
+  {
+   "text": "junto",
+   "line": 1,
+   "start": 3.92,
+   "end": 4.12
+  },
+  {
+   "text": "al",
+   "line": 1,
+   "start": 4.12,
+   "end": 4.32
+  },
+  {
+   "text": "morro.",
+   "line": 1,
+   "start": 4.32,
+   "end": 4.68
+  },
+  {
+   "text": "Es",
+   "line": 2,
+   "start": 4.84,
+   "end": 4.98
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 4.98,
+   "end": 5.12
+  },
+  {
+   "text": "tubo",
+   "line": 2,
+   "start": 5.12,
+   "end": 5.38
+  },
+  {
+   "text": "pitot:",
+   "line": 2,
+   "start": 5.38,
+   "end": 5.7
+  },
+  {
+   "text": "con",
+   "line": 2,
+   "start": 5.84,
+   "end": 5.98
+  },
+  {
+   "text": "su",
+   "line": 2,
+   "start": 5.98,
+   "end": 6.16
+  },
+  {
+   "text": "aire",
+   "line": 2,
+   "start": 6.16,
+   "end": 6.3
+  },
+  {
+   "text": "se",
+   "line": 2,
+   "start": 6.3,
+   "end": 6.48
+  },
+  {
+   "text": "mide",
+   "line": 2,
+   "start": 6.48,
+   "end": 6.66
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 6.66,
+   "end": 6.78
+  },
+  {
+   "text": "velocidad.",
+   "line": 2,
+   "start": 6.78,
+   "end": 7.1
+  },
+  {
+   "text": "La",
+   "line": 3,
+   "start": 7.44,
+   "end": 7.58
+  },
+  {
+   "text": "tapa",
+   "line": 3,
+   "start": 7.58,
+   "end": 7.8
+  },
+  {
+   "text": "lo",
+   "line": 3,
+   "start": 7.8,
+   "end": 7.92
+  },
+  {
+   "text": "protege:",
+   "line": 3,
+   "start": 7.92,
+   "end": 8.4
+  },
+  {
+   "text": "en",
+   "line": 3,
+   "start": 8.6,
+   "end": 8.76
+  },
+  {
+   "text": "tierra,",
+   "line": 3,
+   "start": 8.76,
+   "end": 9.06
+  },
+  {
+   "text": "una",
+   "line": 3,
+   "start": 9.38,
+   "end": 9.56
+  },
+  {
+   "text": "avispa",
+   "line": 3,
+   "start": 9.56,
+   "end": 9.94
+  },
+  {
+   "text": "podría",
+   "line": 3,
+   "start": 9.94,
+   "end": 10.26
+  },
+  {
+   "text": "anidar",
+   "line": 3,
+   "start": 10.26,
+   "end": 10.56
+  },
+  {
+   "text": "dentro.",
+   "line": 3,
+   "start": 10.56,
+   "end": 10.86
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 11.18,
+   "end": 11.32
+  },
+  {
+   "text": "la",
+   "line": 4,
+   "start": 11.32,
+   "end": 11.48
+  },
+  {
+   "text": "tapa",
+   "line": 4,
+   "start": 11.48,
+   "end": 11.72
+  },
+  {
+   "text": "tiene",
+   "line": 4,
+   "start": 11.72,
+   "end": 11.96
+  },
+  {
+   "text": "su",
+   "line": 4,
+   "start": 11.96,
+   "end": 12.16
+  },
+  {
+   "text": "propia",
+   "line": 4,
+   "start": 12.16,
+   "end": 12.44
+  },
+  {
+   "text": "trampa.",
+   "line": 4,
+   "start": 12.44,
+   "end": 12.8
+  },
+  {
+   "text": "Si",
+   "line": 5,
+   "start": 13.1,
+   "end": 13.24
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 13.24,
+   "end": 13.38
+  },
+  {
+   "text": "olvida",
+   "line": 5,
+   "start": 13.38,
+   "end": 13.66
+  },
+  {
+   "text": "puesta,",
+   "line": 5,
+   "start": 13.66,
+   "end": 14.06
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 14.32,
+   "end": 14.48
+  },
+  {
+   "text": "avión",
+   "line": 5,
+   "start": 14.48,
+   "end": 14.72
+  },
+  {
+   "text": "despega",
+   "line": 5,
+   "start": 14.72,
+   "end": 15.2
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 15.2,
+   "end": 15.38
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 15.38,
+   "end": 15.5
+  },
+  {
+   "text": "tubo",
+   "line": 5,
+   "start": 15.5,
+   "end": 15.78
+  },
+  {
+   "text": "tapado.",
+   "line": 5,
+   "start": 15.78,
+   "end": 16.1
+  },
+  {
+   "text": "Y",
+   "line": 6,
+   "start": 16.36,
+   "end": 16.46
+  },
+  {
+   "text": "con",
+   "line": 6,
+   "start": 16.46,
+   "end": 16.62
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 16.62,
+   "end": 16.72
+  },
+  {
+   "text": "pitot",
+   "line": 6,
+   "start": 16.72,
+   "end": 17.04
+  },
+  {
+   "text": "tapado,",
+   "line": 6,
+   "start": 17.04,
+   "end": 17.46
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 17.7,
+   "end": 17.8
+  },
+  {
+   "text": "indicador",
+   "line": 6,
+   "start": 17.8,
+   "end": 18.28
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 18.28,
+   "end": 18.4
+  },
+  {
+   "text": "velocidad",
+   "line": 6,
+   "start": 18.4,
+   "end": 18.66
+  },
+  {
+   "text": "miente.",
+   "line": 6,
+   "start": 18.66,
+   "end": 19.24
+  },
+  {
+   "text": "Por",
+   "line": 7,
+   "start": 19.5,
+   "end": 19.64
+  },
+  {
+   "text": "eso",
+   "line": 7,
+   "start": 19.64,
+   "end": 19.84
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 19.84,
+   "end": 20.0
+  },
+  {
+   "text": "cinta",
+   "line": 7,
+   "start": 20.0,
+   "end": 20.3
+  },
+  {
+   "text": "roja:",
+   "line": 7,
+   "start": 20.3,
+   "end": 20.76
+  },
+  {
+   "text": "que",
+   "line": 7,
+   "start": 20.96,
+   "end": 21.02
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 21.02,
+   "end": 21.16
+  },
+  {
+   "text": "vea",
+   "line": 7,
+   "start": 21.16,
+   "end": 21.42
+  },
+  {
+   "text": "y",
+   "line": 7,
+   "start": 21.42,
+   "end": 21.48
+  },
+  {
+   "text": "nadie",
+   "line": 7,
+   "start": 21.48,
+   "end": 21.66
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 21.66,
+   "end": 21.84
+  },
+  {
+   "text": "olvide.",
+   "line": 7,
+   "start": 21.84,
+   "end": 22.2
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 22.4,
+   "end": 22.72
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 22.72,
+   "end": 22.96
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 22.96,
+   "end": 23.08
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 23.08,
+   "end": 23.26
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 23.26,
+   "end": 23.4
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 23.4,
+   "end": 23.6
+  }
+ ]
+}
