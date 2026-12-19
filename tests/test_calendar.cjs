@@ -199,7 +199,7 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   // --- page: buttons per status, confirmations, preview ---
   d = cal.buildCalendar({ episodes, channels, now: T('2026-12-19T10:00:00Z') });
   const live = page.renderCalendar(d, { nonce: 'n', csrf, preview: false });
-  const rowOf = (h, id) => h.split('<tr>').find(x => x.includes(id)) || '';
+  const rowOf = (h, id) => h.split('<tr ').find(x => x.includes(id)) || '';
   const buttons = h => [...h.matchAll(/name="action" value="(\w+)"/g)].map(m => m[1]);
   assert.deepEqual(buttons(rowOf(live, 'ep-20261219-0703')), ['approve', 'skip', 'resend', 'publish']);
   assert.deepEqual(buttons(rowOf(live, 'ep-20261218-0706')), ['skip', 'publish']);
@@ -244,6 +244,22 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   assert.deepEqual(sent.pop()[1], { event_type: 'publish', client_payload: { episode: 'ep-20261218-0706', via: 'web' } });
   const after = await (await api.GET(new Request(`${U}?done=publish:ep-20261218-0706`, { headers: { cookie } }))).text();
   assert.ok(after.includes('Publish now sent: the upload starts in about a minute for #'));
+  // the page refreshes itself until the video shows one of these statuses, then says it's done
+  assert.ok(after.includes('data-ep="ep-20261218-0706" data-want="published partial failed" data-done-text="Done: #'));
+  assert.ok(after.includes('id="reload"') && after.includes('id="content"'));
+  // ↻ Reload / auto-refresh: only the content part, logged in only, and the page may fetch it (CSP)
+  const partRes = await api.GET(new Request(`${U}?part=content&fresh=1`, { headers: { cookie } }));
+  const part = await partRes.text();
+  assert.equal(partRes.status, 200);
+  assert.ok(part.startsWith('<div id="content" data-now="') && !part.includes('<html'));
+  assert.ok(part.includes('data-id="ep-20261219-0703" data-status="pending"'));
+  assert.ok(part.includes(`name="csrf" value="${form}"`), 'buttons keep working after a refresh');
+  assert.match(partRes.headers.get('content-security-policy'), /connect-src 'self'/);
+  const outRes = await api.GET(new Request(`${U}?part=content`));
+  assert.equal(outRes.status, 401);
+  // resend changes no status: the notice just says it was sent
+  const rs = await (await api.GET(new Request(`${U}?done=resend:ep-20261219-0703`, { headers: { cookie } }))).text();
+  assert.ok(rs.includes('<div class="notice">Resend sent'), 'plain notice, no waiting for a status');
   // refused: wrong form check, not allowed for that status, already published, no login, preview
   res = await post({ csrf: '0'.repeat(64), action: 'approve', episode: 'ep-20261219-0703' }, cookie);
   assert.equal(res.headers.get('location'), '/api/calendar?failed=csrf');
