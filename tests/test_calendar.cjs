@@ -203,7 +203,7 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   const buttons = h => [...h.matchAll(/name="action" value="(\w+)"/g)].map(m => m[1]);
   assert.deepEqual(buttons(rowOf(live, 'ep-20261219-0703')), ['approve', 'skip', 'resend', 'publish']);
   assert.deepEqual(buttons(rowOf(live, 'ep-20261218-0706')), ['skip', 'publish']);
-  assert.ok(rowOf(live, 'ep-20261219-0703').includes('data-confirm="Publish #6 «Cuatro» on YouTube and Instagram right now? This also approves it.'));
+  assert.ok(rowOf(live, 'ep-20261219-0703').includes('data-confirm="Publish #6 «Cuatro» on YouTube and Instagram right now? This also approves it. The 4-hour gap between Datos del Hangar videos doesn&#39;t apply to it (the other channel never counts).'));
   assert.ok(live.includes(`name="csrf" value="${csrf}"`));
   const prev = page.renderCalendar(d, { nonce: 'n', csrf, preview: true });
   assert.deepEqual(buttons(prev), ['resend'], 'preview: only the pending video\'s resend button');

@@ -23,7 +23,7 @@ import traceback
 from . import config
 
 EP = config.EPISODES
-MIN_GAP_HOURS = 4  # Shorts published minutes apart starve each other in the feed
+MIN_GAP_HOURS = 4  # per channel: two Shorts of the same channel minutes apart starve each other in the feed
 
 
 def log(*a):
@@ -452,8 +452,9 @@ def too_soon(skip=None, now_utc=None, channel=None):
     if age < dt.timedelta(hours=MIN_GAP_HOURS):
         secs = int(age.total_seconds())
         h, mins = secs // 3600, (secs % 3600) // 60
-        return (f"⏳ Demasiado pronto: el último video salió hace {h} h {mins} min. "
-                f"Mínimo {MIN_GAP_HOURS} h entre videos; sale en el próximo horario.")
+        return (f"⏳ Demasiado pronto: el último video de este canal salió hace {h} h {mins} min. "
+                f"Mínimo {MIN_GAP_HOURS} h entre videos del mismo canal (el otro idioma no cuenta); "
+                "sale en el próximo horario.")
     return None
 
 

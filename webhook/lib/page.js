@@ -42,7 +42,8 @@ const LABELS = { approve: "✅ Approve", skip: "❌ Skip", resend: "📨 Resend 
 const CONFIRM = {
   skip: r => `Skip #${r.number} «${r.title}»? It won't be published.`,
   publish: r => `Publish #${r.number} «${r.title}» on YouTube and Instagram right now?` +
-    (r.status !== "approved" ? " This also approves it." : "") + " The 4-hour gap doesn't apply to it.",
+    (r.status !== "approved" ? " This also approves it." : "") +
+    ` The 4-hour gap between ${r.channelLabel.replace(/^\S+\s/, "")} videos doesn't apply to it (the other channel never counts).`,
 };
 /** One small form per button: POST to the calendar with the hidden form check (csrf), the action and the episode. */
 function actionsCell(r, o) {
@@ -104,7 +105,8 @@ function channelSummary(data) {
     const waiting = data.upcoming.filter(r => r.channel === c.id && r.status === "pending").length;
     return `<div class="chan"><span class="chan-name">${esc(c.label)}</span>
 <span>${c.enabled ? `Next upload: ${next ? time(next.planned, { rel: true }) : "<span class=\"muted\">nothing approved</span>"}` : `<span class="muted">Paused</span>`}</span>
-<span class="muted">${queued.length} approved · ${waiting} waiting for you · slots ${esc(c.slots.join(", ") || "none")} UTC</span></div>`;
+<span class="muted">${queued.length} approved · ${waiting} waiting for you · slots ${esc(c.slots.join(", ") || "none")} UTC</span>
+<span class="muted">At least 4 h between this channel's videos; the other channel doesn't count.</span></div>`;
   }).join("\n");
 }
 
