@@ -183,7 +183,7 @@ export function renderError(message, { nonce, path = "/api/calendar" } = {}) {
 <div class="meta"><a href="${esc(path)}?logout=1">Log out</a></div></header><div class="banner">${esc(message)}</div></main>`, nonce);
 }
 
-export function renderLogin({ error = null, configured = true, path = "/api/calendar" } = {}) {
+export function renderLogin({ error = null, configured = true, problem = "missing", path = "/api/calendar" } = {}) {
   const LOGIN_CSS = `.login{max-width:360px;margin:12vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
 .login h1{margin-bottom:6px}.login p{color:var(--muted);margin:0 0 18px}
 .login label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
@@ -193,7 +193,8 @@ export function renderLogin({ error = null, configured = true, path = "/api/cale
 .login .banner{margin:0 0 14px}`;
   const body = `<style>${LOGIN_CSS}</style><main><div class="login">
 <h1>Upload <span>calendar</span></h1><p>Datos del Hangar · Hangar Ke Raaz</p>
-${!configured ? `<div class="banner">Not set up yet: add CALENDAR_PASSWORD_HASH in Vercel → Project → Settings → Environment Variables, then redeploy.</div>`
+${!configured ? `<div class="banner">${problem && problem !== "missing" ? esc(problem) + " Make a new one with webhook/tools/hash-password.mjs and paste it in the Value box."
+      : "Not set up yet: this deployment can't see CALENDAR_PASSWORD_HASH. In Vercel → Project → Settings → Environment Variables, paste the hash in its <b>Value</b> box (not the comment), tick <b>Production</b> and <b>Preview</b>, save, then redeploy this deployment."}</div>`
     : `${error ? `<div class="banner">${esc(error)}</div>` : ""}<form method="post" action="${esc(path)}">
 <label for="pw">Password</label><input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>
 <button type="submit">Open calendar</button></form>`}

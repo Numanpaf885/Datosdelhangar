@@ -8,7 +8,7 @@
 import crypto from "node:crypto";
 import { buildCalendar } from "../lib/calendar.js";
 import { loadRepo } from "../lib/repo.js";
-import { readCookie, sessionToken, validSession, validStoredHash, verifyPassword, SESSION_DAYS } from "../lib/auth.js";
+import { hashProblem, readCookie, sessionToken, validSession, verifyPassword, SESSION_DAYS } from "../lib/auth.js";
 import { renderCalendar, renderError, renderLogin } from "../lib/page.js";
 
 const PATH = "/api/calendar";
@@ -45,7 +45,8 @@ async function data() {
 
 export async function GET(request) {
   const stored = process.env.CALENDAR_PASSWORD_HASH;
-  if (!validStoredHash(stored)) return html(renderLogin({ configured: false, path: PATH }), { status: 503 });
+  const problem = hashProblem(stored);
+  if (problem) return html(renderLogin({ configured: false, problem, path: PATH }), { status: 503 });
   const url = new URL(request.url);
   if (url.searchParams.has("logout")) {
     return new Response(null, { status: 303, headers: { Location: PATH, "Set-Cookie": cookie("", 0), "Cache-Control": "no-store" } });
@@ -66,7 +67,8 @@ export async function GET(request) {
 
 export async function POST(request) {
   const stored = process.env.CALENDAR_PASSWORD_HASH;
-  if (!validStoredHash(stored)) return html(renderLogin({ configured: false, path: PATH }), { status: 503 });
+  const problem = hashProblem(stored);
+  if (problem) return html(renderLogin({ configured: false, problem, path: PATH }), { status: 503 });
   let password = "";
   try { password = new URLSearchParams(await request.text()).get("password") || ""; } catch { /* empty */ }
   if (password.length > 0 && password.length <= 512 && await verifyPassword(password, stored)) {

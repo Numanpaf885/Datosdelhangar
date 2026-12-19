@@ -15,11 +15,22 @@ export async function hashPassword(password, salt = crypto.randomBytes(16)) {
   return `scrypt$${salt.toString("hex")}$${key.toString("hex")}`;
 }
 
+/** The env value as pasted: spaces, line breaks, quotes and a leading "CALENDAR_PASSWORD_HASH=" are ignored. */
+export function normalizeStored(stored) {
+  return String(stored ?? "").replace(/\s+/g, "").replace(/^CALENDAR_PASSWORD_HASH=/i, "").replace(/^["']+|["']+$/g, "").toLowerCase();
+}
 function parseStored(stored) {
-  const m = /^scrypt\$([0-9a-f]{16,})\$([0-9a-f]{64})$/.exec(String(stored || "").trim());
+  const m = /^scrypt\$([0-9a-f]{16,})\$([0-9a-f]{64})$/.exec(normalizeStored(stored));
   return m ? { salt: Buffer.from(m[1], "hex"), key: Buffer.from(m[2], "hex") } : null;
 }
 export const validStoredHash = stored => parseStored(stored) !== null;
+/** null when the hash is usable, "missing" when this deployment has no value, else what is wrong (never the value). */
+export function hashProblem(stored) {
+  const s = normalizeStored(stored);
+  if (!s) return "missing";
+  if (parseStored(s)) return null;
+  return `CALENDAR_PASSWORD_HASH is set, but it isn't a valid hash: it should be one line starting with scrypt$ (104 characters); this one has ${s.length} characters${s.startsWith("scrypt$") ? "" : " and doesn't start with scrypt$"}.`;
+}
 
 export async function verifyPassword(password, stored) {
   const s = parseStored(stored);
@@ -29,7 +40,7 @@ export async function verifyPassword(password, stored) {
 }
 
 function sign(stored, exp) {
-  const key = crypto.createHash("sha256").update("calendar-session|" + String(stored).trim()).digest();
+  const key = crypto.createHash("sha256").update("calendar-session|" + normalizeStored(stored)).digest();
   return crypto.createHmac("sha256", key).update("calendar|" + exp).digest("hex");
 }
 export function sessionToken(stored, now = Date.now(), days = SESSION_DAYS) {

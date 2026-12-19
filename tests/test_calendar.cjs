@@ -124,6 +124,16 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   assert.equal(auth.validSession(tok.replace(/.$/, c => (c === '0' ? '1' : '0')), stored, now), false, 'tampered');
   assert.equal(auth.validSession(tok, await auth.hashPassword('another one'), now), false, 'new password logs out');
   assert.equal(auth.readCookie('a=1; cal_session=abc.def; b=2', 'cal_session'), 'abc.def');
+  // pasted with quotes, spaces, a line break or "NAME=" in front still works, and signs the same sessions
+  const messy = `CALENDAR_PASSWORD_HASH="${stored.slice(0, 50)}\n ${stored.slice(50)}" `;
+  assert.equal(auth.hashProblem(messy), null);
+  assert.equal(await auth.verifyPassword('correct horse battery', messy), true);
+  assert.equal(auth.validSession(tok, messy, now + 1000), true);
+  assert.equal(auth.hashProblem(''), 'missing');
+  assert.equal(auth.hashProblem(undefined), 'missing');
+  assert.match(auth.hashProblem('hunter2'), /has 7 characters and doesn't start with scrypt\$/);
+  assert.ok(!auth.hashProblem('hunter2').includes('hunter2'), 'never shows the value');
+  assert.match(page.renderLogin({ configured: false }), /Value<\/b> box \(not the comment\)/);
 
   // --- GitHub loader with a fake fetch ---
   const files = {
