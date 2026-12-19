@@ -1,6 +1,6 @@
 {
  "id": "ep-20261210-1009",
- "status": "approved",
+ "status": "skipped",
  "created": "2026-12-10T10:09:53Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t010",
@@ -15,5 +15,7 @@
  "rendered": "2026-12-10T10:20:21Z",
  "notified": "2026-12-10T10:20:30Z",
  "approved_at": "2026-12-19T12:20:44Z",
- "approved_via": "web"
+ "approved_via": "web",
+ "skipped_at": "2026-12-19T12:26:12Z",
+ "skipped_via": "web"
 }
