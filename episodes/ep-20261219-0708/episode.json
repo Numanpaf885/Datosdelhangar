@@ -1,0 +1,257 @@
+{
+ "style": "b5",
+ "channel": "ur",
+ "source_episode": "ep-20261219-0703",
+ "format": "asi_se_hace",
+ "topic": "Fuel se paani kaise nikaala jaata hai",
+ "title": "Wing se fuel glass mein kyun nikaalte hain?",
+ "lines": [
+  {
+   "src": "¿Por qué sacan combustible del ala en un vaso?",
+   "text": "Wing se fuel glass mein kyun nikaalte hain?",
+   "say": "विंग से फ़्यूल ग्लास में क्यों निकालते हैं?",
+   "map": [
+    5,
+    5,
+    6,
+    2,
+    1,
+    0,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "src": "Debajo, en el punto más bajo del tanque, hay una válvula.",
+   "text": "Neeche, tank ke sabse nichle hisse mein, ek valve hota hai.",
+   "say": "नीचे, टैंक के सबसे निचले हिस्से में, एक वाल्व होता है।",
+   "map": [
+    0,
+    6,
+    3,
+    4,
+    3,
+    5,
+    2,
+    1,
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Se abre y se recoge un poco en un vaso transparente.",
+   "text": "Ise khol kar thoda sa fuel transparent glass mein lete hain.",
+   "say": "इसे खोल कर थोड़ा सा फ़्यूल ट्रांसपेरेंट ग्लास में लेते हैं।",
+   "map": [
+    0,
+    1,
+    2,
+    9,
+    9,
+    3,
+    3,
+    8,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Luego se mira el vaso, buscando algo que no se mezcla.",
+   "text": "Phir glass dekhte hain, aisi cheez dhoondte jo fuel mein nahi milti.",
+   "say": "फिर ग्लास देखते हैं, ऐसी चीज़ ढूंढते जो फ़्यूल में नहीं मिलती।",
+   "map": [
+    0,
+    2,
+    2,
+    1,
+    1,
+    6,
+    5,
+    7,
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "src": "Pero eso que se busca puede apagar un motor.",
+   "text": "Lekin yeh cheez engine ko band kar sakti hai.",
+   "say": "लेकिन ये चीज़ इंजन को बंद कर सकती है।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Es agua: entra con la humedad, pesa más y se va al fondo.",
+   "text": "Yeh paani hai: nami se aata hai, bhaari hai, neeche baith jaata hai.",
+   "say": "ये पानी है: नमी से आता है, भारी है, नीचे बैठ जाता है।",
+   "map": [
+    0,
+    1,
+    3,
+    4,
+    4,
+    5,
+    7,
+    7,
+    8,
+    9,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "src": "Por eso se drena hasta que el vaso sale limpio.",
+   "text": "Isi liye fuel nikaalte rehte hain, jab tak glass saaf na nikle.",
+   "say": "इसी लिए फ़्यूल निकालते रहते हैं, जब तक ग्लास साफ़ ना निकले।",
+   "map": [
+    0,
+    1,
+    3,
+    3,
+    6,
+    7,
+    8,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿POR QUÉ": "KYUN",
+  "UN VASO?": "GLASS MEIN?",
+  "EL PUNTO": "SABSE",
+  "MÁS BAJO": "NEECHE",
+  "SE": "AB",
+  "RECOGE": "BHARO",
+  "MIRA": "DEKHO",
+  "OJO": "DHYAN",
+  "¡ES": "YEH",
+  "AGUA!": "PAANI!",
+  "SE VA AL": "NEECHE",
+  "FONDO": "BAITHTA",
+  "HASTA": "JAB TAK",
+  "LIMPIO": "SAAF",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "APAGADO": "BAND",
+  "AGUA": "PAANI"
+ },
+ "loop": {
+  "open": "wing se fuel glass mein kyun nikaalte hain",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Wing se fuel glass mein kyun nikaalte hain? ✈️",
+  "description": "Fuel tank mein ek sump hota hai: sabse neeche ka hissa, jis ke neeche drain valve hoti hai. Ise khol kar thoda sa fuel transparent glass mein liya jaata hai aur dekha jaata hai. Sabse zyada paani dhoonda jaata hai: yeh fuel mein nahi milta, bhaari hota hai aur neeche jama hota hai, jahan glass ki tah mein ek boond ya layer jaisa dikhta hai. Yeh tank ke andar hawa ki nami se, baarish mein theek se band na hone wale cap se, ya kharab fuel ke saath aa sakta hai. Engine tak pahunche to power kam ho sakti hai ya engine band ho sakta hai, aur thand mein jam kar lines rok sakta hai. Is liye tab tak drain karte hain jab tak sample saaf na nikle.\n\nVideo ke liye simple kiya gaya: chhote jahazon mein aksar pilot udne se pehle ki inspection mein yeh karta hai (din ki pehli flight se pehle aur refuel ke baad); har jahaz mein kab, kahan aur kaise drain karna hai, yeh manufacturer ka manual aur maintenance program batata hai. Hamesha manual follow hota hai.\nSources: FAA-H-8083-25 (Pilot's Handbook of Aeronautical Knowledge), ch. 7, «Fuel Strainers, Sumps, and Drains» aur «Fuel Contamination»; FAA AC 20-125, «Water in Aviation Fuels»; FAA SAIB CE-10-40R1; CASA AWB 28-008; 14 CFR 25.971 (fuel tank sump aur drain).",
+  "instagram": "Wing se fuel glass mein kyun nikaalte hain? ✈️\n\n🔧 Tank ke sabse neeche wale hisse mein ek valve hoti hai\n🥤 Ise khol kar thoda fuel transparent glass mein lete hain\n👀 Phir aisi cheez dhoondte hain jo fuel mein nahi milti\n⚠️ Yeh cheez engine band kar sakti hai\n💧 Aur tab tak nikaalte hain jab tak saaf na nikle\n\nSochiye, kya dhoondte hain? 👇\n\nVideo ke liye simple kiya gaya: kab aur kaise drain karna hai, har jahaz ka manual batata hai.\nSources: FAA PHAK ch. 7, FAA AC 20-125, CASA AWB 28-008.\n\n#aviation #airplane #facts #fuel #hindi",
+  "tiktok": "Wing se fuel glass mein kyun nikaalte hain? 🥤✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#fuel",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Cada tanque tiene un sumidero en su punto bajo con un drenaje accesible que permite vaciarlo en tierra (en aviones de transporte es un requisito de certificación).",
+   "source": "14 CFR 25.971 (a)–(c); FAA-H-8083-25 (PHAK), cap. 7, p. 7-27 ('A sump is a low point in a fuel system and/or fuel tank')"
+  },
+  {
+   "claim": "Se drena una muestra de combustible de los sumideros a un recipiente transparente y se mira si hay agua o suciedad.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, pp. 7-27 y 7-28; FAA AC 20-125 ('drained into a transparent container'); CASA AWB 28-008"
+  },
+  {
+   "claim": "El agua no se mezcla con el combustible: se ve una separación entre los dos líquidos, o una gota en el fondo del vaso.",
+   "source": "CASA AWB 28-008 ('a visible surface of demarcation between the two fluids'); FAA SAIB CE-10-40R1 (agua como 'a blob, pea, or BB-shaped translucent mass found at the bottom of the sampler cup')"
+  },
+  {
+   "claim": "El agua en el combustible puede hacer que el motor pierda potencia o se pare.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-27 ('it can flow into the carburetor and stop the engine'); FAA AC 20-125A (borrador), 13.2 ('lose power or stop operating'); CASA AWB 28-008 ('loss of power, rough running and engine failure')"
+  },
+  {
+   "claim": "El agua entra, entre otras vías, por condensación de la humedad del aire dentro del tanque; también por tapones que cierran mal con lluvia o con combustible contaminado.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-28 (llenar los tanques 'to prevent moisture condensation within the tank'); FAA AC 20-125A (borrador), 7.2; CASA AWB 28-008"
+  },
+  {
+   "claim": "El agua y los contaminantes pesan más que el combustible y se depositan en el sumidero, el punto más bajo.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-27 ('Since these contaminants are heavier than aviation fuel, they settle in a sump'); FAA AC 20-125 ('Aircraft fuel tanks are constructed with sumps to trap water')"
+  },
+  {
+   "claim": "Si sale agua, se siguen sacando muestras hasta que no quede rastro.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 7, p. 7-28 ('drain further samples until no trace appears'); FAA AC 20-125 ('Continue to drain fuel from the contaminated sump until certain the system is clear of all water')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, cap. 7 Aircraft Systems (Fuel Strainers, Sumps, and Drains; Fuel Contamination)",
+  "FAA AC 20-125, Water in Aviation Fuels (1985) y borrador AC 20-125A",
+  "FAA SAIB CE-10-40R1, contaminación del combustible con agua (2010)",
+  "CASA Airworthiness Bulletin AWB 28-008, Water Contamination of Aviation Fuel",
+  "14 CFR 25.971, Fuel tank sump"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA PHAK, cap. 7 Aircraft Systems (pp. 7-27 a 7-29: sumideros, drenaje, contaminación con agua)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+   },
+   {
+    "title": "FAA AC 20-125 Water in Aviation Fuels (1985)",
+    "url": "https://rosap.ntl.bts.gov/view/dot/70901/dot_70901_DS1.pdf"
+   },
+   {
+    "title": "FAA AC 20-125A (borrador de coordinación) Water in Aviation Fuels",
+    "url": "https://www.faa.gov/aircraft/draft_docs/afs_ac/AC_20-125A_Coord_Copy.pdf"
+   },
+   {
+    "title": "FAA SAIB CE-10-40R1 (copia en EASA)",
+    "url": "https://ad.easa.europa.eu/blob/CE1040R1.pdf/SIB_CE-10-40R1_1"
+   },
+   {
+    "title": "CASA AWB 28-008 Water contamination of aviation fuel (avgas/mogas)",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/water-contamination-aviation-fuel-avgas/mogas"
+   },
+   {
+    "title": "14 CFR 25.971 Fuel tank sump",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.971"
+   },
+   {
+    "title": "CFI Notebook: Aviation fuel systems (el agua, más densa, se va al fondo)",
+    "url": "https://www.cfinotebook.net/notebook/operation-of-aircraft-systems/aviation-fuel"
+   }
+  ]
+ },
+ "id": "ep-20261219-0708",
+ "flags": []
+}

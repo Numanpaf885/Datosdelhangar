@@ -1,0 +1,297 @@
+{
+ "style": "b5",
+ "channel": "ur",
+ "source_episode": "ep-20261219-0702",
+ "format": "pieza_pequena",
+ "topic": "Pitot tube ke cover aur unka laal ribbon",
+ "title": "Jahaz se yeh laal ribbon kyun latakta hai?",
+ "lines": [
+  {
+   "src": "¿Por qué cuelga esta cinta roja del avión?",
+   "text": "Jahaz se yeh laal ribbon kyun latakta hai?",
+   "say": "जहाज़ से ये लाल रिबन क्यों लटकता है?",
+   "map": [
+    5,
+    5,
+    6,
+    2,
+    3,
+    4,
+    1,
+    0
+   ]
+  },
+  {
+   "src": "Va atada a una tapa, en un tubito junto al morro.",
+   "text": "Yeh cover se bandha hai, nose ke paas chhoti tube par.",
+   "say": "ये कवर से बंधा है, नोज़ के पास छोटी ट्यूब पर।",
+   "map": [
+    3,
+    3,
+    2,
+    1,
+    1,
+    10,
+    8,
+    9,
+    7,
+    6,
+    5
+   ]
+  },
+  {
+   "src": "Es el tubo pitot: con su aire se mide la velocidad.",
+   "text": "Yeh pitot tube hai: is ki hawa se speed naapte hain.",
+   "say": "ये पिटो ट्यूब है: इस की हवा से स्पीड नापते हैं।",
+   "map": [
+    3,
+    2,
+    2,
+    1,
+    7,
+    4,
+    6,
+    8,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "La tapa lo protege: en tierra, una avispa podría anidar dentro.",
+   "text": "Cover ise bachata hai: zameen par, bhid andar ghonsla bana sakti hai.",
+   "say": "कवर इसे बचाता है: ज़मीन पर, भिड़ अंदर घोंसला बना सकती है।",
+   "map": [
+    0,
+    0,
+    1,
+    2,
+    5,
+    4,
+    6,
+    6,
+    10,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Pero la tapa tiene su propia trampa.",
+   "text": "Lekin cover ka bhi apna khatra hai.",
+   "say": "लेकिन कवर का भी अपना ख़तरा है।",
+   "map": [
+    0,
+    1,
+    1,
+    6,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "Si se olvida puesta, el avión despega con el tubo tapado.",
+   "text": "Bhool se lagi rahe, to jahaz udta hai, tube band rehti hai.",
+   "say": "भूल से लगी रहे, तो जहाज़ उड़ता है, ट्यूब बंद रहती है।",
+   "map": [
+    0,
+    0,
+    0,
+    2,
+    5,
+    5,
+    6,
+    8,
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Y con el pitot tapado, el indicador de velocidad miente.",
+   "text": "Aur pitot band ho, to speed indicator jhooth bolta hai.",
+   "say": "और पिटो बंद हो, तो स्पीड इंडिकेटर झूठ बोलता है।",
+   "map": [
+    0,
+    1,
+    1,
+    1,
+    2,
+    5,
+    6,
+    5,
+    5,
+    7
+   ]
+  },
+  {
+   "src": "Por eso la cinta roja: que se vea y nadie la olvide.",
+   "text": "Isi liye laal ribbon: taake dikhe aur koi na bhoole.",
+   "say": "इसी लिए लाल रिबन: ताकि दिखे और कोई ना भूले।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿CINTA": "LAAL",
+  "ROJA?": "RIBBON?",
+  "UNA": "EK",
+  "TAPA": "COVER",
+  "TUBO": "PITOT",
+  "PITOT": "TUBE",
+  "LO": "YEH",
+  "PROTEGE": "BACHATA",
+  "NIDOS DE": "BHID KA",
+  "AVISPA": "GHONSLA",
+  "LA": "LEKIN",
+  "TRAMPA": "KHATRA",
+  "¿Y SI SE": "AGAR",
+  "OLVIDA?": "BHOOL GAYE?",
+  "¿Y LA": "AUR",
+  "VELOCIDAD?": "SPEED?",
+  "VELOCIDAD": "SPEED",
+  "FALSA": "JHOOTHI",
+  "QUE": "TAAKE",
+  "SE VEA": "DIKHE",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "MIENTE": "JHOOTH"
+ },
+ "loop": {
+  "open": "jahaz se laal ribbon kyun latakta hai",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "Jahaz se yeh laal ribbon kyun latakta hai? ✈️",
+  "description": "Zameen par khade jahaz se latakte laal ribbon un cheezon ki nishani hain jo udne se pehle hatani hoti hain (in par aksar English mein «REMOVE BEFORE FLIGHT» likha hota hai). Sabse zaroori mein se ek pitot tube ke cover par hota hai: nose ke paas chhoti tubes, jin ki hawa se speed naapi jaati hai. Zameen par cover paani, gandagi aur keedon ko andar jaane se rokta hai: Brisbane (Australia) airport par chhedon mein ghonsla banane wali bhid ne pitot probe band kiye hain, aur wahan chhote stop par bhi cover lagane ki salah di jaati hai. Lekin cover ka apna khatra hai: agar laga reh jaye to speed indicator asli speed nahi dikhata. July 2018 mein ek Airbus A330 Brisbane se teeno pitot cover lage hue ud gaya; pilot wapas utre aur koi zakhmi nahi hua (ATSB report AO-2018-053).\n\nVideo ke liye simple kiya gaya: har jahaz ke apne probe, approved cover aur procedure hote hain (kab lagana, kab hatana, aur udne se pehle kaun check karta hai); band pitot zero ya galat speed dikha sakta hai, yeh is par depend karta hai ki woh kaise band hua. Hamesha jahaz ka manual follow hota hai.\nSources: FAA-H-8083-25 (Pilot's Handbook of Aeronautical Knowledge), ch. 8; FAA AC 91-43; ATSB AO-2018-053 (A330 9M-MTK, Brisbane, 2018); ATSB AO-2013-212 (A330 A6-EYJ, Brisbane, 2013); CASA AWB 02-052 (wasps); House et al., PLOS ONE, 2020.",
+  "instagram": "Jahaz se yeh laal ribbon kyun latakta hai? ✈️\n\n🎗️ Yeh nose ke paas ek chhoti tube ke cover se bandha hai\n💨 Yeh pitot tube hai: is ki hawa se speed naapte hain\n🐝 Zameen par bhid andar ghonsla bana sakti hai\n⚠️ Lekin agar cover laga reh jaye…\n📉 …speed indicator jhooth bolta hai\n\nKya aapne khidki se aisa ribbon dekha hai? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ke apne cover aur procedure; hamesha jahaz ka manual pehle.\nSources: FAA PHAK ch. 8, ATSB AO-2018-053, CASA AWB 02-052.\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Jahaz se yeh laal ribbon kyun latakta hai? 🎗️✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Las cintas rojas con «REMOVE BEFORE FLIGHT» marcan elementos que solo se usan en tierra (tapas, pasadores) y hay que quitar antes de volar; las tapas de pitot llevan esa cinta.",
+   "source": "Aircraft Spruce, tapa de pitot Nelson 13-04394 ('REMOVE BEFORE FLIGHT on red banner'); ATSB AO-2018-053 (las tapas llevaban cintas, 'streamers'); Wikipedia, «Remove before flight» (cinta roja)"
+  },
+  {
+   "claim": "En los aviones de línea los tubos pitot están en el fuselaje delantero, junto al morro.",
+   "source": "ATSB AO-2018-053, fig. 5 (tapas de las sondas pitot visibles en el morro del A330 antes del remolque)"
+  },
+  {
+   "claim": "El tubo pitot capta la presión del aire de impacto (dinámica) que usa el indicador de velocidad; el indicador mide la diferencia entre la presión del pitot y la estática.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 8, pp. 8-2 y 8-9"
+  },
+  {
+   "claim": "Muchos aviones llevan tapas en el pitot cuando están parados para que no entren insectos u otros objetos; antes de volar hay que quitar la tapa.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 8, p. 8-2 y p. 8-10 ('During preflight, make sure the pitot tube cover is removed')"
+  },
+  {
+   "claim": "En tierra, avispas de barro pueden hacer su nido dentro de una sonda pitot y bloquearla; en Brisbane las tapas se usan para evitarlo.",
+   "source": "ATSB AO-2013-212 (A6-EYJ: sonda del comandante casi tapada por un nido de avispa tras 2 h 3 min en tierra); CASA AWB 02-052; House et al., PLOS ONE 15(11): e0242063 (2020); ATSB AO-2018-053 ('to prevent them from becoming blocked by wasp nests')"
+  },
+  {
+   "claim": "Las tapas de pitot introducen otro riesgo: que el avión empiece a despegar con ellas puestas.",
+   "source": "ATSB AO-2018-053, mensaje de seguridad ('it introduces another risk, which is the potential for aircraft to commence a take-off with pitot probe covers still fitted')"
+  },
+  {
+   "claim": "En julio de 2018 un Airbus A330 (9M-MTK) despegó de Brisbane con las tres tapas pitot puestas; volvió y aterrizó sin heridos.",
+   "source": "ATSB AO-2018-053 (18 de julio de 2018; 'There were no injuries reported among the 14 crew and 215 passengers'); ATSB, nota de prensa del 30-8-2018 ('the three pitot covers were in place ... as it accelerated down the runway')"
+  },
+  {
+   "claim": "Con el pitot tapado, el indicador de velocidad no marca la velocidad real: puede caer a cero o quedarse fijo y comportarse como un altímetro.",
+   "source": "FAA-H-8083-25 (PHAK), cap. 8, p. 8-10 'Blocked Pitot System'; FAA AC 91-43, par. 3; ATSB AO-2018-053 ('could not calculate and display airspeed correctly due to the pitot probes being covered')"
+  },
+  {
+   "claim": "La cinta sirve para que la tapa se vea; el ATSB señaló que las cintas de aquel caso no eran lo bastante llamativas.",
+   "source": "ATSB AO-2018-053 (covers 'had streamers that were not prominent enough to be noticed by ground crews')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, cap. 8 Flight Instruments (pitot, Blocked Pitot System)",
+  "FAA AC 91-43, Unreliable Airspeed Indications",
+  "ATSB AO-2018-053, Airspeed indication failure on take-off, Airbus A330 9M-MTK, Brisbane, 18 July 2018",
+  "ATSB AO-2013-212, Air data system failure, Airbus A330-243 A6-EYJ, Brisbane, 21 November 2013",
+  "CASA Airworthiness Bulletin AWB 02-052, Wasp Nest Infestation – Alert",
+  "House A. et al., Inventive nesting behaviour in the keyhole wasp Pachodynerus nasidens…, PLOS ONE 15(11): e0242063, 2020"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA PHAK, cap. 8 Flight Instruments (pp. 8-2, 8-9, 8-10: pitot, tapas, Blocked Pitot System)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+   },
+   {
+    "title": "FAA AC 91-43 Unreliable Airspeed Indications (par. 3: pitot bloqueado)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-43.pdf"
+   },
+   {
+    "title": "ATSB AO-2018-053 informe final (A330 9M-MTK, Brisbane, 18-7-2018)",
+    "url": "https://www.atsb.gov.au/sites/default/files/media/5780947/ao-2018-053-final.pdf"
+   },
+   {
+    "title": "ATSB: Pitot probe covers the focus of safety advisory notice (30-8-2018)",
+    "url": "https://www.atsb.gov.au/node/11773"
+   },
+   {
+    "title": "ATSB AO-2018-053, página de la investigación",
+    "url": "https://atsb.gov.au/node/8345"
+   },
+   {
+    "title": "ATSB AO-2013-212: Air data system failure, A330 A6-EYJ, Brisbane, 21-11-2013",
+    "url": "https://www.atsb.gov.au/node/7854"
+   },
+   {
+    "title": "CASA AWB 02-052 Wasp Nest Infestation – Alert",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/wasp-nest-infestation-alert"
+   },
+   {
+    "title": "House et al. 2020, PLOS ONE: keyhole wasp and the risk to aviation safety",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703898"
+   },
+   {
+    "title": "Aircraft Spruce: Nelson pitot tube cover, REMOVE BEFORE FLIGHT on red banner",
+    "url": "https://aircraftspruce.com/catalog/pnpages/13-04394.php"
+   },
+   {
+    "title": "Wikipedia: Remove before flight (cinta roja)",
+    "url": "https://en.wikipedia.org/wiki/Remove_before_flight"
+   }
+  ]
+ },
+ "id": "ep-20261219-0707",
+ "flags": []
+}
