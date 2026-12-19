@@ -1,11 +1,17 @@
 {
  "id": "ep-20261219-0708",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-19T07:07:33Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t021",
  "topic": "Cómo se drena el agua del combustible",
  "title": "Wing se fuel glass mein kyun nikaalte hain?",
  "channel": "ur",
- "source_episode": "ep-20261219-0703"
+ "source_episode": "ep-20261219-0703",
+ "build_started": "2026-12-19T07:16:40Z",
+ "format": "asi_se_hace",
+ "flags": [],
+ "seconds": 27.9,
+ "rendered": "2026-12-19T07:21:11Z",
+ "notified": "2026-12-19T07:21:18Z"
 }

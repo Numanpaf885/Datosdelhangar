@@ -1,11 +1,19 @@
 {
  "id": "ep-20261219-0707",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-19T07:07:25Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t019",
  "topic": "Las tapas de los tubos pitot y su cinta roja",
  "title": "Jahaz se yeh laal ribbon kyun latakta hai?",
  "channel": "ur",
- "source_episode": "ep-20261219-0702"
+ "source_episode": "ep-20261219-0702",
+ "build_started": "2026-12-19T07:10:21Z",
+ "format": "pieza_pequena",
+ "flags": [
+  "Voz: se oye «जहाज से ये लाल रिबन क्यो लटकता है, ये कवर से बंदा है, नोस के पास चोटी तूप पर, ये पीटो तूप है, इसकी हवास से स्पीड नापते है, कवर इसे बचाता है, जमीन पर भेड आंदर गूसला बना सकती है, लेकिन कवर का भी अपना खतर है, बूल से लगी र» (revisa la pronunciación)"
+ ],
+ "seconds": 30.3,
+ "rendered": "2026-12-19T07:16:32Z",
+ "notified": "2026-12-19T07:16:40Z"
 }
