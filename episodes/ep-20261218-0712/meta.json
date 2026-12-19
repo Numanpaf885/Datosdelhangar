@@ -1,6 +1,6 @@
 {
  "id": "ep-20261218-0712",
- "status": "approved",
+ "status": "published",
  "created": "2026-12-18T07:11:32Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t018",
@@ -8,5 +8,18 @@
  "title": "Kya grease ki kami se jahaz gir sakta hai?",
  "channel": "ur",
  "source_episode": "ep-20261218-0707",
- "approved_at": "2026-12-18T07:43:17Z"
+ "approved_at": "2026-12-18T07:43:17Z",
+ "published": {
+  "youtube": {
+   "id": "4l29_NOFYNs",
+   "url": "https://youtube.com/shorts/4l29_NOFYNs",
+   "privacy": "public",
+   "channel": "Hangar Ke Raaz"
+  },
+  "instagram": {
+   "id": "18134165746864646",
+   "url": "https://www.instagram.com/reel/DhIgc1Ep7da/"
+  }
+ },
+ "published_at": "2026-12-19T14:09:05Z"
 }
