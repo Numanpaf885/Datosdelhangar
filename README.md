@@ -142,7 +142,8 @@ They go in GitHub → Settings → Secrets and variables → Actions, like the o
 - **Music:** off by default (`config.yaml → video.music: none`): voice + sound effects only. `soft` puts `b5/assets/music/` under the voice; then add its credit to the captions (see `b5/assets/CREDITS.md`).
 - **Change the voice:** `config.yaml → voice` (`azure` Alvaro by default; `chatterbox`, `kokoro`, `elevenlabs` also work).
 - **Upload calendar:** `https://<your-vercel-project>.vercel.app/api/calendar` (password protected) lists, for both channels, the videos still to go out with the slot each one is planned for, and every video already uploaded (time, result, links, length, timeline). It only reads the repo. One-time setup: on your computer, in this repo, run `node webhook/tools/hash-password.mjs`, type the password you want twice, and paste the line it prints (`scrypt$…`) into Vercel → Project → Settings → Environment Variables as `CALENDAR_PASSWORD_HASH`, then redeploy. Only that hash is stored, never the password; to change the password, make a new hash (every device is logged out). It reuses `GH_REPO` and `GH_TOKEN`. A login lasts 30 days.
-  Buttons on each video: ✅ Approve, ❌ Skip, 📨 Resend to WhatsApp and 🚀 Publish now. They send the same GitHub events as your WhatsApp taps (marked as coming from the website), so the *Approve and publish* workflow does the work and WhatsApp confirms it (only delivered if you wrote to the WhatsApp number in the last 24 h). *Publish now* also approves a waiting video and ignores the 4-hour gap (the gap is always per channel: a Spanish and an Urdu video never hold each other back); the automatic slots in turn ignore uploads started from the website. Preview links (other branches) only allow *Resend*.
+  Buttons on each video: ✅ Approve, ❌ Skip, 📨 Resend to WhatsApp and 🚀 Publish now. They send the same GitHub events as your WhatsApp taps (marked as coming from the website), so the *Approve and publish* workflow does the work and WhatsApp confirms it (only delivered if you wrote to the WhatsApp number in the last 24 h). *Publish now* also approves a waiting video and ignores the 4-hour gap (the gap is always per channel: a Spanish and an Urdu video never hold each other back); the automatic slots in turn ignore uploads started from the website. Preview links (other branches) only allow *Resend* and the clock test.
+  **📅 Set time** on a video picks its upload date and time (your device's time zone, at least 20 min ahead; it also approves the video). That video leaves the automatic slots, a one-time Vercel wake-up (Vercel Schedules + Queues, both beta: `webhook/lib/timer.js` → `webhook/api/publish-at.js`) fires 15 min before, and the *Approve and publish* workflow waits for the exact minute and uploads it, ignoring the 4-hour gap. *↩ Automatic time* gives it back to the slots. If a wake-up never arrives, the hourly safety net publishes it within the hour and WhatsApp says so. **🧪 Test the clock** schedules a harmless wake-up 10 min ahead that only sends one WhatsApp line saying when it arrived.
 
 ## Files
 ```
@@ -157,6 +158,7 @@ hangar/whatsapp.py       approval and result messages
 hangar/publish/          YouTube and Instagram uploads
 webhook/api/whatsapp.js  Vercel function for your WhatsApp taps
 webhook/api/calendar.js  Vercel function: the upload calendar page (webhook/lib/: planning, login, HTML)
+webhook/api/publish-at.js  Vercel Queue consumer for the calendar's chosen-time wake-ups
 episodes/<id>/           episode.json, meta.json, timing.json (videos are in GitHub Releases)
 ```
 

@@ -1,7 +1,8 @@
 // Vercel function: the upload calendar, a password-protected page listing the videos still to go out (with the slot
 // each one is planned for) and the videos already published. Its buttons (approve, skip, resend to WhatsApp, publish
-// now) don't edit the repo: they send the same GitHub events as your WhatsApp taps (with via = "web"), and the
-// "Approve and publish" workflow does the rest. Preview deployments can only resend the WhatsApp message.
+// now, set/change the upload time, back to automatic) don't edit the repo: they send the same GitHub events as your
+// WhatsApp taps (with via = "web"), and the "Approve and publish" workflow does the rest. A chosen time also gets a
+// one-time Vercel wake-up (lib/timer.js → api/publish-at.js). Preview deployments can only resend and test the clock.
 //
 // Environment variables (Vercel → Project → Settings → Environment Variables):
 //   CALENDAR_PASSWORD_HASH  made with `node webhook/tools/hash-password.mjs` (the password itself is never stored)
@@ -10,6 +11,7 @@
 import crypto from "node:crypto";
 import { ACTION_EVENTS, EPISODE_ID, allowedActions, buildCalendar } from "../lib/calendar.js";
 import { dispatch } from "../lib/github.js";
+import { AT_RE, CLOCK_TEST_MIN, MAX_AHEAD_DAYS, MIN_AHEAD_MIN, clearWakeup, isoMinute, setClockTest, setWakeup } from "../lib/timer.js";
 import { loadRepo } from "../lib/repo.js";
 import { csrfToken, hashProblem, readCookie, sessionToken, validCsrf, validSession, verifyPassword, SESSION_DAYS } from "../lib/auth.js";
 import { renderCalendar, renderContent, renderError, renderLogin } from "../lib/page.js";
@@ -73,7 +75,7 @@ export async function GET(request) {
     return html(renderCalendar(d, {
       ...opts, nonce,
       error: failed ? actionFailedText(failed) : null,
-      notice: done ? actionDoneText(done, d) : null,
+      notice: done ? actionDoneText(done, d, url.searchParams.get("at")) : null,
     }), { nonce });
   } catch (e) {
     console.error("calendar: reading GitHub failed", e);
@@ -86,55 +88,98 @@ const DONE_TEXT = {
   skip: "Skip sent",
   resend: "Resend sent: the approval message is on its way to WhatsApp",
   publish: "Publish now sent: the upload starts in about a minute",
+  settime: "New upload time sent",
+  unschedule: "Back-to-automatic sent",
 };
-// The status that shows the action has been applied (the page refreshes every 10 s until it sees it).
+// What shows the action has been applied (the page refreshes every 10 s until it sees it, for up to 3 minutes).
 const DONE_WHEN = {
   approve: [["approved"], "is approved"],
   skip: [["skipped"], "is skipped"],
   publish: [["published", "partial", "failed"], "has finished uploading: its result is under Uploaded"],
   resend: [[], ""],
+  settime: [[], "has its new upload time (Vercel wakes up 15 min before it)"],
+  unschedule: [[], "is back on the automatic times"],
 };
-function actionDoneText(done, d) {
+function actionDoneText(done, d, at = null) {
   const [action, episode] = String(done).split(":");
+  if (action === "clocktest") {
+    if (!AT_RE.test(at || "")) return null;
+    return `Clock test set for ${at.slice(11, 16)} UTC (in about ${CLOCK_TEST_MIN} minutes). If the clock works, WhatsApp gets one ` +
+      "“🧪 Prueba del reloj” message a minute or two after that, saying when Vercel woke up. Nothing is published or changed.";
+  }
   if (!DONE_TEXT[action] || !EPISODE_ID.test(episode || "")) return null;
   const r = [...d.upcoming, ...d.uploaded, ...d.other].find(x => x.id === episode);
   const what = r ? `#${r.number} «${r.title}»` : episode;
   const [want, doneText] = DONE_WHEN[action];
-  return {
+  const n = {
     text: `${DONE_TEXT[action]} for ${what}. GitHub applies it in about a minute` +
-      (want.length ? "; this page updates by itself when it's done." : " and WhatsApp gets the message."),
+      (action === "resend" ? " and WhatsApp gets the message." : "; this page updates by itself when it's done."),
     episode, want, doneText: `Done: ${what} ${doneText}.`,
   };
+  if (action === "settime" && AT_RE.test(at || "")) n.wantChosen = `${at.slice(0, 16)}:00.000Z`;
+  if (action === "unschedule") n.wantChosen = "";
+  return n;
 }
 const FAILED_TEXT = {
   csrf: "That button press was refused because the page was too old. Reload and try again.",
   invalid: "That action isn't possible for this video any more (its status changed). Reload to see it now.",
-  preview: "This is a preview link: only “Resend to WhatsApp” works here.",
+  preview: "This is a preview link: only “Resend to WhatsApp” and the clock test work here.",
   github: "GitHub didn't accept the request. Try again in a minute; Vercel → Logs shows why.",
+  time: `Choose a time at least ${MIN_AHEAD_MIN} minutes from now and at most ${MAX_AHEAD_DAYS} days ahead. For sooner, use “Publish now”.`,
+  timer: "Vercel didn't accept the wake-up for that time (Vercel Schedules is a beta feature), so nothing was changed. Vercel → Logs shows why.",
 };
 const actionFailedText = k => FAILED_TEXT[k] || null;
 const back = q => new Response(null, { status: 303, headers: { Location: `${PATH}?${q}`, "Cache-Control": "no-store" } });
+
+const validTz = tz => { if (!tz || tz.length > 64) return null; try { new Intl.DateTimeFormat("en", { timeZone: tz }); return tz; } catch { return null; } };
+/** The chosen time from the form: "at" (UTC, set by the page's script) or else "local" read as UTC. → ms or null. */
+export function chosenTime(form, now = Date.now()) {
+  let t = Date.parse(form.get("at") || "");
+  if (!Number.isFinite(t)) t = Date.parse(`${form.get("local") || ""}Z`);
+  if (!Number.isFinite(t)) return null;
+  t = Math.floor(t / 60000) * 60000;
+  if (t < now + MIN_AHEAD_MIN * 60000 - 60000 || t > now + MAX_AHEAD_DAYS * 86400000) return null;
+  return t;
+}
 
 async function handleAction(form, request, stored) {
   const session = readCookie(request.headers.get("cookie"), COOKIE);
   if (!validSession(session, stored)) return html(renderLogin({ path: PATH }), { status: 401 });
   if (!validCsrf(form.get("csrf"), session, stored)) return back("failed=csrf");
-  const action = form.get("action") || "", episode = form.get("episode") || "";
+  const action = form.get("action") || "", episode = form.get("episode") || "", tz = validTz(form.get("tz"));
+  if (action === "clocktest") {   // works on preview links too: it only sends one WhatsApp line
+    const at = Math.ceil((Date.now() + CLOCK_TEST_MIN * 60000) / 60000) * 60000;
+    try { await setClockTest({ at, tz }); } catch (e) { console.error("calendar: clock test refused by Vercel", e); return back("failed=timer"); }
+    console.log(`calendar: clock test set for ${isoMinute(at)}`);
+    return back(`done=clocktest&at=${encodeURIComponent(isoMinute(at))}`);
+  }
   if (!ACTION_EVENTS[action] || !EPISODE_ID.test(episode)) return back("failed=invalid");
   if (isPreview() && !allowedActions("pending", { preview: true }).includes(action)) return back("failed=preview");
   let d;
   try { d = await data({ fresh: true }); } catch (e) { console.error("calendar: reading GitHub failed", e); return back("failed=github"); }
   const r = [...d.upcoming, ...d.other].find(x => x.id === episode);
-  if (!r || !allowedActions(r.status, { preview: isPreview() }).includes(action)) return back("failed=invalid");
+  if (!r || !allowedActions(r.status, { preview: isPreview(), chosen: r.chosenAt !== null }).includes(action)) return back("failed=invalid");
+  const payload = { episode, via: "web" };
+  let at = null;
+  if (action === "settime") {   // first the wake-up on Vercel, then the time in the repo
+    at = chosenTime(form);
+    if (at === null) return back("failed=time");
+    try { await setWakeup({ episode, at, tz }); } catch (e) { console.error("calendar: wake-up refused by Vercel", e); return back("failed=timer"); }
+    Object.assign(payload, { at: isoMinute(at), tz });
+  } else if (action === "unschedule") {
+    try { await clearWakeup({ episode }); } catch (e) { console.error("calendar: removing the wake-up failed", e); return back("failed=timer"); }
+    payload.at = null;
+  }
   try {
-    await dispatch({ repo: process.env.GH_REPO, token: process.env.GH_TOKEN, event: ACTION_EVENTS[action], payload: { episode, via: "web" } });
+    await dispatch({ repo: process.env.GH_REPO, token: process.env.GH_TOKEN, event: ACTION_EVENTS[action], payload });
   } catch (e) {
     console.error("calendar: GitHub dispatch failed", e);
+    if (action === "settime") await clearWakeup({ episode }).catch(() => {});   // no stray wake-up for a time not saved
     return back("failed=github");
   }
-  console.log(`calendar: ${action} ${episode} sent to GitHub (${ACTION_EVENTS[action]})`);
+  console.log(`calendar: ${action} ${episode}${at !== null ? " " + isoMinute(at) : ""} sent to GitHub (${ACTION_EVENTS[action]})`);
   cache = null;
-  return back(`done=${action}:${episode}`);
+  return back(`done=${action}:${episode}` + (at !== null ? `&at=${encodeURIComponent(isoMinute(at))}` : ""));
 }
 
 export async function POST(request) {

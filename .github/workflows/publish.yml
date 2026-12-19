@@ -7,9 +7,12 @@ on:
   #                   in config.yaml → publish_slots_utc; the gate job waits for the exact minute, then publishes.
   #   publish:        publish one episode now (client_payload.episode)
   #   notify:         send the WhatsApp approval message of an episode again
+  #   settime:        the calendar website set (client_payload.at) or cleared (at = null) an episode's upload time
+  #   publish_at:     Vercel's one-time wake-up, ~15 min before a chosen time; the gate waits for the exact minute
+  #   clocktest:      the website's harmless test of that wake-up (a WhatsApp message, nothing else)
   #   Events from the calendar website (webhook/api/calendar.js) carry client_payload.via = "web".
   repository_dispatch:
-    types: [approve, skip, slot, publish, notify]
+    types: [approve, skip, slot, publish, notify, settime, publish_at, clocktest]
   schedule:
     # Safety net only: GitHub's cron starts this repo's runs hours late, so it can't be the clock. Every hour it
     # checks for a slot missed in the last 100 min (e.g. a Vercel outage); otherwise it ends in a few seconds.
@@ -36,13 +39,18 @@ jobs:
   gate:
     # Automatic runs (slot clock, hourly safety net) only start once the repository variable HANGAR_ENABLED = true.
     # Outside the publish queue, so waiting for the slot never holds back a ✅ tap.
-    if: (github.event_name == 'schedule' || github.event.action == 'slot') && vars.HANGAR_ENABLED == 'true'
+    # A time you chose on the website (publish_at) always goes through the gate, which waits for that minute.
+    if: >-
+      ((github.event_name == 'schedule' || github.event.action == 'slot') && vars.HANGAR_ENABLED == 'true')
+      || github.event.action == 'publish_at'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     outputs:
       go: ${{ steps.gate.outputs.go }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -58,7 +66,8 @@ jobs:
     if: >-
       !cancelled() && (
         (needs.gate.result == 'success' && needs.gate.outputs.go == 'true') ||
-        (needs.gate.result == 'skipped' && github.event_name != 'schedule' && github.event.action != 'slot')
+        (needs.gate.result == 'skipped' && github.event_name != 'schedule' && github.event.action != 'slot'
+         && github.event.action != 'publish_at')
       )
     # GitHub keeps only ONE waiting run per concurrency group and cancels the older waiting one. A WhatsApp button
     # can be tapped only once, so a tap must never wait in the publishing lane: ✅/❌ taps and approval resends
@@ -66,7 +75,7 @@ jobs:
     # two uploads never overlap. (With publish.mode "immediate" a ✅ also uploads from its own lane.)
     concurrency:
       group: >-
-        ${{ ((github.event_name == 'repository_dispatch' && contains(fromJSON('["approve","skip","notify"]'), github.event.action))
+        ${{ ((github.event_name == 'repository_dispatch' && contains(fromJSON('["approve","skip","notify","settime","clocktest"]'), github.event.action))
         || (github.event_name == 'workflow_dispatch' && contains(fromJSON('["approve","skip","notify"]'), github.event.inputs.action)))
         && format('hangar-tap-{0}', github.event.client_payload.episode || github.event.inputs.episode)
         || 'hangar-publish' }}
@@ -91,7 +100,11 @@ jobs:
       IG_TOKEN_UR: ${{ secrets.IG_TOKEN_UR }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      # The latest main, not the commit from when the event was sent: a run that waited in its lane would
+      # otherwise start from an old copy and fail to save (two presses on the same video, Dec 19).
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
       - uses: actions/setup-python@v5
         with:

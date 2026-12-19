@@ -1,5 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/publish-at.js": {
+      "experimentalTriggers": [
+        {
+          "type": "queue/v2beta",
+          "topic": "publish-at",
+          "retryAfterSeconds": 60
+        }
+      ]
+    }
+  },
   "schedules": {
     "publishing-slots": {
       "schedule": "52 6,13,17,23 * * *",

@@ -177,9 +177,10 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   assert.equal(page.duration(T('2026-12-19T00:08:13Z') - T('2026-12-18T07:10:00Z')), '16 h 58 min');
 
   // --- website buttons: which ones each video gets ---
-  assert.deepEqual(cal.allowedActions('pending'), ['approve', 'skip', 'resend', 'publish']);
-  assert.deepEqual(cal.allowedActions('approved'), ['skip', 'publish']);
-  assert.deepEqual(cal.allowedActions('skipped'), ['approve', 'resend', 'publish']);
+  assert.deepEqual(cal.allowedActions('pending'), ['settime', 'approve', 'skip', 'resend', 'publish']);
+  assert.deepEqual(cal.allowedActions('approved'), ['settime', 'skip', 'publish']);
+  assert.deepEqual(cal.allowedActions('approved', { chosen: true }), ['settime', 'unschedule', 'skip', 'publish']);
+  assert.deepEqual(cal.allowedActions('skipped'), ['settime', 'approve', 'resend', 'publish']);
   assert.deepEqual(cal.allowedActions('building'), []);
   assert.deepEqual(cal.allowedActions('published'), []);
   assert.deepEqual(cal.allowedActions('pending', { preview: true }), ['resend'], 'preview links only resend');
@@ -201,14 +202,15 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   const live = page.renderCalendar(d, { nonce: 'n', csrf, preview: false });
   const rowOf = (h, id) => h.split('<tr ').find(x => x.includes(id)) || '';
   const buttons = h => [...h.matchAll(/name="action" value="(\w+)"/g)].map(m => m[1]);
-  assert.deepEqual(buttons(rowOf(live, 'ep-20261219-0703')), ['approve', 'skip', 'resend', 'publish']);
-  assert.deepEqual(buttons(rowOf(live, 'ep-20261218-0706')), ['skip', 'publish']);
+  assert.deepEqual(buttons(rowOf(live, 'ep-20261219-0703')), ['settime', 'approve', 'skip', 'resend', 'publish']);
+  assert.deepEqual(buttons(rowOf(live, 'ep-20261218-0706')), ['settime', 'skip', 'publish']);
   assert.ok(rowOf(live, 'ep-20261219-0703').includes('data-confirm="Publish #6 «Cuatro» on YouTube and Instagram right now? This also approves it. The 4-hour gap between Datos del Hangar videos doesn&#39;t apply to it (the other channel never counts).'));
   assert.ok(live.includes(`name="csrf" value="${csrf}"`));
   const prev = page.renderCalendar(d, { nonce: 'n', csrf, preview: true });
-  assert.deepEqual(buttons(prev), ['resend'], 'preview: only the pending video\'s resend button');
+  assert.deepEqual(buttons(prev), ['clocktest', 'resend'], 'preview: the clock test and the pending video\'s resend button');
   assert.ok(prev.includes('Preview link'));
   assert.deepEqual(buttons(page.renderCalendar(d, { nonce: 'n' })), [], 'no buttons without a form check');
+  assert.equal(buttons(live)[0], 'clocktest');
 
   // --- the endpoint: log in, press buttons, check what goes to GitHub ---
   const sent = [];
@@ -275,6 +277,97 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   res = await post({ csrf: form, action: 'resend', episode: 'ep-20261219-0703' }, cookie);
   assert.equal(res.headers.get('location'), '/api/calendar?done=resend:ep-20261219-0703');
   assert.equal(sent.length, 1, 'only the preview resend went out after the refusals');
+
+  // --- chosen upload times: Vercel wake-up, planning, page, endpoint ---
+  const timer = await import(path.join(ROOT, 'webhook/lib/timer.js'));
+  assert.equal(timer.utcMinute(T('2026-12-20T15:30:00Z')), '2026-12-20T15:30');
+  assert.equal(timer.isoMinute(T('2026-12-20T15:30:00Z')), '2026-12-20T15:30:00Z');
+  const wakes = [];
+  const fakeSchedules = {
+    async create(a) { wakes.push(['create', a]); if (fakeSchedules.fail) throw Object.assign(new Error('beta not enabled'), { status: 403 }); },
+    async delete(a) { wakes.push(['delete', a]); throw Object.assign(new Error('nope'), { code: 'not_found', status: 404 }); },
+  };
+  await timer.setWakeup({ episode: 'ep-20261219-0703', at: T('2026-12-20T15:30:00Z'), tz: 'Europe/Madrid', client: fakeSchedules });
+  assert.deepEqual(wakes.shift(), ['delete', { name: 'publish-ep-20261219-0703' }], 'replaces an older wake-up (none here: not_found is fine)');
+  assert.deepEqual(wakes.shift(), ['create', { name: 'publish-ep-20261219-0703', target: { topic: 'publish-at' },
+    expression: { type: 'single', at: '2026-12-20T15:15' }, payload: { kind: 'publish', episode: 'ep-20261219-0703', at: '2026-12-20T15:30:00Z', tz: 'Europe/Madrid' } }], '15 min early, in UTC');
+  await timer.clearWakeup({ episode: 'ep-20261219-0703', client: fakeSchedules });
+  assert.equal(wakes.shift()[0], 'delete');
+  // what a wake-up becomes on GitHub
+  const wake = { payload: { kind: 'publish', episode: 'ep-20261219-0703', at: '2026-12-20T15:30:00Z', tz: 'Europe/Madrid' } };
+  assert.deepEqual(timer.forward(wake), { event: 'publish_at', payload: { episode: 'ep-20261219-0703', at: '2026-12-20T15:30:00Z', via: 'web' } });
+  assert.equal(timer.forward(wake, { preview: true }), null, 'a preview deployment never publishes');
+  assert.deepEqual(timer.forward({ payload: { kind: 'clocktest', at: '2026-12-20T15:30:00Z', tz: 'Europe/Madrid' } }, { preview: true, now: T('2026-12-20T15:30:41Z') }),
+    { event: 'clocktest', payload: { at: '2026-12-20T15:30:00Z', tz: 'Europe/Madrid', fired: '2026-12-20T15:30:41Z', via: 'web' } });
+  assert.equal(timer.forward({ payload: { kind: 'publish', episode: '../etc', at: 'x' } }), null);
+  assert.equal(timer.forward(null), null);
+
+  // planning: a chosen time takes that video out of the automatic queue; the next approved one gets the slot
+  const timed = episodes.map(e => e.id === 'ep-20261218-0706' ? ep(e.id, { ...e.meta, publish_at: '2026-12-21T09:30:00Z' }) : e);
+  d = cal.buildCalendar({ episodes: timed, channels, now: T('2026-12-19T10:00:00Z') });
+  assert.equal(up('ep-20261218-0706').planned, T('2026-12-21T09:30:00Z'));
+  assert.equal(up('ep-20261218-0706').note, 'chosen');
+  assert.equal(up('ep-20261219-0702').planned, T('2026-12-19T18:07:00Z'), 'moved up into the free slot');
+  d = cal.buildCalendar({ episodes: timed, channels, now: T('2026-12-21T10:00:00Z') });
+  assert.equal(up('ep-20261218-0706').note, 'chosen-missed');
+  d = cal.buildCalendar({ episodes: timed, channels, now: T('2026-12-19T10:00:00Z') });
+  const tl = page.renderCalendar(d, { nonce: 'n', csrf, preview: false });
+  assert.ok(rowOf(tl, 'ep-20261218-0706').includes('data-chosen="2026-12-21T09:30:00.000Z"'));
+  assert.ok(rowOf(tl, 'ep-20261218-0706').includes('📅 Your time') && rowOf(tl, 'ep-20261218-0706').includes('📅 Change time'));
+  assert.deepEqual(buttons(rowOf(tl, 'ep-20261218-0706')), ['settime', 'unschedule', 'skip', 'publish']);
+  assert.ok(rowOf(tl, 'ep-20261219-0703').includes('type="datetime-local" name="local"'));
+
+  // endpoint: set a time, change it back to automatic, the clock test, and the refusals
+  timer.useClientForTests(fakeSchedules);
+  process.env.VERCEL_ENV = 'production';
+  const soon = Math.ceil((Date.now() + 2 * 3600000) / 60000) * 60000, soonIso = new Date(soon).toISOString();
+  res = await post({ csrf: form, action: 'settime', episode: 'ep-20261219-0703', at: soonIso, tz: 'Europe/Madrid', local: 'ignored' }, cookie);
+  const atIso = timer.isoMinute(soon);
+  assert.equal(res.headers.get('location'), `/api/calendar?done=settime:ep-20261219-0703&at=${encodeURIComponent(atIso)}`);
+  assert.deepEqual(wakes.map(c => c[0]), ['delete', 'create']);
+  assert.equal(wakes[1][1].expression.at, timer.utcMinute(soon - 15 * 60000));
+  wakes.length = 0;
+  assert.deepEqual(sent.pop()[1], { event_type: 'settime', client_payload: { episode: 'ep-20261219-0703', via: 'web', at: atIso, tz: 'Europe/Madrid' } });
+  const st = await (await api.GET(new Request(`${U}?done=settime:ep-20261219-0703&at=${encodeURIComponent(atIso)}`, { headers: { cookie } }))).text();
+  assert.ok(st.includes(`data-want-chosen="${new Date(soon).toISOString()}"`), 'waits until the page shows the new time');
+  // too soon, nonsense, Vercel refusing (nothing sent to GitHub), bad time zone dropped
+  const n0 = sent.length;
+  res = await post({ csrf: form, action: 'settime', episode: 'ep-20261219-0703', at: new Date(Date.now() + 5 * 60000).toISOString() }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=time');
+  res = await post({ csrf: form, action: 'settime', episode: 'ep-20261219-0703', at: 'tomorrow' }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=time');
+  fakeSchedules.fail = true;
+  res = await post({ csrf: form, action: 'settime', episode: 'ep-20261219-0703', at: soonIso }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=timer');
+  fakeSchedules.fail = false;
+  assert.equal(sent.length, n0, 'nothing reached GitHub');
+  wakes.length = 0;
+  res = await post({ csrf: form, action: 'settime', episode: 'ep-20261219-0703', at: soonIso, tz: 'Mars/Olympus' }, cookie);
+  assert.equal(sent.pop()[1].client_payload.tz, null);
+  // without the page's script the typed time is read as UTC
+  assert.equal(api.chosenTime(new URLSearchParams({ local: '2030-01-02T03:04' }), T('2029-12-31T00:00:00Z')), T('2030-01-02T03:04:00Z'));
+  // back to automatic: only for a video with a chosen time
+  res = await post({ csrf: form, action: 'unschedule', episode: 'ep-20261219-0703' }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=invalid', 'no chosen time yet in the stand-in repo');
+  metaFiles['episodes/ep-20261218-0706/meta.json'] = JSON.stringify({ status: 'approved', channel: 'es', approved_at: '2026-12-18T07:16:00Z', title: 'Dos', publish_at: atIso });
+  wakes.length = 0;
+  res = await post({ csrf: form, action: 'unschedule', episode: 'ep-20261218-0706' }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?done=unschedule:ep-20261218-0706');
+  assert.deepEqual(wakes, [['delete', { name: 'publish-ep-20261218-0706' }]]);
+  assert.deepEqual(sent.pop()[1], { event_type: 'settime', client_payload: { episode: 'ep-20261218-0706', via: 'web', at: null } });
+  // the clock test: a wake-up in ~10 min, nothing sent to GitHub now; allowed on preview links too
+  process.env.VERCEL_ENV = 'preview';
+  wakes.length = 0;
+  const n1 = sent.length;
+  res = await post({ csrf: form, action: 'clocktest', tz: 'Europe/Madrid' }, cookie);
+  assert.match(res.headers.get('location'), /^\/api\/calendar\?done=clocktest&at=\d{4}-\d{2}-\d{2}T\d{2}%3A\d{2}%3A00Z$/);
+  assert.equal(wakes[0][0], 'create');
+  assert.equal(wakes[0][1].payload.kind, 'clocktest');
+  assert.ok(Date.parse(wakes[0][1].payload.at) - Date.now() > 9 * 60000);
+  assert.equal(sent.length, n1);
+  res = await post({ csrf: form, action: 'settime', episode: 'ep-20261219-0703', at: soonIso }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=preview');
+  timer.useClientForTests(null);
 
   console.log('ok');
 })().catch(e => { console.error(e); process.exit(1); });

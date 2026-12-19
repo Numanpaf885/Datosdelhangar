@@ -8,6 +8,7 @@
 // slot counts for it. Slots are at least 6 h apart, so the 4 h minimum gap between videos never moves a slot.
 
 export const CATCH_UP_MIN = 100;
+export const CHOSEN_GRACE_MIN = 20; // hangar OVERDUE_MIN: after this the hourly safety net publishes it late
 export const SERVED_MARGIN_MIN = 30;
 export const DEFAULT_CHANNEL = "es";
 const MIN = 60 * 1000;
@@ -165,6 +166,7 @@ export function buildCalendar({ episodes, channels, now = Date.now() }) {
       links: links(m), errors: [].concat(m.errors || [], m.error ? [m.error] : []).map(String),
       flags: Array.isArray(m.flags) ? m.flags.map(String) : [],
       via: m.published_via === "web" ? "web" : null,
+      chosenAt: m.status === "approved" && m.publish_at ? ms(m.publish_at) : null,   // a time you chose on the website
       planned: null, note: null, late: null,
     };
   };
@@ -181,9 +183,14 @@ export function buildCalendar({ episodes, channels, now = Date.now() }) {
     else upcoming.push(r);
   }
 
+  // videos with a time you chose go out then (hangar: publish_at) and leave the automatic slot queue
+  for (const r of upcoming) if (r.chosenAt !== null) {
+    r.planned = r.chosenAt;
+    r.note = now - r.chosenAt > CHOSEN_GRACE_MIN * MIN ? "chosen-missed" : "chosen";
+  }
   for (const id of new Set(upcoming.map(r => r.channel))) {
     const c = chan(id);
-    const queue = upcoming.filter(r => r.channel === id && r.status === "approved")
+    const queue = upcoming.filter(r => r.channel === id && r.status === "approved" && r.chosenAt === null)
       .sort((a, b) => (a.approvedAt ?? -1) - (b.approvedAt ?? -1) || a.id.localeCompare(b.id)); // as next_approved
     if (!c.enabled) { queue.forEach(r => { r.note = "paused"; }); continue; }
     if (!c.slots.length) { queue.forEach(r => { r.note = "no-slots"; }); continue; }
@@ -209,15 +216,17 @@ export function buildCalendar({ episodes, channels, now = Date.now() }) {
 /* ---------- website actions ---------- */
 
 // What each button sends to GitHub (repository_dispatch event type; client_payload.via = "web").
-export const ACTION_EVENTS = { approve: "approve", skip: "skip", resend: "notify", publish: "publish" };
+export const ACTION_EVENTS = { approve: "approve", skip: "skip", resend: "notify", publish: "publish", settime: "settime", unschedule: "settime" };
 const BY_STATUS = {
-  pending: ["approve", "skip", "resend", "publish"],
-  approved: ["skip", "publish"],
-  skipped: ["approve", "resend", "publish"],
+  pending: ["settime", "approve", "skip", "resend", "publish"],
+  approved: ["settime", "skip", "publish"],
+  skipped: ["settime", "approve", "resend", "publish"],
 };
-/** The buttons a video gets. Preview deployments can only resend the WhatsApp message (they never change a video). */
-export function allowedActions(status, { preview = false } = {}) {
-  const list = BY_STATUS[status] || [];
+/** The buttons a video gets ("unschedule" = back to the automatic times, only for a video with a chosen time).
+ *  Preview deployments can only resend the WhatsApp message (they never change a video). */
+export function allowedActions(status, { preview = false, chosen = false } = {}) {
+  let list = BY_STATUS[status] || [];
+  if (chosen && status === "approved") list = ["settime", "unschedule", "skip", "publish"];
   return preview ? list.filter(a => a === "resend") : list;
 }
 export const EPISODE_ID = /^ep-\d{8}-\d{4}$/;
