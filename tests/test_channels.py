@@ -128,6 +128,10 @@ def test_queue_per_channel():
             noon = dt.datetime(2026, 12, 11, 12, 0, tzinfo=UTC)
             assert main_mod.too_soon(skip="ep-20261211-1002", now_utc=noon)          # Spanish posted 2 h ago
             assert main_mod.too_soon(skip="ep-20261211-1001", now_utc=noon) is None  # Urdu channel: free
+            assert "de este canal" in main_mod.too_soon(skip="ep-20261211-1002", now_utc=noon)
+            # the Urdu 14:07 slot is due 4 min after a Spanish upload: the other channel never counts
+            put("ep-20261211-1003", status="published", published_at="2026-12-11T14:03:00Z")
+            assert main_mod.due_channels(config.load(), dt.datetime(2026, 12, 11, 14, 7, tzinfo=UTC)) == ["ur"]
         finally:
             main_mod.EP = saved
 

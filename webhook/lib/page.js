@@ -42,7 +42,8 @@ const LABELS = { approve: "✅ Approve", skip: "❌ Skip", resend: "📨 Resend 
 const CONFIRM = {
   skip: r => `Skip #${r.number} «${r.title}»? It won't be published.`,
   publish: r => `Publish #${r.number} «${r.title}» on YouTube and Instagram right now?` +
-    (r.status !== "approved" ? " This also approves it." : "") + " The 4-hour gap doesn't apply to it.",
+    (r.status !== "approved" ? " This also approves it." : "") +
+    ` The 4-hour gap between ${r.channelLabel.replace(/^\S+\s/, "")} videos doesn't apply to it (the other channel never counts).`,
 };
 /** One small form per button: POST to the calendar with the hidden form check (csrf), the action and the episode. */
 function actionsCell(r, o) {
@@ -56,7 +57,7 @@ function actionsCell(r, o) {
 function upcomingTable(rows, o) {
   if (!rows.length) return `<p class="empty">Nothing waiting. The next scripts arrive with the daily task.</p>`;
   return `<table class="cal"><thead><tr><th>Video</th><th>Title</th><th>Status</th><th>Planned upload</th><th>Actions</th></tr></thead><tbody>
-${rows.map(r => `<tr>
+${rows.map(r => `<tr data-id="${esc(r.id)}" data-status="${esc(r.status)}">
   <td data-label="Video"><div class="v">${who(r)}</div></td>
   <td data-label="Title"><div class="v">${titleCell(r)}</div></td>
   <td data-label="Status"><div class="v">${badge(r.status, r.statusText)}${r.flags.length ? `<span class="flagnote" title="${esc(r.flags.join(" | "))}">⚑ ${esc(r.flags.length)} note${r.flags.length > 1 ? "s" : ""}</span>` : ""}</div></td>
@@ -78,7 +79,7 @@ function linksCell(r) {
 function uploadedTable(rows) {
   if (!rows.length) return `<p class="empty">No uploads yet.</p>`;
   return `<table class="cal"><thead><tr><th>Video</th><th>Title</th><th>Uploaded</th><th>Result</th><th>Links</th><th>Length</th><th>Timeline</th></tr></thead><tbody>
-${rows.map(r => `<tr>
+${rows.map(r => `<tr data-id="${esc(r.id)}" data-status="${esc(r.status)}">
   <td data-label="Video"><div class="v">${who(r)}</div></td>
   <td data-label="Title"><div class="v">${titleCell(r)}</div></td>
   <td data-label="Uploaded"><div class="v">${time(r.publishedAt)}</div></td>
@@ -93,7 +94,7 @@ ${rows.map(r => `<tr>
 function otherList(rows, o) {
   if (!rows.length) return "";
   return `<details class="other"><summary>Skipped and failed (${rows.length})</summary><ul>
-${rows.map(r => `<li>${who(r)} ${badge(r.status, r.statusText)} <span class="title">${esc(r.title)}</span>${r.errors.length ? `<span class="err">${esc(r.errors[0].slice(0, 200))}</span>` : ""}${allowedActions(r.status, { preview: o.preview }).length && o.csrf ? actionsCell(r, o) : ""}</li>`).join("\n")}
+${rows.map(r => `<li data-id="${esc(r.id)}" data-status="${esc(r.status)}">${who(r)} ${badge(r.status, r.statusText)} <span class="title">${esc(r.title)}</span>${r.errors.length ? `<span class="err">${esc(r.errors[0].slice(0, 200))}</span>` : ""}${allowedActions(r.status, { preview: o.preview }).length && o.csrf ? actionsCell(r, o) : ""}</li>`).join("\n")}
 </ul></details>`;
 }
 
@@ -104,7 +105,8 @@ function channelSummary(data) {
     const waiting = data.upcoming.filter(r => r.channel === c.id && r.status === "pending").length;
     return `<div class="chan"><span class="chan-name">${esc(c.label)}</span>
 <span>${c.enabled ? `Next upload: ${next ? time(next.planned, { rel: true }) : "<span class=\"muted\">nothing approved</span>"}` : `<span class="muted">Paused</span>`}</span>
-<span class="muted">${queued.length} approved · ${waiting} waiting for you · slots ${esc(c.slots.join(", ") || "none")} UTC</span></div>`;
+<span class="muted">${queued.length} approved · ${waiting} waiting for you · slots ${esc(c.slots.join(", ") || "none")} UTC</span>
+<span class="muted">At least 4 h between this channel's videos; the other channel doesn't count.</span></div>`;
   }).join("\n");
 }
 
@@ -152,6 +154,13 @@ a{color:var(--red);font-weight:600}
 .other .num,.other .eid,.other .title{display:inline;margin-right:6px}
 .banner{background:#FDECEA;border:1px solid #F3B9B3;color:#8F2219;border-radius:10px;padding:10px 14px;margin:10px 0}
 .notice{background:#E8F3EC;border:1px solid #B5D8C1;color:#1F5A37;border-radius:10px;padding:10px 14px;margin:10px 0}
+.notice.done{background:#D5EDDD;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.btn.reload{text-decoration:none;font-size:13px;display:inline-flex;align-items:center;gap:5px;color:var(--ink)}
+.reload .ico{display:inline-block;font-size:15px;line-height:1}
+.reload.spin .ico{animation:spin .8s linear infinite}
+.reload.spin{pointer-events:none;opacity:.7}
+@keyframes spin{to{transform:rotate(360deg)}}
 .info{color:var(--muted);font-size:13px;margin:8px 0 0}
 .acts{display:flex;flex-wrap:wrap;gap:6px}
 .acts form{margin:0}
@@ -174,15 +183,36 @@ a{color:var(--red);font-weight:600}
 }`;
 
 const SCRIPT = `(function(){
+var main=document.querySelector('main[data-path]'),PATH=main?main.getAttribute('data-path'):location.pathname;
 var tz;try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}
 var f=new Intl.DateTimeFormat(undefined,{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+var fs=new Intl.DateTimeFormat(undefined,{hour:'2-digit',minute:'2-digit',second:'2-digit'});
 function rel(ms){var m=Math.round(Math.abs(ms)/60000),d=Math.floor(m/1440),h=Math.floor(m%1440/60),mi=m%60;
 var s=d>=2?d+' d '+h+' h':m>=60?Math.floor(m/60)+' h '+mi+' min':m+' min';return ms>=0?'in '+s:s+' ago'}
-document.querySelectorAll('time[datetime]').forEach(function(t){var d=new Date(t.getAttribute('datetime'));if(isNaN(d))return;
-t.textContent=f.format(d);if(t.hasAttribute('data-rel'))t.setAttribute('data-rel-text',rel(d-Date.now()))});
+function times(root){root.querySelectorAll('time[datetime]').forEach(function(t){var d=new Date(t.getAttribute('datetime'));if(isNaN(d))return;
+t.textContent=f.format(d);if(t.hasAttribute('data-rel'))t.setAttribute('data-rel-text',rel(d-Date.now()))})}
+function stamp(){var c=document.getElementById('content'),u=document.getElementById('updated');if(!c||!u)return;
+var d=new Date(c.getAttribute('data-now'));if(!isNaN(d))u.textContent=fs.format(d)}
+times(document);stamp();
 var z=document.getElementById('tz');if(z&&tz)z.textContent=tz;
-document.querySelectorAll('form[data-confirm]').forEach(function(f){f.addEventListener('submit',function(e){if(!confirm(f.getAttribute('data-confirm')))e.preventDefault()})});
-document.querySelectorAll('.acts form').forEach(function(f){f.addEventListener('submit',function(e){if(e.defaultPrevented)return;var b=f.querySelector('button');setTimeout(function(){document.querySelectorAll('.acts button').forEach(function(x){x.disabled=true});b.textContent='Sending…'},0)})});
+if(main&&location.search&&history.replaceState)history.replaceState(null,'',PATH);
+var busy=false,sending=false,btn=document.getElementById('reload'),state=document.getElementById('refresh-state');
+var watch=document.querySelector('.notice[data-ep]'),fastUntil=watch?Date.now()+180000:0;
+document.addEventListener('submit',function(e){var fm=e.target;if(!fm.closest||!fm.closest('.acts'))return;
+var m=fm.getAttribute('data-confirm');if(m&&!confirm(m)){e.preventDefault();return}
+sending=true;var b=fm.querySelector('button');setTimeout(function(){document.querySelectorAll('.acts button').forEach(function(x){x.disabled=true});if(b)b.textContent='Sending\u2026'},0)});
+function check(){if(!watch)return;var el=document.querySelector('[data-id="'+watch.getAttribute('data-ep')+'"]'),st=el&&el.getAttribute('data-status');
+if(st&&watch.getAttribute('data-want').split(' ').indexOf(st)>=0){watch.textContent=watch.getAttribute('data-done-text');watch.classList.add('done');watch=null;fastUntil=0}}
+function refresh(fresh){if(busy||sending)return;busy=true;if(btn)btn.classList.add('spin');
+fetch(PATH+'?part=content'+(fresh?'&fresh=1':''),{credentials:'same-origin',cache:'no-store'}).then(function(r){
+if(r.status===401){location.replace(PATH);return null}if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(h){
+if(h===null)return;var c=document.getElementById('content');if(c)c.outerHTML=h;times(document);stamp();check();if(state)state.textContent=''
+}).catch(function(){if(state)state.textContent='Couldn\u2019t reload, trying again soon'}).then(function(){busy=false;if(btn)btn.classList.remove('spin')})}
+if(btn)btn.addEventListener('click',function(e){e.preventDefault();refresh(true)});
+setInterval(function(){if(!document.hidden&&Date.now()<fastUntil)refresh(true)},10000);
+setInterval(function(){if(!document.hidden&&Date.now()>=fastUntil)refresh(false)},30000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh(false)});
+check();
 })();`;
 
 function shell(title, body, nonce) {
@@ -191,12 +221,11 @@ function shell(title, body, nonce) {
 <body>${body}${nonce ? `<script nonce="${esc(nonce)}">${SCRIPT}</script>` : ""}</body></html>`;
 }
 
-export function renderCalendar(data, { nonce, error = null, notice = null, csrf = null, preview = false, path = "/api/calendar" } = {}) {
+/** The part of the page the ↻ Reload button and the auto-refresh replace (GET …?part=content). */
+export function renderContent(data, { csrf = null, preview = false, path = "/api/calendar", warning = null } = {}) {
   const o = { csrf, preview, path };
-  const body = `<main>
-<header><h1>Upload <span>calendar</span></h1>
-<div class="meta">Updated ${time(data.now)} · times in <span id="tz">UTC</span> · <a href="${esc(path)}?logout=1">Log out</a></div></header>
-${error ? `<div class="banner">${esc(error)}</div>` : ""}${notice ? `<div class="notice">${esc(notice)}</div>` : ""}
+  return `<div id="content" data-now="${iso(data.now)}">
+${warning ? `<div class="banner">${esc(warning)}</div>` : ""}
 <div class="chans">${channelSummary(data)}</div>
 <h2>Coming up <span class="count">${data.upcoming.length}</span></h2>
 ${preview ? `<p class="info">Preview link: only “Resend to WhatsApp” works here. Approve, skip and publish on the main address.</p>` : ""}
@@ -204,6 +233,21 @@ ${upcomingTable(data.upcoming, o)}
 <h2>Uploaded <span class="count">${data.uploaded.length}</span></h2>
 ${uploadedTable(data.uploaded)}
 ${otherList(data.other, o)}
+</div>`;
+}
+
+/** notice: a text, or {text, episode, want: [statuses], doneText}: the page refreshes every 10 s until the video
+ *  reaches one of `want` (then it shows doneText), for up to 3 minutes. */
+export function renderCalendar(data, { nonce, error = null, warning = null, notice = null, csrf = null, preview = false, path = "/api/calendar" } = {}) {
+  const n = typeof notice === "string" ? { text: notice } : notice;
+  const noticeHtml = !n ? "" : `<div class="notice"${n.episode && n.want && n.want.length ? ` data-ep="${esc(n.episode)}" data-want="${esc(n.want.join(" "))}" data-done-text="${esc(n.doneText || "")}"` : ""}>${esc(n.text)}</div>`;
+  const body = `<main data-path="${esc(path)}">
+<header><h1>Upload <span>calendar</span></h1>
+<div class="meta"><a id="reload" class="btn reload" href="${esc(path)}" title="Load the latest state from GitHub"><span class="ico">↻</span> Reload</a>
+<span>Updated <span id="updated">${time(data.now)}</span> · refreshes every 30 s · times in <span id="tz">UTC</span> · <a href="${esc(path)}?logout=1">Log out</a></span>
+<span id="refresh-state" class="muted"></span></div></header>
+${error ? `<div class="banner">${esc(error)}</div>` : ""}${noticeHtml}
+${renderContent(data, { csrf, preview, path, warning })}
 </main>`;
   return shell("Upload calendar · Datos del Hangar", body, nonce);
 }
