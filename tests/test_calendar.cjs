@@ -176,5 +176,89 @@ function ep(id, meta, channel = 'es') { return { id, channel, meta: { id, ...met
   assert.ok(html.includes('<script nonce="n0nce">'));
   assert.equal(page.duration(T('2026-12-19T00:08:13Z') - T('2026-12-18T07:10:00Z')), '16 h 58 min');
 
+  // --- website buttons: which ones each video gets ---
+  assert.deepEqual(cal.allowedActions('pending'), ['approve', 'skip', 'resend', 'publish']);
+  assert.deepEqual(cal.allowedActions('approved'), ['skip', 'publish']);
+  assert.deepEqual(cal.allowedActions('skipped'), ['approve', 'resend', 'publish']);
+  assert.deepEqual(cal.allowedActions('building'), []);
+  assert.deepEqual(cal.allowedActions('published'), []);
+  assert.deepEqual(cal.allowedActions('pending', { preview: true }), ['resend'], 'preview links only resend');
+  assert.deepEqual(cal.allowedActions('approved', { preview: true }), []);
+  // a website upload doesn't serve the slot (as counts_for_gap in hangar)
+  const webUp = episodes.concat([ep('ep-20261219-0101', { status: 'published', created: '2026-12-19T01:01:00Z', published_at: '2026-12-19T18:00:00Z', published_via: 'web', title: 'Web' })]);
+  d = cal.buildCalendar({ episodes: webUp, channels, now: T('2026-12-19T18:30:00Z') });
+  assert.equal(up('ep-20261218-0706').note, 'due');
+  assert.equal(d.uploaded.find(r => r.id === 'ep-20261219-0101').via, 'web');
+
+  // --- form check (csrf) ---
+  const csrf = auth.csrfToken(tok, stored);
+  assert.equal(auth.validCsrf(csrf, tok, stored), true);
+  assert.equal(auth.validCsrf(csrf, auth.sessionToken(stored, now + 5), stored), false, 'tied to the session');
+  assert.equal(auth.validCsrf('', tok, stored), false);
+
+  // --- page: buttons per status, confirmations, preview ---
+  d = cal.buildCalendar({ episodes, channels, now: T('2026-12-19T10:00:00Z') });
+  const live = page.renderCalendar(d, { nonce: 'n', csrf, preview: false });
+  const rowOf = (h, id) => h.split('<tr>').find(x => x.includes(id)) || '';
+  const buttons = h => [...h.matchAll(/name="action" value="(\w+)"/g)].map(m => m[1]);
+  assert.deepEqual(buttons(rowOf(live, 'ep-20261219-0703')), ['approve', 'skip', 'resend', 'publish']);
+  assert.deepEqual(buttons(rowOf(live, 'ep-20261218-0706')), ['skip', 'publish']);
+  assert.ok(rowOf(live, 'ep-20261219-0703').includes('data-confirm="Publish #6 «Cuatro» on YouTube and Instagram right now? This also approves it.'));
+  assert.ok(live.includes(`name="csrf" value="${csrf}"`));
+  const prev = page.renderCalendar(d, { nonce: 'n', csrf, preview: true });
+  assert.deepEqual(buttons(prev), ['resend'], 'preview: only the pending video\'s resend button');
+  assert.ok(prev.includes('Preview link'));
+  assert.deepEqual(buttons(page.renderCalendar(d, { nonce: 'n' })), [], 'no buttons without a form check');
+
+  // --- the endpoint: log in, press buttons, check what goes to GitHub ---
+  const sent = [];
+  const metaFiles = {
+    'episodes/ep-20261219-0703/meta.json': JSON.stringify({ status: 'pending', channel: 'es', created: '2026-12-19T07:03:00Z', title: 'Cuatro' }),
+    'episodes/ep-20261218-0706/meta.json': JSON.stringify({ status: 'approved', channel: 'es', approved_at: '2026-12-18T07:16:00Z', title: 'Dos' }),
+    'episodes/ep-20261218-0700/meta.json': JSON.stringify({ status: 'published', channel: 'es', published_at: '2026-12-19T00:08:13Z', title: 'Uno' }),
+  };
+  globalThis.fetch = async (url, init) => {
+    if (url.endsWith('/dispatches')) { sent.push([url, JSON.parse(init.body)]); return new Response(null, { status: 204 }); }
+    const q = JSON.parse(init.body).query, repository = {};
+    for (const m of q.matchAll(/(\w+): object\(expression: "HEAD:([^"]+)"\)/g)) {
+      const [, alias, p] = m;
+      if (p === 'episodes') repository[alias] = { entries: ['ep-20261219-0703', 'ep-20261218-0706', 'ep-20261218-0700'].map(name => ({ name, type: 'tree' })) };
+      else if (p === 'config.yaml') repository[alias] = { text: files['config.yaml'] };
+      else repository[alias] = metaFiles[p] ? { text: metaFiles[p] } : null;
+    }
+    return new Response(JSON.stringify({ data: { repository } }), { status: 200 });
+  };
+  Object.assign(process.env, { CALENDAR_PASSWORD_HASH: stored, GH_REPO: 'Numanpaf885/datosdelhangar', GH_TOKEN: 'tok', VERCEL_ENV: 'production' });
+  const api = await import(path.join(ROOT, 'webhook/api/calendar.js'));
+  const U = 'https://x.vercel.app/api/calendar';
+  const post = (body, cookie) => api.POST(new Request(U, { method: 'POST', body: new URLSearchParams(body).toString(), headers: { 'content-type': 'application/x-www-form-urlencoded', ...(cookie ? { cookie } : {}) } }));
+  const login = await post({ password: 'correct horse battery' });
+  const cookie = login.headers.get('set-cookie').split(';')[0];
+  const html1 = await (await api.GET(new Request(U, { headers: { cookie } }))).text();
+  const form = html1.match(/name="csrf" value="([0-9a-f]{64})"/)[1];
+  let res = await post({ csrf: form, action: 'resend', episode: 'ep-20261219-0703' }, cookie);
+  assert.equal(res.status, 303);
+  assert.equal(res.headers.get('location'), '/api/calendar?done=resend:ep-20261219-0703');
+  assert.deepEqual(sent.pop(), ['https://api.github.com/repos/Numanpaf885/datosdelhangar/dispatches', { event_type: 'notify', client_payload: { episode: 'ep-20261219-0703', via: 'web' } }]);
+  res = await post({ csrf: form, action: 'publish', episode: 'ep-20261218-0706' }, cookie);
+  assert.deepEqual(sent.pop()[1], { event_type: 'publish', client_payload: { episode: 'ep-20261218-0706', via: 'web' } });
+  const after = await (await api.GET(new Request(`${U}?done=publish:ep-20261218-0706`, { headers: { cookie } }))).text();
+  assert.ok(after.includes('Publish now sent: the upload starts in about a minute for #'));
+  // refused: wrong form check, not allowed for that status, already published, no login, preview
+  res = await post({ csrf: '0'.repeat(64), action: 'approve', episode: 'ep-20261219-0703' }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=csrf');
+  res = await post({ csrf: form, action: 'approve', episode: 'ep-20261218-0706' }, cookie);   // already approved
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=invalid');
+  res = await post({ csrf: form, action: 'publish', episode: 'ep-20261218-0700' }, cookie);   // already out
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=invalid');
+  res = await post({ csrf: form, action: 'publish', episode: 'ep-20261219-0703' });           // no cookie
+  assert.equal(res.status, 401);
+  process.env.VERCEL_ENV = 'preview';
+  res = await post({ csrf: form, action: 'approve', episode: 'ep-20261219-0703' }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?failed=preview');
+  res = await post({ csrf: form, action: 'resend', episode: 'ep-20261219-0703' }, cookie);
+  assert.equal(res.headers.get('location'), '/api/calendar?done=resend:ep-20261219-0703');
+  assert.equal(sent.length, 1, 'only the preview resend went out after the refusals');
+
   console.log('ok');
 })().catch(e => { console.error(e); process.exit(1); });

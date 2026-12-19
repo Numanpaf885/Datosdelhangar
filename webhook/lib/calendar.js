@@ -164,6 +164,7 @@ export function buildCalendar({ episodes, channels, now = Date.now() }) {
       waitMs: approvedAt !== null && publishedAt !== null ? publishedAt - approvedAt : null,
       links: links(m), errors: [].concat(m.errors || [], m.error ? [m.error] : []).map(String),
       flags: Array.isArray(m.flags) ? m.flags.map(String) : [],
+      via: m.published_via === "web" ? "web" : null,
       planned: null, note: null, late: null,
     };
   };
@@ -174,7 +175,8 @@ export function buildCalendar({ episodes, channels, now = Date.now() }) {
     const r = row(e), st = r.status;
     if (r.publishedAt !== null) {
       uploaded.push(r);
-      if ((st === "published" || st === "partial") && (lastPub[r.channel] === undefined || r.publishedAt > lastPub[r.channel])) lastPub[r.channel] = r.publishedAt;
+      // as counts_for_gap in hangar: uploads started from the website don't serve a slot
+      if ((st === "published" || st === "partial") && r.via !== "web" && (lastPub[r.channel] === undefined || r.publishedAt > lastPub[r.channel])) lastPub[r.channel] = r.publishedAt;
     } else if (st === "skipped" || st === "failed") other.push(r);
     else upcoming.push(r);
   }
@@ -203,3 +205,19 @@ export function buildCalendar({ episodes, channels, now = Date.now() }) {
   other.sort((a, b) => (b.created ?? 0) - (a.created ?? 0));
   return { now, channels: Object.values(channels), upcoming, uploaded, other };
 }
+
+/* ---------- website actions ---------- */
+
+// What each button sends to GitHub (repository_dispatch event type; client_payload.via = "web").
+export const ACTION_EVENTS = { approve: "approve", skip: "skip", resend: "notify", publish: "publish" };
+const BY_STATUS = {
+  pending: ["approve", "skip", "resend", "publish"],
+  approved: ["skip", "publish"],
+  skipped: ["approve", "resend", "publish"],
+};
+/** The buttons a video gets. Preview deployments can only resend the WhatsApp message (they never change a video). */
+export function allowedActions(status, { preview = false } = {}) {
+  const list = BY_STATUS[status] || [];
+  return preview ? list.filter(a => a === "resend") : list;
+}
+export const EPISODE_ID = /^ep-\d{8}-\d{4}$/;

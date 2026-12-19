@@ -61,3 +61,13 @@ export function readCookie(header, name) {
   }
   return null;
 }
+
+/** Hidden form value that proves a button was pressed on this page by this logged-in browser (not by another site). */
+export function csrfToken(session, stored) {
+  return crypto.createHmac("sha256", crypto.createHash("sha256").update("calendar-csrf|" + normalizeStored(stored)).digest())
+    .update(String(session || "")).digest("hex");
+}
+export function validCsrf(given, session, stored) {
+  const want = csrfToken(session, stored), got = String(given || "");
+  return /^[0-9a-f]{64}$/.test(got) && crypto.timingSafeEqual(Buffer.from(got, "hex"), Buffer.from(want, "hex"));
+}
