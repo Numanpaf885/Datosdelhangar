@@ -304,6 +304,8 @@ def last_owner_tap():
     for eid in os.listdir(EP) if os.path.isdir(EP) else []:
         m = meta(eid)
         for k in ("approved_at", "skipped_at"):
+            if m.get(k.replace("_at", "_via")) == "web":  # done on the calendar website: not a WhatsApp message
+                continue
             if m.get(k) and (last is None or m[k] > last):
                 last = m[k]
     return last
@@ -361,7 +363,7 @@ def purge_api_data(days=30):
             log(f"{eid}: YouTube video id removed after {days} days")
 
 
-def publish(eid):
+def publish(eid, via=None):
     from .publish import instagram, youtube
     ch = ep_chan(eid)
     cfg = chan_cfg(ch)
@@ -387,6 +389,8 @@ def publish(eid):
     m["published"] = res
     m["status"] = "published" if not errors else ("partial" if res else "failed")
     m["published_at"] = now()
+    if via:
+        m["published_via"] = via
     if errors:
         m["errors"] = errors
     else:
@@ -424,6 +428,12 @@ def report(eid, ep, m, errors, path, cfg):
         wa.document(path, caption="Video para TikTok", filename=f"{eid}.mp4")
 
 
+def counts_for_gap(m):
+    """An upload the automation counts for its 4-hour gap and for serving a slot. Uploads you start from the calendar
+    website (published_via "web") are left out: you chose that moment, and the automatic slots carry on as planned."""
+    return m.get("status") in ("published", "partial") and bool(m.get("published_at")) and m.get("published_via") != "web"
+
+
 def too_soon(skip=None, now_utc=None, channel=None):
     """Return a Spanish message if the channel's last published video is under MIN_GAP_HOURS old, else None.
     channel=None: the channel of `skip` (the video about to go out), else Spanish."""
@@ -433,7 +443,7 @@ def too_soon(skip=None, now_utc=None, channel=None):
         if eid == skip or not os.path.isdir(ep_dir(eid)) or ep_chan(eid) != channel:
             continue
         m = meta(eid)
-        if m.get("status") in ("published", "partial") and m.get("published_at"):
+        if counts_for_gap(m):
             t = dt.datetime.strptime(m["published_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
             last = t if last is None or t > last else last
     if last is None:
@@ -506,7 +516,7 @@ def last_published(ch):
         if not os.path.isdir(ep_dir(eid)) or ep_chan(eid) != ch:
             continue
         m = meta(eid)
-        if m.get("status") in ("published", "partial") and m.get("published_at"):
+        if counts_for_gap(m):
             t = dt.datetime.strptime(m["published_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
             last = t if last is None or t > last else last
     return last
@@ -560,10 +570,11 @@ def cmd_event(args):
     cfg = config.load()
     name = os.environ.get("GITHUB_EVENT_NAME", "")
     payload = load_json(os.environ.get("GITHUB_EVENT_PATH", ""), {}) or {}
-    action, eid, chans = None, None, [config.DEFAULT_CHANNEL]
+    action, eid, chans, via = None, None, [config.DEFAULT_CHANNEL], None
     if name == "repository_dispatch":
         action = payload.get("action")
         eid = (payload.get("client_payload") or {}).get("episode")
+        via = "web" if (payload.get("client_payload") or {}).get("via") == "web" else None  # the calendar website
     elif name == "workflow_dispatch":
         inp = payload.get("inputs") or {}
         action, eid = inp.get("action"), inp.get("episode") or None
@@ -571,7 +582,7 @@ def cmd_event(args):
     if name == "schedule" or (name == "repository_dispatch" and action == "slot"):
         action = "publish_next"   # the slot that has just passed (or was missed), per channel
         chans = due_channels(cfg)
-    log(f"event={name} action={action} episode={eid}" +
+    log(f"event={name} action={action} episode={eid}" + (" via=web" if via else "") +
         (f" channels={','.join(chans) or '-'}" if action in ("publish", "publish_next") and not eid else ""))
     purge_api_data()
 
@@ -582,8 +593,15 @@ def cmd_event(args):
         if m.get("status") in ("published", "partial"):
             log("already published")
             return
+        if via == "web" and m.get("status") == ("approved" if action == "approve" else "skipped"):
+            log(f"already {m['status']}")  # a second click must not move it to the back of the queue
+            return
         m["status"] = "approved" if action == "approve" else "skipped"
         m[f"{m['status']}_at"] = now()
+        if via == "web":
+            m[f"{m['status']}_via"] = "web"   # not a WhatsApp tap: see last_owner_tap
+        else:
+            m.pop(f"{m['status']}_via", None)
         save_meta(eid, m)
         ch = ep_chan(eid)
         ccfg = chan_cfg(ch, cfg)
@@ -594,6 +612,9 @@ def cmd_event(args):
             label = chan_label(ch, cfg)
             msg = ("✅ Aprobado. Sale en el próximo horario de publicación." if action == "approve"
                    else "❌ Descartado. No se publicará.")
+            if via == "web":
+                msg = (f"✅ Aprobado desde la web: {m.get('title', eid)}. Sale en el próximo horario de publicación."
+                       if action == "approve" else f"❌ Descartado desde la web: {m.get('title', eid)}. No se publicará.")
             if missing:
                 msg = (f"✅ Aprobado. Este canal aún no puede publicar: faltan las claves {', '.join(missing)} "
                        "(GitHub → Settings → Secrets). Queda aprobado y sale cuando las añadas.")
@@ -610,6 +631,8 @@ def cmd_event(args):
             subprocess.run(["gh", "release", "download", eid, "-p", "preview.mp4", "-D", ep_dir(eid), "--clobber"],
                            check=True)
         cmd_notify(argparse.Namespace(id=eid))
+    elif action == "publish" and eid and via == "web":
+        publish_from_web(eid)
     elif action == "publish" and eid:
         publish_one(eid, manual=name == "workflow_dispatch")
     elif action in ("publish", "publish_next"):
@@ -619,6 +642,38 @@ def cmd_event(args):
                 log(f"{ch}: nothing approved to publish")
                 continue
             publish_one(target, manual=name == "workflow_dispatch")
+
+
+WEB_PUBLISHABLE = ("pending", "approved", "skipped")
+
+
+def publish_from_web(eid):
+    """"Publish now" on the calendar website: approves the video if needed and uploads it at once, ignoring the 4-hour
+    gap (and the automation then ignores this upload too: see counts_for_gap). Missing keys still stop it."""
+    def tell(msg):
+        log(msg)
+        try:
+            from .whatsapp import WA
+            label = chan_label(ep_chan(eid))
+            WA().text((label + " · " if label else "") + msg)
+        except (Exception, SystemExit) as e:  # noqa: BLE001
+            log(f"notice not sent: {e}")
+    if not os.path.isdir(ep_dir(eid)):
+        raise SystemExit(f"unknown episode {eid}")
+    m = meta(eid)
+    if m.get("status") not in WEB_PUBLISHABLE:
+        log(f"{eid}: status {m.get('status')}, nothing to publish")
+        return None
+    ccfg = chan_cfg(ep_chan(eid))
+    if not config.ready_platforms(ccfg):
+        tell(f"⏸️ {m.get('title', eid)} no se publica: faltan las claves {', '.join(config.missing_secrets(ccfg))} "
+             "(GitHub → Settings → Secrets).")
+        return None
+    if m.get("status") != "approved":
+        m.update(status="approved", approved_at=now(), approved_via="web")
+        save_meta(eid, m)
+    tell(f"🚀 Publicando ahora (desde la web): {m.get('title', eid)}")
+    return publish(eid, via="web")
 
 
 def publish_one(eid, manual=False):

@@ -1,6 +1,6 @@
 // HTML for the upload calendar: the login form and the calendar itself (upcoming + uploaded tables).
 // Server-rendered; one small inline script (allowed by a per-response nonce) turns UTC times into the device's time.
-import { STATUS_TEXT } from "./calendar.js";
+import { STATUS_TEXT, allowedActions } from "./calendar.js";
 
 export const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -38,14 +38,30 @@ function planned(r) {
   return s;
 }
 
-function upcomingTable(rows) {
+const LABELS = { approve: "✅ Approve", skip: "❌ Skip", resend: "📨 Resend to WhatsApp", publish: "🚀 Publish now" };
+const CONFIRM = {
+  skip: r => `Skip #${r.number} «${r.title}»? It won't be published.`,
+  publish: r => `Publish #${r.number} «${r.title}» on YouTube and Instagram right now?` +
+    (r.status !== "approved" ? " This also approves it." : "") + " The 4-hour gap doesn't apply to it.",
+};
+/** One small form per button: POST to the calendar with the hidden form check (csrf), the action and the episode. */
+function actionsCell(r, o) {
+  const acts = o.csrf ? allowedActions(r.status, { preview: o.preview }) : [];
+  if (!acts.length) return `<span class="muted">—</span>`;
+  return `<div class="acts">${acts.map(a => `<form method="post" action="${esc(o.path)}"${CONFIRM[a] ? ` data-confirm="${esc(CONFIRM[a](r))}"` : ""}>` +
+    `<input type="hidden" name="csrf" value="${esc(o.csrf)}"><input type="hidden" name="action" value="${a}">` +
+    `<input type="hidden" name="episode" value="${esc(r.id)}"><button type="submit" class="btn btn-${a}">${LABELS[a]}</button></form>`).join("")}</div>`;
+}
+
+function upcomingTable(rows, o) {
   if (!rows.length) return `<p class="empty">Nothing waiting. The next scripts arrive with the daily task.</p>`;
-  return `<table class="cal"><thead><tr><th>Video</th><th>Title</th><th>Status</th><th>Planned upload</th></tr></thead><tbody>
+  return `<table class="cal"><thead><tr><th>Video</th><th>Title</th><th>Status</th><th>Planned upload</th><th>Actions</th></tr></thead><tbody>
 ${rows.map(r => `<tr>
   <td data-label="Video"><div class="v">${who(r)}</div></td>
   <td data-label="Title"><div class="v">${titleCell(r)}</div></td>
   <td data-label="Status"><div class="v">${badge(r.status, r.statusText)}${r.flags.length ? `<span class="flagnote" title="${esc(r.flags.join(" | "))}">⚑ ${esc(r.flags.length)} note${r.flags.length > 1 ? "s" : ""}</span>` : ""}</div></td>
   <td data-label="Planned upload"><div class="v">${planned(r)}</div></td>
+  <td data-label="Actions"><div class="v">${actionsCell(r, o)}</div></td>
 </tr>`).join("\n")}
 </tbody></table>`;
 }
@@ -66,7 +82,7 @@ ${rows.map(r => `<tr>
   <td data-label="Video"><div class="v">${who(r)}</div></td>
   <td data-label="Title"><div class="v">${titleCell(r)}</div></td>
   <td data-label="Uploaded"><div class="v">${time(r.publishedAt)}</div></td>
-  <td data-label="Result"><div class="v">${badge(r.status, r.statusText)}${r.errors.map(e => `<span class="err">${esc(e.slice(0, 300))}</span>`).join("")}</div></td>
+  <td data-label="Result"><div class="v">${badge(r.status, r.statusText)}${r.via === "web" ? `<span class="tl">Started from the website</span>` : ""}${r.errors.map(e => `<span class="err">${esc(e.slice(0, 300))}</span>`).join("")}</div></td>
   <td data-label="Links"><div class="v">${linksCell(r)}</div></td>
   <td data-label="Length"><div class="v">${r.seconds !== null ? `${esc(r.seconds.toFixed(1))} s` : "—"}</div></td>
   <td data-label="Timeline"><div class="v"><span class="tl">Created ${time(r.created)}</span>${r.approvedAt !== null ? `<span class="tl">Approved ${time(r.approvedAt)}</span>` : ""}${r.waitMs !== null ? `<span class="tl">Waited ${esc(duration(r.waitMs))} after approval</span>` : ""}</div></td>
@@ -74,10 +90,10 @@ ${rows.map(r => `<tr>
 </tbody></table>`;
 }
 
-function otherList(rows) {
+function otherList(rows, o) {
   if (!rows.length) return "";
   return `<details class="other"><summary>Skipped and failed (${rows.length})</summary><ul>
-${rows.map(r => `<li>${who(r)} ${badge(r.status, r.statusText)} <span class="title">${esc(r.title)}</span>${r.errors.length ? `<span class="err">${esc(r.errors[0].slice(0, 200))}</span>` : ""}</li>`).join("\n")}
+${rows.map(r => `<li>${who(r)} ${badge(r.status, r.statusText)} <span class="title">${esc(r.title)}</span>${r.errors.length ? `<span class="err">${esc(r.errors[0].slice(0, 200))}</span>` : ""}${allowedActions(r.status, { preview: o.preview }).length && o.csrf ? actionsCell(r, o) : ""}</li>`).join("\n")}
 </ul></details>`;
 }
 
@@ -135,6 +151,16 @@ a{color:var(--red);font-weight:600}
 .other li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;opacity:.8}
 .other .num,.other .eid,.other .title{display:inline;margin-right:6px}
 .banner{background:#FDECEA;border:1px solid #F3B9B3;color:#8F2219;border-radius:10px;padding:10px 14px;margin:10px 0}
+.notice{background:#E8F3EC;border:1px solid #B5D8C1;color:#1F5A37;border-radius:10px;padding:10px 14px;margin:10px 0}
+.info{color:var(--muted);font-size:13px;margin:8px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:6px}
+.acts form{margin:0}
+.btn{font:inherit;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:#FBFAF7;color:var(--ink);cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn-publish{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn-skip{color:var(--red)}
+.other .acts{margin-top:6px}
 @media (max-width:760px){
   .cal thead{display:none}
   table.cal,.cal tbody,.cal tr,.cal td{display:block;width:100%}
@@ -155,6 +181,8 @@ var s=d>=2?d+' d '+h+' h':m>=60?Math.floor(m/60)+' h '+mi+' min':m+' min';return
 document.querySelectorAll('time[datetime]').forEach(function(t){var d=new Date(t.getAttribute('datetime'));if(isNaN(d))return;
 t.textContent=f.format(d);if(t.hasAttribute('data-rel'))t.setAttribute('data-rel-text',rel(d-Date.now()))});
 var z=document.getElementById('tz');if(z&&tz)z.textContent=tz;
+document.querySelectorAll('form[data-confirm]').forEach(function(f){f.addEventListener('submit',function(e){if(!confirm(f.getAttribute('data-confirm')))e.preventDefault()})});
+document.querySelectorAll('.acts form').forEach(function(f){f.addEventListener('submit',function(e){if(e.defaultPrevented)return;var b=f.querySelector('button');setTimeout(function(){document.querySelectorAll('.acts button').forEach(function(x){x.disabled=true});b.textContent='Sending…'},0)})});
 })();`;
 
 function shell(title, body, nonce) {
@@ -163,17 +191,19 @@ function shell(title, body, nonce) {
 <body>${body}${nonce ? `<script nonce="${esc(nonce)}">${SCRIPT}</script>` : ""}</body></html>`;
 }
 
-export function renderCalendar(data, { nonce, error = null, path = "/api/calendar" } = {}) {
+export function renderCalendar(data, { nonce, error = null, notice = null, csrf = null, preview = false, path = "/api/calendar" } = {}) {
+  const o = { csrf, preview, path };
   const body = `<main>
 <header><h1>Upload <span>calendar</span></h1>
 <div class="meta">Updated ${time(data.now)} · times in <span id="tz">UTC</span> · <a href="${esc(path)}?logout=1">Log out</a></div></header>
-${error ? `<div class="banner">${esc(error)}</div>` : ""}
+${error ? `<div class="banner">${esc(error)}</div>` : ""}${notice ? `<div class="notice">${esc(notice)}</div>` : ""}
 <div class="chans">${channelSummary(data)}</div>
 <h2>Coming up <span class="count">${data.upcoming.length}</span></h2>
-${upcomingTable(data.upcoming)}
+${preview ? `<p class="info">Preview link: only “Resend to WhatsApp” works here. Approve, skip and publish on the main address.</p>` : ""}
+${upcomingTable(data.upcoming, o)}
 <h2>Uploaded <span class="count">${data.uploaded.length}</span></h2>
 ${uploadedTable(data.uploaded)}
-${otherList(data.other)}
+${otherList(data.other, o)}
 </main>`;
   return shell("Upload calendar · Datos del Hangar", body, nonce);
 }
@@ -183,7 +213,7 @@ export function renderError(message, { nonce, path = "/api/calendar" } = {}) {
 <div class="meta"><a href="${esc(path)}?logout=1">Log out</a></div></header><div class="banner">${esc(message)}</div></main>`, nonce);
 }
 
-export function renderLogin({ error = null, configured = true, path = "/api/calendar" } = {}) {
+export function renderLogin({ error = null, configured = true, problem = "missing", path = "/api/calendar" } = {}) {
   const LOGIN_CSS = `.login{max-width:360px;margin:12vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
 .login h1{margin-bottom:6px}.login p{color:var(--muted);margin:0 0 18px}
 .login label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
@@ -193,7 +223,8 @@ export function renderLogin({ error = null, configured = true, path = "/api/cale
 .login .banner{margin:0 0 14px}`;
   const body = `<style>${LOGIN_CSS}</style><main><div class="login">
 <h1>Upload <span>calendar</span></h1><p>Datos del Hangar · Hangar Ke Raaz</p>
-${!configured ? `<div class="banner">Not set up yet: add CALENDAR_PASSWORD_HASH in Vercel → Project → Settings → Environment Variables, then redeploy.</div>`
+${!configured ? `<div class="banner">${problem && problem !== "missing" ? esc(problem) + " Make a new one with webhook/tools/hash-password.mjs and paste it in the Value box."
+      : "Not set up yet: this deployment can't see CALENDAR_PASSWORD_HASH. In Vercel → Project → Settings → Environment Variables, paste the hash in its <b>Value</b> box (not the comment), tick <b>Production</b> and <b>Preview</b>, save, then redeploy this deployment."}</div>`
     : `${error ? `<div class="banner">${esc(error)}</div>` : ""}<form method="post" action="${esc(path)}">
 <label for="pw">Password</label><input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>
 <button type="submit">Open calendar</button></form>`}

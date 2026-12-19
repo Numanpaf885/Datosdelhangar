@@ -6,8 +6,10 @@ on:
   #   slot:           the publishing clock. Vercel Schedules (webhook/vercel.json) send it 15 min before each slot
   #                   in config.yaml → publish_slots_utc; the gate job waits for the exact minute, then publishes.
   #   publish:        publish one episode now (client_payload.episode)
+  #   notify:         send the WhatsApp approval message of an episode again
+  #   Events from the calendar website (webhook/api/calendar.js) carry client_payload.via = "web".
   repository_dispatch:
-    types: [approve, skip, slot, publish]
+    types: [approve, skip, slot, publish, notify]
   schedule:
     # Safety net only: GitHub's cron starts this repo's runs hours late, so it can't be the clock. Every hour it
     # checks for a slot missed in the last 100 min (e.g. a Vercel outage); otherwise it ends in a few seconds.
@@ -64,7 +66,7 @@ jobs:
     # two uploads never overlap. (With publish.mode "immediate" a ✅ also uploads from its own lane.)
     concurrency:
       group: >-
-        ${{ ((github.event_name == 'repository_dispatch' && contains(fromJSON('["approve","skip"]'), github.event.action))
+        ${{ ((github.event_name == 'repository_dispatch' && contains(fromJSON('["approve","skip","notify"]'), github.event.action))
         || (github.event_name == 'workflow_dispatch' && contains(fromJSON('["approve","skip","notify"]'), github.event.inputs.action)))
         && format('hangar-tap-{0}', github.event.client_payload.episode || github.event.inputs.episode)
         || 'hangar-publish' }}

@@ -132,6 +132,82 @@ def test_queue_per_channel():
             main_mod.EP = saved
 
 
+def test_web_actions():
+    """The calendar website: "publish now" approves and uploads at once, ignoring the 4-hour gap; the automation then
+    ignores that upload (gap and served slot); website approvals don't count as WhatsApp taps."""
+    import hangar.whatsapp as wa_mod
+    saved = (main_mod.EP, main_mod.publish, config.ready_platforms, wa_mod.WA, dict(os.environ))
+    sent, published = [], []
+
+    class FakeWA:
+        def text(self, body):
+            sent.append(body)
+
+    with tempfile.TemporaryDirectory() as tmp:
+        def put(eid, **m):
+            os.makedirs(os.path.join(tmp, eid), exist_ok=True)
+            with open(os.path.join(tmp, eid, "meta.json"), "w", encoding="utf-8") as f:
+                json.dump({"id": eid, **m}, f)
+
+        def event(action, eid):
+            path = os.path.join(tmp, "event.json")
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump({"action": action, "client_payload": {"episode": eid, "via": "web"}}, f)
+            os.environ.update(GITHUB_EVENT_NAME="repository_dispatch", GITHUB_EVENT_PATH=path)
+            main_mod.cmd_event(None)
+        try:
+            main_mod.EP = tmp
+            main_mod.publish = lambda eid, via=None: published.append((eid, via))
+            config.ready_platforms = lambda cfg: ["youtube"]
+            wa_mod.WA = FakeWA
+            cfg = config.load()
+            at = lambda h, m: dt.datetime(2026, 12, 12, h, m, tzinfo=UTC)  # noqa: E731
+            # a website upload 7 min before the 18:07 slot: the slot is still due, and no 4-hour wait after it
+            put("ep-20261212-0900", status="published", published_at="2026-12-12T18:00:00Z", published_via="web")
+            put("ep-20261212-0901", status="approved", approved_at="2026-12-12T09:00:00Z")
+            assert main_mod.due_channels(cfg, at(18, 7)) == ["es"]
+            assert main_mod.too_soon(skip="ep-20261212-0901", now_utc=at(18, 7)) is None
+            # the same upload from the automation would have served the slot and started the 4-hour gap
+            put("ep-20261212-0900", status="published", published_at="2026-12-12T18:00:00Z")
+            assert main_mod.due_channels(cfg, at(18, 7)) == []
+            assert main_mod.too_soon(skip="ep-20261212-0901", now_utc=at(18, 7))
+
+            # "publish now" on a video waiting for approval: approved (from the web) and uploaded right away
+            put("ep-20261212-0902", status="pending", title="Uno")
+            event("publish", "ep-20261212-0902")
+            m = main_mod.meta("ep-20261212-0902")
+            assert m["status"] == "approved" and m["approved_via"] == "web" and m.get("approved_at")
+            assert published == [("ep-20261212-0902", "web")]
+            assert any("Publicando ahora" in s and "Uno" in s for s in sent), sent
+            # ...even with a regular upload 1 h before (the 4-hour gap doesn't apply to it)
+            put("ep-20261212-0903", status="published", published_at=main_mod.now())
+            put("ep-20261212-0904", status="approved", approved_at="2026-12-12T09:00:00Z", title="Dos")
+            event("publish", "ep-20261212-0904")
+            assert published[-1] == ("ep-20261212-0904", "web")
+            # nothing to publish for a video that's already out
+            event("publish", "ep-20261212-0903")
+            assert published[-1] == ("ep-20261212-0904", "web")
+
+            # approve / skip from the web: confirmed on WhatsApp, marked as web, not a WhatsApp tap
+            put("ep-20261212-0905", status="pending", title="Tres")
+            event("approve", "ep-20261212-0905")
+            m = main_mod.meta("ep-20261212-0905")
+            assert m["status"] == "approved" and m["approved_via"] == "web"
+            assert "Aprobado desde la web: Tres" in sent[-1]
+            first = m["approved_at"]
+            event("approve", "ep-20261212-0905")                  # second click: keeps its place in the queue
+            assert main_mod.meta("ep-20261212-0905")["approved_at"] == first
+            event("skip", "ep-20261212-0905")
+            m = main_mod.meta("ep-20261212-0905")
+            assert m["status"] == "skipped" and m["skipped_via"] == "web" and "Descartado desde la web" in sent[-1]
+            put("ep-20261212-0906", status="approved", approved_at="2026-12-01T08:00:00Z")   # a real WhatsApp tap
+            assert main_mod.last_owner_tap() == "2026-12-12T09:00:00Z"   # the web ones above are ignored
+        finally:
+            main_mod.EP, main_mod.publish, config.ready_platforms, wa_mod.WA = saved[:4]
+            os.environ.clear()
+            os.environ.update(saved[4])
+
+
 def test_whatsapp_window():
     """Outside WhatsApp's 24 h window the approval must go out as the template (the interactive message is
     accepted with 200 and silently dropped). The window is judged from your last ✅/❌ tap."""
