@@ -1,0 +1,148 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "topic": "Un pájaro golpeó el motor durante el despegue",
+ "title": "Este motor se tragó un pájaro. ¿Vuelve a despegar?",
+ "lines": [
+  {
+   "text": "Este motor se tragó un pájaro. ¿Vuelve a despegar?"
+  },
+  {
+   "text": "Pasa sobre todo al despegar y aterrizar, cerca del suelo."
+  },
+  {
+   "text": "El técnico revisa cada álabe del fan, el ventilador de delante."
+  },
+  {
+   "text": "Y busca restos del ave: sangre y plumas."
+  },
+  {
+   "text": "Pero el daño también puede esconderse dentro del motor."
+  },
+  {
+   "text": "Así que mira por dentro con una cámara fina: el boroscopio."
+  },
+  {
+   "text": "Todo se compara con los límites del manual del motor."
+  },
+  {
+   "text": "¿Sin daños, o dentro de límites? Despega."
+  },
+  {
+   "text": "¿Fuera de límites? Se queda en tierra hasta repararlo."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "si el avión vuelve a despegar después de tragarse un pájaro",
+  "rehook": 5,
+  "payoff": 8
+ },
+ "captions": {
+  "youtube_title": "Este motor se tragó un pájaro. ¿Vuelve a despegar? 🐦✈️",
+  "description": "¿Despega o no? Dilo en los comentarios 👇\n\nLos choques con aves ocurren sobre todo al despegar y al aterrizar, cuando el avión vuela bajo, donde hay más pájaros. Si un ave entra en el motor, antes del siguiente vuelo el técnico revisa la entrada de aire y los álabes del fan buscando golpes y restos (sangre, plumas); esos restos se pueden enviar a un laboratorio para identificar la especie. Como el daño puede quedar escondido dentro, el interior del motor se mira con un boroscopio, una cámara fina que entra por pequeños orificios sin desmontarlo. Todo se compara con los límites del manual: dentro de límites, el motor sigue en servicio; si no, se repara (por ejemplo, cambiando álabes) o se cambia el motor antes de volar. En un caso investigado por la AAIB británica (Boeing 767, 1998), el boroscopio no encontró daños en el núcleo del motor, pero se cambiaron todos los álabes del fan antes del siguiente vuelo.\n\nSimplificado para el video: qué se inspecciona, cuándo hace falta el boroscopio y qué daño se acepta dependen de cada motor y de lo que se encuentre; manda siempre el manual del fabricante.\nFuentes: Transport Canada, Sharing the Skies (TP 13549), cap. 5; SKYbrary, Bird Strike; FAA y Smithsonian, How to Collect Birdstrike Evidence; AAIB Bulletin 4/2001 (Boeing 767-322ER N662UA); FAA-H-8083-32B, cap. 10.",
+  "instagram": "Este motor se tragó un pájaro. ¿Vuelve a despegar? 🐦✈️\n\n🛫 Pasa sobre todo al despegar y al aterrizar, cerca del suelo\n🔦 El técnico revisa cada álabe del fan\n🪶 Busca restos del ave: sangre y plumas\n📷 Y mira por dentro con una cámara fina: el boroscopio\n📘 Al final decide el manual del motor\n\nSi fueras el técnico, ¿lo dejarías despegar? 👇\n\nSimplificado para el video: cada motor tiene su inspección y sus límites; manda su manual.\nFuentes: Transport Canada TP 13549, SKYbrary, AAIB Bulletin 4/2001, FAA-H-8083-32B.\n\n#aviones #aviacion #curiosidades #datoscuriosos #motores",
+  "tiktok": "Un pájaro se metió en el motor: ¿vuelve a despegar? 🐦✈️ #aviones #aviacion #curiosidades #motores",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#motores"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "La mayoría de los choques con aves ocurren en las fases de despegue y aterrizaje, a baja altura, donde hay más aves en vuelo.",
+   "source": "Transport Canada, Sharing the Skies (TP 13549), introducción y cap. 5 ('most wildlife strikes occur during takeoff and landing phases'); SKYbrary, Bird Strike ('most likely during the take-off, initial climb, approach and landing phases')"
+  },
+  {
+   "claim": "Tras un choque con aves se inspeccionan las zonas cercanas al impacto, incluidas las entradas de los motores, y un choque puede causar daños ocultos aunque el daño exterior parezca menor.",
+   "source": "Aero Guide (aircraftsystemstech.com), Aircraft Special Inspections, sección Bird Strike"
+  },
+  {
+   "claim": "Los restos de un choque con aves (sangre o tejido, plumas) se recogen y se envían al laboratorio de identificación de plumas del Smithsonian.",
+   "source": "FAA / Smithsonian Institution, How To Collect Birdstrike Evidence (rev. 2023)"
+  },
+  {
+   "claim": "En casos investigados se encontraron restos de aves en el motor y daños en los álabes del fan; los restos orgánicos del fan se analizaron.",
+   "source": "AAIB Bulletin 10/2000 (Boeing 767-336 G-BNWM: 'Bird remains were evident in the engine'); ATSB AO-2017-070 (A330 9M-XXT, restos de aves en los álabes del fan)"
+  },
+  {
+   "claim": "Un boroscopio (videoscopio) permite ver el interior de un motor sin desmontarlo, entrando por los orificios de acceso; lo que se ve se juzga contra el manual.",
+   "source": "Evident (Olympus), Aviation borescopes ('see inside an engine or airframe component without disassembly'; 'judged against the manual'); Aircraft Maintenance Technology, Borescopic Visual Inspections (2007)"
+  },
+  {
+   "claim": "Tras la ingestión de un ave en un Boeing 767, una inspección con boroscopio no encontró daños en el núcleo del motor, pero se consideró necesario cambiar todos los álabes del fan antes del siguiente vuelo.",
+   "source": "AAIB Bulletin 4/2001, Boeing 767-322ER N662UA, 1-9-1998"
+  },
+  {
+   "claim": "Los daños en los álabes solo se reparan si se pueden eliminar sin superar los límites que fija el fabricante; hay que seguir los procedimientos de inspección del fabricante del motor.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45"
+  },
+  {
+   "claim": "Un motor puede tener que cambiarse por daños de un ave en el fan.",
+   "source": "ATSB AB-2024-031 (Boeing 737-8FE, Queenstown, 17-6-2024: 'required the engine to be replaced', información del operador)"
+  }
+ ],
+ "sources": [
+  "Transport Canada, Sharing the Skies: A Guide to the Management of Wildlife Hazards (TP 13549), chapter 5",
+  "SKYbrary, Bird Strike",
+  "FAA / Smithsonian Institution, How To Collect Birdstrike Evidence",
+  "AAIB Bulletin 4/2001, Boeing 767-322ER N662UA",
+  "AAIB Bulletin 10/2000, Boeing 767-336 G-BNWM",
+  "ATSB AO-2017-070, Airbus A330 9M-XXT, Gold Coast, 2017",
+  "FAA-H-8083-32B Aviation Maintenance Technician Handbook – Powerplant, chapter 10",
+  "Evident, Aviation borescopes"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "Transport Canada, Sharing the Skies (TP 13549), chapter 5: Civil aircraft and the aviation industry",
+    "url": "https://tc.canada.ca/en/aviation/publications/sharing-skies-guide-management-wildlife-hazards-tp-13549/chapter-5-civil-aircraft-aviation-industry"
+   },
+   {
+    "title": "SKYbrary, Bird Strike",
+    "url": "https://skybrary.aero/articles/bird-strike"
+   },
+   {
+    "title": "FAA / Smithsonian, How To Collect Birdstrike Evidence",
+    "url": "https://www.faa.gov/airports/airport_safety/wildlife/smithsonian/how-to-collect-birdstrike-remains"
+   },
+   {
+    "title": "AAIB Bulletin 4/2001, Boeing 767-322ER N662UA",
+    "url": "https://assets.publishing.service.gov.uk/media/5422f8faed915d137100070f/dft_avsafety_pdf_500040.pdf"
+   },
+   {
+    "title": "AAIB Bulletin 10/2000, Boeing 767-336 G-BNWM",
+    "url": "https://assets.publishing.service.gov.uk/media/54230368ed915d1374000b91/dft_avsafety_pdf_502012.pdf"
+   },
+   {
+    "title": "ATSB AO-2017-070, Birdstrike and engine failure, Airbus A330 9M-XXT",
+    "url": "https://www.atsb.gov.au/sites/default/files/media/5774249/ao-2017-070-final.pdf"
+   },
+   {
+    "title": "ATSB AB-2024-031, Birdstrike, Boeing 737-8FE, Queenstown",
+    "url": "https://www.atsb.gov.au/node/3126"
+   },
+   {
+    "title": "FAA-H-8083-32B Powerplant Handbook, ch. 10 Engine Maintenance and Operation",
+    "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf"
+   },
+   {
+    "title": "Aero Guide, Aircraft Special Inspections (bird strike)",
+    "url": "https://www.aircraftsystemstech.com/2020/08/aircraft-special-inspections.html"
+   },
+   {
+    "title": "Evident, Aviation borescopes",
+    "url": "https://ims.evidentscientific.com/en/videoscopes/video-borescopes/aviation"
+   }
+  ]
+ },
+ "id": "ep-20261220-0710",
+ "flags": []
+}

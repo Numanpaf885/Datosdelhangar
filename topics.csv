@@ -26,8 +26,8 @@ t017,por_que,¿Por qué hay remaches que se guardan en el congelador?,Remaches d
 t018,caso_real,Alaska 261 (2000): un tornillo sin fin del estabilizador sin engrasar,"Lubricación, desgaste de la rosca e intervalos de inspección",used,ep-20261218-0707
 t019,pieza_pequena,Las tapas de los tubos pitot y su cinta roja,"Insectos, nidos y por qué se quitan antes de volar",used,ep-20261219-0702
 t021,asi_se_hace,Cómo se drena el agua del combustible,Por qué hay agua en los tanques y cómo se purgan los drenajes,used,ep-20261219-0703
-t022,caso_real,Helios 522 (2005): un selector de presurización olvidado en manual,"Tras una prueba en tierra, el sistema quedó en MANUAL; la lección de las listas de chequeo",todo,
-t024,apto_no_apto,Un pájaro golpeó el motor durante el despegue,Inspección tras impacto de ave en el motor y qué se revisa,todo,
+t022,caso_real,Helios 522 (2005): un selector de presurización olvidado en manual,"Tras una prueba en tierra, el sistema quedó en MANUAL; la lección de las listas de chequeo",used,ep-20261220-0709
+t024,apto_no_apto,Un pájaro golpeó el motor durante el despegue,Inspección tras impacto de ave en el motor y qué se revisa,used,ep-20261220-0710
 t025,pieza_pequena,La baliza de emergencia (ELT),"Qué hace, su batería y cómo se prueba sin activar una alarma real",todo,
 t026,asi_se_hace,Cómo se calibra una llave dinamométrica,Por qué una llave descalibrada es un peligro y cada cuánto se comprueba,todo,
 t027,caso_real,Air Transat 236 (2001): una pieza que no encajaba del todo,Una tubería hidráulica rozó la de combustible tras cambiar un motor; planeo hasta las Azores,todo,
