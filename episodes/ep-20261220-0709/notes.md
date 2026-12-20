@@ -1,0 +1,7 @@
+**¿Por qué este avión subió sin presurizar?**
+
+El 14 de agosto de 2005, el vuelo 522 de Helios Airways, un Boeing 737-300, despegó de Lárnaca (Chipre) rumbo a Atenas y Praga. Horas antes, en tierra, se había hecho una prueba de fugas de presurización tras una queja sobre la puerta de servicio trasera; para esa prueba, el selector del modo de presurización se puso en MAN (manual) y no volvió a AUTO. Con la válvula de salida de aire fija y entreabierta, la presión de la cabina bajó casi al ritmo con que subía el avión. La alarma de altitud de cabina usa el mismo sonido que la de configuración de despegue, y la tripulación la tomó por esa otra. Sin oxígeno suficiente (hipoxia), la tripulación quedó incapacitada y el avión siguió con el piloto automático hasta agotar el combustible; cayó cerca de Grammatiko, al noroeste de Atenas, y murieron las 121 personas a bordo. La lección: tras una tarea de mantenimiento, todo vuelve a su posición normal y se comprueba, y las listas de chequeo están para atrapar justo este tipo de error.
+
+Simplificado para el video: el informe final describe varias causas encadenadas y fallos de organización, formación y supervisión; aquí solo se cuenta el hilo principal. Cada avión tiene sus propios procedimientos y manda siempre su manual.
+Fuentes: AAIASB (Grecia), informe final 11/2006, accidente del Boeing 737-31S 5B-DBY (Helios Airways, vuelo HCY522), 14-8-2005.
+

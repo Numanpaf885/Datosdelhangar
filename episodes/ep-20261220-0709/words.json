@@ -1,0 +1,545 @@
+{
+ "duration": 29.97,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.3
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.5
+  },
+  {
+   "text": "avión",
+   "line": 0,
+   "start": 0.5,
+   "end": 0.74
+  },
+  {
+   "text": "subió",
+   "line": 0,
+   "start": 0.74,
+   "end": 1.08
+  },
+  {
+   "text": "sin",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.28
+  },
+  {
+   "text": "presurizar?",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.76
+  },
+  {
+   "text": "Agosto",
+   "line": 1,
+   "start": 2.08,
+   "end": 2.427
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 2.427,
+   "end": 2.773
+  },
+  {
+   "text": "2005:",
+   "line": 1,
+   "start": 2.773,
+   "end": 3.293
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 3.293,
+   "end": 3.64
+  },
+  {
+   "text": "Boeing",
+   "line": 1,
+   "start": 3.64,
+   "end": 3.987
+  },
+  {
+   "text": "737",
+   "line": 1,
+   "start": 3.987,
+   "end": 4.68
+  },
+  {
+   "text": "despega",
+   "line": 1,
+   "start": 4.68,
+   "end": 5.027
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 5.027,
+   "end": 5.373
+  },
+  {
+   "text": "Chipre.",
+   "line": 1,
+   "start": 5.373,
+   "end": 5.72
+  },
+  {
+   "text": "Al",
+   "line": 2,
+   "start": 5.92,
+   "end": 6.04
+  },
+  {
+   "text": "subir,",
+   "line": 2,
+   "start": 6.04,
+   "end": 6.3
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 6.66,
+   "end": 6.78
+  },
+  {
+   "text": "aire",
+   "line": 2,
+   "start": 6.78,
+   "end": 6.94
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 6.94,
+   "end": 7.1
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 7.1,
+   "end": 7.2
+  },
+  {
+   "text": "cabina",
+   "line": 2,
+   "start": 7.2,
+   "end": 7.52
+  },
+  {
+   "text": "se",
+   "line": 2,
+   "start": 7.52,
+   "end": 7.74
+  },
+  {
+   "text": "hace",
+   "line": 2,
+   "start": 7.74,
+   "end": 7.9
+  },
+  {
+   "text": "más",
+   "line": 2,
+   "start": 7.9,
+   "end": 8.14
+  },
+  {
+   "text": "fino.",
+   "line": 2,
+   "start": 8.14,
+   "end": 8.38
+  },
+  {
+   "text": "Suena",
+   "line": 3,
+   "start": 8.68,
+   "end": 8.94
+  },
+  {
+   "text": "una",
+   "line": 3,
+   "start": 8.94,
+   "end": 9.12
+  },
+  {
+   "text": "alarma,",
+   "line": 3,
+   "start": 9.12,
+   "end": 9.52
+  },
+  {
+   "text": "pero",
+   "line": 3,
+   "start": 9.78,
+   "end": 9.9
+  },
+  {
+   "text": "los",
+   "line": 3,
+   "start": 9.9,
+   "end": 10.08
+  },
+  {
+   "text": "pilotos",
+   "line": 3,
+   "start": 10.08,
+   "end": 10.5
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 10.5,
+   "end": 10.62
+  },
+  {
+   "text": "confunden",
+   "line": 3,
+   "start": 10.62,
+   "end": 11.08
+  },
+  {
+   "text": "con",
+   "line": 3,
+   "start": 11.08,
+   "end": 11.28
+  },
+  {
+   "text": "otra.",
+   "line": 3,
+   "start": 11.28,
+   "end": 11.52
+  },
+  {
+   "text": "Pierden",
+   "line": 4,
+   "start": 11.84,
+   "end": 12.08
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 12.08,
+   "end": 12.22
+  },
+  {
+   "text": "conocimiento,",
+   "line": 4,
+   "start": 12.22,
+   "end": 12.86
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 13.14,
+   "end": 13.28
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 13.28,
+   "end": 13.42
+  },
+  {
+   "text": "piloto",
+   "line": 4,
+   "start": 13.42,
+   "end": 13.7
+  },
+  {
+   "text": "automático",
+   "line": 4,
+   "start": 13.7,
+   "end": 14.24
+  },
+  {
+   "text": "sigue",
+   "line": 4,
+   "start": 14.24,
+   "end": 14.62
+  },
+  {
+   "text": "volando.",
+   "line": 4,
+   "start": 14.62,
+   "end": 15.06
+  },
+  {
+   "text": "Pero",
+   "line": 5,
+   "start": 15.34,
+   "end": 15.48
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 15.48,
+   "end": 15.62
+  },
+  {
+   "text": "fallo",
+   "line": 5,
+   "start": 15.62,
+   "end": 15.86
+  },
+  {
+   "text": "empezó",
+   "line": 5,
+   "start": 15.86,
+   "end": 16.26
+  },
+  {
+   "text": "horas",
+   "line": 5,
+   "start": 16.26,
+   "end": 16.42
+  },
+  {
+   "text": "antes,",
+   "line": 5,
+   "start": 16.42,
+   "end": 16.8
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 17.16,
+   "end": 17.3
+  },
+  {
+   "text": "tierra.",
+   "line": 5,
+   "start": 17.3,
+   "end": 17.58
+  },
+  {
+   "text": "Para",
+   "line": 6,
+   "start": 17.86,
+   "end": 18.0
+  },
+  {
+   "text": "una",
+   "line": 6,
+   "start": 18.0,
+   "end": 18.2
+  },
+  {
+   "text": "prueba,",
+   "line": 6,
+   "start": 18.2,
+   "end": 18.52
+  },
+  {
+   "text": "pusieron",
+   "line": 6,
+   "start": 18.84,
+   "end": 19.16
+  },
+  {
+   "text": "un",
+   "line": 6,
+   "start": 19.16,
+   "end": 19.34
+  },
+  {
+   "text": "selector",
+   "line": 6,
+   "start": 19.34,
+   "end": 19.76
+  },
+  {
+   "text": "en",
+   "line": 6,
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "text": "MANUAL…",
+   "line": 6,
+   "start": 19.92,
+   "end": 20.56
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 20.56,
+   "end": 20.66
+  },
+  {
+   "text": "ahí",
+   "line": 6,
+   "start": 20.66,
+   "end": 20.78
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 20.78,
+   "end": 20.96
+  },
+  {
+   "text": "quedó.",
+   "line": 6,
+   "start": 20.96,
+   "end": 21.24
+  },
+  {
+   "text": "Nadie",
+   "line": 7,
+   "start": 21.46,
+   "end": 21.76
+  },
+  {
+   "text": "lo",
+   "line": 7,
+   "start": 21.76,
+   "end": 21.88
+  },
+  {
+   "text": "notó",
+   "line": 7,
+   "start": 21.88,
+   "end": 22.2
+  },
+  {
+   "text": "en",
+   "line": 7,
+   "start": 22.2,
+   "end": 22.32
+  },
+  {
+   "text": "tres",
+   "line": 7,
+   "start": 22.32,
+   "end": 22.5
+  },
+  {
+   "text": "revisiones",
+   "line": 7,
+   "start": 22.5,
+   "end": 23.1
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 23.1,
+   "end": 23.2
+  },
+  {
+   "text": "los",
+   "line": 7,
+   "start": 23.2,
+   "end": 23.32
+  },
+  {
+   "text": "pilotos.",
+   "line": 7,
+   "start": 23.32,
+   "end": 23.88
+  },
+  {
+   "text": "Sin",
+   "line": 8,
+   "start": 24.06,
+   "end": 24.498
+  },
+  {
+   "text": "combustible,",
+   "line": 8,
+   "start": 24.498,
+   "end": 24.936
+  },
+  {
+   "text": "cayó",
+   "line": 8,
+   "start": 24.936,
+   "end": 25.373
+  },
+  {
+   "text": "cerca",
+   "line": 8,
+   "start": 25.373,
+   "end": 25.811
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 25.811,
+   "end": 26.249
+  },
+  {
+   "text": "Atenas:",
+   "line": 8,
+   "start": 26.249,
+   "end": 26.687
+  },
+  {
+   "text": "murieron",
+   "line": 8,
+   "start": 26.687,
+   "end": 27.124
+  },
+  {
+   "text": "121",
+   "line": 8,
+   "start": 27.124,
+   "end": 27.562
+  },
+  {
+   "text": "personas.",
+   "line": 8,
+   "start": 27.562,
+   "end": 28.0
+  },
+  {
+   "text": "Sigue",
+   "line": 9,
+   "start": 28.42,
+   "end": 28.68
+  },
+  {
+   "text": "para",
+   "line": 9,
+   "start": 28.68,
+   "end": 28.92
+  },
+  {
+   "text": "el",
+   "line": 9,
+   "start": 28.92,
+   "end": 29.04
+  },
+  {
+   "text": "dato",
+   "line": 9,
+   "start": 29.04,
+   "end": 29.22
+  },
+  {
+   "text": "de",
+   "line": 9,
+   "start": 29.22,
+   "end": 29.38
+  },
+  {
+   "text": "mañana.",
+   "line": 9,
+   "start": 29.38,
+   "end": 29.56
+  }
+ ]
+}

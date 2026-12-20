@@ -1,0 +1,545 @@
+{
+ "duration": 28.24,
+ "words": [
+  {
+   "text": "Este",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "text": "motor",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.5
+  },
+  {
+   "text": "se",
+   "line": 0,
+   "start": 0.5,
+   "end": 0.74
+  },
+  {
+   "text": "tragó",
+   "line": 0,
+   "start": 0.74,
+   "end": 1.04
+  },
+  {
+   "text": "un",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.14
+  },
+  {
+   "text": "pájaro.",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.56
+  },
+  {
+   "text": "¿Vuelve",
+   "line": 0,
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.24
+  },
+  {
+   "text": "despegar?",
+   "line": 0,
+   "start": 2.24,
+   "end": 2.66
+  },
+  {
+   "text": "Pasa",
+   "line": 1,
+   "start": 2.84,
+   "end": 3.08
+  },
+  {
+   "text": "sobre",
+   "line": 1,
+   "start": 3.08,
+   "end": 3.32
+  },
+  {
+   "text": "todo",
+   "line": 1,
+   "start": 3.32,
+   "end": 3.62
+  },
+  {
+   "text": "al",
+   "line": 1,
+   "start": 3.62,
+   "end": 3.74
+  },
+  {
+   "text": "despegar",
+   "line": 1,
+   "start": 3.74,
+   "end": 4.22
+  },
+  {
+   "text": "y",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.32
+  },
+  {
+   "text": "aterrizar,",
+   "line": 1,
+   "start": 4.32,
+   "end": 4.9
+  },
+  {
+   "text": "cerca",
+   "line": 1,
+   "start": 5.02,
+   "end": 5.3
+  },
+  {
+   "text": "del",
+   "line": 1,
+   "start": 5.3,
+   "end": 5.54
+  },
+  {
+   "text": "suelo.",
+   "line": 1,
+   "start": 5.54,
+   "end": 5.88
+  },
+  {
+   "text": "El",
+   "line": 2,
+   "start": 6.12,
+   "end": 6.26
+  },
+  {
+   "text": "técnico",
+   "line": 2,
+   "start": 6.26,
+   "end": 6.66
+  },
+  {
+   "text": "revisa",
+   "line": 2,
+   "start": 6.66,
+   "end": 7.08
+  },
+  {
+   "text": "cada",
+   "line": 2,
+   "start": 7.08,
+   "end": 7.32
+  },
+  {
+   "text": "álabe",
+   "line": 2,
+   "start": 7.32,
+   "end": 7.62
+  },
+  {
+   "text": "del",
+   "line": 2,
+   "start": 7.62,
+   "end": 7.8
+  },
+  {
+   "text": "fan,",
+   "line": 2,
+   "start": 7.8,
+   "end": 8.06
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 8.34,
+   "end": 8.46
+  },
+  {
+   "text": "ventilador",
+   "line": 2,
+   "start": 8.46,
+   "end": 8.94
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 8.94,
+   "end": 9.08
+  },
+  {
+   "text": "delante.",
+   "line": 2,
+   "start": 9.08,
+   "end": 9.5
+  },
+  {
+   "text": "Y",
+   "line": 3,
+   "start": 9.76,
+   "end": 9.86
+  },
+  {
+   "text": "busca",
+   "line": 3,
+   "start": 9.86,
+   "end": 10.1
+  },
+  {
+   "text": "restos",
+   "line": 3,
+   "start": 10.1,
+   "end": 10.52
+  },
+  {
+   "text": "del",
+   "line": 3,
+   "start": 10.52,
+   "end": 10.68
+  },
+  {
+   "text": "ave:",
+   "line": 3,
+   "start": 10.68,
+   "end": 10.86
+  },
+  {
+   "text": "sangre",
+   "line": 3,
+   "start": 11.16,
+   "end": 11.52
+  },
+  {
+   "text": "y",
+   "line": 3,
+   "start": 11.52,
+   "end": 11.64
+  },
+  {
+   "text": "plumas.",
+   "line": 3,
+   "start": 11.64,
+   "end": 12.08
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 12.34,
+   "end": 12.46
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 12.46,
+   "end": 12.62
+  },
+  {
+   "text": "daño",
+   "line": 4,
+   "start": 12.62,
+   "end": 12.84
+  },
+  {
+   "text": "también",
+   "line": 4,
+   "start": 12.84,
+   "end": 13.22
+  },
+  {
+   "text": "puede",
+   "line": 4,
+   "start": 13.22,
+   "end": 13.44
+  },
+  {
+   "text": "esconderse",
+   "line": 4,
+   "start": 13.44,
+   "end": 14.12
+  },
+  {
+   "text": "dentro",
+   "line": 4,
+   "start": 14.12,
+   "end": 14.34
+  },
+  {
+   "text": "del",
+   "line": 4,
+   "start": 14.34,
+   "end": 14.56
+  },
+  {
+   "text": "motor.",
+   "line": 4,
+   "start": 14.56,
+   "end": 14.84
+  },
+  {
+   "text": "Así",
+   "line": 5,
+   "start": 15.12,
+   "end": 15.28
+  },
+  {
+   "text": "que",
+   "line": 5,
+   "start": 15.28,
+   "end": 15.46
+  },
+  {
+   "text": "mira",
+   "line": 5,
+   "start": 15.46,
+   "end": 15.62
+  },
+  {
+   "text": "por",
+   "line": 5,
+   "start": 15.62,
+   "end": 15.84
+  },
+  {
+   "text": "dentro",
+   "line": 5,
+   "start": 15.84,
+   "end": 16.1
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 16.1,
+   "end": 16.32
+  },
+  {
+   "text": "una",
+   "line": 5,
+   "start": 16.32,
+   "end": 16.52
+  },
+  {
+   "text": "cámara",
+   "line": 5,
+   "start": 16.52,
+   "end": 16.74
+  },
+  {
+   "text": "fina:",
+   "line": 5,
+   "start": 16.74,
+   "end": 17.24
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 17.42,
+   "end": 17.54
+  },
+  {
+   "text": "boroscopio.",
+   "line": 5,
+   "start": 17.54,
+   "end": 18.14
+  },
+  {
+   "text": "Todo",
+   "line": 6,
+   "start": 18.38,
+   "end": 18.5
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 18.5,
+   "end": 18.72
+  },
+  {
+   "text": "compara",
+   "line": 6,
+   "start": 18.72,
+   "end": 19.12
+  },
+  {
+   "text": "con",
+   "line": 6,
+   "start": 19.12,
+   "end": 19.28
+  },
+  {
+   "text": "los",
+   "line": 6,
+   "start": 19.28,
+   "end": 19.44
+  },
+  {
+   "text": "límites",
+   "line": 6,
+   "start": 19.44,
+   "end": 19.78
+  },
+  {
+   "text": "del",
+   "line": 6,
+   "start": 19.78,
+   "end": 20.0
+  },
+  {
+   "text": "manual",
+   "line": 6,
+   "start": 20.0,
+   "end": 20.24
+  },
+  {
+   "text": "del",
+   "line": 6,
+   "start": 20.24,
+   "end": 20.48
+  },
+  {
+   "text": "motor.",
+   "line": 6,
+   "start": 20.48,
+   "end": 20.78
+  },
+  {
+   "text": "¿Sin",
+   "line": 7,
+   "start": 21.1,
+   "end": 21.28
+  },
+  {
+   "text": "daños,",
+   "line": 7,
+   "start": 21.28,
+   "end": 21.64
+  },
+  {
+   "text": "o",
+   "line": 7,
+   "start": 21.88,
+   "end": 21.98
+  },
+  {
+   "text": "dentro",
+   "line": 7,
+   "start": 21.98,
+   "end": 22.2
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 22.2,
+   "end": 22.34
+  },
+  {
+   "text": "límites?",
+   "line": 7,
+   "start": 22.34,
+   "end": 22.72
+  },
+  {
+   "text": "Despega.",
+   "line": 7,
+   "start": 23.1,
+   "end": 23.56
+  },
+  {
+   "text": "¿Fuera",
+   "line": 8,
+   "start": 23.82,
+   "end": 24.0
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 24.0,
+   "end": 24.12
+  },
+  {
+   "text": "límites?",
+   "line": 8,
+   "start": 24.12,
+   "end": 24.48
+  },
+  {
+   "text": "Se",
+   "line": 8,
+   "start": 24.82,
+   "end": 25.0
+  },
+  {
+   "text": "queda",
+   "line": 8,
+   "start": 25.0,
+   "end": 25.22
+  },
+  {
+   "text": "en",
+   "line": 8,
+   "start": 25.22,
+   "end": 25.4
+  },
+  {
+   "text": "tierra",
+   "line": 8,
+   "start": 25.4,
+   "end": 25.6
+  },
+  {
+   "text": "hasta",
+   "line": 8,
+   "start": 25.6,
+   "end": 25.84
+  },
+  {
+   "text": "repararlo.",
+   "line": 8,
+   "start": 25.84,
+   "end": 26.44
+  },
+  {
+   "text": "Sigue",
+   "line": 9,
+   "start": 26.7,
+   "end": 26.94
+  },
+  {
+   "text": "para",
+   "line": 9,
+   "start": 26.94,
+   "end": 27.18
+  },
+  {
+   "text": "el",
+   "line": 9,
+   "start": 27.18,
+   "end": 27.32
+  },
+  {
+   "text": "dato",
+   "line": 9,
+   "start": 27.32,
+   "end": 27.5
+  },
+  {
+   "text": "de",
+   "line": 9,
+   "start": 27.5,
+   "end": 27.64
+  },
+  {
+   "text": "mañana.",
+   "line": 9,
+   "start": 27.64,
+   "end": 27.84
+  }
+ ]
+}

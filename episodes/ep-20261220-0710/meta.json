@@ -1,10 +1,16 @@
 {
  "id": "ep-20261220-0710",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-20T07:09:30Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t024",
  "topic": "Un pájaro golpeó el motor durante el despegue",
  "title": "Este motor se tragó un pájaro. ¿Vuelve a despegar?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-20T07:14:38Z",
+ "format": "apto_no_apto",
+ "flags": [],
+ "seconds": 28.9,
+ "rendered": "2026-12-20T07:18:03Z",
+ "notified": "2026-12-20T07:18:10Z"
 }
