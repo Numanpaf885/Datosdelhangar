@@ -1,11 +1,17 @@
 {
  "id": "ep-20261220-0715",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-20T07:14:47Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t024",
  "topic": "Un pájaro golpeó el motor durante el despegue",
  "title": "Is engine ne parinda nigal liya. Kya phir udega?",
  "channel": "ur",
- "source_episode": "ep-20261220-0710"
+ "source_episode": "ep-20261220-0710",
+ "build_started": "2026-12-20T07:26:20Z",
+ "format": "apto_no_apto",
+ "flags": [],
+ "seconds": 34.9,
+ "rendered": "2026-12-20T07:31:35Z",
+ "notified": "2026-12-20T07:31:41Z"
 }

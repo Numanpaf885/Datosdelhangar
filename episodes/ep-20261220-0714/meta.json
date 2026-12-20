@@ -1,11 +1,17 @@
 {
  "id": "ep-20261220-0714",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-20T07:14:39Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t022",
  "topic": "Helios 522 (2005): un selector de presurización olvidado en manual",
  "title": "Yeh jahaz bina pressure ke upar kyun gaya?",
  "channel": "ur",
- "source_episode": "ep-20261220-0709"
+ "source_episode": "ep-20261220-0709",
+ "build_started": "2026-12-20T07:19:28Z",
+ "format": "caso_real",
+ "flags": [],
+ "seconds": 34.5,
+ "rendered": "2026-12-20T07:26:13Z",
+ "notified": "2026-12-20T07:26:20Z"
 }
