@@ -1,0 +1,259 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "claims": [
+  {
+   "claim": "El 14 de agosto de 2005, un Boeing 737-31S (5B-DBY) de Helios Airways despegó de Lárnaca (Chipre) en un vuelo hacia Praga con escala en Atenas.",
+   "source": "AAIASB, informe final 11/2006, portada y p. 1"
+  },
+  {
+   "claim": "En tierra, horas antes del vuelo, un técnico hizo una prueba de fugas de presurización de la cabina tras un aviso sobre la puerta de servicio trasera; el avión había aterrizado a la 01:25 h UTC, se liberó a las 03:15 h UTC y despegó a las 06:07 h UTC.",
+   "source": "AAIASB 11/2006, pp. 3-4"
+  },
+  {
+   "claim": "El selector del modo de presurización se pasó a MAN (manual) durante la prueba y siguió en MAN desde que el avión estaba en tierra; entre los factores figura no haberlo devuelto a AUTO tras el mantenimiento no programado.",
+   "source": "AAIASB 11/2006, pp. 2, 114-115"
+  },
+  {
+   "claim": "Con el selector en MAN, la válvula de salida de aire quedó fija, entreabierta, y la presión de la cabina siguió muy de cerca el ascenso del avión.",
+   "source": "AAIASB 11/2006, pp. 68, 115-116"
+  },
+  {
+   "claim": "La tripulación no reconoció el selector en MAN en el procedimiento previo al vuelo, en la lista antes de arrancar y en la lista después del despegue.",
+   "source": "AAIASB 11/2006, p. 2 (primera causa directa)"
+  },
+  {
+   "claim": "La alarma de altitud de cabina sonó hacia los 12 000 pies y la tripulación reaccionó como si fuera la alarma de configuración de despegue.",
+   "source": "AAIASB 11/2006, pp. 4, 121"
+  },
+  {
+   "claim": "La tripulación quedó incapacitada por hipoxia y el vuelo continuó con el ordenador de gestión de vuelo y el piloto automático; agotó el combustible, se apagaron los motores y el avión impactó contra el terreno.",
+   "source": "AAIASB 11/2006, p. 2 (tercera causa directa)"
+  },
+  {
+   "claim": "El avión cayó cerca de Grammatiko, unos 33 km al noroeste del aeropuerto de Atenas; murieron los 115 pasajeros y los 6 tripulantes (121 personas).",
+   "source": "AAIASB 11/2006, portada y p. 2"
+  }
+ ],
+ "sources": [
+  "AAIASB (Hellenic Republic), Aircraft Accident Report 11/2006: Helios Airways flight HCY522, Boeing 737-31S 5B-DBY, Grammatiko, 14 August 2005"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "AAIASB Aircraft Accident Report 11/2006, Helios Airways HCY522, B737-31S 5B-DBY (FAA-hosted copy)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/Helios737_AccidentReport.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261220-0709",
+ "topic": "Helios 522 (2005): manual par bhoola hua pressurization selector",
+ "title": "Yeh jahaz bina pressure ke upar kyun gaya?",
+ "lines": [
+  {
+   "src": "¿Por qué este avión subió sin presurizar?",
+   "text": "Yeh jahaz bina pressure ke upar kyun gaya?",
+   "say": "यह जहाज़ बिना प्रेशर के ऊपर क्यों गया?",
+   "map": [
+    6,
+    6,
+    0,
+    1,
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "src": "Agosto de 2005: un Boeing 737 despega de Chipre.",
+   "text": "August 2005: Boeing 737 Cyprus se udta hai.",
+   "say": "अगस्त दो हज़ार पाँच: बोइंग सात तीन सात साइप्रस से उड़ता है।",
+   "map": [
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "src": "Al subir, el aire de la cabina se hace más fino.",
+   "text": "Upar jaate hue, cabin ki hawa patli hoti hai.",
+   "say": "ऊपर जाते हुए, केबिन की हवा पतली होती है।",
+   "map": [
+    0,
+    1,
+    5,
+    5,
+    4,
+    4,
+    3,
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Suena una alarma, pero los pilotos la confunden con otra.",
+   "text": "Alarm bajta hai, par pilot use doosra samajhte hain.",
+   "say": "अलार्म बजता है, पर पायलट उसे दूसरा समझते हैं।",
+   "map": [
+    0,
+    0,
+    1,
+    3,
+    4,
+    4,
+    5,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Pierden el conocimiento, y el piloto automático sigue volando.",
+   "text": "Woh behosh ho jaate hain, autopilot udata rehta hai.",
+   "say": "वो बेहोश हो जाते हैं, ऑटोपायलट उड़ाता रहता है।",
+   "map": [
+    1,
+    1,
+    3,
+    5,
+    5,
+    5,
+    5,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Pero el fallo empezó horas antes, en tierra.",
+   "text": "Lekin masla ghanton pehle zameen par shuru hua.",
+   "say": "लेकिन मसला घंटों पहले ज़मीन पर शुरू हुआ।",
+   "map": [
+    0,
+    1,
+    1,
+    6,
+    2,
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "src": "Para una prueba, pusieron un selector en MANUAL… y ahí se quedó.",
+   "text": "Test ke liye selector MANUAL par rakha… aur wahin raha.",
+   "say": "टेस्ट के लिए सिलेक्टर मैनुअल पर रखा… और वहीं रहा।",
+   "map": [
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    5,
+    4,
+    7,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Nadie lo notó en tres revisiones de los pilotos.",
+   "text": "Kisi ne nahi dekha, pilot ki teen checks mein bhi.",
+   "say": "किसी ने नहीं देखा, पायलट की तीन चेक्स में भी।",
+   "map": [
+    0,
+    3,
+    3,
+    8,
+    6,
+    7,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "Sin combustible, cayó cerca de Atenas: murieron 121 personas.",
+   "text": "Fuel khatam, Athens ke paas gira: 121 logon ki jaan gayi.",
+   "say": "फ़्यूल ख़त्म, एथेंस के पास गिरा: एक सौ इक्कीस लोगों की जान गई।",
+   "map": [
+    0,
+    0,
+    5,
+    4,
+    3,
+    5,
+    6,
+    6,
+    10
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "yeh jahaz bina pressure ke upar kyun gaya",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "labels": {
+  "¿SIN": "BINA",
+  "PRESIÓN?": "PRESSURE?",
+  "AGOSTO": "AUGUST",
+  "AIRE": "HAWA",
+  "MÁS FINO": "PATLI",
+  "UNA": "EK",
+  "ALARMA": "ALARM",
+  "PILOTO": "AUTO",
+  "AUTOMÁTICO": "PILOT",
+  "ESPERA…": "RUKIYE…",
+  "EN": "SELECTOR",
+  "MANUAL": "MANUAL",
+  "AUTO": "AUTO",
+  "NADIE": "KISI NE",
+  "LO NOTÓ": "NAHI DEKHA",
+  "PERSONAS": "LOG",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "CHIPRE": "CYPRUS",
+  "ATENAS": "ATHENS"
+ },
+ "captions": {
+  "youtube_title": "Helios 522: yeh jahaz bina pressure ke upar kyun gaya? ✈️",
+  "description": "14 August 2005 ko Helios Airways ki flight 522, ek Boeing 737-300, Larnaca (Cyprus) se Athens aur Prague ke liye udi. Ghanton pehle zameen par, peeche ke service door ki shikayat ke baad, pressurization leak test hua tha; is test ke liye pressurization mode selector MAN (manual) par kiya gaya aur wapas AUTO par nahi aaya. Outflow valve thoda khula reh gaya, is liye jahaz jitna upar gaya, cabin ka pressure bhi lagbhag utna hi girta gaya. Cabin altitude alarm ki awaaz takeoff configuration alarm jaisi hi hai, aur crew ne use woh doosra alarm samjha. Oxygen ki kami (hypoxia) se crew behosh ho gaya aur jahaz autopilot par udta raha jab tak fuel khatam na hua; woh Athens ke north-west mein Grammatiko ke paas gira aur jahaz mein sawar sabhi 121 logon ki jaan gayi. Sabak: maintenance ke baad har cheez apni normal position par wapas aati hai aur check hoti hai, aur checklist isi tarah ki galti pakadne ke liye hoti hai.\n\nVideo ke liye simple kiya gaya: final report kai judi hui wajahen aur organisation, training aur supervision ki kamiyan batati hai; yahan sirf asal kahani hai. Har jahaz ka apna procedure hota hai, aur hamesha uska manual follow hota hai.\nSources: AAIASB (Greece), final report 11/2006, Boeing 737-31S 5B-DBY (Helios Airways, flight HCY522), 14-8-2005.",
+  "instagram": "Yeh jahaz bina pressure ke upar kyun gaya? ✈️\n\n📅 August 2005: Boeing 737 Cyprus se udta hai\n🌬️ Upar jaate hue cabin ki hawa patli hoti jaati hai\n🔔 Alarm bajta hai… aur use doosra alarm samjha jaata hai\n✈️ Autopilot jahaz udata rehta hai\n🔧 Lekin masla ghanton pehle, zameen par shuru hua tha…\n\nTakeoff se pehle aap kya check karte? 👇\n\nVideo ke liye simple kiya gaya: report kai judi hui wajahen batati hai; yahan asal kahani hai.\nSources: AAIASB (Greece), final report 11/2006 (Helios 522).\n\n#aviation #airplane #facts #aviationsafety #hindi",
+  "tiktok": "Yeh jahaz bina pressure ke upar kyun gaya? Helios 522 ki kahani ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#aviationsafety",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261220-0714",
+ "flags": []
+}

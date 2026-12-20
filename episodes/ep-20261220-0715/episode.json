@@ -1,0 +1,305 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "claims": [
+  {
+   "claim": "La mayoría de los choques con aves ocurren en las fases de despegue y aterrizaje, a baja altura, donde hay más aves en vuelo.",
+   "source": "Transport Canada, Sharing the Skies (TP 13549), introducción y cap. 5 ('most wildlife strikes occur during takeoff and landing phases'); SKYbrary, Bird Strike ('most likely during the take-off, initial climb, approach and landing phases')"
+  },
+  {
+   "claim": "Tras un choque con aves se inspeccionan las zonas cercanas al impacto, incluidas las entradas de los motores, y un choque puede causar daños ocultos aunque el daño exterior parezca menor.",
+   "source": "Aero Guide (aircraftsystemstech.com), Aircraft Special Inspections, sección Bird Strike"
+  },
+  {
+   "claim": "Los restos de un choque con aves (sangre o tejido, plumas) se recogen y se envían al laboratorio de identificación de plumas del Smithsonian.",
+   "source": "FAA / Smithsonian Institution, How To Collect Birdstrike Evidence (rev. 2023)"
+  },
+  {
+   "claim": "En casos investigados se encontraron restos de aves en el motor y daños en los álabes del fan; los restos orgánicos del fan se analizaron.",
+   "source": "AAIB Bulletin 10/2000 (Boeing 767-336 G-BNWM: 'Bird remains were evident in the engine'); ATSB AO-2017-070 (A330 9M-XXT, restos de aves en los álabes del fan)"
+  },
+  {
+   "claim": "Un boroscopio (videoscopio) permite ver el interior de un motor sin desmontarlo, entrando por los orificios de acceso; lo que se ve se juzga contra el manual.",
+   "source": "Evident (Olympus), Aviation borescopes ('see inside an engine or airframe component without disassembly'; 'judged against the manual'); Aircraft Maintenance Technology, Borescopic Visual Inspections (2007)"
+  },
+  {
+   "claim": "Tras la ingestión de un ave en un Boeing 767, una inspección con boroscopio no encontró daños en el núcleo del motor, pero se consideró necesario cambiar todos los álabes del fan antes del siguiente vuelo.",
+   "source": "AAIB Bulletin 4/2001, Boeing 767-322ER N662UA, 1-9-1998"
+  },
+  {
+   "claim": "Los daños en los álabes solo se reparan si se pueden eliminar sin superar los límites que fija el fabricante; hay que seguir los procedimientos de inspección del fabricante del motor.",
+   "source": "FAA-H-8083-32B, cap. 10, p. 10-45"
+  },
+  {
+   "claim": "Un motor puede tener que cambiarse por daños de un ave en el fan.",
+   "source": "ATSB AB-2024-031 (Boeing 737-8FE, Queenstown, 17-6-2024: 'required the engine to be replaced', información del operador)"
+  }
+ ],
+ "sources": [
+  "Transport Canada, Sharing the Skies: A Guide to the Management of Wildlife Hazards (TP 13549), chapter 5",
+  "SKYbrary, Bird Strike",
+  "FAA / Smithsonian Institution, How To Collect Birdstrike Evidence",
+  "AAIB Bulletin 4/2001, Boeing 767-322ER N662UA",
+  "AAIB Bulletin 10/2000, Boeing 767-336 G-BNWM",
+  "ATSB AO-2017-070, Airbus A330 9M-XXT, Gold Coast, 2017",
+  "FAA-H-8083-32B Aviation Maintenance Technician Handbook – Powerplant, chapter 10",
+  "Evident, Aviation borescopes"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "Transport Canada, Sharing the Skies (TP 13549), chapter 5: Civil aircraft and the aviation industry",
+    "url": "https://tc.canada.ca/en/aviation/publications/sharing-skies-guide-management-wildlife-hazards-tp-13549/chapter-5-civil-aircraft-aviation-industry"
+   },
+   {
+    "title": "SKYbrary, Bird Strike",
+    "url": "https://skybrary.aero/articles/bird-strike"
+   },
+   {
+    "title": "FAA / Smithsonian, How To Collect Birdstrike Evidence",
+    "url": "https://www.faa.gov/airports/airport_safety/wildlife/smithsonian/how-to-collect-birdstrike-remains"
+   },
+   {
+    "title": "AAIB Bulletin 4/2001, Boeing 767-322ER N662UA",
+    "url": "https://assets.publishing.service.gov.uk/media/5422f8faed915d137100070f/dft_avsafety_pdf_500040.pdf"
+   },
+   {
+    "title": "AAIB Bulletin 10/2000, Boeing 767-336 G-BNWM",
+    "url": "https://assets.publishing.service.gov.uk/media/54230368ed915d1374000b91/dft_avsafety_pdf_502012.pdf"
+   },
+   {
+    "title": "ATSB AO-2017-070, Birdstrike and engine failure, Airbus A330 9M-XXT",
+    "url": "https://www.atsb.gov.au/sites/default/files/media/5774249/ao-2017-070-final.pdf"
+   },
+   {
+    "title": "ATSB AB-2024-031, Birdstrike, Boeing 737-8FE, Queenstown",
+    "url": "https://www.atsb.gov.au/node/3126"
+   },
+   {
+    "title": "FAA-H-8083-32B Powerplant Handbook, ch. 10 Engine Maintenance and Operation",
+    "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf"
+   },
+   {
+    "title": "Aero Guide, Aircraft Special Inspections (bird strike)",
+    "url": "https://www.aircraftsystemstech.com/2020/08/aircraft-special-inspections.html"
+   },
+   {
+    "title": "Evident, Aviation borescopes",
+    "url": "https://ims.evidentscientific.com/en/videoscopes/video-borescopes/aviation"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261220-0710",
+ "topic": "Takeoff par ek parinda engine se takraya",
+ "title": "Is engine ne parinda nigal liya. Kya phir udega?",
+ "lines": [
+  {
+   "src": "Este motor se tragó un pájaro. ¿Vuelve a despegar?",
+   "text": "Is engine ne parinda nigal liya. Kya phir udega?",
+   "say": "इस इंजन ने परिंदा निगल लिया। क्या फिर उड़ेगा?",
+   "map": [
+    0,
+    1,
+    4,
+    4,
+    3,
+    3,
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Pasa sobre todo al despegar y aterrizar, cerca del suelo.",
+   "text": "Aksar takeoff aur landing par, zameen ke paas.",
+   "say": "अक्सर टेकऑफ़ और लैंडिंग पर, ज़मीन के पास।",
+   "map": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    3,
+    7,
+    6,
+    5
+   ]
+  },
+  {
+   "src": "El técnico revisa cada álabe del fan, el ventilador de delante.",
+   "text": "Technician har blade dekhta hai: aage ka bada pankha, fan.",
+   "say": "टेक्नीशियन हर ब्लेड देखता है: आगे का बड़ा पंखा, फ़ैन।",
+   "map": [
+    0,
+    0,
+    3,
+    1,
+    2,
+    9,
+    9,
+    8,
+    8,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Y busca restos del ave: sangre y plumas.",
+   "text": "Aur parinde ke nishaan dhoondta hai: khoon aur pankh.",
+   "say": "और परिंदे के निशान ढूँढता है: ख़ून और पंख।",
+   "map": [
+    0,
+    4,
+    3,
+    2,
+    1,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Pero el daño también puede esconderse dentro del motor.",
+   "text": "Lekin nuksan engine ke andar bhi chhupa ho sakta hai.",
+   "say": "लेकिन नुक़सान इंजन के अंदर भी छुपा हो सकता है।",
+   "map": [
+    0,
+    1,
+    1,
+    5,
+    8,
+    6,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "src": "Así que mira por dentro con una cámara fina: el boroscopio.",
+   "text": "Is liye andar ek patle camera se dekhte hain: borescope.",
+   "say": "इस लिए अंदर एक पतले कैमरे से देखते हैं: बोरस्कोप।",
+   "map": [
+    0,
+    1,
+    7,
+    2,
+    2,
+    6,
+    3,
+    5,
+    4,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Todo se compara con los límites del manual del motor.",
+   "text": "Sab ko milate hain engine manual ki limits se.",
+   "say": "सब को मिलाते हैं इंजन मैनुअल की लिमिट्स से।",
+   "map": [
+    0,
+    2,
+    2,
+    8,
+    7,
+    7,
+    6,
+    5,
+    4,
+    8
+   ]
+  },
+  {
+   "src": "¿Sin daños, o dentro de límites? Despega.",
+   "text": "Nuksan nahi, ya limits ke andar? Udega.",
+   "say": "नुक़सान नहीं, या लिमिट्स के अंदर? उड़ेगा।",
+   "map": [
+    0,
+    0,
+    2,
+    5,
+    4,
+    3,
+    6
+   ]
+  },
+  {
+   "src": "¿Fuera de límites? Se queda en tierra hasta repararlo.",
+   "text": "Limits se bahar? Zameen par rahega, repair hone tak.",
+   "say": "लिमिट्स से बाहर? ज़मीन पर रहेगा, रिपेयर होने तक।",
+   "map": [
+    0,
+    1,
+    0,
+    3,
+    3,
+    4,
+    3,
+    8,
+    6
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "kya parinda nigalne ke baad jahaz phir udega",
+  "rehook": 5,
+  "payoff": 8
+ },
+ "labels": {
+  "¿TÚ QUÉ DICES?": "AAPKA JAWAB?",
+  "BOROSCOPIO": "BORESCOPE",
+  "MANUAL": "MANUAL",
+  "DEL MOTOR": "ENGINE",
+  "DENTRO": "ANDAR",
+  "FUERA": "BAHAR",
+  "¿DESPEGA": "PHIR",
+  "OTRA VEZ?": "UDEGA?",
+  "CERCA DEL": "ZAMEEN KE",
+  "SUELO": "PAAS",
+  "ÁLABE A": "HAR",
+  "ÁLABE": "BLADE",
+  "SANGRE Y": "KHOON AUR",
+  "PLUMAS": "PANKH",
+  "OJO": "DHYAN DEIN",
+  "EL": "YEH",
+  "EL MANUAL": "MANUAL",
+  "DECIDE": "BATAYEGA",
+  "DESPEGA": "UDEGA",
+  "EN": "ZAMEEN",
+  "TIERRA": "PAR RAHEGA",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT"
+ },
+ "captions": {
+  "youtube_title": "Is engine ne parinda nigal liya. Kya phir udega? 🐦✈️",
+  "description": "Udega ya nahi? Comment mein batayein 👇\n\nParindon se takkar zyada tar takeoff aur landing par hoti hai, jab jahaz neeche hota hai, jahan parinde zyada hote hain. Agar parinda engine mein chala jaye, to agli flight se pehle technician engine ka intake aur fan ke blade check karta hai, chot aur parinde ke nishaan (khoon, pankh) dhoondta hai; yeh nishaan lab bheje ja sakte hain taake pata chale ki kaunsa parinda tha. Nuksan andar chhupa ho sakta hai, is liye engine ke andar borescope se dekha jaata hai: ek patla camera jo chhote surakhon se andar jaata hai, engine khole bina. Sab kuch manual ki limits se milaya jaata hai: limits ke andar ho to engine service mein rehta hai; warna udne se pehle repair hota hai (jaise blade badalna) ya engine badla jaata hai. Britain ki AAIB ke ek case (Boeing 767, 1998) mein borescope ko engine ke core mein koi nuksan nahi mila, lekin agli flight se pehle fan ke saare blade badle gaye.\n\nVideo ke liye simple kiya gaya: kya check hota hai, borescope kab zaroori hai aur kitna nuksan chal sakta hai, yeh har engine aur jo mila us par nirbhar hai; hamesha manufacturer ka manual follow hota hai.\nSources: Transport Canada, Sharing the Skies (TP 13549), ch. 5; SKYbrary, Bird Strike; FAA aur Smithsonian, How to Collect Birdstrike Evidence; AAIB Bulletin 4/2001 (Boeing 767-322ER N662UA); FAA-H-8083-32B, ch. 10.",
+  "instagram": "Is engine ne parinda nigal liya. Kya phir udega? 🐦✈️\n\n🛫 Aksar takeoff aur landing par, zameen ke paas\n🔦 Technician har blade check karta hai\n🪶 Parinde ke nishaan dhoondta hai: khoon aur pankh\n📷 Andar patle camera se dekhta hai: borescope\n📘 Aakhri faisla engine manual ka\n\nAap technician hote to kya ise udne dete? 👇\n\nVideo ke liye simple kiya gaya: har engine ki apni inspection aur limits hain; manual hamesha pehle.\nSources: Transport Canada TP 13549, SKYbrary, AAIB Bulletin 4/2001, FAA-H-8083-32B.\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "Engine ne parinda nigal liya: kya jahaz phir udega? 🐦✈️ #aviation #airplane #facts #engine #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261220-0715",
+ "flags": []
+}
