@@ -14,5 +14,7 @@
  "seconds": 34.5,
  "rendered": "2026-12-20T07:26:13Z",
  "notified": "2026-12-20T07:26:20Z",
- "approved_at": "2026-12-20T08:16:58Z"
+ "approved_at": "2026-12-20T08:16:58Z",
+ "publish_at": "2026-12-20T18:07:00Z",
+ "publish_tz": "Europe/Madrid"
 }
