@@ -1,0 +1,113 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "La baliza de emergencia (ELT)",
+ "title": "¿Cómo se prueba esta caja sin llamar al rescate?",
+ "lines": [
+  {
+   "text": "¿Cómo se prueba esta caja sin llamar al rescate?"
+  },
+  {
+   "text": "Es la baliza de emergencia, montada hacia la cola."
+  },
+  {
+   "text": "Si el avión choca, un sensor de impacto la enciende sola."
+  },
+  {
+   "text": "Y pide auxilio por radio a satélites de rescate."
+  },
+  {
+   "text": "Tiene batería propia, con su fecha de cambio escrita por fuera."
+  },
+  {
+   "text": "Pero si se enciende en el hangar, la alarma es real."
+  },
+  {
+   "text": "Por eso se usa su autoprueba: una señal marcada como prueba."
+  },
+  {
+   "text": "El sistema de rescate la reconoce… y la ignora."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "cómo se prueba la baliza de emergencia sin activar un rescate real",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "¿Cómo se prueba esta caja sin llamar al rescate? ✈️",
+  "description": "La mayoría de los aviones llevan una baliza de emergencia (ELT, por sus siglas en inglés): una caja con su propia batería, fija lo más atrás posible del avión. Si el avión sufre un impacto fuerte, un sensor que detecta la desaceleración brusca la enciende sola y transmite una señal de socorro en 406 MHz que captan los satélites del sistema internacional Cospas-Sarsat, además de una señal en 121,5 MHz que los equipos de rescate pueden usar para acercarse. Por eso hay que probarla con cuidado: si se enciende de verdad en tierra, el sistema la toma como una emergencia real, y además puede tapar la señal de alguien que sí está en peligro. La prueba habitual es la autoprueba: la baliza envía un mensaje marcado como prueba y las estaciones de tierra saben que deben ignorarlo. En EE. UU., las pilas se cambian cuando la baliza ha funcionado más de una hora en total o cuando ha pasado la mitad de su vida útil, y la nueva fecha se escribe por fuera; la baliza se inspecciona cada 12 meses.\n\nSimplificado para el video: cada modelo de baliza y cada avión tienen su propio procedimiento de prueba (algunas pruebas se hacen por cable o con una carga que no deja salir la señal, y una prueba al aire se coordina antes con las autoridades); los aviones de línea pueden llevar más de una baliza. Manda siempre el manual del avión y del fabricante.\nFuentes: FAA AC 91-44A Change 1 (instalación, inspección y prueba de ELT); 14 CFR 91.207; NOAA SARSAT, «Emergency Beacon Testing»; AMSA, «Beacon testing policy».",
+  "instagram": "¿Cómo se prueba esta caja sin llamar al rescate? ✈️\n\n📦 Es la baliza de emergencia del avión\n💥 Si el avión choca, se enciende sola\n🛰️ Pide auxilio por radio a satélites de rescate\n🔋 Su batería tiene fecha de cambio escrita por fuera\n⚠️ Si se enciende en tierra, la alarma es real… ¿entonces?\n\n¿Sabías que tu avión lleva una? 👇\n\nSimplificado para el video: cada baliza y cada avión tienen su procedimiento de prueba; manda el manual.\nFuentes: FAA AC 91-44A, 14 CFR 91.207, NOAA SARSAT, AMSA.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Cómo se prueba esta caja sin llamar al rescate? 🛰️✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "La baliza de emergencia (ELT) de montaje fijo va sujeta al avión lo más atrás posible.",
+   "source": "14 CFR 91.207(b) ('attached to the airplane as far aft as practicable'); FAA AC 91-44A CHG-1, 7.2.4 ('should be mounted as far aft as practicable')"
+  },
+  {
+   "claim": "Las ELT automáticas se activan por inercia: un sensor de impacto (crash sensor, G-switch) las enciende en un choque.",
+   "source": "FAA AC 91-44A CHG-1, 7.1 ('ELT-AF devices are inertially activated ELTs') y 9.3 ('verify the crash sensor will activate the ELT'); 14 CFR 91.207(d)(3)"
+  },
+  {
+   "claim": "La señal de 406 MHz de la baliza la detectan los satélites del sistema Cospas-Sarsat; también emite en 121,5 MHz para guiar a los equipos de rescate.",
+   "source": "FAA AC 91-44A CHG-1, 8.2.2 ('a 406 MHz beacon broadcast will be detected by at least one GEOLUT') y 9.4.3 nota 1; AMSA, Beacon testing policy, sec. 3 y 4"
+  },
+  {
+   "claim": "La baliza tiene batería propia; la fecha para cambiarla (o recargarla) se marca por fuera del transmisor.",
+   "source": "14 CFR 91.207(c) ('The new expiration date for replacing (or recharging) the battery must be legibly marked on the outside of the transmitter')"
+  },
+  {
+   "claim": "Si una baliza se activa fuera del modo de autoprueba, emite lo que se interpreta como una señal de socorro y puede haber una respuesta de rescate.",
+   "source": "NOAA SARSAT, Emergency Beacon Testing ('Any time a beacon is activated other than in self-test mode, it sends out what is interpreted as a distress signal'); FAA AC 91-44A CHG-1, 8.2.2 ('a response will be made…')"
+  },
+  {
+   "claim": "La prueba recomendada es la autoprueba (self-test): un mensaje de prueba que las estaciones de tierra de Cospas-Sarsat ignoran.",
+   "source": "NOAA SARSAT, Emergency Beacon Testing ('The Cospas-Sarsat ground stations know to ignore the self-test'; 'For testing using the beacon's self-test mode, no approval or coordination is required'); AMSA ('The self-test mode signal is not processed by the satellite equipment'); FAA AC 91-44A CHG-1, 8.2.6 ('when possible limit testing to the Self-Test function')"
+  }
+ ],
+ "sources": [
+  "FAA AC 91-44A Change 1, Installation and Inspection Procedures for Emergency Locator Transmitters and Receivers",
+  "14 CFR 91.207, Emergency locator transmitters",
+  "NOAA SARSAT, Emergency Beacon Testing",
+  "AMSA (Australian Maritime Safety Authority), Beacon testing policy"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 91-44A Change 1 (2018): instalación, prueba (7.1, 7.2.4, 8.1, 8.2) e inspección (9.3) de ELT",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-44A_CHG-1.pdf"
+   },
+   {
+    "title": "FAA AC 91-44A (1980, texto original; activación por inercia y prueba en los primeros 5 minutos de la hora)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-44A.pdf"
+   },
+   {
+    "title": "eCFR 14 CFR 91.207 Emergency locator transmitters (montaje, baterías, fecha por fuera, inspección de 12 meses)",
+    "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-C/section-91.207"
+   },
+   {
+    "title": "NOAA SARSAT: Emergency Beacon Testing (la autoprueba se ignora; una activación real es una alerta)",
+    "url": "https://www.sarsat.noaa.gov/emergency_beacon-testing/"
+   },
+   {
+    "title": "AMSA: Beacon testing policy (406 y 121,5 MHz; la señal de autoprueba no se procesa)",
+    "url": "https://beacons.amsa.gov.au/about/beacon-testing-policy.asp"
+   }
+  ]
+ },
+ "id": "ep-20261223-0026",
+ "flags": []
+}

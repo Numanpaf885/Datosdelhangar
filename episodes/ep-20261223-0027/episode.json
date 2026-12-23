@@ -1,0 +1,116 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "topic": "Cómo se calibra una llave dinamométrica",
+ "title": "Al técnico se le cae esta llave. ¿Puede seguir usándola?",
+ "lines": [
+  {
+   "text": "Al técnico se le cae esta llave. ¿Puede seguir usándola?"
+  },
+  {
+   "text": "Es una llave dinamométrica: hace clic al llegar al apriete marcado."
+  },
+  {
+   "text": "Si aprieta de menos, tornillo y pieza pueden desgastarse."
+  },
+  {
+   "text": "Si aprieta de más, el tornillo puede romperse."
+  },
+  {
+   "text": "Por eso se calibra cada año como mínimo."
+  },
+  {
+   "text": "Pero esta se cayó hoy… y parece perfecta."
+  },
+  {
+   "text": "No: primero, a calibrarla en un medidor de precisión."
+  },
+  {
+   "text": "Se aprieta hasta el clic y se lee el medidor."
+  },
+  {
+   "text": "Si no coinciden, se ajusta antes de volver a usarla."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "si el técnico puede seguir usando la llave dinamométrica que se le cayó",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "Se le cae la llave al técnico. ¿Puede seguir usándola? 🔧",
+  "description": "La llave dinamométrica es la herramienta con la que se aprietan tornillos y tuercas al valor exacto que pide el manual; la de tipo «clic» avisa con un pequeño golpe cuando llega al valor marcado. Si aprieta de menos, los tornillos y las piezas que sujetan se desgastan sin necesidad; si aprieta de más, la rosca se sobrecarga y el tornillo o la tuerca pueden romperse. Por eso la guía de la FAA pide calibrarla al menos una vez al año y, enseguida, si se ha caído o maltratado: un golpe puede cambiar su ajuste sin que se note por fuera. En la calibración se monta en un medidor de precisión, se aprieta hasta el clic en varios valores y se compara con lo que marca el medidor; si se sale de la tolerancia, se ajusta.\n\nSimplificado para el video: el intervalo de calibración y la tolerancia los fijan el fabricante de la herramienta, la norma ISO 6789 y el sistema de control de herramientas de cada taller; también hay llaves de aguja y electrónicas. Manda siempre el manual.\nFuentes: FAA AC 43.13-1B, cap. 7, par. 7-40 (Torques); ISO 6789-1:2017; Norbar, «How often should I recalibrate my torque wrench?»; AOPA, «Aircraft maintenance: An inside look at tool calibration» (2021).",
+  "instagram": "Se le cae la llave al técnico. ¿Puede seguir usándola? 🔧\n\n🔩 Es una llave dinamométrica: hace clic al apriete marcado\n📉 Si aprieta de menos, tornillo y pieza se desgastan\n💥 Si aprieta de más, el tornillo puede romperse\n📅 Se calibra cada año como mínimo\n👀 Y esta parece perfecta… ¿la usarías?\n\nDinos qué harías tú 👇\n\nSimplificado para el video: intervalos y tolerancias según el fabricante, la norma ISO 6789 y el taller; manda el manual.\nFuentes: FAA AC 43.13-1B 7-40, ISO 6789-1, Norbar, AOPA.\n\n#aviones #aviacion #curiosidades #herramientas #avgeek",
+  "tiktok": "Se le cae la llave al técnico. ¿Puede seguir usándola? 🔧✈️ #aviones #aviacion #herramientas #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#herramientas",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "La llave dinamométrica de ajuste (tipo clic) señala con un impulso, con o sin sonido, que ha llegado al valor preseleccionado.",
+   "source": "ISO 6789-1:2017, def. 3.1.8 ('signalling the transmission of the pre-selected value by a physical impulse, with or without audible signal')"
+  },
+  {
+   "claim": "Apretar de menos puede desgastar los tornillos, las tuercas y las piezas que sujetan.",
+   "source": "FAA AC 43.13-1B, par. 7-40 ('Undertorque can result in unnecessary wear of nuts and bolts, as well as the parts they secure')"
+  },
+  {
+   "claim": "Apretar de más puede romper el tornillo o la tuerca al sobrecargar la rosca.",
+   "source": "FAA AC 43.13-1B, par. 7-40 ('Overtorque can cause failure of a bolt or nut from overstressing the threaded areas')"
+  },
+  {
+   "claim": "La llave dinamométrica se calibra al menos una vez al año, o inmediatamente después de maltratarla o dejarla caer.",
+   "source": "FAA AC 43.13-1B, par. 7-40 a ('Calibrate the torque wrench at least once a year, or immediately after it has been abused or dropped, to ensure continued accuracy'); AOPA 2021 (calibración anual)"
+  },
+  {
+   "claim": "No se puede saber si una llave sigue precisa sin comprobarla.",
+   "source": "AOPA, Aircraft maintenance: An inside look at tool calibration, 2021 ('there's no way to know unless it's been checked')"
+  },
+  {
+   "claim": "Para calibrarla se usa un patrón de medida (mecánico o con transductor electrónico): se aprieta hasta el clic a valores conocidos, en varios puntos, y se compara; si no cumple, se ajusta la escala.",
+   "source": "ISO 6789-1:2017, def. 3.1.6 (patrón de trabajo 'mechanically or by an electronic torque transducer and display'); AOPA 2021 ('turned until it clicks at a known torque value'; 'test each wrench at several settings'; 'It's the reading on the handle that gets altered')"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair, cap. 7, par. 7-40",
+  "ISO 6789-1:2017, Assembly tools for screws and nuts – Hand torque tools",
+  "Norbar, How often should I recalibrate my torque wrench?",
+  "AOPA, Aircraft maintenance: An inside look at tool calibration (2021)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B, cap. 7 (par. 7-40 Torques: apriete de menos/de más y calibración anual o tras una caída)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2023-08/AC_43.13-1B_Ch7.pdf"
+   },
+   {
+    "title": "ISO 6789-1:2017 (muestra): definiciones de llave de ajuste y patrón de medida; desviaciones máximas",
+    "url": "https://cdn.standards.iteh.ai/samples/62549/da74a76f1bef49c5a46f86d1f25ee79f/ISO-6789-1-2017.pdf"
+   },
+   {
+    "title": "AOPA (2021): Aircraft maintenance: An inside look at tool calibration",
+    "url": "https://www.aopa.org/news-and-media/all-news/2021/march/09/aircraft-maintenance-an-inside-look-at-tool-calibration"
+   },
+   {
+    "title": "Norbar: How often should I recalibrate my torque wrench? (12 meses o 5000 ciclos por defecto; manda el procedimiento de la empresa)",
+    "url": "https://www.norbar.com/News-Events/Blog/ArticleID/99/How-often-should-I-recalibrate-my-torque-wrench"
+   },
+   {
+    "title": "Norbar: Understanding ISO 6789 – Hand torque tool manufacturers",
+    "url": "https://www.norbar.com/News-Events/Blog/ArticleID/67/Introduction-to-Torque-Part-5"
+   }
+  ]
+ },
+ "id": "ep-20261223-0027",
+ "flags": []
+}
