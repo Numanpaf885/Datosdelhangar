@@ -1,0 +1,125 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Air Transat 236 (2001): una pieza que no encajaba del todo",
+ "title": "¿Por qué este avión se quedó sin combustible?",
+ "lines": [
+  {
+   "text": "¿Por qué este avión se quedó sin combustible?"
+  },
+  {
+   "text": "Agosto de 2001: un Airbus A330 cruza el Atlántico.",
+   "say": "Agosto de dos mil uno: un Airbus A trescientos treinta cruza el Atlántico."
+  },
+  {
+   "text": "¿Lo cargaron mal? No: llevaba más del mínimo."
+  },
+  {
+   "text": "En pleno océano, el combustible empieza a desaparecer."
+  },
+  {
+   "text": "Se apaga un motor… y después, el otro."
+  },
+  {
+   "text": "Pero la trampa se montó días antes."
+  },
+  {
+   "text": "Al cambiarle un motor, una bomba hidráulica no encajaba."
+  },
+  {
+   "text": "Mezclaron piezas de dos versiones: un tubo hidráulico rozaba el de combustible hasta agrietarlo."
+  },
+  {
+   "text": "Planeó 19 minutos hasta las Azores, y las 306 personas sobrevivieron.",
+   "say": "Planeó diecinueve minutos hasta las Azores, y las trescientas seis personas sobrevivieron."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué este avión se quedó sin combustible (y si llegó a tierra)",
+  "rehook": 6,
+  "payoff": 8
+ },
+ "captions": {
+  "youtube_title": "¿Por qué este avión se quedó sin combustible? Air Transat 236 ✈️",
+  "description": "El 24 de agosto de 2001, el vuelo 236 de Air Transat, un Airbus A330-200 con 306 personas a bordo, volaba de Toronto a Lisboa. Despegó con más combustible del mínimo exigido, pero sobre el Atlántico empezó a perderlo por una fuga en el motor derecho. Días antes, al cambiar ese motor, la bomba hidráulica del motor retirado no encajaba en el motor de repuesto, que estaba en una versión anterior. Se montó un tubo de combustible de la versión nueva junto a un tubo hidráulico de la versión antigua: sin holgura entre los dos, el tubo hidráulico apretó y rozó el de combustible, que terminó agrietándose. Los dos motores se apagaron por falta de combustible y el avión planeó unos 19 minutos, de noche, hasta la base de Lajes, en las Azores. Aterrizó y las 306 personas sobrevivieron (hubo heridos durante la evacuación). La lección de mantenimiento: cada pieza debe ser exactamente la que pide la documentación para esa configuración; «casi encaja» no vale.\n\nSimplificado para el video: el informe final describe más factores encadenados, entre ellos que la fuga no se identificó a tiempo y que la tripulación abrió la alimentación cruzada (crossfeed), con lo que el combustible del ala izquierda también acabó yendo hacia la fuga. Cada avión y cada motor tienen sus propios procedimientos; manda siempre el manual.\nFuentes: GPIAA (Portugal), informe final 22/ACCID/2001, Airbus A330-243 C-GITS (Air Transat, vuelo TS236), 24-8-2001; FAA Lessons Learned, Airbus A330-243 C-GITS.",
+  "instagram": "¿Por qué este avión se quedó sin combustible? ✈️\n\n📅 Agosto de 2001: un Airbus A330 cruza el Atlántico\n⛽ Despegó con más combustible del mínimo\n📉 En pleno océano, el combustible empieza a desaparecer\n🔇 Se apaga un motor… y después, el otro\n🔧 Pero la trampa se montó días antes, en el mantenimiento…\n\n¿Tú qué habrías revisado al cambiar el motor? 👇\n\nSimplificado para el video: el informe final describe más factores encadenados; aquí va el hilo principal.\nFuentes: GPIAA (Portugal), informe final 22/ACCID/2001 (Air Transat 236).\n\n#aviones #aviacion #avgeek #datoscuriosos #seguridadaerea",
+  "tiktok": "¿Por qué este avión se quedó sin combustible sobre el Atlántico? El caso Air Transat 236 ✈️ #aviones #aviacion #avgeek #seguridadaerea",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#datoscuriosos",
+   "#seguridadaerea"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 24 de agosto de 2001, el vuelo 236 de Air Transat, un Airbus A330-243 (matrícula C-GITS), volaba de Toronto (CYYZ) a Lisboa (LPPT) con 13 tripulantes y 293 pasajeros (306 personas).",
+   "source": "GPIAA, informe final 22/ACCID/2001, sec. 1.1.1 (p. 7) y 1.2"
+  },
+  {
+   "claim": "Despegó con 46,9 t de combustible; el combustible mínimo al soltar frenos era 41 837 kg (más del mínimo exigido).",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.1 (p. 7) y 1.6.5.2 (p. 20)"
+  },
+  {
+   "claim": "Sobre el Atlántico empezó una fuga en el motor derecho, de hasta unas 13 t por hora.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.6.3 (p. 17) y tabla de 1.6.5.2 (p. 21)"
+  },
+  {
+   "claim": "El motor derecho se apagó a las 06:13 UTC (FL390, a 150 millas de Lajes) y el izquierdo a las 06:26 UTC (unos FL345, a 65 millas náuticas de Lajes).",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.1 (p. 8) y 1.6.5.2 (p. 21)"
+  },
+  {
+   "claim": "El motor derecho se había cambiado días antes (el cambio empezó hacia la medianoche del 17 de agosto de 2001, en Mirabel); el motor de repuesto estaba en configuración pre-SB y el retirado en post-SB.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 10) y 1.18.8 (p. 49)"
+  },
+  {
+   "claim": "La bomba hidráulica trasera del motor retirado no se podía montar en el motor de repuesto por una interferencia con el tubo de entrada de la bomba de combustible de alta presión.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 10)"
+  },
+  {
+   "claim": "Se montó un tubo de combustible post-SB (FK30383) con un tubo hidráulico pre-SB (LJ51006): la interferencia y el roce se debieron a esa instalación desparejada; el tubo de combustible se agrietó (unos 80 mm, fatiga).",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 11), 1.6.3 (pp. 17-18) y 1.16.2 (p. 41)"
+  },
+  {
+   "claim": "Causa: los dos motores se pararon por agotamiento de combustible, precipitado por la rotura del tubo de entrada de combustible de la bomba de alta presión del motor derecho, por contacto duro con el tubo hidráulico.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 11); FAA Lessons Learned C-GITS"
+  },
+  {
+   "claim": "La tripulación abrió la alimentación cruzada desde el ala izquierda hacia el motor derecho; el ECAM no identifica las fugas como tales.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.1 (p. 7) y 1.6.6.2 (p. 25); SKYbrary A332 en-route North Atlantic 2001"
+  },
+  {
+   "claim": "Aterrizó en Lajes (Azores) a las 06:45 UTC, de noche, tras unos 19 minutos de planeo desde que se paró el segundo motor; sin fallecidos, con heridos durante la evacuación.",
+   "source": "GPIAA 22/ACCID/2001, p. 2, sec. 1.1.1 (p. 8) y 1.2 (p. 11); SKYbrary"
+  }
+ ],
+ "sources": [
+  "GPIAA (Gabinete de Prevenção e Investigação de Acidentes com Aeronaves, Portugal), Final Report 22/ACCID/2001: All engines-out landing due to fuel exhaustion, Air Transat Airbus A330-243 C-GITS, Lajes, Azores, 24 August 2001",
+  "FAA Lessons Learned: Airbus A330-243 C-GITS",
+  "SKYbrary: A332, en-route, North Atlantic Ocean, 2001"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "GPIAA Final Report 22/ACCID/2001, Air Transat A330-243 C-GITS (hosted by FAA)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AirTransat236_AccidentReport.pdf"
+   },
+   {
+    "title": "FAA Lessons Learned: Airbus A330-243 C-GITS",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/C-GITS"
+   },
+   {
+    "title": "SKYbrary: A332, en-route, North Atlantic Ocean, 2001",
+    "url": "https://skybrary.aero/accidents-and-incidents/a332-en-route-north-atlantic-ocean-2001"
+   }
+  ]
+ },
+ "id": "ep-20261223-0703",
+ "flags": []
+}

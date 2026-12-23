@@ -30,8 +30,8 @@ t022,caso_real,Helios 522 (2005): un selector de presurización olvidado en manu
 t024,apto_no_apto,Un pájaro golpeó el motor durante el despegue,Inspección tras impacto de ave en el motor y qué se revisa,used,ep-20261220-0710
 t025,pieza_pequena,La baliza de emergencia (ELT),"Qué hace, su batería y cómo se prueba sin activar una alarma real",used,ep-20261223-0026
 t026,asi_se_hace,Cómo se calibra una llave dinamométrica,Por qué una llave descalibrada es un peligro y cada cuánto se comprueba,used,ep-20261223-0027
-t027,caso_real,Air Transat 236 (2001): una pieza que no encajaba del todo,Una tubería hidráulica rozó la de combustible tras cambiar un motor; planeo hasta las Azores,todo,
-t028,por_que,¿Por qué los motores tienen una espiral pintada en el cono?,Ver si el motor gira y avisar al personal de tierra,todo,
+t027,caso_real,Air Transat 236 (2001): una pieza que no encajaba del todo,Una tubería hidráulica rozó la de combustible tras cambiar un motor; planeo hasta las Azores,used,ep-20261223-0703
+t028,por_que,¿Por qué los motores tienen una espiral pintada en el cono?,Ver si el motor gira y avisar al personal de tierra,used,ep-20261223-0704
 t029,apto_no_apto,Un panel de acceso al que le falta un tornillo,Lista de desviaciones de configuración y qué fijadores pueden faltar,todo,
 t030,cada_cuanto,Cada cuánto se revisan los toboganes de evacuación,"Inspección, peso de la botella y pruebas de despliegue",todo,
 t031,asi_se_hace,Cómo se inspecciona una rueda con corrientes inducidas,Buscar grietas sin desmontar el metal con una sonda,todo,
