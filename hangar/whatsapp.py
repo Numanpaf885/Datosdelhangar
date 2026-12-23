@@ -82,7 +82,7 @@ class WA:
                 except WAError as e:
                     if e.code != ERR_TEMPLATE_MISSING or i == len(langs) - 1:
                         if e.code == ERR_TEMPLATE_MISSING:
-                            raise WAError(e.code, f"{e} (tried languages {', '.join(langs)})") from e
+                            raise WAError(e.code, f"{e.message} (tried languages {', '.join(langs)})") from e
                         raise
                     continue
                 if code != self.lang:
@@ -120,4 +120,4 @@ class WA:
 class WAError(Exception):
     def __init__(self, code, message):
         super().__init__(f"WhatsApp error {code}: {message}")
-        self.code = code
+        self.code, self.message = code, message

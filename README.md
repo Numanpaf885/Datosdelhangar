@@ -184,7 +184,7 @@ python3 tests/test_rules.py && python3 tests/test_channels.py && node tests/test
 ## Troubleshooting
 - **Not sure a key is right:** Actions → **Check keys** → Run workflow. It tests WhatsApp, YouTube and Instagram and never prints a key.
 - **No new videos today:** open the Claude scheduled task and read its last run. If it stopped for an approval, turn on automatic approval or start a run by hand and approve it. If it ran, check Actions → *Produce video*.
-- **No WhatsApp message:** Actions → the run → "Ask for approval" step. Error 131047 means the 24 h window is closed and the template isn't approved yet.
+- **No WhatsApp message:** Actions → the run → "Ask for approval" step. Error 131047 means the 24 h window is closed and the template isn't approved yet. Error 132001 means Meta has no approved `video_listo` in Spanish on the WhatsApp account that owns the sending number (the test number has its own account): create it there (step 6). Until then, write anything to the bot's number and resend (calendar → Resend).
 - **Taps do nothing:** Vercel → project → Logs. Check `GH_TOKEN` permissions and that the webhook is subscribed to `messages`.
 - **YouTube video is private:** check `publish.youtube.privacy` in `config.yaml`. If Studio shows "Locked as private", use its Appeal option.
 - **Instagram error 190:** the System-User token was revoked or the system user lost access to the account: run **Check keys**, then generate a new token (step 4.3).
