@@ -330,6 +330,10 @@ def cmd_notify(args):
     m["notified"] = now()
     save_meta(args.id, m)
     log(f"approval message sent ({kind}; last tap {last_owner_tap() or 'never'})")
+    if kind == "interactive" and not window:  # WhatsApp answers 200 but drops it: make the run say so
+        print(f"::warning::{args.id}: the WhatsApp template could not be sent and your last tap is older than 24 h, "
+              "so this approval message will probably NOT arrive. Write anything to the bot's number, then resend "
+              "it (calendar page -> Resend, or Actions -> Approve and publish -> notify).", flush=True)
 
 
 # ------------------------------------------------------------------ approve / publish

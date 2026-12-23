@@ -6,6 +6,10 @@ import requests
 from .config import env, load
 
 ERR_OUTSIDE_WINDOW = 131047  # free-form messages need a reply from you in the last 24 h
+ERR_TEMPLATE_MISSING = 132001  # no template with that name in that language (or not approved)
+# Meta treats each Spanish variant as a different translation of a template; a template created as
+# "Spanish (SPA)" or "Spanish (MEX)" does not exist in plain "es". Tried in this order after the configured one.
+TEMPLATE_LANGS = ("es", "es_ES", "es_MX", "es_AR")
 
 
 class WA:
@@ -16,7 +20,7 @@ class WA:
         self.phone_id = env("WA_PHONE_NUMBER_ID", required=True)
         self.to = env("WA_TO", required=True).lstrip("+").replace(" ", "")
         self.template = env("WA_TEMPLATE", "video_listo")
-        self.lang = env("WA_TEMPLATE_LANG", "es")
+        self.lang = env("WA_TEMPLATE_LANG", cfg.get("whatsapp", {}).get("template_lang", "es"))
         self.base = f"https://graph.facebook.com/{ver}/{self.phone_id}"
         self.h = {"Authorization": f"Bearer {self.token}"}
 
@@ -71,8 +75,24 @@ class WA:
             return "interactive"
 
         def template():
+            langs = [self.lang] + [x for x in TEMPLATE_LANGS if x != self.lang]
+            for i, code in enumerate(langs):
+                try:
+                    send_template(code)
+                except WAError as e:
+                    if e.code != ERR_TEMPLATE_MISSING or i == len(langs) - 1:
+                        if e.code == ERR_TEMPLATE_MISSING:
+                            raise WAError(e.code, f"{e} (tried languages {', '.join(langs)})") from e
+                        raise
+                    continue
+                if code != self.lang:
+                    print(f"template '{self.template}' went out in language '{code}', not '{self.lang}': "
+                          f"set whatsapp.template_lang: \"{code}\" in config.yaml", flush=True)
+                return "template"
+
+        def send_template(code):
             self._send({"type": "template", "template": {
-                "name": self.template, "language": {"code": self.lang},
+                "name": self.template, "language": {"code": code},
                 "components": [
                     {"type": "header", "parameters": [{"type": "video", "video": {"id": mid}}]},
                     {"type": "body", "parameters": [{"type": "text", "text": clean(title)},
@@ -81,7 +101,6 @@ class WA:
                      "parameters": [{"type": "payload", "payload": f"approve:{ep_id}"}]},
                     {"type": "button", "sub_type": "quick_reply", "index": "1",
                      "parameters": [{"type": "payload", "payload": f"skip:{ep_id}"}]}]}})
-            return "template"
 
         if window_open:
             try:

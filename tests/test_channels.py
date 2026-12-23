@@ -355,7 +355,21 @@ def test_whatsapp_window():
     sent.clear()
     wa._send = no_template
     assert wa.approval("ep-1", "T", "por_que", [], "p.mp4", window_open=False) == "interactive"
-    assert sent == ["template", "interactive"]
+    assert sent == ["template"] * 4 + ["interactive"]                      # es, es_ES, es_MX, es_AR, then interactive
+
+    langs = []
+
+    def only_spain(p):  # the template exists only as "Spanish (SPA)": found without any setting
+        sent.append(p["type"])
+        if p["type"] == "template":
+            langs.append(p["template"]["language"]["code"])
+            if langs[-1] != "es_ES":
+                raise WAError(132001, "Template name does not exist in the translation")
+        return {}
+    sent.clear()
+    wa._send = only_spain
+    assert wa.approval("ep-1", "T", "por_que", [], "p.mp4", window_open=False) == "template"
+    assert langs == ["es", "es_ES"] and sent == ["template", "template"]
 
     def outside(p):
         sent.append(p["type"])

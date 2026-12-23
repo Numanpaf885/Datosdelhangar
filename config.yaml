@@ -46,6 +46,7 @@ video:
 
 whatsapp:
   graph_version: "v23.0"
+  template_lang: "es"   # language of the approval template (WA_TEMPLATE) in Meta: es, es_ES, es_MX…
 
 publish:
   mode: "slots"             # slots = publish approved videos at the slot times (clock: Vercel Schedules, webhook/vercel.json); immediate = right after ✅
