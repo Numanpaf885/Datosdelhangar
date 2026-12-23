@@ -67,6 +67,21 @@ function summary(body, owner) {
   return { messages, fromOwner, statuses };
 }
 
+// Status value and error code/title of each delivery receipt (no phone numbers, no message ids).
+export function statusDetails(body) {
+  const out = [];
+  for (const entry of body.entry || []) {
+    for (const change of entry.changes || []) {
+      for (const st of (change.value && change.value.statuses) || []) {
+        const errs = (st.errors || []).map((e) =>
+          `${e.code} ${e.title || ""}${e.error_data && e.error_data.details ? ` (${e.error_data.details})` : ""}`.trim());
+        out.push(`${st.status || "?"}${errs.length ? ": " + errs.join("; ") : ""}`.slice(0, 300));
+      }
+    }
+  }
+  return out;
+}
+
 export async function POST(request) {
   const raw = await request.text();
   if (!validSignature(raw, request.headers.get("x-hub-signature-256"), process.env.META_APP_SECRET)) {
@@ -85,6 +100,10 @@ export async function POST(request) {
   const s = summary(body, owner);
   console.log(`webhook: object=${body.object || "?"} messages=${s.messages} from_owner=${s.fromOwner} ` +
               `statuses=${s.statuses} actions=${actions.map((a) => `${a.action}:${a.episode}`).join(",") || "none"}`);
+  // Delivery receipts: why an approval message never arrived (e.g. failed 131047 = 24 h window closed).
+  for (const st of statusDetails(body)) {
+    (st.startsWith("failed") ? console.warn : console.log)(`webhook: status ${st}`);
+  }
   if (s.messages > s.fromOwner) console.warn("webhook: ignored a message from a number that is not OWNER_PHONE");
   for (const a of actions) {
     const r = await fetch(`https://api.github.com/repos/${process.env.GH_REPO}/dispatches`, {
