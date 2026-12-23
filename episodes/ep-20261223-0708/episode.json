@@ -1,0 +1,286 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "claims": [
+  {
+   "claim": "El 24 de agosto de 2001, el vuelo 236 de Air Transat, un Airbus A330-243 (matrícula C-GITS), volaba de Toronto (CYYZ) a Lisboa (LPPT) con 13 tripulantes y 293 pasajeros (306 personas).",
+   "source": "GPIAA, informe final 22/ACCID/2001, sec. 1.1.1 (p. 7) y 1.2"
+  },
+  {
+   "claim": "Despegó con 46,9 t de combustible; el combustible mínimo al soltar frenos era 41 837 kg (más del mínimo exigido).",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.1 (p. 7) y 1.6.5.2 (p. 20)"
+  },
+  {
+   "claim": "Sobre el Atlántico empezó una fuga en el motor derecho, de hasta unas 13 t por hora.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.6.3 (p. 17) y tabla de 1.6.5.2 (p. 21)"
+  },
+  {
+   "claim": "El motor derecho se apagó a las 06:13 UTC (FL390, a 150 millas de Lajes) y el izquierdo a las 06:26 UTC (unos FL345, a 65 millas náuticas de Lajes).",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.1 (p. 8) y 1.6.5.2 (p. 21)"
+  },
+  {
+   "claim": "El motor derecho se había cambiado días antes (el cambio empezó hacia la medianoche del 17 de agosto de 2001, en Mirabel); el motor de repuesto estaba en configuración pre-SB y el retirado en post-SB.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 10) y 1.18.8 (p. 49)"
+  },
+  {
+   "claim": "La bomba hidráulica trasera del motor retirado no se podía montar en el motor de repuesto por una interferencia con el tubo de entrada de la bomba de combustible de alta presión.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 10)"
+  },
+  {
+   "claim": "Se montó un tubo de combustible post-SB (FK30383) con un tubo hidráulico pre-SB (LJ51006): la interferencia y el roce se debieron a esa instalación desparejada; el tubo de combustible se agrietó (unos 80 mm, fatiga).",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 11), 1.6.3 (pp. 17-18) y 1.16.2 (p. 41)"
+  },
+  {
+   "claim": "Causa: los dos motores se pararon por agotamiento de combustible, precipitado por la rotura del tubo de entrada de combustible de la bomba de alta presión del motor derecho, por contacto duro con el tubo hidráulico.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.3 (p. 11); FAA Lessons Learned C-GITS"
+  },
+  {
+   "claim": "La tripulación abrió la alimentación cruzada desde el ala izquierda hacia el motor derecho; el ECAM no identifica las fugas como tales.",
+   "source": "GPIAA 22/ACCID/2001, sec. 1.1.1 (p. 7) y 1.6.6.2 (p. 25); SKYbrary A332 en-route North Atlantic 2001"
+  },
+  {
+   "claim": "Aterrizó en Lajes (Azores) a las 06:45 UTC, de noche, tras unos 19 minutos de planeo desde que se paró el segundo motor; sin fallecidos, con heridos durante la evacuación.",
+   "source": "GPIAA 22/ACCID/2001, p. 2, sec. 1.1.1 (p. 8) y 1.2 (p. 11); SKYbrary"
+  }
+ ],
+ "sources": [
+  "GPIAA (Gabinete de Prevenção e Investigação de Acidentes com Aeronaves, Portugal), Final Report 22/ACCID/2001: All engines-out landing due to fuel exhaustion, Air Transat Airbus A330-243 C-GITS, Lajes, Azores, 24 August 2001",
+  "FAA Lessons Learned: Airbus A330-243 C-GITS",
+  "SKYbrary: A332, en-route, North Atlantic Ocean, 2001"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "GPIAA Final Report 22/ACCID/2001, Air Transat A330-243 C-GITS (hosted by FAA)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AirTransat236_AccidentReport.pdf"
+   },
+   {
+    "title": "FAA Lessons Learned: Airbus A330-243 C-GITS",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/C-GITS"
+   },
+   {
+    "title": "SKYbrary: A332, en-route, North Atlantic Ocean, 2001",
+    "url": "https://skybrary.aero/accidents-and-incidents/a332-en-route-north-atlantic-ocean-2001"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261223-0703",
+ "topic": "Air Transat 236 (2001): ek part jo poori tarah fit nahi tha",
+ "title": "Is jahaz ka fuel khatam kyun ho gaya?",
+ "lines": [
+  {
+   "src": "¿Por qué este avión se quedó sin combustible?",
+   "text": "Is jahaz ka fuel khatam kyun ho gaya?",
+   "say": "इस जहाज़ का फ़्यूल ख़त्म क्यों हो गया?",
+   "map": [
+    5,
+    5,
+    0,
+    1,
+    6,
+    7,
+    4,
+    3
+   ]
+  },
+  {
+   "src": "Agosto de 2001: un Airbus A330 cruza el Atlántico.",
+   "text": "August 2001: Airbus A330 Atlantic par.",
+   "say": "अगस्त दो हज़ार एक: एयरबस ए तीन सौ तीस एटलांटिक पर।",
+   "map": [
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "¿Lo cargaron mal? No: llevaba más del mínimo.",
+   "text": "Fuel galat bhara gaya? Nahi: minimum se zyada tha.",
+   "say": "फ़्यूल ग़लत भरा गया? नहीं: मिनिमम से ज़्यादा था।",
+   "map": [
+    0,
+    2,
+    1,
+    4,
+    8,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "src": "En pleno océano, el combustible empieza a desaparecer.",
+   "text": "Beech samundar mein, fuel gayab hone lagta hai.",
+   "say": "बीच समुंदर में, फ़्यूल ग़ायब होने लगता है।",
+   "map": [
+    0,
+    0,
+    1,
+    3,
+    3,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "src": "Se apaga un motor… y después, el otro.",
+   "text": "Ek engine band hota hai… phir doosra bhi.",
+   "say": "एक इंजन बंद होता है… फिर दूसरा भी।",
+   "map": [
+    0,
+    2,
+    0,
+    1,
+    5,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Pero la trampa se montó días antes.",
+   "text": "Lekin yeh jaal bichha tha kai din pehle.",
+   "say": "लेकिन यह जाल बिछा था कई दिन पहले।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Al cambiarle un motor, una bomba hidráulica no encajaba.",
+   "text": "Engine badalte hi, hydraulic pump fit nahi hua.",
+   "say": "इंजन बदलते ही, हाइड्रॉलिक पंप फ़िट नहीं हुआ।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    4,
+    3,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Mezclaron piezas de dos versiones: un tubo hidráulico rozaba el de combustible hasta agrietarlo.",
+   "text": "Do versions ke parts mila diye: hydraulic pipe fuel pipe se ragadta raha, crack hone tak.",
+   "say": "दो वर्ज़न्स के पार्ट्स मिला दिए: हाइड्रॉलिक पाइप फ़्यूल पाइप से रगड़ता रहा, क्रैक होने तक।",
+   "map": [
+    0,
+    3,
+    2,
+    0,
+    1,
+    6,
+    7,
+    6,
+    11,
+    9,
+    10,
+    8,
+    15,
+    13
+   ]
+  },
+  {
+   "src": "Planeó 19 minutos hasta las Azores, y las 306 personas sobrevivieron.",
+   "text": "19 minute glide karke Azores pahuncha, aur 306 log bach gaye.",
+   "say": "उन्नीस मिनट ग्लाइड करके अज़ोर्स पहुँचा, और तीन सौ छह लोग बच गए।",
+   "map": [
+    0,
+    0,
+    1,
+    5,
+    4,
+    4,
+    6,
+    7,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "is jahaz ka fuel khatam kyun ho gaya (aur kya woh zameen tak pahuncha)",
+  "rehook": 6,
+  "payoff": 8
+ },
+ "labels": {
+  "¿SIN": "FUEL",
+  "COMBUSTIBLE?": "KHATAM?",
+  "AGOSTO": "AUGUST",
+  "¿MAL": "GALAT",
+  "CARGADO?": "BHARA?",
+  "EN PLENO": "BEECH",
+  "OCÉANO": "SAMUNDAR",
+  "MOTORES": "ENGINE",
+  "APAGADOS": "BAND",
+  "LA TRAMPA": "JAAL",
+  "CAMBIO DE": "ENGINE",
+  "MOTOR": "BADLA",
+  "DOS": "DO",
+  "VERSIONES": "VERSIONS",
+  "TUBO": "PIPE",
+  "AGRIETADO": "CRACK",
+  "MINUTOS": "MINUTE",
+  "A SALVO": "BACH GAYE",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "ATLÁNTICO": "ATLANTIC",
+  "A330": "A330",
+  "MÍNIMO": "MINIMUM",
+  "BOMBA": "PUMP",
+  "NO ENCAJA": "FIT NAHI",
+  "A": "A",
+  "B": "B",
+  "COMBUSTIBLE": "FUEL",
+  "HIDRÁULICO": "HYDRAULIC",
+  "MIN": "MIN",
+  "AZORES": "AZORES"
+ },
+ "captions": {
+  "youtube_title": "Is jahaz ka fuel khatam kyun ho gaya? Air Transat 236 ✈️",
+  "description": "24 August 2001 ko Air Transat ki flight 236, ek Airbus A330-200 jismein 306 log sawar the, Toronto se Lisbon ja rahi thi. Takeoff ke waqt fuel zaroori minimum se zyada tha, lekin Atlantic ke upar right engine ke ek leak se fuel nikalne laga. Kuch din pehle yeh engine badla gaya tha: hataye gaye engine ka hydraulic pump naye (purane version wale) replacement engine par fit nahi hua. Naye version ka fuel pipe aur purane version ki hydraulic line saath laga di gayi; dono ke beech jagah nahi bachi, hydraulic line fuel pipe ko dabati aur ragadti rahi, aur fuel pipe mein crack aa gaya. Fuel khatam hone par dono engine band ho gaye aur jahaz raat mein lagbhag 19 minute glide karke Azores ke Lajes base tak pahuncha. Jahaz utra aur sabhi 306 log bach gaye (evacuation mein kuch log zakhmi hue). Maintenance ka sabak: har part bilkul wahi hona chahiye jo us configuration ke documents kehte hain; \"lagbhag fit\" kaafi nahi.\n\nVideo ke liye simple kiya gaya: final report aur bhi judi hui wajahen batati hai, jaise leak waqt par pehchana nahi gaya aur crew ne crossfeed khol diya, jis se left wing ka fuel bhi leak ki taraf chala gaya. Har jahaz aur har engine ka apna procedure hota hai, aur hamesha uska manual follow hota hai.\nSources: GPIAA (Portugal), final report 22/ACCID/2001, Airbus A330-243 C-GITS (Air Transat, flight TS236), 24-8-2001; FAA Lessons Learned, Airbus A330-243 C-GITS.",
+  "instagram": "Is jahaz ka fuel khatam kyun ho gaya? ✈️\n\n📅 August 2001: Airbus A330 Atlantic ke upar\n⛽ Takeoff par fuel minimum se zyada tha\n📉 Beech samundar mein fuel gayab hone lagta hai\n🔇 Ek engine band… phir doosra bhi\n🔧 Lekin jaal kai din pehle, maintenance mein bichha tha…\n\nEngine badalte waqt aap kya check karte? 👇\n\nVideo ke liye simple kiya gaya: final report aur bhi wajahen batati hai; yahan asal kahani hai.\nSources: GPIAA (Portugal), final report 22/ACCID/2001 (Air Transat 236).\n\n#aviation #airplane #facts #aviationsafety #hindi",
+  "tiktok": "Atlantic ke upar is jahaz ka fuel khatam kyun ho gaya? Air Transat 236 ki kahani ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#aviationsafety",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261223-0708",
+ "flags": []
+}

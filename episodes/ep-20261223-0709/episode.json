@@ -1,0 +1,258 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "claims": [
+  {
+   "claim": "La espiral (o coma) está pintada en el cono del fan, que gira con el rotor del fan; los técnicos la miran en el arranque para ver el sentido de giro.",
+   "source": "KLM Blog, 'What's that comma doing in that engine?' ('the spiral on the fan spinner cone', 'whether the fan rotor is rotating in the correct direction'); AeroSavvy, 'Aircraft engine spirals'"
+  },
+  {
+   "claim": "Que la espiral espante a los pájaros no está demostrado: hay estudios, pero ninguno concluyente; Boeing y Rolls-Royce dicen que no impide que los pájaros entren en el motor.",
+   "source": "KLM Blog ('It's not a scientifically proven fact', 'Several studies have been done, but none have been conclusive', 'Boeing and Rolls Royce, for example, say the spiral does not prevent birds from flying into the engine'); AeroSavvy (Boeing AERO lo llama un error común)"
+  },
+  {
+   "claim": "Su función principal es avisar al personal de tierra de que el motor está girando, para que nadie se acerque.",
+   "source": "KLM Blog ('alerting ground staff to a running engine and ensuring that no one comes too close to it'); hoja de datos de Rolls-Royce citada por Jalopnik ('to indicate when the engine is rotating while on the ground'); NTSB DCA23LA109 ('spinners that have spiral painting to provide a visual cue showing engine operation')"
+  },
+  {
+   "claim": "Con el motor en marcha, las palas del fan se vuelven casi transparentes, sobre todo de noche.",
+   "source": "AeroSavvy ('engine fan blades become translucent when they are spinning, especially in the dark'); KLM Blog ('you see a white blur')"
+  },
+  {
+   "claim": "El personal de rampa lleva protección auditiva y, con varios motores en marcha, no siempre es obvio cuál está funcionando.",
+   "source": "KLM Blog ('If five engines are singing in your ears, it isn't always obvious which is running and which isn't'); AeroSavvy"
+  },
+  {
+   "claim": "Delante de la toma de aire hay una zona de peligro: un motor en marcha, incluso al ralentí, puede aspirar a una persona; en Montgomery (2022) una agente de rampa fue aspirada por un motor de un Embraer 175.",
+   "source": "NTSB DCA23LA109 ('one of the ramp agents had been ingested into the No. 1 engine'; zona de peligro de la toma de 2,5 m al ralentí en tierra); KLM Blog"
+  },
+  {
+   "claim": "No todos los motores llevan marcas en el cono (por ejemplo, los Embraer E-Jets) y el diseño varía.",
+   "source": "AeroSavvy ('Not every jet engine has spinner markings', 'The Embraer E-Jets ... have naked spinners')"
+  }
+ ],
+ "sources": [
+  "NTSB, Aviation Investigation Final Report DCA23LA109 (Envoy Air, Embraer ERJ 170-200 LR N264NN, Montgomery, Alabama, 31 December 2022)",
+  "KLM Blog: What's that comma doing in that engine?",
+  "AeroSavvy: Aircraft engine spirals",
+  "Jalopnik: Here's what those white spirals inside airplane engines are for (cites a Rolls-Royce fact sheet)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB Final Report DCA23LA109, Envoy Air ERJ-175 N264NN, Montgomery AL, 31-12-2022",
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/106517/pdf"
+   },
+   {
+    "title": "KLM Blog: What's that comma doing in that engine?",
+    "url": "https://blog.klm.com/whats-that-comma-doing-in-that-engine/"
+   },
+   {
+    "title": "AeroSavvy: Aircraft engine spirals",
+    "url": "https://aerosavvy.com/aircraft-engine-spirals/"
+   },
+   {
+    "title": "Jalopnik: Here's what those white spirals inside airplane engines are for",
+    "url": "https://jalopnik.com/heres-what-those-white-spirals-inside-airplane-engines-1793128634"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261223-0704",
+ "topic": "Engine ke beech mein spiral kyun bana hota hai?",
+ "title": "Is engine par spiral kyun bana hota hai?",
+ "lines": [
+  {
+   "src": "¿Por qué este motor lleva una espiral pintada?",
+   "text": "Is engine par spiral kyun bana hota hai?",
+   "say": "इस इंजन पर स्पाइरल क्यों बना होता है?",
+   "map": [
+    4,
+    4,
+    0,
+    1,
+    6,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "src": "Está en el cono del centro, que gira con las palas.",
+   "text": "Yeh beech ke cone par hai, jo blades ke saath ghoomta hai.",
+   "say": "यह बीच के कोन पर है, जो ब्लेड्स के साथ घूमता है।",
+   "map": [
+    0,
+    4,
+    3,
+    3,
+    1,
+    1,
+    6,
+    10,
+    9,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "¿Para espantar pájaros? Se dice mucho, pero no está demostrado.",
+   "text": "Parindon ko bhagane ke liye? Log kehte hain, par sabit nahi hua.",
+   "say": "परिंदों को भगाने के लिए? लोग कहते हैं, पर साबित नहीं हुआ।",
+   "map": [
+    0,
+    2,
+    2,
+    5,
+    6,
+    6,
+    8,
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "src": "La razón de verdad está en tierra.",
+   "text": "Asli wajah toh zameen par hai.",
+   "say": "असली वजह तो ज़मीन पर है।",
+   "map": [
+    0,
+    1,
+    0,
+    0,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "src": "En marcha, las palas giran tan rápido que se vuelven casi transparentes.",
+   "text": "Chalte waqt blades itni tez ghoomti hain ki lagbhag transparent lagti hain.",
+   "say": "चलते वक़्त ब्लेड्स इतनी तेज़ घूमती हैं कि लगभग ट्रांसपेरेंट लगती हैं।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    5,
+    3,
+    4,
+    7,
+    10,
+    10,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Y con tanto ruido, cuesta saber qué motor está encendido.",
+   "text": "Aur itne shor mein, kaunsa engine chalu hai, pata nahi chalta.",
+   "say": "और इतने शोर में, कौनसा इंजन चालू है, पता नहीं चलता।",
+   "map": [
+    0,
+    1,
+    1,
+    2,
+    8,
+    8,
+    4,
+    5,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Delante, la succión puede arrastrar a una persona.",
+   "text": "Saamne, suction kisi insaan ko kheench sakti hai.",
+   "say": "सामने, सक्शन किसी इंसान को खींच सकती है।",
+   "map": [
+    0,
+    1,
+    1,
+    6,
+    5,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "src": "Por eso la espiral: si gira, el motor está girando, y nadie se acerca.",
+   "text": "Isi liye spiral: ghoome to engine chalu hai, aur koi paas nahi jaata.",
+   "say": "इसी लिए स्पाइरल: घूमे तो इंजन चालू है, और कोई पास नहीं जाता।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    5,
+    5,
+    7,
+    6,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "engine ke beech wala spiral kis kaam ka hai",
+  "rehook": 4,
+  "payoff": 8
+ },
+ "labels": {
+  "¿POR QUÉ LA": "SPIRAL",
+  "ESPIRAL?": "KYUN?",
+  "GIRA CON": "BLADES",
+  "LAS PALAS": "KE SAATH",
+  "¿ESPANTA": "PARINDE",
+  "PÁJAROS?": "BHAGAYE?",
+  "OJO": "SUNIYE",
+  "CASI": "LAGBHAG",
+  "INVISIBLES": "GAYAB",
+  "TANTO": "ITNA",
+  "RUIDO": "SHOR",
+  "ZONA DE": "SUCTION",
+  "SUCCIÓN": "ZONE",
+  "SI GIRA,": "GHOOME TO",
+  "LEJOS": "DOOR",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "CONO": "CONE",
+  "NO DEMOSTRADO": "SABIT NAHI"
+ },
+ "captions": {
+  "youtube_title": "Jahaz ke engine mein spiral kyun hota hai? 🌀",
+  "description": "Bahut se jahazon ke engine ke beech wale cone par ek spiral (ya comma) bana hota hai, aur yeh cone fan ki blades ke saath ghoomta hai. Chalte engine mein blades itni tez ghoomti hain ki lagbhag transparent lagti hain, khaas kar raat mein, aur ramp par kai engine ke shor aur kaan ke protection ke saath hamesha saaf nahi hota ki kaunsa engine chal raha hai. Engine ke saamne danger zone hota hai: idle par bhi suction kisi insaan ko kheench sakti hai. Spiral ek nazar aane wala signal hai: agar woh ghoom raha hai, to engine ghoom raha hai, aur koi paas nahi jaata. Aur parinde? Kaha jaata hai ki spiral unhein bhagata hai, lekin yeh sabit nahi hua: studies kisi pakke nateeje par nahi pahunchi.\n\nVideo ke liye simple kiya gaya: har engine par spiral nahi hota aur design manufacturer aur airline ke hisaab se badalta hai. Spiral sirf ek madad hai: ramp par procedure hi chalta hai (red anti-collision light jali = engine chalu, har jahaz ke danger zone), aur chalte engine wale jahaz ke paas kabhi nahi jaana chahiye.\nSources: NTSB, report DCA23LA109 (Envoy Air Embraer 175, Montgomery, USA, 31-12-2022); KLM Blog, \"What's that comma doing in that engine?\"; AeroSavvy, \"Aircraft engine spirals\".",
+  "instagram": "Is engine par spiral kyun bana hota hai? 🌀\n\n🔩 Yeh beech ke cone par hai, jo blades ke saath ghoomta hai\n🐦 Parinde bhagane ke liye? Log kehte hain, par sabit nahi hua\n💨 Chalte waqt blades lagbhag dikhti nahi\n🎧 Itne shor mein pata nahi chalta kaunsa engine chalu hai\n⚠️ Aur saamne suction khatarnak hai…\n\nKya aapne khidki se kabhi yeh spiral dekha hai? 👇\n\nVideo ke liye simple kiya gaya: har engine par spiral nahi hota; ramp par har jahaz ka procedure chalta hai.\nSources: NTSB DCA23LA109; KLM Blog; AeroSavvy.\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "Jahaz ke engine ke beech mein spiral kyun bana hota hai? 🌀 #aviation #airplane #engine #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261223-0709",
+ "flags": []
+}
