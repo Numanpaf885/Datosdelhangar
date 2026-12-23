@@ -1,0 +1,545 @@
+{
+ "duration": 33.914,
+ "words": [
+  {
+   "text": "Is",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "jahaz",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.52
+  },
+  {
+   "text": "ka",
+   "line": 0,
+   "start": 0.52,
+   "end": 0.72
+  },
+  {
+   "text": "fuel",
+   "line": 0,
+   "start": 0.72,
+   "end": 1.04
+  },
+  {
+   "text": "khatam",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "text": "kyun",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.66
+  },
+  {
+   "text": "ho",
+   "line": 0,
+   "start": 1.66,
+   "end": 1.796
+  },
+  {
+   "text": "gaya?",
+   "line": 0,
+   "start": 1.796,
+   "end": 2.0
+  },
+  {
+   "text": "August",
+   "line": 1,
+   "start": 2.3,
+   "end": 3.008
+  },
+  {
+   "text": "2001:",
+   "line": 1,
+   "start": 3.008,
+   "end": 3.481
+  },
+  {
+   "text": "Airbus",
+   "line": 1,
+   "start": 3.481,
+   "end": 4.189
+  },
+  {
+   "text": "A330",
+   "line": 1,
+   "start": 4.189,
+   "end": 4.661
+  },
+  {
+   "text": "Atlantic",
+   "line": 1,
+   "start": 4.661,
+   "end": 5.606
+  },
+  {
+   "text": "par.",
+   "line": 1,
+   "start": 5.606,
+   "end": 5.96
+  },
+  {
+   "text": "Fuel",
+   "line": 2,
+   "start": 5.96,
+   "end": 6.64
+  },
+  {
+   "text": "galat",
+   "line": 2,
+   "start": 6.64,
+   "end": 6.86
+  },
+  {
+   "text": "bhara",
+   "line": 2,
+   "start": 6.86,
+   "end": 7.12
+  },
+  {
+   "text": "gaya?",
+   "line": 2,
+   "start": 7.12,
+   "end": 7.38
+  },
+  {
+   "text": "Nahi:",
+   "line": 2,
+   "start": 7.7,
+   "end": 8.14
+  },
+  {
+   "text": "minimum",
+   "line": 2,
+   "start": 8.14,
+   "end": 8.84
+  },
+  {
+   "text": "se",
+   "line": 2,
+   "start": 8.84,
+   "end": 9.02
+  },
+  {
+   "text": "zyada",
+   "line": 2,
+   "start": 9.02,
+   "end": 9.4
+  },
+  {
+   "text": "tha.",
+   "line": 2,
+   "start": 9.4,
+   "end": 9.58
+  },
+  {
+   "text": "Beech",
+   "line": 3,
+   "start": 10.06,
+   "end": 10.34
+  },
+  {
+   "text": "samundar",
+   "line": 3,
+   "start": 10.34,
+   "end": 10.84
+  },
+  {
+   "text": "mein,",
+   "line": 3,
+   "start": 10.84,
+   "end": 11.28
+  },
+  {
+   "text": "fuel",
+   "line": 3,
+   "start": 11.28,
+   "end": 11.64
+  },
+  {
+   "text": "gayab",
+   "line": 3,
+   "start": 11.64,
+   "end": 12.0
+  },
+  {
+   "text": "hone",
+   "line": 3,
+   "start": 12.0,
+   "end": 12.18
+  },
+  {
+   "text": "lagta",
+   "line": 3,
+   "start": 12.18,
+   "end": 12.5
+  },
+  {
+   "text": "hai.",
+   "line": 3,
+   "start": 12.5,
+   "end": 12.58
+  },
+  {
+   "text": "Ek",
+   "line": 4,
+   "start": 12.94,
+   "end": 13.16
+  },
+  {
+   "text": "engine",
+   "line": 4,
+   "start": 13.16,
+   "end": 13.56
+  },
+  {
+   "text": "band",
+   "line": 4,
+   "start": 13.56,
+   "end": 13.86
+  },
+  {
+   "text": "hota",
+   "line": 4,
+   "start": 13.86,
+   "end": 14.12
+  },
+  {
+   "text": "hai…",
+   "line": 4,
+   "start": 14.12,
+   "end": 14.24
+  },
+  {
+   "text": "phir",
+   "line": 4,
+   "start": 14.62,
+   "end": 14.76
+  },
+  {
+   "text": "doosra",
+   "line": 4,
+   "start": 14.76,
+   "end": 15.18
+  },
+  {
+   "text": "bhi.",
+   "line": 4,
+   "start": 15.18,
+   "end": 15.3
+  },
+  {
+   "text": "Lekin",
+   "line": 5,
+   "start": 15.3,
+   "end": 15.871
+  },
+  {
+   "text": "yeh",
+   "line": 5,
+   "start": 15.871,
+   "end": 16.156
+  },
+  {
+   "text": "jaal",
+   "line": 5,
+   "start": 16.156,
+   "end": 16.584
+  },
+  {
+   "text": "bichha",
+   "line": 5,
+   "start": 16.584,
+   "end": 17.154
+  },
+  {
+   "text": "tha",
+   "line": 5,
+   "start": 17.154,
+   "end": 17.44
+  },
+  {
+   "text": "kai",
+   "line": 5,
+   "start": 17.44,
+   "end": 17.725
+  },
+  {
+   "text": "din",
+   "line": 5,
+   "start": 17.725,
+   "end": 18.153
+  },
+  {
+   "text": "pehle.",
+   "line": 5,
+   "start": 18.153,
+   "end": 18.581
+  },
+  {
+   "text": "Engine",
+   "line": 6,
+   "start": 18.581,
+   "end": 19.009
+  },
+  {
+   "text": "badalte",
+   "line": 6,
+   "start": 19.009,
+   "end": 19.579
+  },
+  {
+   "text": "hi,",
+   "line": 6,
+   "start": 19.579,
+   "end": 19.865
+  },
+  {
+   "text": "hydraulic",
+   "line": 6,
+   "start": 19.865,
+   "end": 21.148
+  },
+  {
+   "text": "pump",
+   "line": 6,
+   "start": 21.148,
+   "end": 21.434
+  },
+  {
+   "text": "fit",
+   "line": 6,
+   "start": 21.434,
+   "end": 21.862
+  },
+  {
+   "text": "nahi",
+   "line": 6,
+   "start": 21.862,
+   "end": 22.289
+  },
+  {
+   "text": "hua.",
+   "line": 6,
+   "start": 22.289,
+   "end": 22.575
+  },
+  {
+   "text": "Do",
+   "line": 7,
+   "start": 22.575,
+   "end": 22.86
+  },
+  {
+   "text": "versions",
+   "line": 7,
+   "start": 22.86,
+   "end": 23.36
+  },
+  {
+   "text": "ke",
+   "line": 7,
+   "start": 23.36,
+   "end": 23.46
+  },
+  {
+   "text": "parts",
+   "line": 7,
+   "start": 23.46,
+   "end": 23.793
+  },
+  {
+   "text": "mila",
+   "line": 7,
+   "start": 23.793,
+   "end": 24.06
+  },
+  {
+   "text": "diye:",
+   "line": 7,
+   "start": 24.06,
+   "end": 24.1
+  },
+  {
+   "text": "hydraulic",
+   "line": 7,
+   "start": 24.085,
+   "end": 24.16
+  },
+  {
+   "text": "pipe",
+   "line": 7,
+   "start": 24.06,
+   "end": 24.517
+  },
+  {
+   "text": "fuel",
+   "line": 7,
+   "start": 24.517,
+   "end": 24.86
+  },
+  {
+   "text": "pipe",
+   "line": 7,
+   "start": 24.86,
+   "end": 25.12
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 25.12,
+   "end": 25.28
+  },
+  {
+   "text": "ragadta",
+   "line": 7,
+   "start": 25.28,
+   "end": 25.48
+  },
+  {
+   "text": "raha,",
+   "line": 7,
+   "start": 25.48,
+   "end": 25.82
+  },
+  {
+   "text": "crack",
+   "line": 7,
+   "start": 26.04,
+   "end": 26.54
+  },
+  {
+   "text": "hone",
+   "line": 7,
+   "start": 26.54,
+   "end": 26.78
+  },
+  {
+   "text": "tak.",
+   "line": 7,
+   "start": 26.78,
+   "end": 27.04
+  },
+  {
+   "text": "19",
+   "line": 8,
+   "start": 27.48,
+   "end": 27.648
+  },
+  {
+   "text": "minute",
+   "line": 8,
+   "start": 27.648,
+   "end": 28.153
+  },
+  {
+   "text": "glide",
+   "line": 8,
+   "start": 28.153,
+   "end": 28.573
+  },
+  {
+   "text": "karke",
+   "line": 8,
+   "start": 28.573,
+   "end": 28.993
+  },
+  {
+   "text": "Azores",
+   "line": 8,
+   "start": 28.993,
+   "end": 29.498
+  },
+  {
+   "text": "pahuncha,",
+   "line": 8,
+   "start": 29.498,
+   "end": 30.171
+  },
+  {
+   "text": "aur",
+   "line": 8,
+   "start": 30.171,
+   "end": 30.423
+  },
+  {
+   "text": "306",
+   "line": 8,
+   "start": 30.423,
+   "end": 30.675
+  },
+  {
+   "text": "log",
+   "line": 8,
+   "start": 30.675,
+   "end": 30.927
+  },
+  {
+   "text": "bach",
+   "line": 8,
+   "start": 30.927,
+   "end": 31.264
+  },
+  {
+   "text": "gaye.",
+   "line": 8,
+   "start": 31.264,
+   "end": 31.6
+  },
+  {
+   "text": "Kal",
+   "line": 9,
+   "start": 31.84,
+   "end": 32.14
+  },
+  {
+   "text": "ke",
+   "line": 9,
+   "start": 32.14,
+   "end": 32.32
+  },
+  {
+   "text": "naye",
+   "line": 9,
+   "start": 32.32,
+   "end": 32.64
+  },
+  {
+   "text": "fact",
+   "line": 9,
+   "start": 32.64,
+   "end": 32.88
+  },
+  {
+   "text": "ke",
+   "line": 9,
+   "start": 32.88,
+   "end": 33.02
+  },
+  {
+   "text": "liye",
+   "line": 9,
+   "start": 33.02,
+   "end": 33.16
+  },
+  {
+   "text": "follow",
+   "line": 9,
+   "start": 33.16,
+   "end": 33.58
+  },
+  {
+   "text": "karein.",
+   "line": 9,
+   "start": 33.58,
+   "end": 33.88
+  }
+ ]
+}

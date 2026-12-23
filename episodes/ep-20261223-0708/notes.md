@@ -1,0 +1,7 @@
+**Is jahaz ka fuel khatam kyun ho gaya?**
+
+24 August 2001 ko Air Transat ki flight 236, ek Airbus A330-200 jismein 306 log sawar the, Toronto se Lisbon ja rahi thi. Takeoff ke waqt fuel zaroori minimum se zyada tha, lekin Atlantic ke upar right engine ke ek leak se fuel nikalne laga. Kuch din pehle yeh engine badla gaya tha: hataye gaye engine ka hydraulic pump naye (purane version wale) replacement engine par fit nahi hua. Naye version ka fuel pipe aur purane version ki hydraulic line saath laga di gayi; dono ke beech jagah nahi bachi, hydraulic line fuel pipe ko dabati aur ragadti rahi, aur fuel pipe mein crack aa gaya. Fuel khatam hone par dono engine band ho gaye aur jahaz raat mein lagbhag 19 minute glide karke Azores ke Lajes base tak pahuncha. Jahaz utra aur sabhi 306 log bach gaye (evacuation mein kuch log zakhmi hue). Maintenance ka sabak: har part bilkul wahi hona chahiye jo us configuration ke documents kehte hain; "lagbhag fit" kaafi nahi.
+
+Video ke liye simple kiya gaya: final report aur bhi judi hui wajahen batati hai, jaise leak waqt par pehchana nahi gaya aur crew ne crossfeed khol diya, jis se left wing ka fuel bhi leak ki taraf chala gaya. Har jahaz aur har engine ka apna procedure hota hai, aur hamesha uska manual follow hota hai.
+Sources: GPIAA (Portugal), final report 22/ACCID/2001, Airbus A330-243 C-GITS (Air Transat, flight TS236), 24-8-2001; FAA Lessons Learned, Airbus A330-243 C-GITS.
+
