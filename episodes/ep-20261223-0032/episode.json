@@ -1,0 +1,262 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "claims": [
+  {
+   "claim": "La baliza de emergencia (ELT) de montaje fijo va sujeta al avión lo más atrás posible.",
+   "source": "14 CFR 91.207(b) ('attached to the airplane as far aft as practicable'); FAA AC 91-44A CHG-1, 7.2.4 ('should be mounted as far aft as practicable')"
+  },
+  {
+   "claim": "Las ELT automáticas se activan por inercia: un sensor de impacto (crash sensor, G-switch) las enciende en un choque.",
+   "source": "FAA AC 91-44A CHG-1, 7.1 ('ELT-AF devices are inertially activated ELTs') y 9.3 ('verify the crash sensor will activate the ELT'); 14 CFR 91.207(d)(3)"
+  },
+  {
+   "claim": "La señal de 406 MHz de la baliza la detectan los satélites del sistema Cospas-Sarsat; también emite en 121,5 MHz para guiar a los equipos de rescate.",
+   "source": "FAA AC 91-44A CHG-1, 8.2.2 ('a 406 MHz beacon broadcast will be detected by at least one GEOLUT') y 9.4.3 nota 1; AMSA, Beacon testing policy, sec. 3 y 4"
+  },
+  {
+   "claim": "La baliza tiene batería propia; la fecha para cambiarla (o recargarla) se marca por fuera del transmisor.",
+   "source": "14 CFR 91.207(c) ('The new expiration date for replacing (or recharging) the battery must be legibly marked on the outside of the transmitter')"
+  },
+  {
+   "claim": "Si una baliza se activa fuera del modo de autoprueba, emite lo que se interpreta como una señal de socorro y puede haber una respuesta de rescate.",
+   "source": "NOAA SARSAT, Emergency Beacon Testing ('Any time a beacon is activated other than in self-test mode, it sends out what is interpreted as a distress signal'); FAA AC 91-44A CHG-1, 8.2.2 ('a response will be made…')"
+  },
+  {
+   "claim": "La prueba recomendada es la autoprueba (self-test): un mensaje de prueba que las estaciones de tierra de Cospas-Sarsat ignoran.",
+   "source": "NOAA SARSAT, Emergency Beacon Testing ('The Cospas-Sarsat ground stations know to ignore the self-test'; 'For testing using the beacon's self-test mode, no approval or coordination is required'); AMSA ('The self-test mode signal is not processed by the satellite equipment'); FAA AC 91-44A CHG-1, 8.2.6 ('when possible limit testing to the Self-Test function')"
+  }
+ ],
+ "sources": [
+  "FAA AC 91-44A Change 1, Installation and Inspection Procedures for Emergency Locator Transmitters and Receivers",
+  "14 CFR 91.207, Emergency locator transmitters",
+  "NOAA SARSAT, Emergency Beacon Testing",
+  "AMSA (Australian Maritime Safety Authority), Beacon testing policy"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 91-44A Change 1 (2018): instalación, prueba (7.1, 7.2.4, 8.1, 8.2) e inspección (9.3) de ELT",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-44A_CHG-1.pdf"
+   },
+   {
+    "title": "FAA AC 91-44A (1980, texto original; activación por inercia y prueba en los primeros 5 minutos de la hora)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-44A.pdf"
+   },
+   {
+    "title": "eCFR 14 CFR 91.207 Emergency locator transmitters (montaje, baterías, fecha por fuera, inspección de 12 meses)",
+    "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-C/section-91.207"
+   },
+   {
+    "title": "NOAA SARSAT: Emergency Beacon Testing (la autoprueba se ignora; una activación real es una alerta)",
+    "url": "https://www.sarsat.noaa.gov/emergency_beacon-testing/"
+   },
+   {
+    "title": "AMSA: Beacon testing policy (406 y 121,5 MHz; la señal de autoprueba no se procesa)",
+    "url": "https://beacons.amsa.gov.au/about/beacon-testing-policy.asp"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261223-0026",
+ "topic": "Emergency beacon (ELT)",
+ "title": "Is box ko rescue bulaye bina kaise test karte hain?",
+ "lines": [
+  {
+   "src": "¿Cómo se prueba esta caja sin llamar al rescate?",
+   "text": "Is box ko rescue bulaye bina kaise test karte hain?",
+   "say": "इस बॉक्स को रेस्क्यू बुलाए बिना कैसे टेस्ट करते हैं?",
+   "map": [
+    6,
+    8,
+    7,
+    0,
+    1,
+    5,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "src": "Es la baliza de emergencia, montada hacia la cola.",
+   "text": "Yeh emergency beacon hai, tail ki taraf laga hua.",
+   "say": "यह इमरजेंसी बीकन है, टेल की तरफ़ लगा हुआ।",
+   "map": [
+    0,
+    2,
+    2,
+    1,
+    1,
+    7,
+    6,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "Si el avión choca, un sensor de impacto la enciende sola.",
+   "text": "Jahaz takraye, to impact sensor ise khud on karta hai.",
+   "say": "जहाज़ टकराए, तो इम्पैक्ट सेंसर इसे ख़ुद ऑन करता है।",
+   "map": [
+    0,
+    0,
+    0,
+    1,
+    3,
+    3,
+    3,
+    4,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Y pide auxilio por radio a satélites de rescate.",
+   "text": "Aur madad ke liye radio se rescue satellites ko pukarta hai.",
+   "say": "और मदद के लिए रेडियो से रेस्क्यू सैटेलाइट्स को पुकारता है।",
+   "map": [
+    0,
+    9,
+    1,
+    4,
+    4,
+    7,
+    7,
+    8,
+    10
+   ]
+  },
+  {
+   "src": "Tiene batería propia, con su fecha de cambio escrita por fuera.",
+   "text": "Apni battery hai, aur badalne ki date bahar likhi hai.",
+   "say": "अपनी बैटरी है, और बदलने की डेट बाहर लिखी है।",
+   "map": [
+    0,
+    1,
+    0,
+    3,
+    3,
+    6,
+    5,
+    4,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Pero si se enciende en el hangar, la alarma es real.",
+   "text": "Lekin hangar mein on ho jaye, to alarm asli hai.",
+   "say": "लेकिन हैंगर में ऑन हो जाए, तो अलार्म असली है।",
+   "map": [
+    0,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    7,
+    7,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Por eso se usa su autoprueba: una señal marcada como prueba.",
+   "text": "Isi liye self test hota hai: test ke nishan wala signal.",
+   "say": "इसी लिए सेल्फ़ टेस्ट होता है: टेस्ट के निशान वाला सिग्नल।",
+   "map": [
+    0,
+    1,
+    4,
+    4,
+    2,
+    2,
+    6,
+    6,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "src": "El sistema de rescate la reconoce… y la ignora.",
+   "text": "Rescue ka system ise pehchaan leta hai… aur ignore karta hai.",
+   "say": "रेस्क्यू का सिस्टम इसे पहचान लेता है… और इग्नोर करता है।",
+   "map": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "rescue bulaye bina emergency beacon ko kaise test karte hain",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "labels": {
+  "¿CÓMO SE": "TEST",
+  "PRUEBA?": "KAISE?",
+  "LA": "YEH",
+  "BALIZA": "BEACON",
+  "SI": "AGAR",
+  "CHOCA…": "TAKKAR…",
+  "SE ENCIENDE": "KHUD",
+  "SOLA": "ON",
+  "PIDE": "MADAD KI",
+  "AUXILIO": "PUKAR",
+  "SU": "APNI",
+  "BATERÍA": "BATTERY",
+  "CON": "BAHAR",
+  "FECHA": "DATE",
+  "¡OJO!": "DHYAN DO!",
+  "ALARMA": "ALARM",
+  "REAL": "ASLI",
+  "AUTO": "SELF",
+  "PRUEBA": "TEST",
+  "SE": "SIRF",
+  "IGNORA": "IGNORE",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT"
+ },
+ "captions": {
+  "youtube_title": "Is box ko rescue bulaye bina kaise test karte hain? ✈️",
+  "description": "Zyada tar hawai jahaz mein ek emergency beacon (ELT, Emergency Locator Transmitter) hota hai: apni battery wala ek box, jo jahaz mein jitna ho sake peeche laga hota hai. Agar jahaz ko zor ka jhatka lage, to ek sensor ise khud on kar deta hai aur yeh 406 MHz par madad ka signal bhejta hai jise international Cospas-Sarsat system ke satellites pakadte hain; saath mein 121.5 MHz ka signal bhi hota hai jis se rescue team paas pahunch sakti hai. Is liye ise dhyan se test karna padta hai: agar zameen par yeh sach mein on ho jaye, to system ise asli emergency samajhta hai, aur yeh kisi aise insaan ka signal bhi dabaa sakta hai jo sach mein museebat mein ho. Aam test self test hota hai: beacon ek aisa message bhejta hai jis par test ka nishan hota hai, aur zameen ke stations use ignore karna jaante hain. America mein battery tab badli jaati hai jab beacon kul milakar ek ghante se zyada chal chuka ho ya uski aadhi life guzar gayi ho, aur nayi date bahar likhi jaati hai; beacon ki inspection har 12 mahine hoti hai.\n\nVideo ke liye simple kiya gaya: har beacon aur har jahaz ka apna test procedure hota hai (kuch test cable se ya aisi load se hote hain jo signal bahar nahi jaane deti, aur hawa mein test pehle authorities ke saath tay hota hai); airliners mein ek se zyada beacon ho sakte hain. Hamesha jahaz aur manufacturer ka manual follow hota hai.\nSources: FAA AC 91-44A Change 1; 14 CFR 91.207; NOAA SARSAT, Emergency Beacon Testing; AMSA, Beacon testing policy.",
+  "instagram": "Is box ko rescue bulaye bina kaise test karte hain? ✈️\n\n📦 Yeh jahaz ka emergency beacon hai\n💥 Jahaz takraye, to yeh khud on ho jaata hai\n🛰️ Radio se rescue satellites ko pukarta hai\n🔋 Battery badalne ki date bahar likhi hoti hai\n⚠️ Zameen par on ho jaye, to alarm asli hai… phir?\n\nKya aapko pata tha aapke jahaz mein bhi yeh hota hai? 👇\n\nVideo ke liye simple kiya gaya: har beacon aur jahaz ka apna test procedure hota hai; manual follow hota hai.\nSources: FAA AC 91-44A, 14 CFR 91.207, NOAA SARSAT, AMSA.\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Is box ko rescue bulaye bina kaise test karte hain? 🛰️✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261223-0032",
+ "flags": []
+}

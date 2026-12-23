@@ -1,0 +1,274 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "claims": [
+  {
+   "claim": "La llave dinamométrica de ajuste (tipo clic) señala con un impulso, con o sin sonido, que ha llegado al valor preseleccionado.",
+   "source": "ISO 6789-1:2017, def. 3.1.8 ('signalling the transmission of the pre-selected value by a physical impulse, with or without audible signal')"
+  },
+  {
+   "claim": "Apretar de menos puede desgastar los tornillos, las tuercas y las piezas que sujetan.",
+   "source": "FAA AC 43.13-1B, par. 7-40 ('Undertorque can result in unnecessary wear of nuts and bolts, as well as the parts they secure')"
+  },
+  {
+   "claim": "Apretar de más puede romper el tornillo o la tuerca al sobrecargar la rosca.",
+   "source": "FAA AC 43.13-1B, par. 7-40 ('Overtorque can cause failure of a bolt or nut from overstressing the threaded areas')"
+  },
+  {
+   "claim": "La llave dinamométrica se calibra al menos una vez al año, o inmediatamente después de maltratarla o dejarla caer.",
+   "source": "FAA AC 43.13-1B, par. 7-40 a ('Calibrate the torque wrench at least once a year, or immediately after it has been abused or dropped, to ensure continued accuracy'); AOPA 2021 (calibración anual)"
+  },
+  {
+   "claim": "No se puede saber si una llave sigue precisa sin comprobarla.",
+   "source": "AOPA, Aircraft maintenance: An inside look at tool calibration, 2021 ('there's no way to know unless it's been checked')"
+  },
+  {
+   "claim": "Para calibrarla se usa un patrón de medida (mecánico o con transductor electrónico): se aprieta hasta el clic a valores conocidos, en varios puntos, y se compara; si no cumple, se ajusta la escala.",
+   "source": "ISO 6789-1:2017, def. 3.1.6 (patrón de trabajo 'mechanically or by an electronic torque transducer and display'); AOPA 2021 ('turned until it clicks at a known torque value'; 'test each wrench at several settings'; 'It's the reading on the handle that gets altered')"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair, cap. 7, par. 7-40",
+  "ISO 6789-1:2017, Assembly tools for screws and nuts – Hand torque tools",
+  "Norbar, How often should I recalibrate my torque wrench?",
+  "AOPA, Aircraft maintenance: An inside look at tool calibration (2021)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B, cap. 7 (par. 7-40 Torques: apriete de menos/de más y calibración anual o tras una caída)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2023-08/AC_43.13-1B_Ch7.pdf"
+   },
+   {
+    "title": "ISO 6789-1:2017 (muestra): definiciones de llave de ajuste y patrón de medida; desviaciones máximas",
+    "url": "https://cdn.standards.iteh.ai/samples/62549/da74a76f1bef49c5a46f86d1f25ee79f/ISO-6789-1-2017.pdf"
+   },
+   {
+    "title": "AOPA (2021): Aircraft maintenance: An inside look at tool calibration",
+    "url": "https://www.aopa.org/news-and-media/all-news/2021/march/09/aircraft-maintenance-an-inside-look-at-tool-calibration"
+   },
+   {
+    "title": "Norbar: How often should I recalibrate my torque wrench? (12 meses o 5000 ciclos por defecto; manda el procedimiento de la empresa)",
+    "url": "https://www.norbar.com/News-Events/Blog/ArticleID/99/How-often-should-I-recalibrate-my-torque-wrench"
+   },
+   {
+    "title": "Norbar: Understanding ISO 6789 – Hand torque tool manufacturers",
+    "url": "https://www.norbar.com/News-Events/Blog/ArticleID/67/Introduction-to-Torque-Part-5"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261223-0027",
+ "topic": "Torque wrench ka calibration kaise hota hai",
+ "title": "Technician se wrench gir gaya. Kya phir use karein?",
+ "lines": [
+  {
+   "src": "Al técnico se le cae esta llave. ¿Puede seguir usándola?",
+   "text": "Technician se wrench gir gaya. Kya phir use karein?",
+   "say": "टेक्नीशियन से रेंच गिर गया। क्या फिर यूज़ करें?",
+   "map": [
+    0,
+    0,
+    1,
+    1,
+    3,
+    2,
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Es una llave dinamométrica: hace clic al llegar al apriete marcado.",
+   "text": "Yeh torque wrench hai: click karta hai jab set torque aa jaye.",
+   "say": "यह टॉर्क रेंच है: क्लिक करता है जब सेट टॉर्क आ जाए।",
+   "map": [
+    0,
+    0,
+    2,
+    1,
+    3,
+    4,
+    7,
+    10,
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Si aprieta de menos, tornillo y pieza pueden desgastarse.",
+   "text": "Kam kase, to bolt aur part ghis sakte hain.",
+   "say": "कम कसे, तो बोल्ट और पार्ट घिस सकते हैं।",
+   "map": [
+    0,
+    1,
+    0,
+    0,
+    3,
+    4,
+    5,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Si aprieta de más, el tornillo puede romperse.",
+   "text": "Zyada kase, to bolt toot sakta hai.",
+   "say": "ज़्यादा कसे, तो बोल्ट टूट सकता है।",
+   "map": [
+    0,
+    1,
+    0,
+    0,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "src": "Por eso se calibra cada año como mínimo.",
+   "text": "Is liye calibration har saal hoti hai, kam se kam.",
+   "say": "इस लिए कैलिब्रेशन हर साल होती है, कम से कम।",
+   "map": [
+    0,
+    1,
+    5,
+    2,
+    3,
+    4,
+    7,
+    9
+   ]
+  },
+  {
+   "src": "Pero esta se cayó hoy… y parece perfecta.",
+   "text": "Lekin yeh aaj gira… aur perfect lagta hai.",
+   "say": "लेकिन यह आज गिरा… और परफ़ेक्ट लगता है।",
+   "map": [
+    0,
+    1,
+    3,
+    3,
+    2,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "No: primero, a calibrarla en un medidor de precisión.",
+   "text": "Nahi: pehle calibrate karo, ek precision meter par.",
+   "say": "नहीं: पहले कैलिब्रेट करो, एक प्रिसिज़न मीटर पर।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    7,
+    4,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Se aprieta hasta el clic y se lee el medidor.",
+   "text": "Kaste hain click tak, phir meter padhte hain.",
+   "say": "कसते हैं क्लिक तक, फिर मीटर पढ़ते हैं।",
+   "map": [
+    0,
+    0,
+    3,
+    2,
+    2,
+    4,
+    6,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Si no coinciden, se ajusta antes de volver a usarla.",
+   "text": "Mel na khaye, to adjust karte hain, phir dobara use.",
+   "say": "मेल न खाए, तो एडजस्ट करते हैं, फिर दोबारा यूज़।",
+   "map": [
+    0,
+    1,
+    0,
+    4,
+    4,
+    7,
+    7,
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "gira hua torque wrench phir use kar sakte hain ya nahi",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "labels": {
+  "¿LA SIGUE": "KYA PHIR",
+  "USANDO?": "USE KAREIN?",
+  "LLAVE": "TORQUE",
+  "DINAMOMÉTRICA": "WRENCH",
+  "HACE": "KARTA",
+  "CLIC": "CLICK",
+  "APRIETA": "KASNA",
+  "DE MENOS": "KAM",
+  "DE MÁS": "ZYADA",
+  "CADA": "HAR",
+  "AÑO": "SAAL",
+  "CADA AÑO": "HAR SAAL",
+  "ESPERA…": "RUKIYE…",
+  "¿PERFECTA?": "PERFECT?",
+  "HOY": "AAJ",
+  "¡NO!": "NAHI!",
+  "NO": "NAHI",
+  "A": "PEHLE",
+  "CALIBRAR": "CALIBRATE",
+  "¿QUÉ": "KYA",
+  "MARCA?": "DIKHATA?",
+  "SE": "PHIR",
+  "AJUSTA": "ADJUST",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT"
+ },
+ "captions": {
+  "youtube_title": "Technician se wrench gir gaya. Kya ise phir use kar sakte hain? 🔧",
+  "description": "Torque wrench woh tool hai jis se bolt aur nut ko utna hi kasa jaata hai jitna manual kehta hai; click wala torque wrench set kiye hue torque par ek halka jhatka (click) deta hai. Agar kam kase, to bolt, nut aur jo parts woh pakadte hain bina wajah ghis jaate hain; agar zyada kase, to thread par zyada load aata hai aur bolt ya nut toot sakta hai. Is liye FAA ki guidance kehti hai ki ise kam se kam saal mein ek baar calibrate karein, aur gir jaye ya galat istemal ho to foran: ek jhatka uski setting badal sakta hai aur bahar se pata nahi chalta. Calibration mein ise ek precision meter par lagate hain, alag alag values par click tak kaste hain aur meter ki reading se milate hain; tolerance se bahar ho to adjust karte hain.\n\nVideo ke liye simple kiya gaya: calibration ka waqt aur tolerance tool ka manufacturer, ISO 6789 standard aur har workshop ka tool control system tay karta hai; needle wale aur electronic wrench bhi hote hain. Hamesha manual follow hota hai.\nSources: FAA AC 43.13-1B, chapter 7, para 7-40 (Torques); ISO 6789-1:2017; Norbar, How often should I recalibrate my torque wrench?; AOPA, Aircraft maintenance: An inside look at tool calibration (2021).",
+  "instagram": "Technician se wrench gir gaya. Kya phir use karein? 🔧\n\n🔩 Torque wrench set torque par click karta hai\n📉 Kam kase, to bolt aur part ghis sakte hain\n💥 Zyada kase, to bolt toot sakta hai\n📅 Calibration har saal, kam se kam\n👀 Aur yeh bilkul perfect lagta hai… aap use karte?\n\nComment mein batayein 👇\n\nVideo ke liye simple kiya gaya: waqt aur tolerance manufacturer, ISO 6789 aur workshop tay karte hain; manual follow hota hai.\nSources: FAA AC 43.13-1B 7-40, ISO 6789-1, Norbar, AOPA.\n\n#aviation #airplane #facts #tools #hindi",
+  "tiktok": "Technician se wrench gir gaya. Kya phir use karein? 🔧✈️ #aviation #airplane #tools #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#tools",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261223-0033",
+ "flags": []
+}
