@@ -1,0 +1,7 @@
+**¿Por qué este avión se quedó sin combustible?**
+
+El 24 de agosto de 2001, el vuelo 236 de Air Transat, un Airbus A330-200 con 306 personas a bordo, volaba de Toronto a Lisboa. Despegó con más combustible del mínimo exigido, pero sobre el Atlántico empezó a perderlo por una fuga en el motor derecho. Días antes, al cambiar ese motor, la bomba hidráulica del motor retirado no encajaba en el motor de repuesto, que estaba en una versión anterior. Se montó un tubo de combustible de la versión nueva junto a un tubo hidráulico de la versión antigua: sin holgura entre los dos, el tubo hidráulico apretó y rozó el de combustible, que terminó agrietándose. Los dos motores se apagaron por falta de combustible y el avión planeó unos 19 minutos, de noche, hasta la base de Lajes, en las Azores. Aterrizó y las 306 personas sobrevivieron (hubo heridos durante la evacuación). La lección de mantenimiento: cada pieza debe ser exactamente la que pide la documentación para esa configuración; «casi encaja» no vale.
+
+Simplificado para el video: el informe final describe más factores encadenados, entre ellos que la fuga no se identificó a tiempo y que la tripulación abrió la alimentación cruzada (crossfeed), con lo que el combustible del ala izquierda también acabó yendo hacia la fuga. Cada avión y cada motor tienen sus propios procedimientos; manda siempre el manual.
+Fuentes: GPIAA (Portugal), informe final 22/ACCID/2001, Airbus A330-243 C-GITS (Air Transat, vuelo TS236), 24-8-2001; FAA Lessons Learned, Airbus A330-243 C-GITS.
+
