@@ -1,0 +1,7 @@
+**¿Cómo se prueba esta caja sin llamar al rescate?**
+
+La mayoría de los aviones llevan una baliza de emergencia (ELT, por sus siglas en inglés): una caja con su propia batería, fija lo más atrás posible del avión. Si el avión sufre un impacto fuerte, un sensor que detecta la desaceleración brusca la enciende sola y transmite una señal de socorro en 406 MHz que captan los satélites del sistema internacional Cospas-Sarsat, además de una señal en 121,5 MHz que los equipos de rescate pueden usar para acercarse. Por eso hay que probarla con cuidado: si se enciende de verdad en tierra, el sistema la toma como una emergencia real, y además puede tapar la señal de alguien que sí está en peligro. La prueba habitual es la autoprueba: la baliza envía un mensaje marcado como prueba y las estaciones de tierra saben que deben ignorarlo. En EE. UU., las pilas se cambian cuando la baliza ha funcionado más de una hora en total o cuando ha pasado la mitad de su vida útil, y la nueva fecha se escribe por fuera; la baliza se inspecciona cada 12 meses.
+
+Simplificado para el video: cada modelo de baliza y cada avión tienen su propio procedimiento de prueba (algunas pruebas se hacen por cable o con una carga que no deja salir la señal, y una prueba al aire se coordina antes con las autoridades); los aviones de línea pueden llevar más de una baliza. Manda siempre el manual del avión y del fabricante.
+Fuentes: FAA AC 91-44A Change 1 (instalación, inspección y prueba de ELT); 14 CFR 91.207; NOAA SARSAT, «Emergency Beacon Testing»; AMSA, «Beacon testing policy».
+

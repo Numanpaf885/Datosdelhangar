@@ -1,0 +1,539 @@
+{
+ "duration": 27.53,
+ "words": [
+  {
+   "text": "Al",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "text": "técnico",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.62
+  },
+  {
+   "text": "se",
+   "line": 0,
+   "start": 0.62,
+   "end": 0.82
+  },
+  {
+   "text": "le",
+   "line": 0,
+   "start": 0.82,
+   "end": 0.9
+  },
+  {
+   "text": "cae",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "text": "esta",
+   "line": 0,
+   "start": 1.2,
+   "end": 1.42
+  },
+  {
+   "text": "llave.",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.74
+  },
+  {
+   "text": "¿Puede",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.18
+  },
+  {
+   "text": "seguir",
+   "line": 0,
+   "start": 2.18,
+   "end": 2.44
+  },
+  {
+   "text": "usándola?",
+   "line": 0,
+   "start": 2.44,
+   "end": 3.0
+  },
+  {
+   "text": "Es",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.34
+  },
+  {
+   "text": "una",
+   "line": 1,
+   "start": 3.34,
+   "end": 3.5
+  },
+  {
+   "text": "llave",
+   "line": 1,
+   "start": 3.5,
+   "end": 3.74
+  },
+  {
+   "text": "dinamométrica:",
+   "line": 1,
+   "start": 3.74,
+   "end": 4.46
+  },
+  {
+   "text": "hace",
+   "line": 1,
+   "start": 4.78,
+   "end": 5.02
+  },
+  {
+   "text": "clic",
+   "line": 1,
+   "start": 5.02,
+   "end": 5.22
+  },
+  {
+   "text": "al",
+   "line": 1,
+   "start": 5.22,
+   "end": 5.4
+  },
+  {
+   "text": "llegar",
+   "line": 1,
+   "start": 5.4,
+   "end": 5.56
+  },
+  {
+   "text": "al",
+   "line": 1,
+   "start": 5.56,
+   "end": 5.76
+  },
+  {
+   "text": "apriete",
+   "line": 1,
+   "start": 5.76,
+   "end": 6.1
+  },
+  {
+   "text": "marcado.",
+   "line": 1,
+   "start": 6.1,
+   "end": 6.54
+  },
+  {
+   "text": "Si",
+   "line": 2,
+   "start": 6.84,
+   "end": 6.96
+  },
+  {
+   "text": "aprieta",
+   "line": 2,
+   "start": 6.96,
+   "end": 7.34
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 7.34,
+   "end": 7.48
+  },
+  {
+   "text": "menos,",
+   "line": 2,
+   "start": 7.48,
+   "end": 7.66
+  },
+  {
+   "text": "tornillo",
+   "line": 2,
+   "start": 8.0,
+   "end": 8.4
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 8.4,
+   "end": 8.52
+  },
+  {
+   "text": "pieza",
+   "line": 2,
+   "start": 8.52,
+   "end": 8.84
+  },
+  {
+   "text": "pueden",
+   "line": 2,
+   "start": 8.84,
+   "end": 9.06
+  },
+  {
+   "text": "desgastarse.",
+   "line": 2,
+   "start": 9.06,
+   "end": 9.76
+  },
+  {
+   "text": "Si",
+   "line": 3,
+   "start": 10.06,
+   "end": 10.2
+  },
+  {
+   "text": "aprieta",
+   "line": 3,
+   "start": 10.2,
+   "end": 10.6
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 10.6,
+   "end": 10.72
+  },
+  {
+   "text": "más,",
+   "line": 3,
+   "start": 10.72,
+   "end": 10.94
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 11.22,
+   "end": 11.34
+  },
+  {
+   "text": "tornillo",
+   "line": 3,
+   "start": 11.34,
+   "end": 11.74
+  },
+  {
+   "text": "puede",
+   "line": 3,
+   "start": 11.74,
+   "end": 12.0
+  },
+  {
+   "text": "romperse.",
+   "line": 3,
+   "start": 12.0,
+   "end": 12.62
+  },
+  {
+   "text": "Por",
+   "line": 4,
+   "start": 12.84,
+   "end": 12.98
+  },
+  {
+   "text": "eso",
+   "line": 4,
+   "start": 12.98,
+   "end": 13.16
+  },
+  {
+   "text": "se",
+   "line": 4,
+   "start": 13.16,
+   "end": 13.34
+  },
+  {
+   "text": "calibra",
+   "line": 4,
+   "start": 13.34,
+   "end": 13.74
+  },
+  {
+   "text": "cada",
+   "line": 4,
+   "start": 13.74,
+   "end": 13.9
+  },
+  {
+   "text": "año",
+   "line": 4,
+   "start": 13.9,
+   "end": 14.2
+  },
+  {
+   "text": "como",
+   "line": 4,
+   "start": 14.2,
+   "end": 14.38
+  },
+  {
+   "text": "mínimo.",
+   "line": 4,
+   "start": 14.38,
+   "end": 14.68
+  },
+  {
+   "text": "Pero",
+   "line": 5,
+   "start": 15.02,
+   "end": 15.16
+  },
+  {
+   "text": "esta",
+   "line": 5,
+   "start": 15.16,
+   "end": 15.38
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 15.38,
+   "end": 15.56
+  },
+  {
+   "text": "cayó",
+   "line": 5,
+   "start": 15.56,
+   "end": 15.88
+  },
+  {
+   "text": "hoy…",
+   "line": 5,
+   "start": 15.88,
+   "end": 16.28
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 16.28,
+   "end": 16.34
+  },
+  {
+   "text": "parece",
+   "line": 5,
+   "start": 16.34,
+   "end": 16.56
+  },
+  {
+   "text": "perfecta.",
+   "line": 5,
+   "start": 16.56,
+   "end": 17.24
+  },
+  {
+   "text": "No:",
+   "line": 6,
+   "start": 17.48,
+   "end": 17.64
+  },
+  {
+   "text": "primero,",
+   "line": 6,
+   "start": 17.86,
+   "end": 18.26
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 18.54,
+   "end": 18.6
+  },
+  {
+   "text": "calibrarla",
+   "line": 6,
+   "start": 18.6,
+   "end": 19.12
+  },
+  {
+   "text": "en",
+   "line": 6,
+   "start": 19.12,
+   "end": 19.24
+  },
+  {
+   "text": "un",
+   "line": 6,
+   "start": 19.24,
+   "end": 19.34
+  },
+  {
+   "text": "medidor",
+   "line": 6,
+   "start": 19.34,
+   "end": 19.7
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 19.7,
+   "end": 19.82
+  },
+  {
+   "text": "precisión.",
+   "line": 6,
+   "start": 19.82,
+   "end": 20.34
+  },
+  {
+   "text": "Se",
+   "line": 7,
+   "start": 20.6,
+   "end": 20.76
+  },
+  {
+   "text": "aprieta",
+   "line": 7,
+   "start": 20.76,
+   "end": 21.14
+  },
+  {
+   "text": "hasta",
+   "line": 7,
+   "start": 21.14,
+   "end": 21.3
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 21.3,
+   "end": 21.46
+  },
+  {
+   "text": "clic",
+   "line": 7,
+   "start": 21.46,
+   "end": 21.64
+  },
+  {
+   "text": "y",
+   "line": 7,
+   "start": 21.64,
+   "end": 21.86
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 21.86,
+   "end": 21.98
+  },
+  {
+   "text": "lee",
+   "line": 7,
+   "start": 21.98,
+   "end": 22.14
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 22.14,
+   "end": 22.3
+  },
+  {
+   "text": "medidor.",
+   "line": 7,
+   "start": 22.3,
+   "end": 22.68
+  },
+  {
+   "text": "Si",
+   "line": 8,
+   "start": 22.98,
+   "end": 23.12
+  },
+  {
+   "text": "no",
+   "line": 8,
+   "start": 23.12,
+   "end": 23.24
+  },
+  {
+   "text": "coinciden,",
+   "line": 8,
+   "start": 23.24,
+   "end": 23.76
+  },
+  {
+   "text": "se",
+   "line": 8,
+   "start": 24.06,
+   "end": 24.18
+  },
+  {
+   "text": "ajusta",
+   "line": 8,
+   "start": 24.18,
+   "end": 24.54
+  },
+  {
+   "text": "antes",
+   "line": 8,
+   "start": 24.54,
+   "end": 24.76
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 24.76,
+   "end": 24.9
+  },
+  {
+   "text": "volver",
+   "line": 8,
+   "start": 24.9,
+   "end": 25.1
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 25.1,
+   "end": 25.26
+  },
+  {
+   "text": "usarla.",
+   "line": 8,
+   "start": 25.26,
+   "end": 25.74
+  },
+  {
+   "text": "Sigue",
+   "line": 9,
+   "start": 25.94,
+   "end": 26.24
+  },
+  {
+   "text": "para",
+   "line": 9,
+   "start": 26.24,
+   "end": 26.48
+  },
+  {
+   "text": "el",
+   "line": 9,
+   "start": 26.48,
+   "end": 26.6
+  },
+  {
+   "text": "dato",
+   "line": 9,
+   "start": 26.6,
+   "end": 26.8
+  },
+  {
+   "text": "de",
+   "line": 9,
+   "start": 26.8,
+   "end": 26.94
+  },
+  {
+   "text": "mañana.",
+   "line": 9,
+   "start": 26.94,
+   "end": 27.12
+  }
+ ]
+}

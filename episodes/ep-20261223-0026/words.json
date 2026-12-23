@@ -1,0 +1,521 @@
+{
+ "duration": 25.2,
+ "words": [
+  {
+   "text": "¿Cómo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "text": "se",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.36
+  },
+  {
+   "text": "prueba",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.58
+  },
+  {
+   "text": "esta",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.84
+  },
+  {
+   "text": "caja",
+   "line": 0,
+   "start": 0.84,
+   "end": 1.2
+  },
+  {
+   "text": "sin",
+   "line": 0,
+   "start": 1.2,
+   "end": 1.36
+  },
+  {
+   "text": "llamar",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.68
+  },
+  {
+   "text": "al",
+   "line": 0,
+   "start": 1.68,
+   "end": 1.78
+  },
+  {
+   "text": "rescate?",
+   "line": 0,
+   "start": 1.78,
+   "end": 2.2
+  },
+  {
+   "text": "Es",
+   "line": 1,
+   "start": 2.44,
+   "end": 2.58
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 2.58,
+   "end": 2.72
+  },
+  {
+   "text": "baliza",
+   "line": 1,
+   "start": 2.72,
+   "end": 3.04
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 3.04,
+   "end": 3.16
+  },
+  {
+   "text": "emergencia,",
+   "line": 1,
+   "start": 3.16,
+   "end": 3.82
+  },
+  {
+   "text": "montada",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.52
+  },
+  {
+   "text": "hacia",
+   "line": 1,
+   "start": 4.52,
+   "end": 4.68
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 4.68,
+   "end": 4.86
+  },
+  {
+   "text": "cola.",
+   "line": 1,
+   "start": 4.86,
+   "end": 5.08
+  },
+  {
+   "text": "Si",
+   "line": 2,
+   "start": 5.44,
+   "end": 5.56
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 5.56,
+   "end": 5.66
+  },
+  {
+   "text": "avión",
+   "line": 2,
+   "start": 5.66,
+   "end": 5.88
+  },
+  {
+   "text": "choca,",
+   "line": 2,
+   "start": 5.88,
+   "end": 6.26
+  },
+  {
+   "text": "un",
+   "line": 2,
+   "start": 6.52,
+   "end": 6.64
+  },
+  {
+   "text": "sensor",
+   "line": 2,
+   "start": 6.64,
+   "end": 6.96
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 6.96,
+   "end": 7.14
+  },
+  {
+   "text": "impacto",
+   "line": 2,
+   "start": 7.14,
+   "end": 7.46
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 7.46,
+   "end": 7.68
+  },
+  {
+   "text": "enciende",
+   "line": 2,
+   "start": 7.68,
+   "end": 8.08
+  },
+  {
+   "text": "sola.",
+   "line": 2,
+   "start": 8.08,
+   "end": 8.36
+  },
+  {
+   "text": "Y",
+   "line": 3,
+   "start": 8.68,
+   "end": 8.78
+  },
+  {
+   "text": "pide",
+   "line": 3,
+   "start": 8.78,
+   "end": 9.0
+  },
+  {
+   "text": "auxilio",
+   "line": 3,
+   "start": 9.0,
+   "end": 9.46
+  },
+  {
+   "text": "por",
+   "line": 3,
+   "start": 9.46,
+   "end": 9.62
+  },
+  {
+   "text": "radio",
+   "line": 3,
+   "start": 9.62,
+   "end": 9.86
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 9.86,
+   "end": 10.0
+  },
+  {
+   "text": "satélites",
+   "line": 3,
+   "start": 10.0,
+   "end": 10.44
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 10.44,
+   "end": 10.58
+  },
+  {
+   "text": "rescate.",
+   "line": 3,
+   "start": 10.58,
+   "end": 11.04
+  },
+  {
+   "text": "Tiene",
+   "line": 4,
+   "start": 11.26,
+   "end": 11.5
+  },
+  {
+   "text": "batería",
+   "line": 4,
+   "start": 11.5,
+   "end": 11.94
+  },
+  {
+   "text": "propia,",
+   "line": 4,
+   "start": 11.94,
+   "end": 12.22
+  },
+  {
+   "text": "con",
+   "line": 4,
+   "start": 12.58,
+   "end": 12.7
+  },
+  {
+   "text": "su",
+   "line": 4,
+   "start": 12.7,
+   "end": 12.86
+  },
+  {
+   "text": "fecha",
+   "line": 4,
+   "start": 12.86,
+   "end": 13.14
+  },
+  {
+   "text": "de",
+   "line": 4,
+   "start": 13.14,
+   "end": 13.24
+  },
+  {
+   "text": "cambio",
+   "line": 4,
+   "start": 13.24,
+   "end": 13.5
+  },
+  {
+   "text": "escrita",
+   "line": 4,
+   "start": 13.5,
+   "end": 13.94
+  },
+  {
+   "text": "por",
+   "line": 4,
+   "start": 13.94,
+   "end": 14.12
+  },
+  {
+   "text": "fuera.",
+   "line": 4,
+   "start": 14.12,
+   "end": 14.4
+  },
+  {
+   "text": "Pero",
+   "line": 5,
+   "start": 14.66,
+   "end": 14.82
+  },
+  {
+   "text": "si",
+   "line": 5,
+   "start": 14.82,
+   "end": 14.98
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 14.98,
+   "end": 15.1
+  },
+  {
+   "text": "enciende",
+   "line": 5,
+   "start": 15.1,
+   "end": 15.52
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 15.52,
+   "end": 15.64
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 15.64,
+   "end": 15.74
+  },
+  {
+   "text": "hangar,",
+   "line": 5,
+   "start": 15.74,
+   "end": 16.1
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 16.32,
+   "end": 16.44
+  },
+  {
+   "text": "alarma",
+   "line": 5,
+   "start": 16.44,
+   "end": 16.78
+  },
+  {
+   "text": "es",
+   "line": 5,
+   "start": 16.78,
+   "end": 16.92
+  },
+  {
+   "text": "real.",
+   "line": 5,
+   "start": 16.92,
+   "end": 17.16
+  },
+  {
+   "text": "Por",
+   "line": 6,
+   "start": 17.42,
+   "end": 17.58
+  },
+  {
+   "text": "eso",
+   "line": 6,
+   "start": 17.58,
+   "end": 17.76
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 17.76,
+   "end": 17.96
+  },
+  {
+   "text": "usa",
+   "line": 6,
+   "start": 17.96,
+   "end": 18.16
+  },
+  {
+   "text": "su",
+   "line": 6,
+   "start": 18.16,
+   "end": 18.32
+  },
+  {
+   "text": "autoprueba:",
+   "line": 6,
+   "start": 18.32,
+   "end": 18.9
+  },
+  {
+   "text": "una",
+   "line": 6,
+   "start": 19.14,
+   "end": 19.28
+  },
+  {
+   "text": "señal",
+   "line": 6,
+   "start": 19.28,
+   "end": 19.64
+  },
+  {
+   "text": "marcada",
+   "line": 6,
+   "start": 19.64,
+   "end": 20.04
+  },
+  {
+   "text": "como",
+   "line": 6,
+   "start": 20.04,
+   "end": 20.22
+  },
+  {
+   "text": "prueba.",
+   "line": 6,
+   "start": 20.22,
+   "end": 20.52
+  },
+  {
+   "text": "El",
+   "line": 7,
+   "start": 20.84,
+   "end": 20.98
+  },
+  {
+   "text": "sistema",
+   "line": 7,
+   "start": 20.98,
+   "end": 21.34
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 21.34,
+   "end": 21.5
+  },
+  {
+   "text": "rescate",
+   "line": 7,
+   "start": 21.5,
+   "end": 21.94
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 21.94,
+   "end": 22.06
+  },
+  {
+   "text": "reconoce…",
+   "line": 7,
+   "start": 22.06,
+   "end": 22.62
+  },
+  {
+   "text": "y",
+   "line": 7,
+   "start": 22.62,
+   "end": 22.92
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 22.92,
+   "end": 23.04
+  },
+  {
+   "text": "ignora.",
+   "line": 7,
+   "start": 23.04,
+   "end": 23.38
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 23.62,
+   "end": 23.9
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 23.9,
+   "end": 24.14
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 24.14,
+   "end": 24.26
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 24.26,
+   "end": 24.46
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 24.46,
+   "end": 24.6
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 24.6,
+   "end": 24.8
+  }
+ ]
+}
