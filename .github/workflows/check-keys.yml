@@ -190,6 +190,30 @@ jobs:
                       else:
                           ok = False
                           print(f"Webhook: PROBLEM subscribing ({code}): {err(j)}")
+                  # The approval template: outside WhatsApp's 24 h window only an APPROVED template in the
+                  # language the code asks for (WA_TEMPLATE_LANG, default "es") arrives. List what Meta has.
+                  code, j = call(f"https://graph.facebook.com/v23.0/{w}/message_templates"
+                                 "?fields=name,language,status,category&limit=100", headers=auth)
+                  if code != 200:
+                      print(f"Templates: PROBLEM reading them ({code}): {err(j)}")
+                  else:
+                      tl = j.get("data", [])
+                      want, lang = env("WA_TEMPLATE") or "video_listo", env("WA_TEMPLATE_LANG") or "es"
+                      print(f"Templates on account ...{w[-4:]}: {len(tl)}")
+                      for t in tl:
+                          mark = "  <- WA_TEMPLATE" if t.get("name") == want else ""
+                          print(f"  - {t.get('name')} | language {t.get('language')} | {t.get('status')} | "
+                                f"{t.get('category')}{mark}")
+                      mine = [t for t in tl if t.get("name") == want]
+                      if not mine:
+                          ok = False
+                          print("Template: PROBLEM, no template has the name in WA_TEMPLATE")
+                      elif not any(t.get("language") == lang and t.get("status") == "APPROVED" for t in mine):
+                          ok = False
+                          print(f"Template: PROBLEM, not APPROVED in language '{lang}'; it exists as "
+                                + ", ".join(f"{t.get('language')} ({t.get('status')})" for t in mine))
+                      else:
+                          print(f"Template: OK, approved in '{lang}'")
 
           def yt_channel(access):
               """Name and id of the YouTube channel a login uploads to, or why it can't be read."""
