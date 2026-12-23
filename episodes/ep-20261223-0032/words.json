@@ -1,0 +1,545 @@
+{
+ "duration": 30.789,
+ "words": [
+  {
+   "text": "Is",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "box",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.56
+  },
+  {
+   "text": "ko",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.7
+  },
+  {
+   "text": "rescue",
+   "line": 0,
+   "start": 0.7,
+   "end": 1.1
+  },
+  {
+   "text": "bulaye",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.4
+  },
+  {
+   "text": "bina",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.7
+  },
+  {
+   "text": "kaise",
+   "line": 0,
+   "start": 1.7,
+   "end": 2.3
+  },
+  {
+   "text": "test",
+   "line": 0,
+   "start": 2.3,
+   "end": 2.56
+  },
+  {
+   "text": "karte",
+   "line": 0,
+   "start": 2.56,
+   "end": 2.84
+  },
+  {
+   "text": "hain?",
+   "line": 0,
+   "start": 2.84,
+   "end": 3.24
+  },
+  {
+   "text": "Yeh",
+   "line": 1,
+   "start": 3.24,
+   "end": 3.5
+  },
+  {
+   "text": "emergency",
+   "line": 1,
+   "start": 3.5,
+   "end": 4.24
+  },
+  {
+   "text": "beacon",
+   "line": 1,
+   "start": 4.24,
+   "end": 4.62
+  },
+  {
+   "text": "hai,",
+   "line": 1,
+   "start": 4.62,
+   "end": 4.78
+  },
+  {
+   "text": "tail",
+   "line": 1,
+   "start": 5.14,
+   "end": 5.36
+  },
+  {
+   "text": "ki",
+   "line": 1,
+   "start": 5.36,
+   "end": 5.5
+  },
+  {
+   "text": "taraf",
+   "line": 1,
+   "start": 5.5,
+   "end": 5.74
+  },
+  {
+   "text": "laga",
+   "line": 1,
+   "start": 5.74,
+   "end": 5.98
+  },
+  {
+   "text": "hua.",
+   "line": 1,
+   "start": 5.98,
+   "end": 6.64
+  },
+  {
+   "text": "Jahaz",
+   "line": 2,
+   "start": 6.64,
+   "end": 7.66
+  },
+  {
+   "text": "takraye,",
+   "line": 2,
+   "start": 7.66,
+   "end": 7.71
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 7.66,
+   "end": 7.96
+  },
+  {
+   "text": "impact",
+   "line": 2,
+   "start": 7.96,
+   "end": 8.42
+  },
+  {
+   "text": "sensor",
+   "line": 2,
+   "start": 8.42,
+   "end": 8.9
+  },
+  {
+   "text": "ise",
+   "line": 2,
+   "start": 8.9,
+   "end": 9.22
+  },
+  {
+   "text": "khud",
+   "line": 2,
+   "start": 9.22,
+   "end": 9.62
+  },
+  {
+   "text": "on",
+   "line": 2,
+   "start": 9.62,
+   "end": 9.74
+  },
+  {
+   "text": "karta",
+   "line": 2,
+   "start": 9.74,
+   "end": 9.98
+  },
+  {
+   "text": "hai.",
+   "line": 2,
+   "start": 9.98,
+   "end": 10.44
+  },
+  {
+   "text": "Aur",
+   "line": 3,
+   "start": 10.44,
+   "end": 10.6
+  },
+  {
+   "text": "madad",
+   "line": 3,
+   "start": 10.6,
+   "end": 10.9
+  },
+  {
+   "text": "ke",
+   "line": 3,
+   "start": 10.9,
+   "end": 11.08
+  },
+  {
+   "text": "liye",
+   "line": 3,
+   "start": 11.08,
+   "end": 11.28
+  },
+  {
+   "text": "radio",
+   "line": 3,
+   "start": 11.28,
+   "end": 11.68
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 11.68,
+   "end": 11.9
+  },
+  {
+   "text": "rescue",
+   "line": 3,
+   "start": 11.9,
+   "end": 12.48
+  },
+  {
+   "text": "satellites",
+   "line": 3,
+   "start": 12.48,
+   "end": 12.94
+  },
+  {
+   "text": "ko",
+   "line": 3,
+   "start": 12.94,
+   "end": 13.14
+  },
+  {
+   "text": "pukarta",
+   "line": 3,
+   "start": 13.14,
+   "end": 13.7
+  },
+  {
+   "text": "hai.",
+   "line": 3,
+   "start": 13.7,
+   "end": 14.02
+  },
+  {
+   "text": "Apni",
+   "line": 4,
+   "start": 14.02,
+   "end": 14.46
+  },
+  {
+   "text": "battery",
+   "line": 4,
+   "start": 14.46,
+   "end": 14.88
+  },
+  {
+   "text": "hai,",
+   "line": 4,
+   "start": 14.88,
+   "end": 15.0
+  },
+  {
+   "text": "aur",
+   "line": 4,
+   "start": 15.18,
+   "end": 15.52
+  },
+  {
+   "text": "badalne",
+   "line": 4,
+   "start": 15.52,
+   "end": 15.92
+  },
+  {
+   "text": "ki",
+   "line": 4,
+   "start": 15.92,
+   "end": 16.12
+  },
+  {
+   "text": "date",
+   "line": 4,
+   "start": 16.12,
+   "end": 16.44
+  },
+  {
+   "text": "bahar",
+   "line": 4,
+   "start": 16.44,
+   "end": 16.88
+  },
+  {
+   "text": "likhi",
+   "line": 4,
+   "start": 16.88,
+   "end": 17.18
+  },
+  {
+   "text": "hai.",
+   "line": 4,
+   "start": 17.18,
+   "end": 17.3
+  },
+  {
+   "text": "Lekin",
+   "line": 5,
+   "start": 17.62,
+   "end": 17.9
+  },
+  {
+   "text": "hangar",
+   "line": 5,
+   "start": 17.9,
+   "end": 18.26
+  },
+  {
+   "text": "mein",
+   "line": 5,
+   "start": 18.26,
+   "end": 18.52
+  },
+  {
+   "text": "on",
+   "line": 5,
+   "start": 18.52,
+   "end": 18.74
+  },
+  {
+   "text": "ho",
+   "line": 5,
+   "start": 18.74,
+   "end": 18.86
+  },
+  {
+   "text": "jaye,",
+   "line": 5,
+   "start": 18.86,
+   "end": 19.16
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 19.32,
+   "end": 19.62
+  },
+  {
+   "text": "alarm",
+   "line": 5,
+   "start": 19.62,
+   "end": 20.1
+  },
+  {
+   "text": "asli",
+   "line": 5,
+   "start": 20.1,
+   "end": 20.46
+  },
+  {
+   "text": "hai.",
+   "line": 5,
+   "start": 20.46,
+   "end": 20.62
+  },
+  {
+   "text": "Isi",
+   "line": 6,
+   "start": 20.92,
+   "end": 21.14
+  },
+  {
+   "text": "liye",
+   "line": 6,
+   "start": 21.14,
+   "end": 21.42
+  },
+  {
+   "text": "self",
+   "line": 6,
+   "start": 21.42,
+   "end": 21.78
+  },
+  {
+   "text": "test",
+   "line": 6,
+   "start": 21.78,
+   "end": 22.08
+  },
+  {
+   "text": "hota",
+   "line": 6,
+   "start": 22.08,
+   "end": 22.32
+  },
+  {
+   "text": "hai:",
+   "line": 6,
+   "start": 22.32,
+   "end": 22.46
+  },
+  {
+   "text": "test",
+   "line": 6,
+   "start": 22.82,
+   "end": 23.14
+  },
+  {
+   "text": "ke",
+   "line": 6,
+   "start": 23.14,
+   "end": 23.26
+  },
+  {
+   "text": "nishan",
+   "line": 6,
+   "start": 23.26,
+   "end": 23.66
+  },
+  {
+   "text": "wala",
+   "line": 6,
+   "start": 23.66,
+   "end": 23.92
+  },
+  {
+   "text": "signal.",
+   "line": 6,
+   "start": 23.92,
+   "end": 24.38
+  },
+  {
+   "text": "Rescue",
+   "line": 7,
+   "start": 24.7,
+   "end": 25.16
+  },
+  {
+   "text": "ka",
+   "line": 7,
+   "start": 25.16,
+   "end": 25.34
+  },
+  {
+   "text": "system",
+   "line": 7,
+   "start": 25.34,
+   "end": 25.74
+  },
+  {
+   "text": "ise",
+   "line": 7,
+   "start": 25.74,
+   "end": 26.1
+  },
+  {
+   "text": "pehchaan",
+   "line": 7,
+   "start": 26.1,
+   "end": 26.66
+  },
+  {
+   "text": "leta",
+   "line": 7,
+   "start": 26.66,
+   "end": 26.92
+  },
+  {
+   "text": "hai…",
+   "line": 7,
+   "start": 26.92,
+   "end": 27.06
+  },
+  {
+   "text": "aur",
+   "line": 7,
+   "start": 27.06,
+   "end": 27.62
+  },
+  {
+   "text": "ignore",
+   "line": 7,
+   "start": 27.62,
+   "end": 28.06
+  },
+  {
+   "text": "karta",
+   "line": 7,
+   "start": 28.06,
+   "end": 28.38
+  },
+  {
+   "text": "hai.",
+   "line": 7,
+   "start": 28.38,
+   "end": 28.54
+  },
+  {
+   "text": "Kal",
+   "line": 8,
+   "start": 28.84,
+   "end": 29.02
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 29.02,
+   "end": 29.18
+  },
+  {
+   "text": "naye",
+   "line": 8,
+   "start": 29.18,
+   "end": 29.5
+  },
+  {
+   "text": "fact",
+   "line": 8,
+   "start": 29.5,
+   "end": 29.82
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 29.82,
+   "end": 29.9
+  },
+  {
+   "text": "liye",
+   "line": 8,
+   "start": 29.9,
+   "end": 30.04
+  },
+  {
+   "text": "follow",
+   "line": 8,
+   "start": 30.04,
+   "end": 30.4
+  },
+  {
+   "text": "karein.",
+   "line": 8,
+   "start": 30.4,
+   "end": 30.64
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+**Is box ko rescue bulaye bina kaise test karte hain?**
+
+Zyada tar hawai jahaz mein ek emergency beacon (ELT, Emergency Locator Transmitter) hota hai: apni battery wala ek box, jo jahaz mein jitna ho sake peeche laga hota hai. Agar jahaz ko zor ka jhatka lage, to ek sensor ise khud on kar deta hai aur yeh 406 MHz par madad ka signal bhejta hai jise international Cospas-Sarsat system ke satellites pakadte hain; saath mein 121.5 MHz ka signal bhi hota hai jis se rescue team paas pahunch sakti hai. Is liye ise dhyan se test karna padta hai: agar zameen par yeh sach mein on ho jaye, to system ise asli emergency samajhta hai, aur yeh kisi aise insaan ka signal bhi dabaa sakta hai jo sach mein museebat mein ho. Aam test self test hota hai: beacon ek aisa message bhejta hai jis par test ka nishan hota hai, aur zameen ke stations use ignore karna jaante hain. America mein battery tab badli jaati hai jab beacon kul milakar ek ghante se zyada chal chuka ho ya uski aadhi life guzar gayi ho, aur nayi date bahar likhi jaati hai; beacon ki inspection har 12 mahine hoti hai.
+
+Video ke liye simple kiya gaya: har beacon aur har jahaz ka apna test procedure hota hai (kuch test cable se ya aisi load se hote hain jo signal bahar nahi jaane deti, aur hawa mein test pehle authorities ke saath tay hota hai); airliners mein ek se zyada beacon ho sakte hain. Hamesha jahaz aur manufacturer ka manual follow hota hai.
+Sources: FAA AC 91-44A Change 1; 14 CFR 91.207; NOAA SARSAT, Emergency Beacon Testing; AMSA, Beacon testing policy.
+
