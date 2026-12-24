@@ -1,0 +1,533 @@
+{
+ "duration": 26.26,
+ "words": [
+  {
+   "text": "Puede",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "text": "salvarte",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.66
+  },
+  {
+   "text": "la",
+   "line": 0,
+   "start": 0.66,
+   "end": 0.78
+  },
+  {
+   "text": "vida.",
+   "line": 0,
+   "start": 0.78,
+   "end": 1.0
+  },
+  {
+   "text": "¿Cada",
+   "line": 0,
+   "start": 1.32,
+   "end": 1.5
+  },
+  {
+   "text": "cuánto",
+   "line": 0,
+   "start": 1.5,
+   "end": 1.84
+  },
+  {
+   "text": "prueban",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.14
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "text": "tobogán?",
+   "line": 0,
+   "start": 2.32,
+   "end": 2.8
+  },
+  {
+   "text": "Va",
+   "line": 1,
+   "start": 3.06,
+   "end": 3.18
+  },
+  {
+   "text": "doblado",
+   "line": 1,
+   "start": 3.18,
+   "end": 3.56
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 3.56,
+   "end": 3.66
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 3.66,
+   "end": 3.76
+  },
+  {
+   "text": "puerta",
+   "line": 1,
+   "start": 3.76,
+   "end": 4.04
+  },
+  {
+   "text": "y,",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.44
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 4.46,
+   "end": 4.54
+  },
+  {
+   "text": "una",
+   "line": 1,
+   "start": 4.54,
+   "end": 4.68
+  },
+  {
+   "text": "emergencia,",
+   "line": 1,
+   "start": 4.68,
+   "end": 5.3
+  },
+  {
+   "text": "se",
+   "line": 1,
+   "start": 5.56,
+   "end": 5.72
+  },
+  {
+   "text": "infla",
+   "line": 1,
+   "start": 5.72,
+   "end": 6.02
+  },
+  {
+   "text": "solo.",
+   "line": 1,
+   "start": 6.02,
+   "end": 6.26
+  },
+  {
+   "text": "Lo",
+   "line": 2,
+   "start": 6.58,
+   "end": 6.7
+  },
+  {
+   "text": "infla",
+   "line": 2,
+   "start": 6.7,
+   "end": 7.0
+  },
+  {
+   "text": "una",
+   "line": 2,
+   "start": 7.0,
+   "end": 7.12
+  },
+  {
+   "text": "botella",
+   "line": 2,
+   "start": 7.12,
+   "end": 7.5
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 7.5,
+   "end": 7.62
+  },
+  {
+   "text": "gas;",
+   "line": 2,
+   "start": 7.62,
+   "end": 7.86
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 8.08,
+   "end": 8.22
+  },
+  {
+   "text": "técnico",
+   "line": 2,
+   "start": 8.22,
+   "end": 8.6
+  },
+  {
+   "text": "revisa",
+   "line": 2,
+   "start": 8.6,
+   "end": 8.98
+  },
+  {
+   "text": "su",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.14
+  },
+  {
+   "text": "presión.",
+   "line": 2,
+   "start": 9.14,
+   "end": 9.58
+  },
+  {
+   "text": "Pero",
+   "line": 3,
+   "start": 9.82,
+   "end": 9.96
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 9.96,
+   "end": 10.1
+  },
+  {
+   "text": "presión",
+   "line": 3,
+   "start": 10.1,
+   "end": 10.5
+  },
+  {
+   "text": "no",
+   "line": 3,
+   "start": 10.5,
+   "end": 10.66
+  },
+  {
+   "text": "lo",
+   "line": 3,
+   "start": 10.66,
+   "end": 10.76
+  },
+  {
+   "text": "dice",
+   "line": 3,
+   "start": 10.76,
+   "end": 10.98
+  },
+  {
+   "text": "todo.",
+   "line": 3,
+   "start": 10.98,
+   "end": 11.28
+  },
+  {
+   "text": "Un",
+   "line": 4,
+   "start": 11.52,
+   "end": 11.7
+  },
+  {
+   "text": "tobogán",
+   "line": 4,
+   "start": 11.7,
+   "end": 12.14
+  },
+  {
+   "text": "mal",
+   "line": 4,
+   "start": 12.14,
+   "end": 12.32
+  },
+  {
+   "text": "doblado,",
+   "line": 4,
+   "start": 12.32,
+   "end": 12.8
+  },
+  {
+   "text": "o",
+   "line": 4,
+   "start": 13.0,
+   "end": 13.14
+  },
+  {
+   "text": "con",
+   "line": 4,
+   "start": 13.14,
+   "end": 13.28
+  },
+  {
+   "text": "una",
+   "line": 4,
+   "start": 13.28,
+   "end": 13.4
+  },
+  {
+   "text": "costura",
+   "line": 4,
+   "start": 13.4,
+   "end": 13.8
+  },
+  {
+   "text": "débil,",
+   "line": 4,
+   "start": 13.8,
+   "end": 14.12
+  },
+  {
+   "text": "puede",
+   "line": 4,
+   "start": 14.4,
+   "end": 14.56
+  },
+  {
+   "text": "fallar.",
+   "line": 4,
+   "start": 14.56,
+   "end": 14.98
+  },
+  {
+   "text": "Por",
+   "line": 5,
+   "start": 15.16,
+   "end": 15.28
+  },
+  {
+   "text": "eso,",
+   "line": 5,
+   "start": 15.28,
+   "end": 15.5
+  },
+  {
+   "text": "algunos",
+   "line": 5,
+   "start": 15.84,
+   "end": 16.08
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 16.08,
+   "end": 16.34
+  },
+  {
+   "text": "despliegan",
+   "line": 5,
+   "start": 16.34,
+   "end": 16.84
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 16.84,
+   "end": 16.96
+  },
+  {
+   "text": "prueba",
+   "line": 5,
+   "start": 16.96,
+   "end": 17.18
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 17.18,
+   "end": 17.38
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 17.38,
+   "end": 17.48
+  },
+  {
+   "text": "propio",
+   "line": 5,
+   "start": 17.48,
+   "end": 17.68
+  },
+  {
+   "text": "avión.",
+   "line": 5,
+   "start": 17.68,
+   "end": 18.1
+  },
+  {
+   "text": "Y",
+   "line": 6,
+   "start": 18.34,
+   "end": 18.44
+  },
+  {
+   "text": "en",
+   "line": 6,
+   "start": 18.44,
+   "end": 18.52
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 18.52,
+   "end": 18.64
+  },
+  {
+   "text": "taller",
+   "line": 6,
+   "start": 18.64,
+   "end": 18.88
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 18.88,
+   "end": 19.06
+  },
+  {
+   "text": "infla",
+   "line": 6,
+   "start": 19.06,
+   "end": 19.38
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 19.38,
+   "end": 19.48
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 19.48,
+   "end": 19.58
+  },
+  {
+   "text": "revisa:",
+   "line": 6,
+   "start": 19.58,
+   "end": 20.04
+  },
+  {
+   "text": "normalmente,",
+   "line": 6,
+   "start": 20.28,
+   "end": 20.74
+  },
+  {
+   "text": "cada",
+   "line": 6,
+   "start": 21.26,
+   "end": 21.42
+  },
+  {
+   "text": "tres",
+   "line": 6,
+   "start": 21.42,
+   "end": 21.72
+  },
+  {
+   "text": "años.",
+   "line": 6,
+   "start": 21.72,
+   "end": 22.0
+  },
+  {
+   "text": "Si",
+   "line": 7,
+   "start": 22.38,
+   "end": 22.54
+  },
+  {
+   "text": "tiene",
+   "line": 7,
+   "start": 22.54,
+   "end": 22.76
+  },
+  {
+   "text": "más",
+   "line": 7,
+   "start": 22.76,
+   "end": 22.92
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 22.92,
+   "end": 23.06
+  },
+  {
+   "text": "quince",
+   "line": 7,
+   "start": 23.06,
+   "end": 23.32
+  },
+  {
+   "text": "años,",
+   "line": 7,
+   "start": 23.32,
+   "end": 23.62
+  },
+  {
+   "text": "cada",
+   "line": 7,
+   "start": 23.94,
+   "end": 24.1
+  },
+  {
+   "text": "año.",
+   "line": 7,
+   "start": 24.1,
+   "end": 24.44
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 24.66,
+   "end": 24.98
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 24.98,
+   "end": 25.22
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 25.22,
+   "end": 25.34
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 25.34,
+   "end": 25.52
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 25.52,
+   "end": 25.66
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 25.66,
+   "end": 25.86
+  }
+ ]
+}

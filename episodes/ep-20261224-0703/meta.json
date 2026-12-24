@@ -1,10 +1,16 @@
 {
  "id": "ep-20261224-0703",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-24T07:02:12Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t030",
  "topic": "Cada cuánto se revisan los toboganes de evacuación",
  "title": "Puede salvarte la vida. ¿Cada cuánto prueban este tobogán?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-24T07:07:27Z",
+ "format": "cada_cuanto",
+ "flags": [],
+ "seconds": 27.0,
+ "rendered": "2026-12-24T07:11:24Z",
+ "notified": "2026-12-24T07:11:31Z"
 }

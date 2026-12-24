@@ -1,10 +1,16 @@
 {
  "id": "ep-20261224-0702",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-24T07:02:04Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t029",
  "topic": "Un panel de acceso al que le falta un tornillo",
  "title": "A este panel le falta un tornillo. ¿Despega?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-24T07:03:27Z",
+ "format": "apto_no_apto",
+ "flags": [],
+ "seconds": 26.3,
+ "rendered": "2026-12-24T07:07:17Z",
+ "notified": "2026-12-24T07:07:26Z"
 }
