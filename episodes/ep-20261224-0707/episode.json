@@ -1,0 +1,279 @@
+{
+ "style": "b5",
+ "format": "cada_cuanto",
+ "claims": [
+  {
+   "claim": "En la mayoría de las puertas el tobogán va guardado en la puerta (en un contenedor o 'bustle' de la puerta); hay excepciones, como algunas salidas del A321 donde va en el fuselaje.",
+   "source": "Airbus Safety First, Correct Escape Slides Maintenance ('its stowage in the door'); Airbus Safety First, Preventing Inadvertent Slide Deployments ('installed in the fuselage and not a door bustle')"
+  },
+  {
+   "claim": "El tobogán se despliega automáticamente al abrir la puerta armada desde dentro y debe estar erigido como máximo 6 segundos después de empezar a desplegarse (10 segundos en salidas tipo C).",
+   "source": "14 CFR 25.810(a)(1)(i)-(ii)"
+  },
+  {
+   "claim": "Lo infla un depósito (botella) de gas a presión con aspiradores; el mantenimiento incluye comprobar que la botella de inflado tenga la presión correcta, y la baja presión de la botella es una de las causas de fallo.",
+   "source": "FAA AC 43-208 CHG 1, párr. 6b(1) y 4c(3); Airbus Safety First (reservoir, aspirator)"
+  },
+  {
+   "claim": "Un plegado incorrecto en el taller causa muchos despliegues fallidos, y las costuras envejecidas pueden perder adherencia: en una evacuación de un MD-80 en 2013 un tobogán no se mantuvo inflado por una costura separada.",
+   "source": "Airbus Safety First ('Many incorrect slide deployments are due to incorrect packing'); FAA AC 43-208 párr. 4c; FAA SAIB NE-19-03"
+  },
+  {
+   "claim": "Una parte de los toboganes se despliega de prueba en el propio avión, por muestreo, y si aumentan los fallos se aumenta la muestra; además se hace una prueba fuera del avión para comprobar el inflado y que retiene el aire.",
+   "source": "FAA AC 43-208 CHG 1, párr. 6b(3), 6b(6) y 6c(2); Airbus Safety First (periodic deployment tests per AMM/MP)"
+  },
+  {
+   "claim": "Los toboganes salen del avión al taller para inflarse y revisarse normalmente cada tres años, y cada año cuando tienen más de quince años.",
+   "source": "Aviation Week, 5 Interesting Facts About Aircraft Evacuation Slides (2015, Lufthansa Technik: 'removed from the aircraft and vetted in a workshop every three years'); Aviation Week 2024 vía AJW ('over 15 years ... must be inspected annually'); Southwest Airlines, Inside the Slide Shop ('every three years'; 'Slides older than 15 years are tested every year'); FAA SAIB NE-19-03 (toboganes de 15 años o más)"
+  }
+ ],
+ "sources": [
+  "FAA AC 43-208 CHG 1 (evacuation slide maintenance, Part 121)",
+  "14 CFR 25.810 Emergency egress assist means and escape routes",
+  "FAA SAIB NE-19-03, Escape Slide Maintenance Tasks and Intervals (2019)",
+  "Airbus Safety First, Correct Escape Slides Maintenance for Successful Slides Deployment",
+  "Airbus Safety First, Preventing Inadvertent Slide Deployments",
+  "Aviation Week, 5 Interesting Facts About Aircraft Evacuation Slides (2015)",
+  "Aviation Week, Aircraft Escape Slides Evolve Toward Lighter Weight, Better Maintainability (2024, reprint by AJW)",
+  "Southwest Airlines Community, Inside the Slide Shop"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43-208 CHG 1",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-208_CHG_1.pdf"
+   },
+   {
+    "title": "14 CFR 25.810 (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.810"
+   },
+   {
+    "title": "FAA SAIB NE-19-03, Escape Slide Maintenance Tasks and Intervals",
+    "url": "https://ad.easa.europa.eu/blob/NE-19-03.pdf/SIB_NE-19-03_1"
+   },
+   {
+    "title": "Airbus Safety First, Correct Escape Slides Maintenance for Successful Slides Deployment",
+    "url": "https://safetyfirst.airbus.com/app/themes/mh_newsdesk/iframe.php?p=69583"
+   },
+   {
+    "title": "Airbus Safety First, Preventing Inadvertent Slide Deployments",
+    "url": "https://safetyfirst.airbus.com/app/themes/mh_newsdesk/iframe.php?p=69589"
+   },
+   {
+    "title": "Aviation Week, 5 Interesting Facts About Aircraft Evacuation Slides",
+    "url": "https://aviationweek.com/mro-events/mro-americas/5-interesting-facts-about-aircraft-evacuation-slides"
+   },
+   {
+    "title": "Aviation Week (2024), Aircraft escape slides evolve toward lighter weight, better maintainability (AJW reprint)",
+    "url": "https://ajw-group.com/storage/downloads/1715673772_aircraft_escape_slides_evolve_toward_lighter_weight_better_maintainability.pdf"
+   },
+   {
+    "title": "Southwest Airlines, Inside the Slide Shop",
+    "url": "https://community.southwest.com/t5/Blog/Inside-the-Slide-Shop/ba-p/45871"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261224-0703",
+ "topic": "Emergency slide kitni baar check hoti hai",
+ "title": "Jaan bacha sakti hai. Yeh slide kitni baar test hoti hai?",
+ "lines": [
+  {
+   "src": "Puede salvarte la vida. ¿Cada cuánto prueban este tobogán?",
+   "text": "Jaan bacha sakti hai. Yeh slide kitni baar test hoti hai?",
+   "say": "जान बचा सकती है। यह स्लाइड कितनी बार टेस्ट होती है?",
+   "map": [
+    2,
+    1,
+    0,
+    0,
+    6,
+    7,
+    8,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "Va doblado en la puerta y, en una emergencia, se infla solo.",
+   "text": "Darwaze mein tah hokar rakhi, emergency mein khud phoolti hai.",
+   "say": "दरवाज़े में तह होकर रखी, इमरजेंसी में ख़ुद फूलती है।",
+   "map": [
+    0,
+    2,
+    1,
+    0,
+    0,
+    5,
+    6,
+    5,
+    5,
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "Lo infla una botella de gas; el técnico revisa su presión.",
+   "text": "Ise gas ki bottle phulati hai; technician uska pressure dekhta hai.",
+   "say": "इसे गैस की बोतल फुलाती है; टेक्नीशियन उसका प्रेशर देखता है।",
+   "map": [
+    0,
+    4,
+    3,
+    3,
+    2,
+    1,
+    6,
+    6,
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Pero la presión no lo dice todo.",
+   "text": "Lekin pressure sab kuch nahi batata.",
+   "say": "लेकिन प्रेशर सब कुछ नहीं बताता।",
+   "map": [
+    0,
+    1,
+    1,
+    4,
+    2,
+    5,
+    3
+   ]
+  },
+  {
+   "src": "Un tobogán mal doblado, o con una costura débil, puede fallar.",
+   "text": "Galat tah ya kamzor silai se slide fail ho sakti hai.",
+   "say": "ग़लत तह या कमज़ोर सिलाई से स्लाइड फ़ेल हो सकती है।",
+   "map": [
+    0,
+    6,
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    4,
+    9,
+    7
+   ]
+  },
+  {
+   "src": "Por eso, algunos se despliegan de prueba en el propio avión.",
+   "text": "Is liye kuch slides jahaz par kholkar test ki jaati hain.",
+   "say": "इस लिए कुछ स्लाइड्स जहाज़ पर खोलकर टेस्ट की जाती हैं।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    7,
+    5,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "Y en el taller se infla y se revisa: normalmente, cada tres años.",
+   "text": "Aur workshop mein phula kar check: aam tor par, har teen saal.",
+   "say": "और वर्कशॉप में फुला कर चेक: आम तौर पर, हर तीन साल।",
+   "map": [
+    0,
+    2,
+    1,
+    1,
+    3,
+    3,
+    4,
+    5,
+    5,
+    6,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "src": "Si tiene más de quince años, cada año.",
+   "text": "Pandrah saal se purani ho, to har saal.",
+   "say": "पंद्रह साल से पुरानी हो, तो हर साल।",
+   "map": [
+    0,
+    4,
+    3,
+    2,
+    0,
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿CADA": "KITNI",
+  "CUÁNTO?": "BAAR?",
+  "SE INFLA": "KHUD",
+  "SOLO": "PHOOLTI",
+  "¡SOLO!": "KHUD!",
+  "LA": "BOTTLE KA",
+  "PRESIÓN": "PRESSURE",
+  "OJO": "SUNIYE",
+  "LO QUE": "KYA",
+  "FALLA": "FAIL HOTA",
+  "PRUEBA EN": "JAHAZ PAR",
+  "EL AVIÓN": "TEST",
+  "PRUEBA": "TEST",
+  "TALLER": "WORKSHOP",
+  "CADA": "HAR",
+  "3 AÑOS": "3 SAAL",
+  "AÑOS": "SAAL",
+  "AÑO": "SAAL",
+  "CADA AÑO": "HAR SAAL",
+  "+15 AÑOS": "+15 SAAL",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT"
+ },
+ "captions": {
+  "youtube_title": "Jahaz ki emergency slide kitni baar test hoti hai? ✈️",
+  "description": "Zyada tar jahazon mein emergency slide darwaze mein tah karke rakhi hoti hai. Emergency mein armed darwaza khulte hi woh bahar nikal kar khud phool jaati hai: certification rules (14 CFR 25.810) ke mutabiq, jin darwazon par yeh rule lagta hai, wahan khulna shuru hone ke 6 second ke andar slide tayyar honi chahiye. Ise gas ki ek bottle phulati hai jo bahar ki hawa bhi kheenchti hai, aur technician check karta hai ki bottle mein sahi pressure hai. Lekin isse yeh pata nahi chalta ki slide sahi tah ki gayi hai ya uski silai purani ho gayi hai, aur yeh dono fail hone ki jaani maani wajah hain. Is liye maintenance program mein kuch slides jahaz par hi kholkar test ki jaati hain, aur har slide workshop jaati hai jahan use phula kar check kiya jata hai ki woh pressure rokti hai: aam tor par har teen saal, aur pandrah saal se purani slide har saal.\n\nVideo ke liye simple kiya gaya: intervals aur tests har slide ka manufacturer apne manual mein aur har airline apne maintenance program mein tay karti hai; kuch models ke intervals alag hain.\nSources: FAA AC 43-208; 14 CFR 25.810; FAA SAIB NE-19-03; Airbus Safety First, Correct Escape Slides Maintenance for Successful Slides Deployment; Aviation Week (2015 aur 2024, Lufthansa Technik); Southwest Airlines, Inside the Slide Shop.",
+  "instagram": "Jahaz ki emergency slide kitni baar test hoti hai? ✈️\n\n🚪 Darwaze mein tah hokar rakhi hoti hai, khud phoolti hai\n🧯 Gas ki bottle phulati hai: technician pressure dekhta hai\n⚠️ Galat tah ya kamzor silai se fail ho sakti hai\n🛠️ Is liye kuch slides jahaz par kholkar test hoti hain\n\nKya aap kabhi slide se utre hain? 👇\n\nVideo ke liye simple kiya gaya: har manufacturer aur airline apne intervals aur tests tay karte hain; manual hamesha pehle.\nSources: FAA AC 43-208, 14 CFR 25.810, FAA SAIB NE-19-03, Airbus Safety First, Aviation Week, Southwest Airlines.\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Jahaz ki emergency slide kitni baar test hoti hai? ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "loop": {
+  "open": "emergency slide kitni baar test hoti hai",
+  "rehook": 4,
+  "payoff": 7
+ },
+ "id": "ep-20261224-0707",
+ "flags": []
+}
