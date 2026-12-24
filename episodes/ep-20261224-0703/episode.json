@@ -1,0 +1,129 @@
+{
+ "style": "b5",
+ "format": "cada_cuanto",
+ "topic": "Cada cuánto se revisan los toboganes de evacuación",
+ "title": "Puede salvarte la vida. ¿Cada cuánto prueban este tobogán?",
+ "lines": [
+  {
+   "text": "Puede salvarte la vida. ¿Cada cuánto prueban este tobogán?"
+  },
+  {
+   "text": "Va doblado en la puerta y, en una emergencia, se infla solo."
+  },
+  {
+   "text": "Lo infla una botella de gas; el técnico revisa su presión."
+  },
+  {
+   "text": "Pero la presión no lo dice todo."
+  },
+  {
+   "text": "Un tobogán mal doblado, o con una costura débil, puede fallar."
+  },
+  {
+   "text": "Por eso, algunos se despliegan de prueba en el propio avión."
+  },
+  {
+   "text": "Y en el taller se infla y se revisa: normalmente, cada tres años."
+  },
+  {
+   "text": "Si tiene más de quince años, cada año."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "cada cuánto se prueba el tobogán de evacuación",
+  "rehook": 4,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "¿Cada cuánto prueban el tobogán de emergencia del avión? ✈️",
+  "description": "En la mayoría de los aviones, el tobogán de evacuación va doblado en la puerta. Si se abre la puerta armada en una emergencia, sale y se infla solo en segundos: las normas de certificación (14 CFR 25.810) exigen que esté listo como máximo 6 segundos después de empezar a desplegarse, en las puertas a las que se aplica. Lo infla una botella de gas a presión que además aspira aire de fuera, y el técnico revisa que esa botella tenga la presión correcta. Pero eso no muestra si el tobogán está bien doblado o si sus costuras han envejecido, dos causas conocidas de fallos. Por eso los programas de mantenimiento incluyen despliegues de prueba de una muestra de toboganes en el propio avión, y cada tobogán sale al taller, donde se infla y se comprueba que aguanta la presión: normalmente cada tres años, y cada año cuando tiene más de quince años desde su fabricación.\n\nSimplificado para el video: los intervalos y las pruebas los fija el fabricante de cada tobogán en su manual y el programa de mantenimiento de cada aerolínea; hay modelos con intervalos distintos.\nFuentes: FAA AC 43-208; 14 CFR 25.810; FAA SAIB NE-19-03; Airbus Safety First, Correct Escape Slides Maintenance for Successful Slides Deployment; Aviation Week (2015 y 2024, con Lufthansa Technik); Southwest Airlines, Inside the Slide Shop.",
+  "instagram": "¿Cada cuánto prueban el tobogán de emergencia del avión? ✈️\n\n🚪 Va doblado en la puerta y se infla solo\n🧯 Lo infla una botella de gas: el técnico revisa su presión\n⚠️ Pero mal doblado o con una costura débil, puede fallar\n🛠️ Por eso algunos se despliegan de prueba en el avión\n\n¿Te tirarías por uno? 👇\n\nSimplificado para el video: cada fabricante y cada aerolínea fijan sus intervalos y pruebas; manda el manual.\nFuentes: FAA AC 43-208, 14 CFR 25.810, FAA SAIB NE-19-03, Airbus Safety First, Aviation Week, Southwest Airlines.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Cada cuánto prueban el tobogán de emergencia del avión? ✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En la mayoría de las puertas el tobogán va guardado en la puerta (en un contenedor o 'bustle' de la puerta); hay excepciones, como algunas salidas del A321 donde va en el fuselaje.",
+   "source": "Airbus Safety First, Correct Escape Slides Maintenance ('its stowage in the door'); Airbus Safety First, Preventing Inadvertent Slide Deployments ('installed in the fuselage and not a door bustle')"
+  },
+  {
+   "claim": "El tobogán se despliega automáticamente al abrir la puerta armada desde dentro y debe estar erigido como máximo 6 segundos después de empezar a desplegarse (10 segundos en salidas tipo C).",
+   "source": "14 CFR 25.810(a)(1)(i)-(ii)"
+  },
+  {
+   "claim": "Lo infla un depósito (botella) de gas a presión con aspiradores; el mantenimiento incluye comprobar que la botella de inflado tenga la presión correcta, y la baja presión de la botella es una de las causas de fallo.",
+   "source": "FAA AC 43-208 CHG 1, párr. 6b(1) y 4c(3); Airbus Safety First (reservoir, aspirator)"
+  },
+  {
+   "claim": "Un plegado incorrecto en el taller causa muchos despliegues fallidos, y las costuras envejecidas pueden perder adherencia: en una evacuación de un MD-80 en 2013 un tobogán no se mantuvo inflado por una costura separada.",
+   "source": "Airbus Safety First ('Many incorrect slide deployments are due to incorrect packing'); FAA AC 43-208 párr. 4c; FAA SAIB NE-19-03"
+  },
+  {
+   "claim": "Una parte de los toboganes se despliega de prueba en el propio avión, por muestreo, y si aumentan los fallos se aumenta la muestra; además se hace una prueba fuera del avión para comprobar el inflado y que retiene el aire.",
+   "source": "FAA AC 43-208 CHG 1, párr. 6b(3), 6b(6) y 6c(2); Airbus Safety First (periodic deployment tests per AMM/MP)"
+  },
+  {
+   "claim": "Los toboganes salen del avión al taller para inflarse y revisarse normalmente cada tres años, y cada año cuando tienen más de quince años.",
+   "source": "Aviation Week, 5 Interesting Facts About Aircraft Evacuation Slides (2015, Lufthansa Technik: 'removed from the aircraft and vetted in a workshop every three years'); Aviation Week 2024 vía AJW ('over 15 years ... must be inspected annually'); Southwest Airlines, Inside the Slide Shop ('every three years'; 'Slides older than 15 years are tested every year'); FAA SAIB NE-19-03 (toboganes de 15 años o más)"
+  }
+ ],
+ "sources": [
+  "FAA AC 43-208 CHG 1 (evacuation slide maintenance, Part 121)",
+  "14 CFR 25.810 Emergency egress assist means and escape routes",
+  "FAA SAIB NE-19-03, Escape Slide Maintenance Tasks and Intervals (2019)",
+  "Airbus Safety First, Correct Escape Slides Maintenance for Successful Slides Deployment",
+  "Airbus Safety First, Preventing Inadvertent Slide Deployments",
+  "Aviation Week, 5 Interesting Facts About Aircraft Evacuation Slides (2015)",
+  "Aviation Week, Aircraft Escape Slides Evolve Toward Lighter Weight, Better Maintainability (2024, reprint by AJW)",
+  "Southwest Airlines Community, Inside the Slide Shop"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43-208 CHG 1",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-208_CHG_1.pdf"
+   },
+   {
+    "title": "14 CFR 25.810 (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.810"
+   },
+   {
+    "title": "FAA SAIB NE-19-03, Escape Slide Maintenance Tasks and Intervals",
+    "url": "https://ad.easa.europa.eu/blob/NE-19-03.pdf/SIB_NE-19-03_1"
+   },
+   {
+    "title": "Airbus Safety First, Correct Escape Slides Maintenance for Successful Slides Deployment",
+    "url": "https://safetyfirst.airbus.com/app/themes/mh_newsdesk/iframe.php?p=69583"
+   },
+   {
+    "title": "Airbus Safety First, Preventing Inadvertent Slide Deployments",
+    "url": "https://safetyfirst.airbus.com/app/themes/mh_newsdesk/iframe.php?p=69589"
+   },
+   {
+    "title": "Aviation Week, 5 Interesting Facts About Aircraft Evacuation Slides",
+    "url": "https://aviationweek.com/mro-events/mro-americas/5-interesting-facts-about-aircraft-evacuation-slides"
+   },
+   {
+    "title": "Aviation Week (2024), Aircraft escape slides evolve toward lighter weight, better maintainability (AJW reprint)",
+    "url": "https://ajw-group.com/storage/downloads/1715673772_aircraft_escape_slides_evolve_toward_lighter_weight_better_maintainability.pdf"
+   },
+   {
+    "title": "Southwest Airlines, Inside the Slide Shop",
+    "url": "https://community.southwest.com/t5/Blog/Inside-the-Slide-Shop/ba-p/45871"
+   }
+  ]
+ },
+ "id": "ep-20261224-0703",
+ "flags": []
+}

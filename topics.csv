@@ -32,8 +32,8 @@ t025,pieza_pequena,La baliza de emergencia (ELT),"Qué hace, su batería y cómo
 t026,asi_se_hace,Cómo se calibra una llave dinamométrica,Por qué una llave descalibrada es un peligro y cada cuánto se comprueba,used,ep-20261223-0027
 t027,caso_real,Air Transat 236 (2001): una pieza que no encajaba del todo,Una tubería hidráulica rozó la de combustible tras cambiar un motor; planeo hasta las Azores,used,ep-20261223-0703
 t028,por_que,¿Por qué los motores tienen una espiral pintada en el cono?,Ver si el motor gira y avisar al personal de tierra,used,ep-20261223-0704
-t029,apto_no_apto,Un panel de acceso al que le falta un tornillo,Lista de desviaciones de configuración y qué fijadores pueden faltar,todo,
-t030,cada_cuanto,Cada cuánto se revisan los toboganes de evacuación,"Inspección, peso de la botella y pruebas de despliegue",todo,
+t029,apto_no_apto,Un panel de acceso al que le falta un tornillo,Lista de desviaciones de configuración y qué fijadores pueden faltar,used,ep-20261224-0702
+t030,cada_cuanto,Cada cuánto se revisan los toboganes de evacuación,"Inspección, peso de la botella y pruebas de despliegue",used,ep-20261224-0703
 t031,asi_se_hace,Cómo se inspecciona una rueda con corrientes inducidas,Buscar grietas sin desmontar el metal con una sonda,todo,
 t032,caso_real,Eastern 855 (1983): detectores de partículas sin sus juntas tóricas,Tres motores perdiendo aceite a la vez por la misma tarea,todo,
 t033,por_que,¿Por qué la unidad de potencia auxiliar (APU) va en la cola?,"Ruido, gases, seguridad y para qué sirve en tierra",todo,

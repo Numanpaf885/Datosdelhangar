@@ -1,0 +1,123 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "topic": "Un panel de acceso al que le falta un tornillo",
+ "title": "A este panel le falta un tornillo. ¿Despega?",
+ "lines": [
+  {
+   "text": "A este panel le falta un tornillo. ¿Despega?"
+  },
+  {
+   "text": "Es una tapa para revisar por dentro, con muchos tornillos."
+  },
+  {
+   "text": "Si se suelta en vuelo, puede golpear el avión o caer a tierra."
+  },
+  {
+   "text": "Pero la respuesta depende de qué panel sea."
+  },
+  {
+   "text": "Unos forman parte de la estructura; otros solo cubren y dan forma."
+  },
+  {
+   "text": "El técnico mira qué panel es y qué dice su manual."
+  },
+  {
+   "text": "¿Su manual no admite ni uno menos? No despega hasta ponerlo."
+  },
+  {
+   "text": "¿Admite que falte alguno, sin dos seguidos? Despega."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "si el avión despega con un tornillo de menos en un panel",
+  "rehook": 4,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "A este panel le falta un tornillo. ¿Despega? ✈️",
+  "description": "¿Despega o no? Dilo en los comentarios 👇\n\nLos paneles de acceso son tapas para revisar lo que hay dentro del avión, y van sujetas con muchos tornillos. Si un panel se suelta en vuelo, puede golpear el avión o caer a tierra. Pero no todos son iguales: algunos forman parte de la estructura y otros son paneles secundarios o carenados que solo cubren y dan forma al aire. Para cada panel, el manual del fabricante dice si puede faltar algún tornillo, cuántos, en qué posiciones (por ejemplo, nunca dos seguidos) y durante cuántos vuelos; en muchos no se admite ninguno, y el tornillo se repone antes de volar. Si lo que falta es la pieza entera, la Lista de Desviaciones de Configuración (CDL) del manual de vuelo permite despachar sin ciertas piezas secundarias, con penalizaciones de rendimiento; las que afectan a la estructura o a la protección contra incendios no pueden figurar en ella.\n\nSimplificado para el video: qué se admite, cuántos tornillos, dónde y por cuánto tiempo depende de cada avión y de cada panel; manda siempre el manual del fabricante.\nFuentes: FAA, CATA ANAC-004 (CDL y AC 25-7D); SKYbrary, Configuration Deviation List; Manual de inspección en rampa (RIM) de EASA, Apéndice 1, matriz de evaluación de fijadores; Airbus A320 AMM 53-35-00 (tornillos que pueden faltar, resumen de AviationHunt); AAIB Bulletin 9/2017 (Q400 G-PRPC); JTSB AI2018-7 (Boeing 777 PH-BQC).",
+  "instagram": "A este panel le falta un tornillo. ¿Despega? ✈️\n\n🔩 Es una tapa de acceso, sujeta con muchos tornillos\n💨 Si se suelta en vuelo, puede golpear el avión o caer a tierra\n🧱 Unos paneles son parte de la estructura; otros solo cubren\n📘 El técnico mira qué panel es y qué dice su manual\n\nSi fueras el técnico, ¿lo dejarías despegar? 👇\n\nSimplificado para el video: cada avión y cada panel tiene sus propios límites; manda el manual del fabricante.\nFuentes: FAA CATA ANAC-004, SKYbrary, RIM de EASA (Apéndice 1), AAIB Bulletin 9/2017, JTSB AI2018-7.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "A este panel le falta un tornillo: ¿despega o no? ✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Un panel que se suelta en vuelo puede golpear el propio avión: un panel de acceso del motor de un Q400 mal cerrado se soltó al despegar y golpeó el estabilizador vertical, sin heridos.",
+   "source": "AAIB Bulletin 9/2017, DHC-8-402 G-PRPC, Manchester, 14-12-2016"
+  },
+  {
+   "claim": "Un panel que se suelta en vuelo puede caer a tierra: un carenado ala-fuselaje de un Boeing 777 se desprendió sobre Osaka y cayó sobre un coche en marcha, sin heridos.",
+   "source": "JTSB AI2018-7, Boeing 777-200 PH-BQC, 23-9-2017"
+  },
+  {
+   "claim": "Los fijadores que faltan se valoran distinto según dónde estén: uno o varios no adyacentes en paneles secundarios a ras es un hallazgo menor, dos consecutivos es significativo, y uno suelto o ausente en un elemento de estructura primaria es mayor; los límites del fabricante (AMM/SRM) deciden el despacho.",
+   "source": "Manual de inspección en rampa (RIM), Apéndice 1, sección 2 'Assessment Matrix' (versión SCAA de 2025, transpuesta del RIM de EASA)"
+  },
+  {
+   "claim": "El manual de mantenimiento del fabricante indica, panel por panel, si pueden faltar tornillos: en unos paneles no se permite ninguno; en otros se permiten unos pocos, a veces con la condición de que no sean adyacentes, y a veces solo por un número limitado de vuelos.",
+   "source": "Airbus A320 AMM TASK 53-35-00-200-002-A, según el resumen de AviationHunt, Airbus A320 Missing Fasteners ('Missing fasteners are not permitted'; 'Two missing fasteners are permitted when they are not adjacent'; '1 per panel ... maximum of 10 FC')"
+  },
+  {
+   "claim": "La CDL es un apéndice del manual de vuelo que permite despachar el avión sin ciertas piezas secundarias (carenados, sellos, paneles), con penalizaciones de rendimiento; las piezas que afectan a la seguridad estructural o paneles que afecten a la detección, extinción y contención de incendios no pueden figurar en ella.",
+   "source": "FAA, CATA ANAC-004 (citando AC 25-7D §42.7.2.1); SKYbrary, Configuration Deviation List"
+  }
+ ],
+ "sources": [
+  "FAA, Certification Authorities for Transport Airplanes (CATA) ANAC-004, Configuration Deviation List",
+  "SKYbrary, Configuration Deviation List (CDL)",
+  "Ramp Inspection Manual (RIM) Appendix 1, Inspection Instructions and Pre-Described Findings (SCAA 2025, from EASA RIM)",
+  "Airbus A320 AMM 53-35-00 missing fasteners, summarised by AviationHunt",
+  "AAIB Bulletin 9/2017, DHC-8-402 Dash 8 (Q400) G-PRPC",
+  "JTSB Aircraft Serious Incident Investigation Report AI2018-7, Boeing 777-200 PH-BQC"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA CATA ANAC-004, Configuration Deviation List",
+    "url": "https://www.faa.gov/aircraft/air_cert/design_approvals/transport/transport_intl/cata/cwi_anac_004"
+   },
+   {
+    "title": "SKYbrary, Configuration Deviation List (CDL)",
+    "url": "https://skybrary.aero/articles/configuration-deviation-list"
+   },
+   {
+    "title": "AviationPros, Configuration Deviation Lists (J. Hessburg)",
+    "url": "https://www.aviationpros.com/home/article/10388542/configuration-deviation-lists"
+   },
+   {
+    "title": "FAA draft AC 25.1581-1A, Airplane Flight Manual (chapter 4, CDL)",
+    "url": "https://www.faa.gov/aircraft/draft_docs/ac_25_1581_1A"
+   },
+   {
+    "title": "RAMP Inspection Manual, Appendix 1 (SCAA, March 2025, from EASA RIM)",
+    "url": "https://www.scaa.sc/files/SSR%20OPS%20RIM%20Appendix%201%20March%202025%20V1.pdf"
+   },
+   {
+    "title": "AviationHunt, Airbus A320 Missing Fasteners (AMM 53-35-00)",
+    "url": "https://www.aviationhunt.com/airbus-a320-missing-fasteners/"
+   },
+   {
+    "title": "AAIB Bulletin 9/2017, DHC-8-402 G-PRPC",
+    "url": "https://assets.publishing.service.gov.uk/media/59afe6e440f0b6174109f635/DHC-8-402_Dash_8__Q400__G-PRPC_09-17.pdf"
+   },
+   {
+    "title": "JTSB AI2018-7, Boeing 777-200 PH-BQC",
+    "url": "https://jtsb.mlit.go.jp/eng-air_report/PHBQC.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261224-0702",
+ "flags": []
+}
