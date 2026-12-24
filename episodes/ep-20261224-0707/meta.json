@@ -1,11 +1,17 @@
 {
  "id": "ep-20261224-0707",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-24T07:06:20Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t030",
  "topic": "Cada cuánto se revisan los toboganes de evacuación",
  "title": "Jaan bacha sakti hai. Yeh slide kitni baar test hoti hai?",
  "channel": "ur",
- "source_episode": "ep-20261224-0703"
+ "source_episode": "ep-20261224-0703",
+ "build_started": "2026-12-24T07:18:50Z",
+ "format": "cada_cuanto",
+ "flags": [],
+ "seconds": 31.1,
+ "rendered": "2026-12-24T07:23:57Z",
+ "notified": "2026-12-24T07:24:05Z"
 }

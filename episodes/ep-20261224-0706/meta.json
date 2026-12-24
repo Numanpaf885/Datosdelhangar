@@ -1,11 +1,17 @@
 {
  "id": "ep-20261224-0706",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-24T07:06:12Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t029",
  "topic": "Un panel de acceso al que le falta un tornillo",
  "title": "Is panel ka ek screw gayab hai. Kya udega?",
  "channel": "ur",
- "source_episode": "ep-20261224-0702"
+ "source_episode": "ep-20261224-0702",
+ "build_started": "2026-12-24T07:12:55Z",
+ "format": "apto_no_apto",
+ "flags": [],
+ "seconds": 31.2,
+ "rendered": "2026-12-24T07:18:39Z",
+ "notified": "2026-12-24T07:18:49Z"
 }
