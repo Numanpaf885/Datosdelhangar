@@ -1,0 +1,7 @@
+**Yeh jahaz apne teeno engine ke bina kyun reh gaya?**
+
+5 May 1983 ko Eastern Air Lines ki flight 855, ek Lockheed L-1011 TriStar jismein 172 log the (162 passenger aur 10 crew), Miami se Nassau (Bahamas) ke liye udi. Beech wale engine (number 2) ki low oil pressure warning jali; crew ne use band kiya aur Miami wapas jaane ka faisla kiya. Wapas aate hue teeno engines ki oil quantity zero dikhne lagi aur engine 3 aur 1 bhi band ho gaye: jahaz bina power ke lagbhag 13,000 feet se 4,000 feet tak neeche aaya, jahan crew ne beech wala engine phir chala diya. Jahaz ek engine par Miami mein utra aur koi zakhmi nahi hua. Usi raat maintenance mein do mechanics ne har engine ka magnetic chip detector badla tha (ek magnet jo oil se metal ke zarre pakadta hai aur engine ke andar ghisaav ka pata deta hai). Unhe bina O-ring (rubber ki seal) ke lagaya gaya, aur flight mein oil bahar nikal gaya. Sabak: ek chhoti si galti, jab har engine par dohrai jaye, to sab ko ek saath nuksan pahuncha sakti hai.
+
+Video ke liye simple kiya gaya: NTSB ki final report yeh bhi kehti hai ki supervisors ne procedure poora karne par zor nahi diya, airline ne pehle ke milte-julte incidents ko waqt par seriously nahi liya, aur baad mein kiya gaya leak check ise pakad nahi paaya. Har jahaz aur har engine ka apna procedure hota hai; hamesha manual follow hota hai.
+Sources: NTSB, report AAR-84-04, Eastern Air Lines, Lockheed L-1011 N334EA, Miami (Florida), 5 May 1983.
+

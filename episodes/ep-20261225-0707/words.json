@@ -1,0 +1,539 @@
+{
+ "duration": 29.32,
+ "words": [
+  {
+   "text": "Wheel",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "text": "theek",
+   "line": 0,
+   "start": 0.26,
+   "end": 0.58
+  },
+  {
+   "text": "lagta",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.86
+  },
+  {
+   "text": "hai.",
+   "line": 0,
+   "start": 0.86,
+   "end": 0.96
+  },
+  {
+   "text": "Andar",
+   "line": 0,
+   "start": 1.32,
+   "end": 1.64
+  },
+  {
+   "text": "crack",
+   "line": 0,
+   "start": 1.64,
+   "end": 1.94
+  },
+  {
+   "text": "ho",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.12
+  },
+  {
+   "text": "to",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.28
+  },
+  {
+   "text": "kaise",
+   "line": 0,
+   "start": 2.28,
+   "end": 2.64
+  },
+  {
+   "text": "pata",
+   "line": 0,
+   "start": 2.64,
+   "end": 2.86
+  },
+  {
+   "text": "chale?",
+   "line": 0,
+   "start": 2.86,
+   "end": 3.12
+  },
+  {
+   "text": "Jab",
+   "line": 1,
+   "start": 3.42,
+   "end": 3.7
+  },
+  {
+   "text": "tyre",
+   "line": 1,
+   "start": 3.7,
+   "end": 4.06
+  },
+  {
+   "text": "badle,",
+   "line": 1,
+   "start": 4.06,
+   "end": 4.42
+  },
+  {
+   "text": "wheel",
+   "line": 1,
+   "start": 4.8,
+   "end": 5.0
+  },
+  {
+   "text": "khulta",
+   "line": 1,
+   "start": 5.0,
+   "end": 5.38
+  },
+  {
+   "text": "hai,",
+   "line": 1,
+   "start": 5.38,
+   "end": 5.56
+  },
+  {
+   "text": "do",
+   "line": 1,
+   "start": 5.88,
+   "end": 6.02
+  },
+  {
+   "text": "hisson",
+   "line": 1,
+   "start": 6.02,
+   "end": 6.38
+  },
+  {
+   "text": "mein.",
+   "line": 1,
+   "start": 6.38,
+   "end": 6.6
+  },
+  {
+   "text": "Khaas",
+   "line": 2,
+   "start": 6.84,
+   "end": 7.18
+  },
+  {
+   "text": "jagah",
+   "line": 2,
+   "start": 7.18,
+   "end": 7.5
+  },
+  {
+   "text": "woh",
+   "line": 2,
+   "start": 7.5,
+   "end": 7.66
+  },
+  {
+   "text": "kinara",
+   "line": 2,
+   "start": 7.66,
+   "end": 8.1
+  },
+  {
+   "text": "hai",
+   "line": 2,
+   "start": 8.1,
+   "end": 8.24
+  },
+  {
+   "text": "jahan",
+   "line": 2,
+   "start": 8.42,
+   "end": 8.62
+  },
+  {
+   "text": "tyre",
+   "line": 2,
+   "start": 8.62,
+   "end": 8.98
+  },
+  {
+   "text": "tikta",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.3
+  },
+  {
+   "text": "hai.",
+   "line": 2,
+   "start": 9.3,
+   "end": 9.42
+  },
+  {
+   "text": "Har",
+   "line": 3,
+   "start": 9.78,
+   "end": 9.96
+  },
+  {
+   "text": "landing",
+   "line": 3,
+   "start": 9.96,
+   "end": 10.44
+  },
+  {
+   "text": "usay",
+   "line": 3,
+   "start": 10.44,
+   "end": 10.66
+  },
+  {
+   "text": "wahan",
+   "line": 3,
+   "start": 10.66,
+   "end": 10.94
+  },
+  {
+   "text": "dabati",
+   "line": 3,
+   "start": 10.94,
+   "end": 11.42
+  },
+  {
+   "text": "hai,",
+   "line": 3,
+   "start": 11.42,
+   "end": 11.56
+  },
+  {
+   "text": "aur",
+   "line": 3,
+   "start": 11.88,
+   "end": 12.1
+  },
+  {
+   "text": "metal",
+   "line": 3,
+   "start": 12.1,
+   "end": 12.52
+  },
+  {
+   "text": "thakta",
+   "line": 3,
+   "start": 12.52,
+   "end": 12.9
+  },
+  {
+   "text": "hai.",
+   "line": 3,
+   "start": 12.9,
+   "end": 13.0
+  },
+  {
+   "text": "Lekin",
+   "line": 4,
+   "start": 13.36,
+   "end": 13.66
+  },
+  {
+   "text": "shuru",
+   "line": 4,
+   "start": 13.66,
+   "end": 13.9
+  },
+  {
+   "text": "mein",
+   "line": 4,
+   "start": 13.9,
+   "end": 14.24
+  },
+  {
+   "text": "crack",
+   "line": 4,
+   "start": 14.24,
+   "end": 14.66
+  },
+  {
+   "text": "mushkil",
+   "line": 4,
+   "start": 14.66,
+   "end": 15.06
+  },
+  {
+   "text": "se",
+   "line": 4,
+   "start": 15.06,
+   "end": 15.28
+  },
+  {
+   "text": "dikhta",
+   "line": 4,
+   "start": 15.28,
+   "end": 15.58
+  },
+  {
+   "text": "hai.",
+   "line": 4,
+   "start": 15.58,
+   "end": 15.7
+  },
+  {
+   "text": "Is",
+   "line": 5,
+   "start": 26.44,
+   "end": 26.528
+  },
+  {
+   "text": "liye",
+   "line": 5,
+   "start": 26.528,
+   "end": 26.66
+  },
+  {
+   "text": "probe",
+   "line": 5,
+   "start": 26.66,
+   "end": 26.71
+  },
+  {
+   "text": "chalate",
+   "line": 5,
+   "start": 26.71,
+   "end": 26.76
+  },
+  {
+   "text": "hain:",
+   "line": 5,
+   "start": 26.66,
+   "end": 26.716
+  },
+  {
+   "text": "uski",
+   "line": 5,
+   "start": 26.716,
+   "end": 26.94
+  },
+  {
+   "text": "coil",
+   "line": 5,
+   "start": 26.94,
+   "end": 27.283
+  },
+  {
+   "text": "current",
+   "line": 5,
+   "start": 27.283,
+   "end": 27.54
+  },
+  {
+   "text": "banati",
+   "line": 5,
+   "start": 27.54,
+   "end": 27.629
+  },
+  {
+   "text": "hai,",
+   "line": 5,
+   "start": 27.629,
+   "end": 27.669
+  },
+  {
+   "text": "metal",
+   "line": 5,
+   "start": 27.665,
+   "end": 27.719
+  },
+  {
+   "text": "mein.",
+   "line": 5,
+   "start": 27.719,
+   "end": 27.759
+  },
+  {
+   "text": "Crack",
+   "line": 6,
+   "start": 27.754,
+   "end": 27.808
+  },
+  {
+   "text": "current",
+   "line": 6,
+   "start": 27.808,
+   "end": 27.861
+  },
+  {
+   "text": "ko",
+   "line": 6,
+   "start": 27.861,
+   "end": 27.901
+  },
+  {
+   "text": "mod",
+   "line": 6,
+   "start": 27.897,
+   "end": 27.951
+  },
+  {
+   "text": "deta",
+   "line": 6,
+   "start": 27.951,
+   "end": 28.004
+  },
+  {
+   "text": "hai,",
+   "line": 6,
+   "start": 28.004,
+   "end": 28.044
+  },
+  {
+   "text": "aur",
+   "line": 6,
+   "start": 27.54,
+   "end": 27.62
+  },
+  {
+   "text": "signal",
+   "line": 6,
+   "start": 27.62,
+   "end": 27.82
+  },
+  {
+   "text": "uchhalta",
+   "line": 6,
+   "start": 27.82,
+   "end": 27.87
+  },
+  {
+   "text": "hai",
+   "line": 6,
+   "start": 27.82,
+   "end": 27.86
+  },
+  {
+   "text": "screen",
+   "line": 6,
+   "start": 27.84,
+   "end": 27.94
+  },
+  {
+   "text": "par.",
+   "line": 6,
+   "start": 27.94,
+   "end": 28.076
+  },
+  {
+   "text": "Crack",
+   "line": 7,
+   "start": 28.076,
+   "end": 28.28
+  },
+  {
+   "text": "ho",
+   "line": 7,
+   "start": 28.28,
+   "end": 28.32
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 28.314,
+   "end": 28.354
+  },
+  {
+   "text": "wheel",
+   "line": 7,
+   "start": 28.349,
+   "end": 28.418
+  },
+  {
+   "text": "bahar",
+   "line": 7,
+   "start": 28.418,
+   "end": 28.487
+  },
+  {
+   "text": "ho",
+   "line": 7,
+   "start": 28.487,
+   "end": 28.527
+  },
+  {
+   "text": "jata",
+   "line": 7,
+   "start": 28.521,
+   "end": 28.59
+  },
+  {
+   "text": "hai,",
+   "line": 7,
+   "start": 28.59,
+   "end": 28.63
+  },
+  {
+   "text": "service",
+   "line": 7,
+   "start": 28.625,
+   "end": 28.711
+  },
+  {
+   "text": "se.",
+   "line": 7,
+   "start": 28.711,
+   "end": 28.751
+  },
+  {
+   "text": "Kal",
+   "line": 8,
+   "start": 28.746,
+   "end": 28.786
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 28.28,
+   "end": 28.42
+  },
+  {
+   "text": "naye",
+   "line": 8,
+   "start": 28.42,
+   "end": 28.46
+  },
+  {
+   "text": "fact",
+   "line": 8,
+   "start": 28.46,
+   "end": 28.52
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 28.42,
+   "end": 28.46
+  },
+  {
+   "text": "liye",
+   "line": 8,
+   "start": 28.46,
+   "end": 28.58
+  },
+  {
+   "text": "follow",
+   "line": 8,
+   "start": 28.58,
+   "end": 28.96
+  },
+  {
+   "text": "karein.",
+   "line": 8,
+   "start": 28.96,
+   "end": 29.26
+  }
+ ]
+}

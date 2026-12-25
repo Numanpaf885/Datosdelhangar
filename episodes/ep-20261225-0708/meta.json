@@ -1,11 +1,17 @@
 {
  "id": "ep-20261225-0708",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-25T07:08:05Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t032",
  "topic": "Eastern 855 (1983): detectores de partículas sin sus juntas tóricas",
  "title": "Yeh jahaz apne teeno engine ke bina kyun reh gaya?",
  "channel": "ur",
- "source_episode": "ep-20261225-0703"
+ "source_episode": "ep-20261225-0703",
+ "build_started": "2026-12-25T07:19:40Z",
+ "format": "caso_real",
+ "flags": [],
+ "seconds": 34.3,
+ "rendered": "2026-12-25T07:25:26Z",
+ "notified": "2026-12-25T07:25:44Z"
 }
