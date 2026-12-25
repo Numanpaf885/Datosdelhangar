@@ -1,0 +1,7 @@
+**¿Por qué este avión se quedó sin sus tres motores?**
+
+El 5 de mayo de 1983, el vuelo 855 de Eastern Air Lines, un Lockheed L-1011 TriStar con 172 personas a bordo (162 pasajeros y 10 tripulantes), despegó de Miami hacia Nassau, en las Bahamas. Se encendió el aviso de baja presión de aceite del motor central (el número 2); la tripulación lo apagó y decidió volver a Miami. Durante el regreso, los indicadores de cantidad de aceite de los tres motores marcaron cero y se pararon también los motores 3 y 1: el avión bajó sin potencia desde unos 13.000 pies hasta unos 4.000, donde la tripulación logró arrancar de nuevo el motor central. Aterrizó en Miami con un solo motor y nadie resultó herido. Esa madrugada, en el mantenimiento, dos mecánicos habían cambiado el detector magnético de partículas de cada motor (un imán que atrapa limaduras del aceite y avisa de desgaste dentro del motor). Los montaron sin sus juntas tóricas (los anillos de goma que sellan), y el aceite se escapó en vuelo. La lección: un detalle pequeño, repetido en todos los motores, puede afectarlos a la vez.
+
+Simplificado para el video: el informe final de la NTSB señala también que los supervisores no exigieron cumplir el procedimiento, que la aerolínea no valoró a tiempo incidentes parecidos anteriores y que la prueba de fugas que se hizo después no lo detectó. Cada avión y cada motor tienen sus propios procedimientos; manda siempre el manual.
+Fuentes: NTSB, informe AAR-84-04, Eastern Air Lines, Lockheed L-1011 N334EA, Miami (Florida), 5 de mayo de 1983.
+

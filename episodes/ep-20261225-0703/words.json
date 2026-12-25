@@ -1,0 +1,539 @@
+{
+ "duration": 29.27,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.3
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.48
+  },
+  {
+   "text": "avión",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.7
+  },
+  {
+   "text": "se",
+   "line": 0,
+   "start": 0.7,
+   "end": 0.86
+  },
+  {
+   "text": "quedó",
+   "line": 0,
+   "start": 0.86,
+   "end": 1.1
+  },
+  {
+   "text": "sin",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "text": "sus",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.46
+  },
+  {
+   "text": "tres",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.62
+  },
+  {
+   "text": "motores?",
+   "line": 0,
+   "start": 1.62,
+   "end": 2.06
+  },
+  {
+   "text": "1983:",
+   "line": 1,
+   "start": 2.38,
+   "end": 3.423
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 3.423,
+   "end": 3.841
+  },
+  {
+   "text": "trimotor",
+   "line": 1,
+   "start": 3.841,
+   "end": 4.258
+  },
+  {
+   "text": "despega",
+   "line": 1,
+   "start": 4.258,
+   "end": 4.676
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 4.676,
+   "end": 5.093
+  },
+  {
+   "text": "Miami",
+   "line": 1,
+   "start": 5.093,
+   "end": 5.51
+  },
+  {
+   "text": "con",
+   "line": 1,
+   "start": 5.51,
+   "end": 5.928
+  },
+  {
+   "text": "172",
+   "line": 1,
+   "start": 5.928,
+   "end": 6.763
+  },
+  {
+   "text": "personas.",
+   "line": 1,
+   "start": 6.763,
+   "end": 7.18
+  },
+  {
+   "text": "Se",
+   "line": 2,
+   "start": 7.52,
+   "end": 7.74
+  },
+  {
+   "text": "enciende",
+   "line": 2,
+   "start": 7.74,
+   "end": 8.14
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 8.14,
+   "end": 8.26
+  },
+  {
+   "text": "aviso",
+   "line": 2,
+   "start": 8.26,
+   "end": 8.52
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 8.52,
+   "end": 8.66
+  },
+  {
+   "text": "aceite",
+   "line": 2,
+   "start": 8.66,
+   "end": 8.88
+  },
+  {
+   "text": "del",
+   "line": 2,
+   "start": 8.88,
+   "end": 9.18
+  },
+  {
+   "text": "motor",
+   "line": 2,
+   "start": 9.18,
+   "end": 9.44
+  },
+  {
+   "text": "central:",
+   "line": 2,
+   "start": 9.44,
+   "end": 9.8
+  },
+  {
+   "text": "lo",
+   "line": 2,
+   "start": 10.24,
+   "end": 10.34
+  },
+  {
+   "text": "apagan.",
+   "line": 2,
+   "start": 10.34,
+   "end": 10.68
+  },
+  {
+   "text": "Volviendo",
+   "line": 3,
+   "start": 11.06,
+   "end": 11.4
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 11.4,
+   "end": 11.52
+  },
+  {
+   "text": "Miami,",
+   "line": 3,
+   "start": 11.52,
+   "end": 11.72
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 12.14,
+   "end": 12.24
+  },
+  {
+   "text": "paran",
+   "line": 3,
+   "start": 12.24,
+   "end": 12.44
+  },
+  {
+   "text": "los",
+   "line": 3,
+   "start": 12.44,
+   "end": 12.62
+  },
+  {
+   "text": "otros",
+   "line": 3,
+   "start": 12.62,
+   "end": 12.84
+  },
+  {
+   "text": "dos:",
+   "line": 3,
+   "start": 12.84,
+   "end": 13.1
+  },
+  {
+   "text": "planea",
+   "line": 3,
+   "start": 13.36,
+   "end": 13.68
+  },
+  {
+   "text": "sin",
+   "line": 3,
+   "start": 13.68,
+   "end": 13.84
+  },
+  {
+   "text": "motores.",
+   "line": 3,
+   "start": 13.84,
+   "end": 14.26
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 14.58,
+   "end": 14.72
+  },
+  {
+   "text": "todo",
+   "line": 4,
+   "start": 14.72,
+   "end": 14.94
+  },
+  {
+   "text": "empezó",
+   "line": 4,
+   "start": 14.94,
+   "end": 15.36
+  },
+  {
+   "text": "esa",
+   "line": 4,
+   "start": 15.36,
+   "end": 15.52
+  },
+  {
+   "text": "madrugada,",
+   "line": 4,
+   "start": 15.52,
+   "end": 16.02
+  },
+  {
+   "text": "en",
+   "line": 4,
+   "start": 16.32,
+   "end": 16.4
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 16.4,
+   "end": 16.52
+  },
+  {
+   "text": "mantenimiento.",
+   "line": 4,
+   "start": 16.52,
+   "end": 17.1
+  },
+  {
+   "text": "Cambiaron",
+   "line": 5,
+   "start": 17.42,
+   "end": 17.78
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 17.78,
+   "end": 17.96
+  },
+  {
+   "text": "imán",
+   "line": 5,
+   "start": 17.96,
+   "end": 18.18
+  },
+  {
+   "text": "que",
+   "line": 5,
+   "start": 18.18,
+   "end": 18.36
+  },
+  {
+   "text": "atrapa",
+   "line": 5,
+   "start": 18.36,
+   "end": 18.68
+  },
+  {
+   "text": "limaduras",
+   "line": 5,
+   "start": 18.68,
+   "end": 19.08
+  },
+  {
+   "text": "del",
+   "line": 5,
+   "start": 19.08,
+   "end": 19.3
+  },
+  {
+   "text": "aceite",
+   "line": 5,
+   "start": 19.3,
+   "end": 19.58
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 19.58,
+   "end": 19.84
+  },
+  {
+   "text": "cada",
+   "line": 5,
+   "start": 19.84,
+   "end": 20.0
+  },
+  {
+   "text": "motor.",
+   "line": 5,
+   "start": 20.0,
+   "end": 20.36
+  },
+  {
+   "text": "Los",
+   "line": 6,
+   "start": 20.66,
+   "end": 20.78
+  },
+  {
+   "text": "montaron",
+   "line": 6,
+   "start": 20.78,
+   "end": 21.2
+  },
+  {
+   "text": "sin",
+   "line": 6,
+   "start": 21.2,
+   "end": 21.42
+  },
+  {
+   "text": "sus",
+   "line": 6,
+   "start": 21.42,
+   "end": 21.58
+  },
+  {
+   "text": "anillos",
+   "line": 6,
+   "start": 21.58,
+   "end": 21.88
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 21.88,
+   "end": 22.06
+  },
+  {
+   "text": "goma,",
+   "line": 6,
+   "start": 22.06,
+   "end": 22.32
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 22.62,
+   "end": 22.76
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 22.76,
+   "end": 22.88
+  },
+  {
+   "text": "aceite",
+   "line": 6,
+   "start": 22.88,
+   "end": 23.1
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 23.1,
+   "end": 23.36
+  },
+  {
+   "text": "escapó.",
+   "line": 6,
+   "start": 23.36,
+   "end": 23.76
+  },
+  {
+   "text": "Arrancaron",
+   "line": 7,
+   "start": 24.06,
+   "end": 24.54
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 24.54,
+   "end": 24.64
+  },
+  {
+   "text": "motor",
+   "line": 7,
+   "start": 24.64,
+   "end": 24.84
+  },
+  {
+   "text": "central",
+   "line": 7,
+   "start": 24.84,
+   "end": 25.3
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 25.3,
+   "end": 25.48
+  },
+  {
+   "text": "baja",
+   "line": 7,
+   "start": 25.48,
+   "end": 25.66
+  },
+  {
+   "text": "altura",
+   "line": 7,
+   "start": 25.66,
+   "end": 26.04
+  },
+  {
+   "text": "y",
+   "line": 7,
+   "start": 26.04,
+   "end": 26.24
+  },
+  {
+   "text": "aterrizaron",
+   "line": 7,
+   "start": 26.24,
+   "end": 26.78
+  },
+  {
+   "text": "sin",
+   "line": 7,
+   "start": 26.78,
+   "end": 27.02
+  },
+  {
+   "text": "heridos.",
+   "line": 7,
+   "start": 27.02,
+   "end": 27.32
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 27.7,
+   "end": 27.98
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 27.98,
+   "end": 28.22
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 28.22,
+   "end": 28.34
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 28.34,
+   "end": 28.54
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 28.54,
+   "end": 28.68
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 28.68,
+   "end": 28.86
+  }
+ ]
+}

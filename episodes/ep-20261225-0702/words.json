@@ -1,0 +1,533 @@
+{
+ "duration": 25.83,
+ "words": [
+  {
+   "text": "Esta",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "text": "rueda",
+   "line": 0,
+   "start": 0.26,
+   "end": 0.58
+  },
+  {
+   "text": "parece",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.84
+  },
+  {
+   "text": "sana.",
+   "line": 0,
+   "start": 0.84,
+   "end": 1.22
+  },
+  {
+   "text": "¿Cómo",
+   "line": 0,
+   "start": 1.5,
+   "end": 1.66
+  },
+  {
+   "text": "saben",
+   "line": 0,
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "text": "si",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.16
+  },
+  {
+   "text": "esconde",
+   "line": 0,
+   "start": 2.16,
+   "end": 2.5
+  },
+  {
+   "text": "una",
+   "line": 0,
+   "start": 2.5,
+   "end": 2.66
+  },
+  {
+   "text": "grieta?",
+   "line": 0,
+   "start": 2.66,
+   "end": 3.04
+  },
+  {
+   "text": "Al",
+   "line": 1,
+   "start": 3.28,
+   "end": 3.38
+  },
+  {
+   "text": "cambiar",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.68
+  },
+  {
+   "text": "el",
+   "line": 1,
+   "start": 3.68,
+   "end": 3.86
+  },
+  {
+   "text": "neumático,",
+   "line": 1,
+   "start": 3.86,
+   "end": 4.38
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 4.7,
+   "end": 4.8
+  },
+  {
+   "text": "rueda",
+   "line": 1,
+   "start": 4.8,
+   "end": 5.06
+  },
+  {
+   "text": "se",
+   "line": 1,
+   "start": 5.06,
+   "end": 5.22
+  },
+  {
+   "text": "abre",
+   "line": 1,
+   "start": 5.22,
+   "end": 5.42
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.6
+  },
+  {
+   "text": "dos",
+   "line": 1,
+   "start": 5.6,
+   "end": 5.72
+  },
+  {
+   "text": "mitades.",
+   "line": 1,
+   "start": 5.72,
+   "end": 6.16
+  },
+  {
+   "text": "La",
+   "line": 2,
+   "start": 6.5,
+   "end": 6.64
+  },
+  {
+   "text": "zona",
+   "line": 2,
+   "start": 6.64,
+   "end": 6.86
+  },
+  {
+   "text": "clave",
+   "line": 2,
+   "start": 6.86,
+   "end": 7.22
+  },
+  {
+   "text": "es",
+   "line": 2,
+   "start": 7.22,
+   "end": 7.36
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 7.36,
+   "end": 7.5
+  },
+  {
+   "text": "borde",
+   "line": 2,
+   "start": 7.5,
+   "end": 7.78
+  },
+  {
+   "text": "donde",
+   "line": 2,
+   "start": 7.78,
+   "end": 7.96
+  },
+  {
+   "text": "se",
+   "line": 2,
+   "start": 7.96,
+   "end": 8.22
+  },
+  {
+   "text": "apoya",
+   "line": 2,
+   "start": 8.22,
+   "end": 8.52
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 8.52,
+   "end": 8.62
+  },
+  {
+   "text": "neumático.",
+   "line": 2,
+   "start": 8.62,
+   "end": 9.1
+  },
+  {
+   "text": "Cada",
+   "line": 3,
+   "start": 9.4,
+   "end": 9.58
+  },
+  {
+   "text": "aterrizaje",
+   "line": 3,
+   "start": 9.58,
+   "end": 10.18
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 10.18,
+   "end": 10.34
+  },
+  {
+   "text": "aprieta",
+   "line": 3,
+   "start": 10.34,
+   "end": 10.76
+  },
+  {
+   "text": "ahí,",
+   "line": 3,
+   "start": 10.76,
+   "end": 11.0
+  },
+  {
+   "text": "y",
+   "line": 3,
+   "start": 11.26,
+   "end": 11.32
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 11.32,
+   "end": 11.44
+  },
+  {
+   "text": "metal",
+   "line": 3,
+   "start": 11.44,
+   "end": 11.66
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 11.66,
+   "end": 11.86
+  },
+  {
+   "text": "fatiga.",
+   "line": 3,
+   "start": 11.86,
+   "end": 12.26
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 12.5,
+   "end": 12.64
+  },
+  {
+   "text": "al",
+   "line": 4,
+   "start": 12.64,
+   "end": 12.76
+  },
+  {
+   "text": "principio,",
+   "line": 4,
+   "start": 12.76,
+   "end": 13.12
+  },
+  {
+   "text": "esa",
+   "line": 4,
+   "start": 13.6,
+   "end": 13.78
+  },
+  {
+   "text": "grieta",
+   "line": 4,
+   "start": 13.78,
+   "end": 14.14
+  },
+  {
+   "text": "casi",
+   "line": 4,
+   "start": 14.14,
+   "end": 14.32
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 14.32,
+   "end": 14.56
+  },
+  {
+   "text": "se",
+   "line": 4,
+   "start": 14.56,
+   "end": 14.72
+  },
+  {
+   "text": "ve.",
+   "line": 4,
+   "start": 14.72,
+   "end": 14.86
+  },
+  {
+   "text": "Por",
+   "line": 5,
+   "start": 15.06,
+   "end": 15.2
+  },
+  {
+   "text": "eso",
+   "line": 5,
+   "start": 15.2,
+   "end": 15.38
+  },
+  {
+   "text": "pasan",
+   "line": 5,
+   "start": 15.38,
+   "end": 15.76
+  },
+  {
+   "text": "una",
+   "line": 5,
+   "start": 15.76,
+   "end": 15.88
+  },
+  {
+   "text": "sonda:",
+   "line": 5,
+   "start": 15.88,
+   "end": 16.24
+  },
+  {
+   "text": "su",
+   "line": 5,
+   "start": 16.52,
+   "end": 16.66
+  },
+  {
+   "text": "bobina",
+   "line": 5,
+   "start": 16.66,
+   "end": 16.98
+  },
+  {
+   "text": "crea",
+   "line": 5,
+   "start": 16.98,
+   "end": 17.26
+  },
+  {
+   "text": "corrientes",
+   "line": 5,
+   "start": 17.26,
+   "end": 17.74
+  },
+  {
+   "text": "en",
+   "line": 5,
+   "start": 17.74,
+   "end": 17.9
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 17.9,
+   "end": 18.0
+  },
+  {
+   "text": "metal.",
+   "line": 5,
+   "start": 18.0,
+   "end": 18.2
+  },
+  {
+   "text": "Una",
+   "line": 6,
+   "start": 18.52,
+   "end": 18.7
+  },
+  {
+   "text": "grieta",
+   "line": 6,
+   "start": 18.7,
+   "end": 19.02
+  },
+  {
+   "text": "las",
+   "line": 6,
+   "start": 19.02,
+   "end": 19.16
+  },
+  {
+   "text": "desvía,",
+   "line": 6,
+   "start": 19.16,
+   "end": 19.6
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 19.82,
+   "end": 19.88
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 19.88,
+   "end": 20.0
+  },
+  {
+   "text": "señal",
+   "line": 6,
+   "start": 20.0,
+   "end": 20.32
+  },
+  {
+   "text": "salta",
+   "line": 6,
+   "start": 20.32,
+   "end": 20.64
+  },
+  {
+   "text": "en",
+   "line": 6,
+   "start": 20.64,
+   "end": 20.7
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 20.7,
+   "end": 20.8
+  },
+  {
+   "text": "pantalla.",
+   "line": 6,
+   "start": 20.8,
+   "end": 21.08
+  },
+  {
+   "text": "Con",
+   "line": 7,
+   "start": 21.54,
+   "end": 21.68
+  },
+  {
+   "text": "grieta,",
+   "line": 7,
+   "start": 21.68,
+   "end": 22.1
+  },
+  {
+   "text": "esa",
+   "line": 7,
+   "start": 22.32,
+   "end": 22.5
+  },
+  {
+   "text": "rueda",
+   "line": 7,
+   "start": 22.5,
+   "end": 22.82
+  },
+  {
+   "text": "queda",
+   "line": 7,
+   "start": 22.82,
+   "end": 23.02
+  },
+  {
+   "text": "fuera",
+   "line": 7,
+   "start": 23.02,
+   "end": 23.28
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 23.28,
+   "end": 23.46
+  },
+  {
+   "text": "servicio.",
+   "line": 7,
+   "start": 23.46,
+   "end": 23.92
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 24.2,
+   "end": 24.54
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 24.54,
+   "end": 24.78
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 24.78,
+   "end": 24.9
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 24.9,
+   "end": 25.08
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 25.08,
+   "end": 25.22
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 25.22,
+   "end": 25.42
+  }
+ ]
+}
