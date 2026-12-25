@@ -1,0 +1,273 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "topic": "Hawai jahaz ke wheel ki eddy current inspection",
+ "title": "Wheel theek lagta hai. Andar crack ho to kaise pata chale?",
+ "lines": [
+  {
+   "src": "Esta rueda parece sana. ¿Cómo saben si esconde una grieta?",
+   "text": "Wheel theek lagta hai. Andar crack ho to kaise pata chale?",
+   "say": "व्हील ठीक लगता है। अंदर क्रैक हो तो कैसे पता चले?",
+   "map": [
+    0,
+    0,
+    2,
+    1,
+    8,
+    9,
+    7,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Al cambiar el neumático, la rueda se abre en dos mitades.",
+   "text": "Jab tyre badle, wheel khulta hai, do hisson mein.",
+   "say": "जब टायर बदले, व्हील खुलता है, दो हिस्सों में।",
+   "map": [
+    0,
+    0,
+    1,
+    1,
+    3,
+    3,
+    4,
+    4,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "La zona clave es el borde donde se apoya el neumático.",
+   "text": "Khaas jagah woh kinara hai jahan tyre tikta hai.",
+   "say": "ख़ास जगह वो किनारा है जहाँ टायर टिकता है।",
+   "map": [
+    0,
+    1,
+    0,
+    4,
+    2,
+    3,
+    5,
+    7,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Cada aterrizaje la aprieta ahí, y el metal se fatiga.",
+   "text": "Har landing usay wahan dabati hai, aur metal thakta hai.",
+   "say": "हर लैंडिंग उसे वहाँ दबाती है, और मेटल थकता है।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Pero al principio, esa grieta casi no se ve.",
+   "text": "Lekin shuru mein crack mushkil se dikhta hai.",
+   "say": "लेकिन शुरू में क्रैक मुश्किल से दिखता है।",
+   "map": [
+    0,
+    1,
+    1,
+    3,
+    3,
+    4,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Por eso pasan una sonda: su bobina crea corrientes en el metal.",
+   "text": "Is liye probe chalate hain: uski coil current banati hai, metal mein.",
+   "say": "इस लिए प्रोब चलाते हैं: उसकी कॉइल करंट बनाती है, मेटल में।",
+   "map": [
+    0,
+    1,
+    3,
+    2,
+    2,
+    5,
+    6,
+    8,
+    7,
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "src": "Una grieta las desvía, y la señal salta en la pantalla.",
+   "text": "Crack current ko mod deta hai, aur signal uchhalta hai screen par.",
+   "say": "क्रैक करंट को मोड़ देता है, और सिग्नल उछलता है स्क्रीन पर।",
+   "map": [
+    0,
+    0,
+    1,
+    3,
+    6,
+    7,
+    7,
+    8,
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "src": "Con grieta, esa rueda queda fuera de servicio.",
+   "text": "Crack ho to wheel bahar ho jata hai, service se.",
+   "say": "क्रैक हो तो व्हील बाहर हो जाता है, सर्विस से।",
+   "map": [
+    0,
+    0,
+    3,
+    3,
+    5,
+    4,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "wheel theek lagta hai, to andar chhupa crack kaise pata chalta hai",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Jahaz ke wheel mein chhupa crack kaise pakda jata hai? 🔍",
+  "description": "Jab hawai jahaz ka tyre badla jata hai, wheel apne do hisson mein khulta hai aur uski inspection hoti hai. Sabse zyada dhyan us kinare par hota hai jahan tyre tikta hai (bead seat): har landing ka zor yahin aata hai aur yahan fatigue se crack ban sakte hain. Inhe dhoondhne ke liye eddy current istemal hota hai: coil mein alternating current metal mein current banata hai; crack us current ka raasta badal deta hai aur machine screen par dikhati hai. Yeh non-destructive inspection hai: part ko nuksan nahi hota. Crack wala wheel service se hata diya jata hai, aur manual ke hisaab se repair ya replace hota hai.\n\nVideo ke liye simple kiya gaya: interval, jagah, tareeqa (eddy current, dye penetrant, ultrasonic…) aur reject karne ki limits har wheel ka maintenance manual tay karta hai; hamesha wahi manual follow hota hai.\nSources: FAA AC 43.13-1B, ch. 5 (eddy current, para 5-25 se 5-27) aur ch. 9 (wheels, para 9-7, 9-17, 9-20); FAA AC 65-15A, ch. 9 (wheels); Quality Magazine, \"Nondestructive Testing (NDT) of Commercial Aircraft Wheels\" (2024).",
+  "instagram": "Jahaz ke wheel mein chhupa crack kaise pakda jata hai? 🔍\n\n🛞 Tyre badalte waqt wheel do hisson mein khulta hai\n🎯 Khaas jagah: woh kinara jahan tyre tikta hai\n🛬 Har landing wahan dabati hai, metal thakta hai\n👀 Shuru mein crack mushkil se dikhta hai…\n\nKya aapko pata tha jahaz ka wheel do hisson mein khulta hai? 👇\n\nVideo ke liye simple kiya gaya: tareeqa aur interval har wheel ka manual tay karta hai.\nSources: FAA AC 43.13-1B (ch. 5 aur 9), FAA AC 65-15A.\n\n#aviation #airplane #facts #engineering #hindi",
+  "tiktok": "Jahaz ke wheel mein chhupa crack kaise pakda jata hai? 🔍 #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engineering",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Las ruedas de muchos aviones son de dos mitades (ruedas partidas) unidas con pernos; al montarlas, las tuercas se aprietan al par indicado.",
+   "source": "FAA AC 43.13-1B, par. 9-7e ('In split-type wheels…', 'When bolting wheel halves together, tighten the nuts to the proper torque value'); Quality Magazine 2024 ('Larger commercial wheels are comprised of two-wheel halves')"
+  },
+  {
+   "claim": "Las ruedas se inspeccionan al cambiar el neumático; en ruedas grandes de aviones comerciales ese cambio puede llegar cada pocos cientos de aterrizajes.",
+   "source": "Quality Magazine 2024, 'Inspection intervals' ('at these tire changes, the wheels are subjected to inspection'); FAA AC 65-15A, p. 385 ('Before mounting any tire, examine the wheel carefully to make sure there are no cracked or injured parts')"
+  },
+  {
+   "claim": "El neumático se apoya y sella contra el asiento del talón de la rueda; en esa zona de contacto la rueda recibe los esfuerzos de los aterrizajes, y ahí se buscan grietas con corrientes inducidas.",
+   "source": "FAA AC 65-15A, p. 387 ('The air pressure contained in the tubeless tire seals the tire bead against the wheel bead seat'); Quality Magazine 2024 ('ET is used to detect cracks and cracklike flaws in the bead seat', 'The high stress of landings… is transferred to the wheel by the tire in this contact area'); Evident (Olympus), 'Eddy current wheel probes' (sonda que cubre el asiento del talón)"
+  },
+  {
+   "claim": "Las grietas en las ruedas suelen deberse a fatiga.",
+   "source": "FAA AC 65-15A, p. 390 ('Cracks can usually be traced to fatigue failure')"
+  },
+  {
+   "claim": "La inspección por corrientes inducidas detecta grietas superficiales pequeñas, producidas en servicio, con muy poca preparación de la pieza y sin dañarla.",
+   "source": "FAA AC 43.13-1B, par. 5-25 y 5-27 ('particularly well-suited for detection of service-induced cracks', 'with a minimum of part preparation'); par. 5-7 (NDI 'without damage or destruction of the item')"
+  },
+  {
+   "claim": "Al aplicar corriente alterna a la bobina de la sonda se inducen corrientes en la pieza (si es conductora, como el aluminio); una grieta altera el recorrido de esas corrientes y el equipo muestra el cambio (en un diagrama o con la desviación de una aguja).",
+   "source": "FAA AC 43.13-1B, par. 5-25 ('Eddy currents are induced in a test article when an alternating current is applied to a test coil', 'Flaws… influence the flow of eddy currents', 'Instruments display the impedance changes…'); tabla 5-1 (materiales conductores)"
+  },
+  {
+   "claim": "La mayoría de las ruedas de avión son de aleación de aluminio (no magnética, por eso no sirven las partículas magnéticas, que solo funcionan en hierro y acero).",
+   "source": "Evident (Olympus) ('most wheels are made from an aluminum alloy'); FAA AC 43.13-1B, par. 5-40 (partículas magnéticas 'only on ferro-magnetic materials (iron and steel)')"
+  },
+  {
+   "claim": "Una rueda agrietada se retira del servicio para repararla o sustituirla.",
+   "source": "FAA AC 43.13-1B, par. 9-20 ('Wheels that are cracked or damaged must be taken out of service for repair or replacement'); Quality Magazine 2024 ('if there are any cracks discovered, the wheel is deemed unserviceable')"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair, cap. 5 (NDI, corrientes inducidas) y cap. 9 (tren de aterrizaje y ruedas)",
+  "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook, cap. 9 (ruedas)",
+  "Quality Magazine (2024): Nondestructive Testing (NDT) of Commercial Aircraft Wheels",
+  "Evident (Olympus): Eddy current wheel probes help ensure a safe landing"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B, cap. 5 (NDI): corrientes inducidas, par. 5-25 a 5-31 (copia del texto)",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/530/530268.pdf"
+   },
+   {
+    "title": "FAA AC 43.13-1B, cap. 9 (tren de aterrizaje, ruedas, par. 9-7 a 9-20) (copia del texto)",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/460/460695.pdf"
+   },
+   {
+    "title": "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook (cap. 9, ruedas)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-15A.pdf"
+   },
+   {
+    "title": "Quality Magazine: Nondestructive Testing (NDT) of Commercial Aircraft Wheels",
+    "url": "https://www.qualitymag.com/articles/97718-nondestructive-testing-ndt-of-commercial-aircraft-wheels"
+   },
+   {
+    "title": "Evident (Olympus): Eddy current wheel probes help ensure a safe landing",
+    "url": "https://ims.evidentscientific.com/en/insights/eddy-current-wheel-probes-help-ensure-safe-landing"
+   },
+   {
+    "title": "FAA NDI Online Job Aid (corrientes inducidas: tren de aterrizaje y ruedas)",
+    "url": "https://www.faa.gov/licenses_certificates/airline_certification/part145_certification/references/NDI_Online_Jobaid.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261225-0702",
+ "labels": {
+  "¿ESCONDE UNA": "ANDAR",
+  "GRIETA?": "CRACK?",
+  "SE ABRE": "DO",
+  "EN DOS": "HISSE",
+  "EL BORDE": "KHAAS",
+  "CLAVE": "KINARA",
+  "CADA": "HAR",
+  "ATERRIZAJE": "LANDING",
+  "OJO": "DHYAN",
+  "LA": "YEH",
+  "SONDA": "PROBE",
+  "CORRIENTES": "CURRENT",
+  "¡LA SEÑAL": "SIGNAL",
+  "SALTA!": "UCHHLA!",
+  "FUERA DE": "SERVICE SE",
+  "SERVICIO": "BAHAR",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "FATIGA": "THAKAN",
+  "FUERA": "BAHAR"
+ },
+ "id": "ep-20261225-0707",
+ "flags": []
+}

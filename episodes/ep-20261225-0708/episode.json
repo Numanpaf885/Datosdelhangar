@@ -1,0 +1,256 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Eastern 855 (1983): chip detector bina O-ring ke",
+ "title": "Yeh jahaz apne teeno engine ke bina kyun reh gaya?",
+ "lines": [
+  {
+   "src": "¿Por qué este avión se quedó sin sus tres motores?",
+   "text": "Yeh jahaz apne teeno engine ke bina kyun reh gaya?",
+   "say": "यह जहाज़ अपने तीनों इंजन के बिना क्यों रह गया?",
+   "map": [
+    7,
+    7,
+    0,
+    1,
+    8,
+    9,
+    6,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "src": "1983: un trimotor despega de Miami con 172 personas.",
+   "text": "1983: teen engine ka jahaz Miami se udta hai, 172 log.",
+   "say": "उन्नीस सौ तिरासी: तीन इंजन का जहाज़ मियामी से उड़ता है, एक सौ बहत्तर लोग।",
+   "map": [
+    0,
+    1,
+    1,
+    7,
+    6,
+    5,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "src": "Se enciende el aviso de aceite del motor central: lo apagan.",
+   "text": "Oil warning jalti hai, beech ke engine ki: band kiya.",
+   "say": "ऑयल वॉर्निंग जलती है, बीच के इंजन की: बंद किया।",
+   "map": [
+    0,
+    2,
+    1,
+    1,
+    0,
+    0,
+    6,
+    6,
+    4,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Volviendo a Miami, se paran los otros dos: planea sin motores.",
+   "text": "Miami lautte hue baaki do bhi ruke: bina engine glide.",
+   "say": "मियामी लौटते हुए बाक़ी दो भी रुके: बिना इंजन ग्लाइड।",
+   "map": [
+    1,
+    0,
+    0,
+    6,
+    3,
+    3,
+    3,
+    4,
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Pero todo empezó esa madrugada, en el mantenimiento.",
+   "text": "Lekin sab usi raat maintenance mein shuru hua.",
+   "say": "लेकिन सब उसी रात मेंटेनेंस में शुरू हुआ।",
+   "map": [
+    0,
+    1,
+    6,
+    2,
+    3,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "Cambiaron el imán que atrapa limaduras del aceite en cada motor.",
+   "text": "Unhone magnet badla jo oil ke zarre pakadta hai, har engine mein.",
+   "say": "उन्होंने मैग्नेट बदला जो ऑयल के ज़र्रे पकड़ता है, हर इंजन में।",
+   "map": [
+    0,
+    0,
+    1,
+    3,
+    7,
+    6,
+    5,
+    4,
+    11,
+    9,
+    10
+   ]
+  },
+  {
+   "src": "Los montaron sin sus anillos de goma, y el aceite se escapó.",
+   "text": "Bina rubber ring ke lagaya, aur oil bahar nikal gaya.",
+   "say": "बिना रबर रिंग के लगाया, और ऑयल बाहर निकल गया।",
+   "map": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    1,
+    5,
+    6,
+    6,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Arrancaron el motor central a baja altura y aterrizaron sin heridos.",
+   "text": "Neeche beech wala engine phir chala; landing hui, sab salamat.",
+   "say": "नीचे बीच वाला इंजन फिर चला; लैंडिंग हुई, सब सलामत।",
+   "map": [
+    0,
+    1,
+    5,
+    1,
+    0,
+    0,
+    0,
+    6,
+    6,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "teen engine wala jahaz bina kisi engine ke kyun reh gaya, aur aakhir mein kya hua",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Yeh jahaz apne teeno engine ke bina kyun reh gaya? Eastern 855 ✈️",
+  "description": "5 May 1983 ko Eastern Air Lines ki flight 855, ek Lockheed L-1011 TriStar jismein 172 log the (162 passenger aur 10 crew), Miami se Nassau (Bahamas) ke liye udi. Beech wale engine (number 2) ki low oil pressure warning jali; crew ne use band kiya aur Miami wapas jaane ka faisla kiya. Wapas aate hue teeno engines ki oil quantity zero dikhne lagi aur engine 3 aur 1 bhi band ho gaye: jahaz bina power ke lagbhag 13,000 feet se 4,000 feet tak neeche aaya, jahan crew ne beech wala engine phir chala diya. Jahaz ek engine par Miami mein utra aur koi zakhmi nahi hua. Usi raat maintenance mein do mechanics ne har engine ka magnetic chip detector badla tha (ek magnet jo oil se metal ke zarre pakadta hai aur engine ke andar ghisaav ka pata deta hai). Unhe bina O-ring (rubber ki seal) ke lagaya gaya, aur flight mein oil bahar nikal gaya. Sabak: ek chhoti si galti, jab har engine par dohrai jaye, to sab ko ek saath nuksan pahuncha sakti hai.\n\nVideo ke liye simple kiya gaya: NTSB ki final report yeh bhi kehti hai ki supervisors ne procedure poora karne par zor nahi diya, airline ne pehle ke milte-julte incidents ko waqt par seriously nahi liya, aur baad mein kiya gaya leak check ise pakad nahi paaya. Har jahaz aur har engine ka apna procedure hota hai; hamesha manual follow hota hai.\nSources: NTSB, report AAR-84-04, Eastern Air Lines, Lockheed L-1011 N334EA, Miami (Florida), 5 May 1983.",
+  "instagram": "Yeh jahaz apne teeno engine ke bina kyun reh gaya? ✈️\n\n📅 1983: teen engine ka jahaz Miami se udta hai, 172 log\n⚠️ Beech ke engine ki oil warning: band kiya\n🔄 Miami lautte hue baaki do bhi ruke\n🌙 Lekin sab usi raat maintenance mein shuru hua…\n\nAapke hisaab se us raat kya hua tha? 👇\n\nVideo ke liye simple kiya gaya: final report mein aur bhi factors hain; yahan main kahani hai.\nSources: NTSB, report AAR-84-04 (Eastern Air Lines 855).\n\n#aviation #airplane #facts #aviationsafety #hindi",
+  "tiktok": "Yeh jahaz apne teeno engine ke bina kyun reh gaya? Eastern 855 (1983) ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#aviationsafety",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 5 de mayo de 1983, el vuelo 855 de Eastern Air Lines, un Lockheed L-1011 (N334EA), despegó de Miami hacia Nassau (Bahamas) con 10 tripulantes y 162 pasajeros (172 personas).",
+   "source": "NTSB AAR-84-04, Synopsis y 1.1 ('with 10 crewmembers and 162 passengers on board')"
+  },
+  {
+   "claim": "Se encendió la luz de baja presión de aceite del motor número 2 (el central); el comandante ordenó apagarlo y la tripulación decidió volver a Miami.",
+   "source": "NTSB AAR-84-04, Synopsis y 1.1 ('the low oil pressure light on the No. 2 engine illuminated'; 'decided to return to Miami to land')"
+  },
+  {
+   "claim": "Durante el regreso se apagaron por sí solos los motores 3 y 1, y el avión descendió sin potencia desde unos 13.000 pies hasta unos 4.000.",
+   "source": "NTSB AAR-84-04, Synopsis y 1.1 ('the No. 3 engine flamed out'; 'the No. 1 engine flamed out'; 'descended without power from about 13,000 feet to about 4,000 feet')"
+  },
+  {
+   "claim": "Esa madrugada (hacia la 1:30 del 5 de mayo), con el avión estacionado en Miami, dos mecánicos cambiaron el detector magnético de partículas principal de los tres motores.",
+   "source": "NTSB AAR-84-04, 1.17.4–1.17.5 (tarjeta de trabajo 7204; los tres motores)"
+  },
+  {
+   "claim": "El detector magnético atrae las pequeñas partículas de metal del aceite, que indican desgaste interno del motor.",
+   "source": "NTSB AAR-84-04, 1.17.2 ('attracts small particles of metal which may be present in the line'; 'Metal particles in the oil line indicate that internal components of the engine are in a state of distress')"
+  },
+  {
+   "claim": "Los detectores se instalaron sin sus juntas tóricas (anillos de goma que sellan y evitan que el aceite a presión se escape), lo que provocó la pérdida de lubricación de los tres motores.",
+   "source": "NTSB AAR-84-04, 1.3, 1.12 y causa probable ('installed without O-ring seals'; 'the omission of all the O-ring seals on the master chip detector assemblies leading to the loss of lubrication')"
+  },
+  {
+   "claim": "La tripulación volvió a arrancar el motor 2 a unos 4.000 pies y aterrizó en Miami con un solo motor; ninguno de los ocupantes resultó herido.",
+   "source": "NTSB AAR-84-04, Synopsis, 1.1 y 1.2 ('The airplane made a one-engine landing at Miami International Airport'; sin heridos)"
+  },
+  {
+   "claim": "La causa probable incluye también que los supervisores no exigieron cumplir el procedimiento y que la aerolínea no valoró adecuadamente sucesos parecidos anteriores.",
+   "source": "NTSB AAR-84-04, causa probable ('the repeated failure of supervisory personnel…'; 'the failure of Eastern Air Lines management to assess adequately the significance of similar previous occurrences')"
+  }
+ ],
+ "sources": [
+  "NTSB Aircraft Accident Report AAR-84-04: Eastern Air Lines, Inc., Lockheed L-1011, N334EA, Miami International Airport, Miami, Florida, May 5, 1983"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB AAR-84-04, Eastern Air Lines L-1011 N334EA, Miami, 5-5-1983 (texto completo del informe)",
+    "url": "https://rvs-bi.de/publications/Incidents/DOCS/ComAndRep/Eastern/Ntsb8404.html"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261225-0703",
+ "labels": {
+  "¿SIN": "BINA",
+  "MOTORES?": "ENGINE?",
+  "MIAMI,": "MIAMI,",
+  "1983": "1983",
+  "AVISO DE": "OIL",
+  "ACEITE": "WARNING",
+  "SE PARAN": "BAAKI DO",
+  "LOS OTROS": "BHI BAND",
+  "SIN": "BINA",
+  "MOTORES": "ENGINE",
+  "ESPERA…": "RUKIYE…",
+  "UN": "EK",
+  "IMÁN": "MAGNET",
+  "EN LOS": "TEENO",
+  "TRES": "ENGINE",
+  "ANILLOS": "RING",
+  "EL ACEITE": "OIL",
+  "SE ESCAPA": "NIKAL GAYA",
+  "MOTOR": "BEECH KA",
+  "CENTRAL": "ENGINE",
+  "HERIDOS": "ZAKHM",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "MIAMI": "MIAMI",
+  "APAGADO": "BAND"
+ },
+ "id": "ep-20261225-0708",
+ "flags": []
+}
