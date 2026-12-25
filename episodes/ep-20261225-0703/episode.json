@@ -1,0 +1,103 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Eastern 855 (1983): detectores de partículas sin sus juntas tóricas",
+ "title": "¿Por qué este avión se quedó sin sus tres motores?",
+ "lines": [
+  {
+   "text": "¿Por qué este avión se quedó sin sus tres motores?"
+  },
+  {
+   "text": "1983: un trimotor despega de Miami con 172 personas.",
+   "say": "Mil novecientos ochenta y tres: un trimotor despega de Miami con ciento setenta y dos personas."
+  },
+  {
+   "text": "Se enciende el aviso de aceite del motor central: lo apagan."
+  },
+  {
+   "text": "Volviendo a Miami, se paran los otros dos: planea sin motores."
+  },
+  {
+   "text": "Pero todo empezó esa madrugada, en el mantenimiento."
+  },
+  {
+   "text": "Cambiaron el imán que atrapa limaduras del aceite en cada motor."
+  },
+  {
+   "text": "Los montaron sin sus anillos de goma, y el aceite se escapó."
+  },
+  {
+   "text": "Arrancaron el motor central a baja altura y aterrizaron sin heridos."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué un avión de tres motores se quedó sin ninguno (y cómo acabó)",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Por qué este avión se quedó sin sus tres motores? Eastern 855 ✈️",
+  "description": "El 5 de mayo de 1983, el vuelo 855 de Eastern Air Lines, un Lockheed L-1011 TriStar con 172 personas a bordo (162 pasajeros y 10 tripulantes), despegó de Miami hacia Nassau, en las Bahamas. Se encendió el aviso de baja presión de aceite del motor central (el número 2); la tripulación lo apagó y decidió volver a Miami. Durante el regreso, los indicadores de cantidad de aceite de los tres motores marcaron cero y se pararon también los motores 3 y 1: el avión bajó sin potencia desde unos 13.000 pies hasta unos 4.000, donde la tripulación logró arrancar de nuevo el motor central. Aterrizó en Miami con un solo motor y nadie resultó herido. Esa madrugada, en el mantenimiento, dos mecánicos habían cambiado el detector magnético de partículas de cada motor (un imán que atrapa limaduras del aceite y avisa de desgaste dentro del motor). Los montaron sin sus juntas tóricas (los anillos de goma que sellan), y el aceite se escapó en vuelo. La lección: un detalle pequeño, repetido en todos los motores, puede afectarlos a la vez.\n\nSimplificado para el video: el informe final de la NTSB señala también que los supervisores no exigieron cumplir el procedimiento, que la aerolínea no valoró a tiempo incidentes parecidos anteriores y que la prueba de fugas que se hizo después no lo detectó. Cada avión y cada motor tienen sus propios procedimientos; manda siempre el manual.\nFuentes: NTSB, informe AAR-84-04, Eastern Air Lines, Lockheed L-1011 N334EA, Miami (Florida), 5 de mayo de 1983.",
+  "instagram": "¿Por qué este avión se quedó sin sus tres motores? ✈️\n\n📅 1983: un trimotor despega de Miami con 172 personas\n⚠️ Se enciende el aviso de aceite del motor central: lo apagan\n🔄 Volviendo a Miami, se paran los otros dos\n🌙 Pero todo empezó esa madrugada, en el mantenimiento…\n\n¿Qué crees que pasó esa noche? 👇\n\nSimplificado para el video: el informe final describe más factores; aquí va el hilo principal.\nFuentes: NTSB, informe AAR-84-04 (Eastern Air Lines 855).\n\n#aviones #aviacion #avgeek #seguridadaerea #datoscuriosos",
+  "tiktok": "¿Por qué este avión se quedó sin sus tres motores? El caso Eastern 855 (1983) ✈️ #aviones #aviacion #avgeek #seguridadaerea",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#seguridadaerea",
+   "#datoscuriosos"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 5 de mayo de 1983, el vuelo 855 de Eastern Air Lines, un Lockheed L-1011 (N334EA), despegó de Miami hacia Nassau (Bahamas) con 10 tripulantes y 162 pasajeros (172 personas).",
+   "source": "NTSB AAR-84-04, Synopsis y 1.1 ('with 10 crewmembers and 162 passengers on board')"
+  },
+  {
+   "claim": "Se encendió la luz de baja presión de aceite del motor número 2 (el central); el comandante ordenó apagarlo y la tripulación decidió volver a Miami.",
+   "source": "NTSB AAR-84-04, Synopsis y 1.1 ('the low oil pressure light on the No. 2 engine illuminated'; 'decided to return to Miami to land')"
+  },
+  {
+   "claim": "Durante el regreso se apagaron por sí solos los motores 3 y 1, y el avión descendió sin potencia desde unos 13.000 pies hasta unos 4.000.",
+   "source": "NTSB AAR-84-04, Synopsis y 1.1 ('the No. 3 engine flamed out'; 'the No. 1 engine flamed out'; 'descended without power from about 13,000 feet to about 4,000 feet')"
+  },
+  {
+   "claim": "Esa madrugada (hacia la 1:30 del 5 de mayo), con el avión estacionado en Miami, dos mecánicos cambiaron el detector magnético de partículas principal de los tres motores.",
+   "source": "NTSB AAR-84-04, 1.17.4–1.17.5 (tarjeta de trabajo 7204; los tres motores)"
+  },
+  {
+   "claim": "El detector magnético atrae las pequeñas partículas de metal del aceite, que indican desgaste interno del motor.",
+   "source": "NTSB AAR-84-04, 1.17.2 ('attracts small particles of metal which may be present in the line'; 'Metal particles in the oil line indicate that internal components of the engine are in a state of distress')"
+  },
+  {
+   "claim": "Los detectores se instalaron sin sus juntas tóricas (anillos de goma que sellan y evitan que el aceite a presión se escape), lo que provocó la pérdida de lubricación de los tres motores.",
+   "source": "NTSB AAR-84-04, 1.3, 1.12 y causa probable ('installed without O-ring seals'; 'the omission of all the O-ring seals on the master chip detector assemblies leading to the loss of lubrication')"
+  },
+  {
+   "claim": "La tripulación volvió a arrancar el motor 2 a unos 4.000 pies y aterrizó en Miami con un solo motor; ninguno de los ocupantes resultó herido.",
+   "source": "NTSB AAR-84-04, Synopsis, 1.1 y 1.2 ('The airplane made a one-engine landing at Miami International Airport'; sin heridos)"
+  },
+  {
+   "claim": "La causa probable incluye también que los supervisores no exigieron cumplir el procedimiento y que la aerolínea no valoró adecuadamente sucesos parecidos anteriores.",
+   "source": "NTSB AAR-84-04, causa probable ('the repeated failure of supervisory personnel…'; 'the failure of Eastern Air Lines management to assess adequately the significance of similar previous occurrences')"
+  }
+ ],
+ "sources": [
+  "NTSB Aircraft Accident Report AAR-84-04: Eastern Air Lines, Inc., Lockheed L-1011, N334EA, Miami International Airport, Miami, Florida, May 5, 1983"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB AAR-84-04, Eastern Air Lines L-1011 N334EA, Miami, 5-5-1983 (texto completo del informe)",
+    "url": "https://rvs-bi.de/publications/Incidents/DOCS/ComAndRep/Eastern/Ntsb8404.html"
+   }
+  ]
+ },
+ "id": "ep-20261225-0703",
+ "flags": []
+}

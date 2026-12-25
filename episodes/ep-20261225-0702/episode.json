@@ -1,0 +1,125 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "topic": "Cómo se inspecciona una rueda con corrientes inducidas",
+ "title": "Esta rueda parece sana. ¿Cómo saben si esconde una grieta?",
+ "lines": [
+  {
+   "text": "Esta rueda parece sana. ¿Cómo saben si esconde una grieta?"
+  },
+  {
+   "text": "Al cambiar el neumático, la rueda se abre en dos mitades."
+  },
+  {
+   "text": "La zona clave es el borde donde se apoya el neumático."
+  },
+  {
+   "text": "Cada aterrizaje la aprieta ahí, y el metal se fatiga."
+  },
+  {
+   "text": "Pero al principio, esa grieta casi no se ve."
+  },
+  {
+   "text": "Por eso pasan una sonda: su bobina crea corrientes en el metal."
+  },
+  {
+   "text": "Una grieta las desvía, y la señal salta en la pantalla."
+  },
+  {
+   "text": "Con grieta, esa rueda queda fuera de servicio."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "cómo saben si una rueda que parece sana esconde una grieta",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Cómo encuentran una grieta que no se ve en la rueda del avión? 🔍",
+  "description": "Cuando se cambia el neumático de un avión, la rueda se abre en sus dos mitades y se inspecciona. Una de las zonas más vigiladas es el borde donde se apoya el neumático (el asiento del talón): ahí se transmiten los esfuerzos de cada aterrizaje y pueden nacer grietas por fatiga. Para encontrarlas se usan corrientes inducidas (en inglés, eddy current): una bobina con corriente alterna crea corrientes en el metal; una grieta altera su recorrido y el equipo lo muestra en pantalla. Es una inspección no destructiva: no daña la pieza. Una rueda con grietas se retira del servicio para repararla o sustituirla, según su manual.\n\nSimplificado para el video: el intervalo, la zona exacta, el método (corrientes inducidas, líquidos penetrantes, ultrasonidos…) y los criterios de rechazo los fija el manual de mantenimiento de cada rueda; manda siempre ese manual.\nFuentes: FAA AC 43.13-1B, cap. 5 (corrientes inducidas, par. 5-25 a 5-27) y cap. 9 (ruedas, par. 9-7, 9-17 y 9-20); FAA AC 65-15A, cap. 9 (ruedas); Quality Magazine, «Nondestructive Testing (NDT) of Commercial Aircraft Wheels» (2024).",
+  "instagram": "¿Cómo encuentran una grieta que no se ve en la rueda de un avión? 🔍\n\n🛞 Al cambiar el neumático, la rueda se abre en dos mitades\n🎯 La zona clave: el borde donde se apoya el neumático\n🛬 Cada aterrizaje la aprieta ahí, y el metal se fatiga\n👀 Al principio, la grieta casi no se ve…\n\n¿Sabías que las ruedas de los aviones se abren en dos? 👇\n\nSimplificado para el video: el método, la zona y los intervalos los fija el manual de cada rueda.\nFuentes: FAA AC 43.13-1B (cap. 5 y 9), FAA AC 65-15A.\n\n#aviones #aviacion #curiosidades #datoscuriosos #avgeek",
+  "tiktok": "¿Cómo encuentran una grieta que casi no se ve en la rueda de un avión? 🔍 #aviones #aviacion #avgeek #datoscuriosos",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#datoscuriosos",
+   "#avgeek"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Las ruedas de muchos aviones son de dos mitades (ruedas partidas) unidas con pernos; al montarlas, las tuercas se aprietan al par indicado.",
+   "source": "FAA AC 43.13-1B, par. 9-7e ('In split-type wheels…', 'When bolting wheel halves together, tighten the nuts to the proper torque value'); Quality Magazine 2024 ('Larger commercial wheels are comprised of two-wheel halves')"
+  },
+  {
+   "claim": "Las ruedas se inspeccionan al cambiar el neumático; en ruedas grandes de aviones comerciales ese cambio puede llegar cada pocos cientos de aterrizajes.",
+   "source": "Quality Magazine 2024, 'Inspection intervals' ('at these tire changes, the wheels are subjected to inspection'); FAA AC 65-15A, p. 385 ('Before mounting any tire, examine the wheel carefully to make sure there are no cracked or injured parts')"
+  },
+  {
+   "claim": "El neumático se apoya y sella contra el asiento del talón de la rueda; en esa zona de contacto la rueda recibe los esfuerzos de los aterrizajes, y ahí se buscan grietas con corrientes inducidas.",
+   "source": "FAA AC 65-15A, p. 387 ('The air pressure contained in the tubeless tire seals the tire bead against the wheel bead seat'); Quality Magazine 2024 ('ET is used to detect cracks and cracklike flaws in the bead seat', 'The high stress of landings… is transferred to the wheel by the tire in this contact area'); Evident (Olympus), 'Eddy current wheel probes' (sonda que cubre el asiento del talón)"
+  },
+  {
+   "claim": "Las grietas en las ruedas suelen deberse a fatiga.",
+   "source": "FAA AC 65-15A, p. 390 ('Cracks can usually be traced to fatigue failure')"
+  },
+  {
+   "claim": "La inspección por corrientes inducidas detecta grietas superficiales pequeñas, producidas en servicio, con muy poca preparación de la pieza y sin dañarla.",
+   "source": "FAA AC 43.13-1B, par. 5-25 y 5-27 ('particularly well-suited for detection of service-induced cracks', 'with a minimum of part preparation'); par. 5-7 (NDI 'without damage or destruction of the item')"
+  },
+  {
+   "claim": "Al aplicar corriente alterna a la bobina de la sonda se inducen corrientes en la pieza (si es conductora, como el aluminio); una grieta altera el recorrido de esas corrientes y el equipo muestra el cambio (en un diagrama o con la desviación de una aguja).",
+   "source": "FAA AC 43.13-1B, par. 5-25 ('Eddy currents are induced in a test article when an alternating current is applied to a test coil', 'Flaws… influence the flow of eddy currents', 'Instruments display the impedance changes…'); tabla 5-1 (materiales conductores)"
+  },
+  {
+   "claim": "La mayoría de las ruedas de avión son de aleación de aluminio (no magnética, por eso no sirven las partículas magnéticas, que solo funcionan en hierro y acero).",
+   "source": "Evident (Olympus) ('most wheels are made from an aluminum alloy'); FAA AC 43.13-1B, par. 5-40 (partículas magnéticas 'only on ferro-magnetic materials (iron and steel)')"
+  },
+  {
+   "claim": "Una rueda agrietada se retira del servicio para repararla o sustituirla.",
+   "source": "FAA AC 43.13-1B, par. 9-20 ('Wheels that are cracked or damaged must be taken out of service for repair or replacement'); Quality Magazine 2024 ('if there are any cracks discovered, the wheel is deemed unserviceable')"
+  }
+ ],
+ "sources": [
+  "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair, cap. 5 (NDI, corrientes inducidas) y cap. 9 (tren de aterrizaje y ruedas)",
+  "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook, cap. 9 (ruedas)",
+  "Quality Magazine (2024): Nondestructive Testing (NDT) of Commercial Aircraft Wheels",
+  "Evident (Olympus): Eddy current wheel probes help ensure a safe landing"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 43.13-1B, cap. 5 (NDI): corrientes inducidas, par. 5-25 a 5-31 (copia del texto)",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/530/530268.pdf"
+   },
+   {
+    "title": "FAA AC 43.13-1B, cap. 9 (tren de aterrizaje, ruedas, par. 9-7 a 9-20) (copia del texto)",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/460/460695.pdf"
+   },
+   {
+    "title": "FAA AC 65-15A, Airframe & Powerplant Mechanics Airframe Handbook (cap. 9, ruedas)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-15A.pdf"
+   },
+   {
+    "title": "Quality Magazine: Nondestructive Testing (NDT) of Commercial Aircraft Wheels",
+    "url": "https://www.qualitymag.com/articles/97718-nondestructive-testing-ndt-of-commercial-aircraft-wheels"
+   },
+   {
+    "title": "Evident (Olympus): Eddy current wheel probes help ensure a safe landing",
+    "url": "https://ims.evidentscientific.com/en/insights/eddy-current-wheel-probes-help-ensure-safe-landing"
+   },
+   {
+    "title": "FAA NDI Online Job Aid (corrientes inducidas: tren de aterrizaje y ruedas)",
+    "url": "https://www.faa.gov/licenses_certificates/airline_certification/part145_certification/references/NDI_Online_Jobaid.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261225-0702",
+ "flags": []
+}
