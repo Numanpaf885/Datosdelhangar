@@ -1,0 +1,114 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "El cable de puesta a tierra al repostar",
+ "title": "Antes de cargar combustible, conectan este cable. ¿Para qué?",
+ "lines": [
+  {
+   "text": "Antes de cargar combustible, conectan este cable. ¿Para qué?"
+  },
+  {
+   "text": "Une el camión con el avión, y se pone antes que la manguera."
+  },
+  {
+   "text": "Al terminar, es lo último que se quita."
+  },
+  {
+   "text": "Y el peligro que evita es invisible."
+  },
+  {
+   "text": "El combustible, al correr por filtros y mangueras, se carga de electricidad estática."
+  },
+  {
+   "text": "Sin el cable, al conectar la manguera podría saltar una chispa…"
+  },
+  {
+   "text": "…justo donde hay vapores de combustible, que pueden arder."
+  },
+  {
+   "text": "El cable los iguala eléctricamente: entre ellos no salta ninguna chispa."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "para qué sirve el cable que conectan antes de cargar combustible",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Para qué es el cable que conectan antes de cargar combustible? ⛽",
+  "description": "Antes de cargar combustible, el operador une con un cable el camión (o el dispensador de hidrante) y el avión, y solo después conecta la manguera; al terminar, ese cable es lo último que se quita. El motivo es la electricidad estática: el combustible se carga al correr por bombas, filtros y mangueras. Si el equipo y el avión quedan con distinto potencial eléctrico, al conectar la boquilla podría saltar una chispa justo donde hay vapores de combustible. El cable los iguala eléctricamente y entre ellos no salta ninguna chispa.\n\nSimplificado para el video: aunque se le suele llamar «cable de tierra», lo que se exige es unir el equipo de combustible con el avión (en inglés, bonding); la norma NFPA 407 no permite poner el avión a tierra solo para cargar combustible. El cable no evita todas las descargas: las de dentro del tanque se controlan con otras medidas (caudal, filtros, tiempos de espera). El orden exacto lo fijan el manual del avión y el procedimiento del proveedor de combustible.\nFuentes: NFPA 407 (2022), sección 4.2.5; Flight Safety Foundation, Airport Operations, marzo-abril de 1991; Aeropuerto de Phoenix Sky Harbor, guía de estudio para operadores de combustible.",
+  "instagram": "Antes de cargar combustible, conectan este cable. ¿Para qué? ⛽\n\n🔌 Une el camión con el avión\n1️⃣ Se pone antes que la manguera\n🔚 Y al terminar, es lo último que se quita\n⚡ El combustible se carga de electricidad estática al correr por filtros y mangueras…\n\n¿Lo habías visto desde la ventanilla? 👇\n\nSimplificado para el video: lo que se exige es unir el equipo con el avión; mandan el manual y el procedimiento del proveedor.\nFuentes: NFPA 407; Flight Safety Foundation; Phoenix Sky Harbor.\n\n#aviones #aviacion #avgeek #datoscuriosos #combustible",
+  "tiktok": "Antes de cargar combustible, conectan este cable. ¿Para qué? ⛽ #aviones #aviacion #avgeek #combustible",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#datoscuriosos",
+   "#combustible"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Antes de cualquier conexión de combustible, el equipo de combustible se une eléctricamente al avión con un cable.",
+   "source": "NFPA 407 (2022) 4.2.5.1: 'Prior to making any fueling connection to an aircraft or fuel servicing vehicle, the fueling equipment shall be bonded'"
+  },
+  {
+   "claim": "Al terminar, se desconecta en orden inverso: el cable de unión es lo último que se quita.",
+   "source": "NFPA 407 (2022) 4.2.5.1.1 ('maintained until fueling connections have been removed') y 4.2.5.5 ('disconnected in the reverse order of connection'); Phoenix Sky Harbor, Study Guide for Fuel Handlers, p. 21"
+  },
+  {
+   "claim": "El combustible se carga de electricidad estática al fluir por bombas, filtros, tuberías y mangueras.",
+   "source": "Flight Safety Foundation, Airport Operations, mar-abr 1991, p. 1 ('the flowing friction of the fuel through pipes, pumps, filters and delivery nozzles'); Envoy Air Fueling Newsletter #10, citando NFPA 407 ('Fuel through the hose may generate static')"
+  },
+  {
+   "claim": "Una chispa de estática entre el equipo y el avión puede encender los vapores de combustible.",
+   "source": "Flight Safety Foundation 1991, p. 1 ('a source of ignition for any ignitable fuel vapors present'); Code 7700, Fueling ('you could still get a spark between the two'); NFPA 407 4.2.5.2.1 (en carga por encima del ala, unir antes de quitar el tapón)"
+  },
+  {
+   "claim": "El cable iguala el potencial eléctrico del equipo y del avión, para que no salte una chispa entre ellos.",
+   "source": "NFPA 407 (2022) 4.2.5.1: 'a conductive path to equalize the potential between the fueling equipment and the aircraft'; Envoy Air Newsletter #10: 'Safety against fires from static spark ignition depends upon preventing a difference of potential'"
+  },
+  {
+   "claim": "No es una toma de tierra: NFPA 407 no permite poner el avión a tierra solo para cargar combustible; lo exigido es la unión (bonding).",
+   "source": "NFPA 407 (2022) 4.2.5.1.2: 'Grounding for the sole purpose of aircraft fueling shall not be permitted'; Flight Safety Foundation 1991, p. 2"
+  }
+ ],
+ "sources": [
+  "NFPA 407 (2022), Standard for Aircraft Fuel Servicing, 4.2.5 Bonding",
+  "Flight Safety Foundation, Airport Operations Vol. 17 No. 2 (Mar-Apr 1991): New Do's and Don'ts about Aircraft Fueling",
+  "Phoenix Sky Harbor International Airport: Study Guide for Fuel Handlers (2006)",
+  "Envoy Air, Maintenance Safety and Compliance Fueling Newsletter #10 (2017)",
+  "Code 7700: Fueling"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NFPA 407 Standard for Aircraft Fuel Servicing, 2022 edition",
+    "url": "https://www.flystl.com/wp-content/uploads/2024/12/NFPA-407-2022.pdf"
+   },
+   {
+    "title": "Flight Safety Foundation, Airport Operations Mar-Apr 1991: New Do's and Don'ts about Aircraft Fueling",
+    "url": "https://flightsafety.org/ao/ao_mar-apr91.pdf"
+   },
+   {
+    "title": "Phoenix Sky Harbor: Study Guide for Fuel Handlers",
+    "url": "https://www.skyharbor.com/media/ryvj1zep/study-guide-for-fuel-handlers.pdf"
+   },
+   {
+    "title": "Envoy Air Fueling Newsletter #10",
+    "url": "https://envoyair.com/wp-content/uploads/2023/01/DOC_MQMSC_Fueling-Newsletter-Vol-10.pdf"
+   },
+   {
+    "title": "Code 7700: Fueling",
+    "url": "https://code7700.com/fueling.htm"
+   }
+  ]
+ },
+ "id": "ep-20261226-0707",
+ "flags": []
+}

@@ -1,0 +1,121 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "¿Por qué la unidad de potencia auxiliar (APU) va en la cola?",
+ "title": "Hay un motor escondido en la cola. ¿Por qué ahí?",
+ "lines": [
+  {
+   "text": "Hay un motor escondido en la cola. ¿Por qué ahí?"
+  },
+  {
+   "text": "Es la APU: una turbina pequeña que no empuja el avión.",
+   "say": "Es la a pe u: una turbina pequeña que no empuja el avión."
+  },
+  {
+   "text": "En tierra, da electricidad, aire acondicionado y aire para arrancar los motores."
+  },
+  {
+   "text": "Pero su lugar no es casualidad."
+  },
+  {
+   "text": "Hace mucho ruido, suelta gases calientes y puede incendiarse."
+  },
+  {
+   "text": "Por eso va al final de la cola, detrás de una pared cortafuegos."
+  },
+  {
+   "text": "Su escape sale hacia atrás, lejos de la cabina y de la gente."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué el motor escondido (la APU) va en la cola",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Por qué hay un motor escondido en la cola del avión? ✈️",
+  "description": "Muchos aviones comerciales llevan en la punta de la cola una APU (unidad de potencia auxiliar): una pequeña turbina de gas que no está hecha para empujar el avión. En tierra, con los motores principales apagados, mueve un generador que da electricidad y entrega aire a presión para el aire acondicionado y para arrancar los motores. Como es una turbina, su compartimento es una zona de fuego designada: lleva su propia detección y extinción de incendios y una pared cortafuegos la separa del resto del avión. Y su escape sale por detrás, lejos de la cabina y del personal que trabaja alrededor del avión.\n\nSimplificado para el video: no todos los aviones llevan APU ni todos la llevan en la cola, y cada modelo tiene sus propios límites y procedimientos de uso; manda siempre el manual del avión.\nFuentes: FAA TSO-C77b «Gas Turbine Auxiliary Power Units»; 14 CFR 25.1181 (zonas de fuego designadas); D. Scholz, HAW Hamburg, apuntes «Airborne Auxiliary Power (ATA 49)»; Simple Flying, «What Is An APU?»; The Points Guy, «What's the hole in your plane's tail?».",
+  "instagram": "Hay un motor escondido en la cola del avión. ¿Por qué ahí? ✈️\n\n🔧 Es la APU, una turbina pequeña que no empuja el avión\n⚡ En tierra da electricidad\n❄️ Aire acondicionado para la cabina\n🌀 Y aire a presión para arrancar los motores\n🔥 Pero hace ruido, suelta gases calientes y puede incendiarse…\n\n¿Te habías fijado en el agujero de la punta de la cola? 👇\n\nSimplificado para el video: no todos los aviones la llevan en la cola; manda el manual de cada avión.\nFuentes: FAA TSO-C77b; 14 CFR 25.1181; D. Scholz (HAW Hamburg), ATA 49.\n\n#aviones #aviacion #avgeek #datoscuriosos #motores",
+  "tiktok": "Hay un motor escondido en la cola del avión. ¿Por qué ahí? ✈️ #aviones #aviacion #avgeek #motores",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#datoscuriosos",
+   "#motores"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En la mayoría de los aviones comerciales la APU va instalada en el cono de cola.",
+   "source": "D. Scholz, HAW Hamburg, 'Airborne Auxiliary Power (ATA 49)': 'The APU is installed in the tail cone of most airplanes'"
+  },
+  {
+   "claim": "La APU es una pequeña turbina de gas que no está pensada para propulsar el avión.",
+   "source": "FAA TSO-C77b, apéndice 1, 3.2: 'Any gas turbine-powered unit delivering rotating shaft power, compressor air, or both which is not intended for direct propulsion of an aircraft'; Scholz: 'a compact, self-contained gas turbine-powered unit'"
+  },
+  {
+   "claim": "En tierra da electricidad (generador) y aire a presión para el aire acondicionado y para arrancar los motores principales, sin depender de equipos externos.",
+   "source": "Scholz, ATA 49: 'The APU shaft also drives a 90 kVA generator'; 'With APU pneumatic power it is possible to start the aircraft main engines and operate the air conditioning system'; 'ground operation independent from external power supply'"
+  },
+  {
+   "claim": "Hace ruido y suelta gases de escape calientes; su escape no debe entrar en el avión.",
+   "source": "FAA TSO-C77b, 5.6.1: the exhaust system 'must be designed and constructed so as to prevent leakage of exhaust gases into the aircraft'; EUROAVIA (ruido y vibración lejos de la cabina)"
+  },
+  {
+   "claim": "Puede incendiarse: el compartimento de la APU es una zona de fuego designada, con detección y extinción de incendios.",
+   "source": "14 CFR 25.1181(a)(4): 'Any auxiliary power unit compartment'; Scholz: 'The APU compartment is equipped with a fire detection and extinguishing system'"
+  },
+  {
+   "claim": "Va al final de la cola, separada por una pared cortafuegos.",
+   "source": "Scholz, ATA 49: 'installed in the tail cone ... isolated from flight critical structure and control surfaces by a firewall'"
+  },
+  {
+   "claim": "Su escape sale por detrás, en la punta de la cola, lejos de la cabina y del personal de tierra.",
+   "source": "Simple Flying, 'What Is An APU?' ('keep it away from ground crew and operations'; agujero de la cola = escape); The Points Guy ('away from all the ground staff'); EUROAVIA ('keeps the loud noise ... far away from the passenger cabin')"
+  }
+ ],
+ "sources": [
+  "FAA TSO-C77b, Gas Turbine Auxiliary Power Units",
+  "14 CFR 25.1181, Designated fire zones; regions included",
+  "D. Scholz, HAW Hamburg, Airborne Auxiliary Power (ATA 49), lecture notes",
+  "Simple Flying: What Is An APU?",
+  "The Points Guy: What's the Hole in Your Plane's Tail? It's the Little Engine That Could: The APU",
+  "EUROAVIA Blog: Did You Know? The Hidden Power in the Tail"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA TSO-C77b Gas Turbine Auxiliary Power Units (with ARAC APU notice)",
+    "url": "https://www.faa.gov/media/31556"
+   },
+   {
+    "title": "14 CFR 25.1181 Designated fire zones; regions included",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.1181"
+   },
+   {
+    "title": "D. Scholz, HAW Hamburg: Airborne Auxiliary Power (ATA 49)",
+    "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA49.pdf"
+   },
+   {
+    "title": "Simple Flying: What Is An APU?",
+    "url": "https://simpleflying.com/what-is-an-apu/"
+   },
+   {
+    "title": "The Points Guy: What's the Hole in Your Plane's Tail? The APU",
+    "url": "https://thepointsguy.com/airline/what-is-the-apu/"
+   },
+   {
+    "title": "EUROAVIA Blog: Did You Know? The Hidden Power in the Tail",
+    "url": "https://blog.euroavia.eu/2026/04/21/did-you-know-the-hidden-power-in-the-tail/"
+   }
+  ]
+ },
+ "id": "ep-20261226-0706",
+ "flags": []
+}
