@@ -1,0 +1,267 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "Fuel bharte waqt jahaz se joda jane wala cable",
+ "title": "Fuel bharne se pehle yeh cable lagate hain. Kyun?",
+ "lines": [
+  {
+   "src": "Antes de cargar combustible, conectan este cable. ¿Para qué?",
+   "text": "Fuel bharne se pehle yeh cable lagate hain. Kyun?",
+   "say": "फ़्यूल भरने से पहले यह केबल लगाते हैं। क्यों?",
+   "map": [
+    3,
+    2,
+    1,
+    0,
+    6,
+    4,
+    5,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Une el camión con el avión, y se pone antes que la manguera.",
+   "text": "Truck ko jahaz se jodta hai, pipe se pehle.",
+   "say": "ट्रक को जहाज़ से जोड़ता है, पाइप से पहले।",
+   "map": [
+    0,
+    0,
+    0,
+    3,
+    2,
+    2,
+    5,
+    5,
+    5,
+    8,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Al terminar, es lo último que se quita.",
+   "text": "Kaam ke baad, yeh sab se aakhir mein hatta hai.",
+   "say": "काम के बाद, यह सब से आख़िर में हटता है।",
+   "map": [
+    0,
+    0,
+    9,
+    3,
+    6,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Y el peligro que evita es invisible.",
+   "text": "Aur jo khatra yeh rokta hai, woh dikhta nahi.",
+   "say": "और जो ख़तरा यह रोकता है, वह दिखता नहीं।",
+   "map": [
+    0,
+    2,
+    2,
+    1,
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "src": "El combustible, al correr por filtros y mangueras, se carga de electricidad estática.",
+   "text": "Fuel filter aur pipe se guzarta hai, aur static bijli ban jati hai.",
+   "say": "फ़्यूल फ़िल्टर और पाइप से गुज़रता है, और स्टैटिक बिजली बन जाती है।",
+   "map": [
+    0,
+    0,
+    4,
+    1,
+    4,
+    1,
+    2,
+    3,
+    7,
+    7,
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Sin el cable, al conectar la manguera podría saltar una chispa…",
+   "text": "Cable ke bina, pipe lagate waqt ek chingari nikal sakti hai…",
+   "say": "केबल के बिना, पाइप लगाते वक़्त एक चिंगारी निकल सकती है…",
+   "map": [
+    0,
+    1,
+    2,
+    5,
+    4,
+    3,
+    3,
+    9,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "…justo donde hay vapores de combustible, que pueden arder.",
+   "text": "…wahin jahan fuel ki bhaap hai, jo jal sakti hai.",
+   "say": "…वहीं जहाँ फ़्यूल की भाप है, जो जल सकती है।",
+   "map": [
+    0,
+    1,
+    5,
+    4,
+    3,
+    2,
+    6,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "El cable los iguala eléctricamente: entre ellos no salta ninguna chispa.",
+   "text": "Cable dono ki bijli barabar karta hai: koi chingari nahi.",
+   "say": "केबल दोनों की बिजली बराबर करता है: कोई चिंगारी नहीं।",
+   "map": [
+    0,
+    0,
+    1,
+    3,
+    4,
+    7,
+    7,
+    9,
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "fuel bharne se pehle lagne wala cable kis kaam ka hai",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Jahaz mein fuel bharne se pehle yeh cable kyun lagate hain? ⛽",
+  "description": "Fuel bharne se pehle operator ek cable se truck (ya hydrant dispenser) ko jahaz se jodta hai, aur uske baad hi pipe lagata hai; kaam ke baad yeh cable sab se aakhir mein hatta hai. Wajah static bijli hai: fuel pump, filter aur pipe se guzarte hue charge ho jata hai. Agar equipment aur jahaz ka electric potential alag ho, to nozzle lagate waqt ek chingari nikal sakti hai, theek wahan jahan fuel ki bhaap hoti hai. Cable dono ko bijli mein barabar kar deta hai, aur unke beech koi chingari nahi nikalti.\n\nVideo ke liye simple kiya gaya: ise aksar \"earthing cable\" kehte hain, lekin zaroori hai equipment ko jahaz se jodna (bonding); NFPA 407 sirf fuel bharne ke liye jahaz ko earth karne ki ijazat nahi deta. Cable har discharge nahi rokta: tank ke andar wale discharge doosre tareeqon se control hote hain (flow, filter, intezaar ka waqt). Sahi order jahaz ka manual aur fuel supplier ka procedure tay karta hai.\nSources: NFPA 407 (2022), section 4.2.5; Flight Safety Foundation, Airport Operations, March-April 1991; Phoenix Sky Harbor Airport, Study Guide for Fuel Handlers.",
+  "instagram": "Fuel bharne se pehle yeh cable lagate hain. Kyun? ⛽\n\n🔌 Yeh truck ko jahaz se jodta hai\n1️⃣ Pipe se pehle lagta hai\n🔚 Aur kaam ke baad sab se aakhir mein hatta hai\n⚡ Filter aur pipe se guzarte hue static bijli ban jati hai…\n\nAapne yeh cable kabhi khidki se dekha hai? 👇\n\nVideo ke liye simple kiya gaya: zaroori hai equipment ko jahaz se jodna; manual aur supplier ka procedure hamesha pehle.\nSources: NFPA 407, Flight Safety Foundation, Phoenix Sky Harbor.\n\n#aviation #airplane #facts #fuel #hindi",
+  "tiktok": "Jahaz mein fuel bharne se pehle yeh cable kyun lagate hain? ⛽ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#fuel",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Antes de cualquier conexión de combustible, el equipo de combustible se une eléctricamente al avión con un cable.",
+   "source": "NFPA 407 (2022) 4.2.5.1: 'Prior to making any fueling connection to an aircraft or fuel servicing vehicle, the fueling equipment shall be bonded'"
+  },
+  {
+   "claim": "Al terminar, se desconecta en orden inverso: el cable de unión es lo último que se quita.",
+   "source": "NFPA 407 (2022) 4.2.5.1.1 ('maintained until fueling connections have been removed') y 4.2.5.5 ('disconnected in the reverse order of connection'); Phoenix Sky Harbor, Study Guide for Fuel Handlers, p. 21"
+  },
+  {
+   "claim": "El combustible se carga de electricidad estática al fluir por bombas, filtros, tuberías y mangueras.",
+   "source": "Flight Safety Foundation, Airport Operations, mar-abr 1991, p. 1 ('the flowing friction of the fuel through pipes, pumps, filters and delivery nozzles'); Envoy Air Fueling Newsletter #10, citando NFPA 407 ('Fuel through the hose may generate static')"
+  },
+  {
+   "claim": "Una chispa de estática entre el equipo y el avión puede encender los vapores de combustible.",
+   "source": "Flight Safety Foundation 1991, p. 1 ('a source of ignition for any ignitable fuel vapors present'); Code 7700, Fueling ('you could still get a spark between the two'); NFPA 407 4.2.5.2.1 (en carga por encima del ala, unir antes de quitar el tapón)"
+  },
+  {
+   "claim": "El cable iguala el potencial eléctrico del equipo y del avión, para que no salte una chispa entre ellos.",
+   "source": "NFPA 407 (2022) 4.2.5.1: 'a conductive path to equalize the potential between the fueling equipment and the aircraft'; Envoy Air Newsletter #10: 'Safety against fires from static spark ignition depends upon preventing a difference of potential'"
+  },
+  {
+   "claim": "No es una toma de tierra: NFPA 407 no permite poner el avión a tierra solo para cargar combustible; lo exigido es la unión (bonding).",
+   "source": "NFPA 407 (2022) 4.2.5.1.2: 'Grounding for the sole purpose of aircraft fueling shall not be permitted'; Flight Safety Foundation 1991, p. 2"
+  }
+ ],
+ "sources": [
+  "NFPA 407 (2022), Standard for Aircraft Fuel Servicing, 4.2.5 Bonding",
+  "Flight Safety Foundation, Airport Operations Vol. 17 No. 2 (Mar-Apr 1991): New Do's and Don'ts about Aircraft Fueling",
+  "Phoenix Sky Harbor International Airport: Study Guide for Fuel Handlers (2006)",
+  "Envoy Air, Maintenance Safety and Compliance Fueling Newsletter #10 (2017)",
+  "Code 7700: Fueling"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NFPA 407 Standard for Aircraft Fuel Servicing, 2022 edition",
+    "url": "https://www.flystl.com/wp-content/uploads/2024/12/NFPA-407-2022.pdf"
+   },
+   {
+    "title": "Flight Safety Foundation, Airport Operations Mar-Apr 1991: New Do's and Don'ts about Aircraft Fueling",
+    "url": "https://flightsafety.org/ao/ao_mar-apr91.pdf"
+   },
+   {
+    "title": "Phoenix Sky Harbor: Study Guide for Fuel Handlers",
+    "url": "https://www.skyharbor.com/media/ryvj1zep/study-guide-for-fuel-handlers.pdf"
+   },
+   {
+    "title": "Envoy Air Fueling Newsletter #10",
+    "url": "https://envoyair.com/wp-content/uploads/2023/01/DOC_MQMSC_Fueling-Newsletter-Vol-10.pdf"
+   },
+   {
+    "title": "Code 7700: Fueling",
+    "url": "https://code7700.com/fueling.htm"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261226-0707",
+ "labels": {
+  "¿Y ESTE": "YEH",
+  "CABLE?": "CABLE KYUN?",
+  "PRIMERO,": "PEHLE,",
+  "EL CABLE": "CABLE",
+  "Y SALE": "AUR HATTA",
+  "EL ÚLTIMO": "SAB SE AAKHIR",
+  "OJO": "DHYAN SE",
+  "CARGA": "STATIC",
+  "ESTÁTICA": "BIJLI",
+  "SIN": "BINA",
+  "CABLE…": "CABLE…",
+  "UNA": "EK",
+  "CHISPA": "CHINGARI",
+  "¡FUEGO!": "AAG!",
+  "FUEGO": "AAG",
+  "LOS": "DONO",
+  "IGUALA": "BARABAR",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "MANGUERA": "PIPE",
+  "ANTES": "PEHLE",
+  "ÚLTIMO": "AAKHIR MEIN",
+  "FILTRO": "FILTER",
+  "AVIÓN": "JAHAZ",
+  "?": "?",
+  "=": "="
+ },
+ "id": "ep-20261226-0711",
+ "flags": []
+}

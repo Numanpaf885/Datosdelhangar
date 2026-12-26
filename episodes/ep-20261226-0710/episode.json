@@ -1,0 +1,260 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "APU jahaz ki tail mein kyun hoti hai?",
+ "title": "Jahaz ki tail mein ek engine chhupa hai. Wahan kyun?",
+ "lines": [
+  {
+   "src": "Hay un motor escondido en la cola. ¿Por qué ahí?",
+   "text": "Jahaz ki tail mein ek engine chhupa hai. Wahan kyun?",
+   "say": "जहाज़ की टेल में एक इंजन छुपा है। वहाँ क्यों?",
+   "map": [
+    7,
+    4,
+    5,
+    6,
+    3,
+    2,
+    2,
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Es la APU: una turbina pequeña que no empuja el avión.",
+   "text": "Yeh APU hai: ek chhoti turbine jo jahaz ko aage nahi dhakelti.",
+   "say": "यह एपीयू है: एक छोटी टरबाइन जो जहाज़ को आगे नहीं धकेलती।",
+   "map": [
+    2,
+    0,
+    1,
+    3,
+    5,
+    4,
+    6,
+    10,
+    11,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "En tierra, da electricidad, aire acondicionado y aire para arrancar los motores.",
+   "text": "Zameen par yeh bijli, AC aur engine start karne ki hawa deti hai.",
+   "say": "ज़मीन पर यह बिजली, एसी और इंजन स्टार्ट करने की हवा देती है।",
+   "map": [
+    0,
+    0,
+    11,
+    3,
+    4,
+    4,
+    5,
+    10,
+    8,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Pero su lugar no es casualidad.",
+   "text": "Lekin yeh jagah aise hi nahi chuni gayi.",
+   "say": "लेकिन यह जगह ऐसे ही नहीं चुनी गई।",
+   "map": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    3
+   ]
+  },
+  {
+   "src": "Hace mucho ruido, suelta gases calientes y puede incendiarse.",
+   "text": "Bahut shor, garam gas, aur aag lag sakti hai.",
+   "say": "बहुत शोर, गरम गैस, और आग लग सकती है।",
+   "map": [
+    0,
+    0,
+    1,
+    3,
+    3,
+    2,
+    4,
+    7,
+    5
+   ]
+  },
+  {
+   "src": "Por eso va al final de la cola, detrás de una pared cortafuegos.",
+   "text": "Isi liye yeh tail ke aakhir mein hai, firewall ke peeche.",
+   "say": "इसी लिए यह टेल के आख़िर में है, फ़ायरवॉल के पीछे।",
+   "map": [
+    0,
+    1,
+    7,
+    5,
+    5,
+    4,
+    3,
+    3,
+    10,
+    9,
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Su escape sale hacia atrás, lejos de la cabina y de la gente.",
+   "text": "Iska exhaust peeche nikalta hai, cabin aur logon se door.",
+   "say": "इसका एग्ज़ॉस्ट पीछे निकलता है, केबिन और लोगों से दूर।",
+   "map": [
+    0,
+    1,
+    3,
+    2,
+    2,
+    9,
+    8,
+    5,
+    5,
+    6,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "chhupa hua engine (APU) tail mein hi kyun hai",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Hawai jahaz ki tail mein chhupa engine: wahan kyun? ✈️",
+  "description": "Bahut se passenger jahazon ki tail ke aakhir mein ek APU (auxiliary power unit) hoti hai: ek chhoti gas turbine jo jahaz ko aage dhakelne ke liye nahi bani. Zameen par, jab bade engine band hote hain, yeh generator chala kar bijli deti hai, aur AC aur engine start karne ke liye pressure wali hawa deti hai. Turbine hone ki wajah se iska compartment fire zone hota hai: iska apna fire detection aur extinguisher hota hai, aur ek firewall ise baaki jahaz se alag karti hai. Aur iska exhaust peeche nikalta hai, cabin aur jahaz ke aas paas kaam karne wale logon se door.\n\nVideo ke liye simple kiya gaya: har jahaz mein APU nahi hoti, aur har jahaz mein yeh tail mein nahi hoti; har model ki apni limits aur procedure hain. Hamesha jahaz ka manual follow hota hai.\nSources: FAA TSO-C77b \"Gas Turbine Auxiliary Power Units\"; 14 CFR 25.1181 (designated fire zones); D. Scholz, HAW Hamburg, \"Airborne Auxiliary Power (ATA 49)\"; Simple Flying, \"What Is An APU?\"; The Points Guy, \"What's the hole in your plane's tail?\".",
+  "instagram": "Jahaz ki tail mein ek engine chhupa hai. Wahan kyun? ✈️\n\n🔧 Yeh APU hai, ek chhoti turbine jo jahaz ko aage nahi dhakelti\n⚡ Zameen par bijli deti hai\n❄️ Cabin ke liye AC\n🌀 Aur engine start karne ke liye hawa\n🔥 Lekin shor, garam gas aur aag ka khatra…\n\nAapne tail ke aakhir mein woh surakh dekha hai? 👇\n\nVideo ke liye simple kiya gaya: har jahaz mein yeh tail mein nahi hoti; manual hamesha pehle.\nSources: FAA TSO-C77b, 14 CFR 25.1181, D. Scholz (HAW Hamburg) ATA 49.\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "Jahaz ki tail mein ek engine chhupa hai. Wahan kyun? ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En la mayoría de los aviones comerciales la APU va instalada en el cono de cola.",
+   "source": "D. Scholz, HAW Hamburg, 'Airborne Auxiliary Power (ATA 49)': 'The APU is installed in the tail cone of most airplanes'"
+  },
+  {
+   "claim": "La APU es una pequeña turbina de gas que no está pensada para propulsar el avión.",
+   "source": "FAA TSO-C77b, apéndice 1, 3.2: 'Any gas turbine-powered unit delivering rotating shaft power, compressor air, or both which is not intended for direct propulsion of an aircraft'; Scholz: 'a compact, self-contained gas turbine-powered unit'"
+  },
+  {
+   "claim": "En tierra da electricidad (generador) y aire a presión para el aire acondicionado y para arrancar los motores principales, sin depender de equipos externos.",
+   "source": "Scholz, ATA 49: 'The APU shaft also drives a 90 kVA generator'; 'With APU pneumatic power it is possible to start the aircraft main engines and operate the air conditioning system'; 'ground operation independent from external power supply'"
+  },
+  {
+   "claim": "Hace ruido y suelta gases de escape calientes; su escape no debe entrar en el avión.",
+   "source": "FAA TSO-C77b, 5.6.1: the exhaust system 'must be designed and constructed so as to prevent leakage of exhaust gases into the aircraft'; EUROAVIA (ruido y vibración lejos de la cabina)"
+  },
+  {
+   "claim": "Puede incendiarse: el compartimento de la APU es una zona de fuego designada, con detección y extinción de incendios.",
+   "source": "14 CFR 25.1181(a)(4): 'Any auxiliary power unit compartment'; Scholz: 'The APU compartment is equipped with a fire detection and extinguishing system'"
+  },
+  {
+   "claim": "Va al final de la cola, separada por una pared cortafuegos.",
+   "source": "Scholz, ATA 49: 'installed in the tail cone ... isolated from flight critical structure and control surfaces by a firewall'"
+  },
+  {
+   "claim": "Su escape sale por detrás, en la punta de la cola, lejos de la cabina y del personal de tierra.",
+   "source": "Simple Flying, 'What Is An APU?' ('keep it away from ground crew and operations'; agujero de la cola = escape); The Points Guy ('away from all the ground staff'); EUROAVIA ('keeps the loud noise ... far away from the passenger cabin')"
+  }
+ ],
+ "sources": [
+  "FAA TSO-C77b, Gas Turbine Auxiliary Power Units",
+  "14 CFR 25.1181, Designated fire zones; regions included",
+  "D. Scholz, HAW Hamburg, Airborne Auxiliary Power (ATA 49), lecture notes",
+  "Simple Flying: What Is An APU?",
+  "The Points Guy: What's the Hole in Your Plane's Tail? It's the Little Engine That Could: The APU",
+  "EUROAVIA Blog: Did You Know? The Hidden Power in the Tail"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA TSO-C77b Gas Turbine Auxiliary Power Units (with ARAC APU notice)",
+    "url": "https://www.faa.gov/media/31556"
+   },
+   {
+    "title": "14 CFR 25.1181 Designated fire zones; regions included",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.1181"
+   },
+   {
+    "title": "D. Scholz, HAW Hamburg: Airborne Auxiliary Power (ATA 49)",
+    "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA49.pdf"
+   },
+   {
+    "title": "Simple Flying: What Is An APU?",
+    "url": "https://simpleflying.com/what-is-an-apu/"
+   },
+   {
+    "title": "The Points Guy: What's the Hole in Your Plane's Tail? The APU",
+    "url": "https://thepointsguy.com/airline/what-is-the-apu/"
+   },
+   {
+    "title": "EUROAVIA Blog: Did You Know? The Hidden Power in the Tail",
+    "url": "https://blog.euroavia.eu/2026/04/21/did-you-know-the-hidden-power-in-the-tail/"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261226-0706",
+ "labels": {
+  "¿UN MOTOR": "CHHUPA HUA",
+  "OCULTO?": "ENGINE?",
+  "¿POR QUÉ": "WAHAN",
+  "AHÍ?": "KYUN?",
+  "LA": "YEH",
+  "APU": "APU",
+  "EN": "ZAMEEN",
+  "TIERRA": "PAR",
+  "ESPERA…": "RUKIYE…",
+  "EL": "ASAL",
+  "PROBLEMA": "MASLA",
+  "AL FINAL,": "AAKHIR MEIN,",
+  "AISLADA": "ALAG",
+  "LEJOS DE": "SAB SE",
+  "TODOS": "DOOR",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "MOTOR": "ENGINE",
+  "RUIDO": "SHOR",
+  "GASES": "GAS",
+  "FUEGO": "AAG",
+  "CORTAFUEGOS": "FIREWALL",
+  "LEJOS": "DOOR",
+  "?": "?"
+ },
+ "id": "ep-20261226-0710",
+ "flags": []
+}
