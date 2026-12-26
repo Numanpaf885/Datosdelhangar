@@ -1,0 +1,485 @@
+{
+ "duration": 23.9,
+ "words": [
+  {
+   "text": "Hay",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "un",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "text": "motor",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.54
+  },
+  {
+   "text": "escondido",
+   "line": 0,
+   "start": 0.54,
+   "end": 1.1
+  },
+  {
+   "text": "en",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.18
+  },
+  {
+   "text": "la",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.3
+  },
+  {
+   "text": "cola.",
+   "line": 0,
+   "start": 1.3,
+   "end": 1.56
+  },
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 1.82,
+   "end": 1.973
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 1.973,
+   "end": 2.127
+  },
+  {
+   "text": "ahí?",
+   "line": 0,
+   "start": 2.127,
+   "end": 2.28
+  },
+  {
+   "text": "Es",
+   "line": 1,
+   "start": 2.54,
+   "end": 2.802
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 2.802,
+   "end": 3.064
+  },
+  {
+   "text": "APU:",
+   "line": 1,
+   "start": 3.064,
+   "end": 3.325
+  },
+  {
+   "text": "una",
+   "line": 1,
+   "start": 3.325,
+   "end": 3.587
+  },
+  {
+   "text": "turbina",
+   "line": 1,
+   "start": 3.587,
+   "end": 3.849
+  },
+  {
+   "text": "pequeña",
+   "line": 1,
+   "start": 3.849,
+   "end": 4.111
+  },
+  {
+   "text": "que",
+   "line": 1,
+   "start": 4.111,
+   "end": 4.373
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 4.373,
+   "end": 4.635
+  },
+  {
+   "text": "empuja",
+   "line": 1,
+   "start": 4.635,
+   "end": 4.896
+  },
+  {
+   "text": "el",
+   "line": 1,
+   "start": 4.896,
+   "end": 5.158
+  },
+  {
+   "text": "avión.",
+   "line": 1,
+   "start": 5.158,
+   "end": 5.42
+  },
+  {
+   "text": "En",
+   "line": 2,
+   "start": 5.68,
+   "end": 5.82
+  },
+  {
+   "text": "tierra,",
+   "line": 2,
+   "start": 5.82,
+   "end": 6.1
+  },
+  {
+   "text": "da",
+   "line": 2,
+   "start": 6.48,
+   "end": 6.62
+  },
+  {
+   "text": "electricidad,",
+   "line": 2,
+   "start": 6.62,
+   "end": 7.24
+  },
+  {
+   "text": "aire",
+   "line": 2,
+   "start": 7.46,
+   "end": 7.66
+  },
+  {
+   "text": "acondicionado",
+   "line": 2,
+   "start": 7.66,
+   "end": 8.4
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 8.4,
+   "end": 8.56
+  },
+  {
+   "text": "aire",
+   "line": 2,
+   "start": 8.56,
+   "end": 8.76
+  },
+  {
+   "text": "para",
+   "line": 2,
+   "start": 8.76,
+   "end": 9.0
+  },
+  {
+   "text": "arrancar",
+   "line": 2,
+   "start": 9.0,
+   "end": 9.42
+  },
+  {
+   "text": "los",
+   "line": 2,
+   "start": 9.42,
+   "end": 9.6
+  },
+  {
+   "text": "motores.",
+   "line": 2,
+   "start": 9.6,
+   "end": 10.02
+  },
+  {
+   "text": "Pero",
+   "line": 3,
+   "start": 10.28,
+   "end": 10.44
+  },
+  {
+   "text": "su",
+   "line": 3,
+   "start": 10.44,
+   "end": 10.6
+  },
+  {
+   "text": "lugar",
+   "line": 3,
+   "start": 10.6,
+   "end": 10.86
+  },
+  {
+   "text": "no",
+   "line": 3,
+   "start": 10.86,
+   "end": 11.06
+  },
+  {
+   "text": "es",
+   "line": 3,
+   "start": 11.06,
+   "end": 11.22
+  },
+  {
+   "text": "casualidad.",
+   "line": 3,
+   "start": 11.22,
+   "end": 11.76
+  },
+  {
+   "text": "Hace",
+   "line": 4,
+   "start": 11.94,
+   "end": 12.14
+  },
+  {
+   "text": "mucho",
+   "line": 4,
+   "start": 12.14,
+   "end": 12.4
+  },
+  {
+   "text": "ruido,",
+   "line": 4,
+   "start": 12.4,
+   "end": 12.8
+  },
+  {
+   "text": "suelta",
+   "line": 4,
+   "start": 13.1,
+   "end": 13.44
+  },
+  {
+   "text": "gases",
+   "line": 4,
+   "start": 13.44,
+   "end": 13.66
+  },
+  {
+   "text": "calientes",
+   "line": 4,
+   "start": 13.66,
+   "end": 14.18
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 14.18,
+   "end": 14.36
+  },
+  {
+   "text": "puede",
+   "line": 4,
+   "start": 14.36,
+   "end": 14.56
+  },
+  {
+   "text": "incendiarse.",
+   "line": 4,
+   "start": 14.56,
+   "end": 15.24
+  },
+  {
+   "text": "Por",
+   "line": 5,
+   "start": 15.46,
+   "end": 15.6
+  },
+  {
+   "text": "eso",
+   "line": 5,
+   "start": 15.6,
+   "end": 15.78
+  },
+  {
+   "text": "va",
+   "line": 5,
+   "start": 15.78,
+   "end": 15.96
+  },
+  {
+   "text": "al",
+   "line": 5,
+   "start": 15.96,
+   "end": 16.08
+  },
+  {
+   "text": "final",
+   "line": 5,
+   "start": 16.08,
+   "end": 16.26
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 16.26,
+   "end": 16.44
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 16.44,
+   "end": 16.54
+  },
+  {
+   "text": "cola,",
+   "line": 5,
+   "start": 16.54,
+   "end": 16.82
+  },
+  {
+   "text": "detrás",
+   "line": 5,
+   "start": 17.16,
+   "end": 17.46
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 17.46,
+   "end": 17.58
+  },
+  {
+   "text": "una",
+   "line": 5,
+   "start": 17.58,
+   "end": 17.72
+  },
+  {
+   "text": "pared",
+   "line": 5,
+   "start": 17.72,
+   "end": 18.04
+  },
+  {
+   "text": "cortafuegos.",
+   "line": 5,
+   "start": 18.04,
+   "end": 18.72
+  },
+  {
+   "text": "Su",
+   "line": 6,
+   "start": 19.02,
+   "end": 19.16
+  },
+  {
+   "text": "escape",
+   "line": 6,
+   "start": 19.16,
+   "end": 19.46
+  },
+  {
+   "text": "sale",
+   "line": 6,
+   "start": 19.46,
+   "end": 19.8
+  },
+  {
+   "text": "hacia",
+   "line": 6,
+   "start": 19.8,
+   "end": 20.0
+  },
+  {
+   "text": "atrás,",
+   "line": 6,
+   "start": 20.0,
+   "end": 20.32
+  },
+  {
+   "text": "lejos",
+   "line": 6,
+   "start": 20.6,
+   "end": 20.9
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 20.9,
+   "end": 21.02
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 21.02,
+   "end": 21.12
+  },
+  {
+   "text": "cabina",
+   "line": 6,
+   "start": 21.12,
+   "end": 21.48
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 21.48,
+   "end": 21.56
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 21.56,
+   "end": 21.64
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 21.64,
+   "end": 21.72
+  },
+  {
+   "text": "gente.",
+   "line": 6,
+   "start": 21.72,
+   "end": 21.98
+  },
+  {
+   "text": "Sigue",
+   "line": 7,
+   "start": 22.3,
+   "end": 22.6
+  },
+  {
+   "text": "para",
+   "line": 7,
+   "start": 22.6,
+   "end": 22.84
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 22.84,
+   "end": 22.98
+  },
+  {
+   "text": "dato",
+   "line": 7,
+   "start": 22.98,
+   "end": 23.16
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 23.16,
+   "end": 23.3
+  },
+  {
+   "text": "mañana.",
+   "line": 7,
+   "start": 23.3,
+   "end": 23.5
+  }
+ ]
+}

@@ -1,10 +1,16 @@
 {
  "id": "ep-20261226-0706",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-26T07:06:02Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t033",
  "topic": "¿Por qué la unidad de potencia auxiliar (APU) va en la cola?",
  "title": "Hay un motor escondido en la cola. ¿Por qué ahí?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-26T07:07:33Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 24.6,
+ "rendered": "2026-12-26T07:11:04Z",
+ "notified": "2026-12-26T07:11:13Z"
 }
