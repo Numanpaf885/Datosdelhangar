@@ -1,11 +1,17 @@
 {
  "id": "ep-20261226-0710",
- "status": "scripted",
+ "status": "pending",
  "created": "2026-12-26T07:10:56Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t033",
  "topic": "¿Por qué la unidad de potencia auxiliar (APU) va en la cola?",
  "title": "Jahaz ki tail mein ek engine chhupa hai. Wahan kyun?",
  "channel": "ur",
- "source_episode": "ep-20261226-0706"
+ "source_episode": "ep-20261226-0706",
+ "build_started": "2026-12-26T07:16:47Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 29.0,
+ "rendered": "2026-12-26T07:21:08Z",
+ "notified": "2026-12-26T07:21:16Z"
 }
