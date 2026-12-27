@@ -1,0 +1,281 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "channel": "ur",
+ "source_episode": "ep-20261227-0707",
+ "topic": "Jet engine ko start karne ke liye hawa kyun chahiye?",
+ "title": "Yeh jet engine khud se start kyun nahi ho sakta?",
+ "lines": [
+  {
+   "src": "¿Por qué este motor a reacción no puede arrancar solo?",
+   "text": "Yeh jet engine khud se start kyun nahi ho sakta?",
+   "say": "यह जेट इंजन ख़ुद से स्टार्ट क्यों नहीं हो सकता?",
+   "map": [
+    6,
+    6,
+    0,
+    2,
+    1,
+    1,
+    7,
+    8,
+    5,
+    9
+   ]
+  },
+  {
+   "src": "Primero hay que girarlo con un arrancador movido por aire.",
+   "text": "Pehle ise starter ghumaata hai, jo hawa se chalta hai.",
+   "say": "पहले इसे स्टार्टर घुमाता है, जो हवा से चलता है।",
+   "map": [
+    0,
+    1,
+    1,
+    3,
+    2,
+    2,
+    2,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Ese aire viene de la APU, el motorcito de la cola…",
+   "text": "Yeh hawa APU se aati hai, tail wale chhote engine se…",
+   "say": "यह हवा एपीयू से आती है, टेल वाले छोटे इंजन से…",
+   "map": [
+    0,
+    1,
+    4,
+    3,
+    2,
+    2,
+    8,
+    9,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "O de un equipo en tierra, o de otro motor encendido.",
+   "text": "Ya ek ground unit se, ya doosre chalte hue engine se.",
+   "say": "या एक ग्राउंड यूनिट से, या दूसरे चलते हुए इंजन से।",
+   "map": [
+    0,
+    4,
+    1,
+    2,
+    3,
+    3,
+    5,
+    10,
+    6,
+    9,
+    7
+   ]
+  },
+  {
+   "src": "Pero ¿por qué no basta con una chispa?",
+   "text": "Lekin sirf ek spark kaafi kyun nahi hai?",
+   "say": "लेकिन सिर्फ़ एक स्पार्क काफ़ी क्यों नहीं है?",
+   "map": [
+    0,
+    5,
+    5,
+    6,
+    4,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "src": "Para quemar combustible necesita mucho aire, y lo mete el compresor.",
+   "text": "Jalane ke liye fuel ko bahut hawa chahiye, jo compressor deta hai.",
+   "say": "जलाने के लिए फ़्यूल को बहुत हवा चाहिए, जो कंप्रेसर देता है।",
+   "map": [
+    2,
+    0,
+    3,
+    7,
+    5,
+    6,
+    8,
+    8,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Y al compresor lo mueve la turbina, que necesita ese fuego.",
+   "text": "Aur compressor ko turbine ghumati hai, jise woh aag chahiye.",
+   "say": "और कंप्रेसर को टर्बाइन घुमाती है, जिसे वो आग चाहिए।",
+   "map": [
+    0,
+    2,
+    1,
+    2,
+    4,
+    3,
+    3,
+    6,
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Por eso el arrancador lo gira hasta que puede seguir solo.",
+   "text": "Is liye starter ghumaata hai, jab tak engine khud na chal pade.",
+   "say": "इस लिए स्टार्टर घुमाता है, जब तक इंजन ख़ुद न चल पड़े।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿NO ARRANCA": "KHUD START",
+  "SOLO?": "NAHI?",
+  "PRIMERO,": "PEHLE,",
+  "GIRARLO": "GHUMAO",
+  "AIRE DE": "APU KI",
+  "LA APU": "HAWA",
+  "O DE": "YA",
+  "TIERRA": "GROUND",
+  "OTRO MOTOR": "DOOSRA ENGINE",
+  "¿Y LA": "AUR",
+  "CHISPA?": "SPARK?",
+  "NECESITA": "ZYADA",
+  "AIRE": "HAWA",
+  "UN": "EK",
+  "CÍRCULO": "CHAKKAR",
+  "¡YA VA": "AB KHUD",
+  "SOLO!": "CHALA!",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "ARRANCADOR": "STARTER",
+  "APU": "APU",
+  "ENCENDIDO": "CHALU",
+  "COMPRESOR": "COMPRESSOR",
+  "TURBINA": "TURBINE",
+  "SOLO": "KHUD",
+  "?": "?"
+ },
+ "loop": {
+  "open": "jet engine khud se start kyun nahi ho sakta",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Jet engine khud se start kyun nahi ho sakta? ✈️",
+  "description": "Jet engine ek chakkar mein chalta hai: compressor hawa andar le kar dabata hai, combustion chamber mein fuel jalta hai, aur woh garam gas turbine ko ghumati hai, jo phir compressor ko ghumati hai. Ruke hue engine mein yeh chakkar khud shuru nahi ho sakta: bina ghume fuel jalane ke liye kaafi hawa nahi hoti, aur bina aag ke turbine compressor ko nahi ghumati. Isliye pehle ek starter engine ko ghumata hai; jab kaafi hawa aane lagti hai to spark aur fuel shuru hote hain, aur starter tab tak madad karta hai jab tak engine us speed tak na pahunch jaye jahan woh khud chal sake. Pehle chhod diya to engine shayad speed na pakde ya dheema bhi ho jaye. Zyada tar airliners mein starter ek chhoti turbine hai jo dabav wali hawa se chalti hai: yeh hawa APU (bahut se jahazon ki tail mein lagi chhoti turbine), ground ki air unit ya pehle se chal rahe doosre engine se aati hai.\n\nVideo ke liye simple kiya gaya: Boeing 787 aur bahut se chhote jet hawa ki jagah electric starter use karte hain, lekin idea wahi hai: engine ko tab tak ghumana jab tak woh khud na chal sake. Har jahaz ka start procedure alag hai; manual hamesha pehle.\nSources: FAA-H-8083-32, Aviation Maintenance Technician Handbook – Powerplant, ch. 5 \"Engine Starting Systems\"; D. Scholz, HAW Hamburg, \"Airborne Auxiliary Power (ATA 49)\"; NASA Glenn, \"Power Turbine\"; FlightGlobal, \"787 special: Electric dream\"; AviationPros, \"Electrification and E-Flight Part 4\".",
+  "instagram": "Jet engine khud se start kyun nahi ho sakta? ✈️\n\n🌀 Pehle ise starter ghumaata hai, jo hawa se chalta hai\n💨 Yeh hawa APU se aati hai, tail wale chhote engine se…\n🚚 …ya ground unit se, ya doosre chalte engine se\n⚡ Lekin sirf ek spark kaafi kyun nahi?\n\nAapka jawab? 👇\n\nVideo ke liye simple kiya gaya: zyada tar airliners aise start hote hain; Boeing 787 aur bahut se chhote jet electric starter use karte hain. Manual hamesha pehle.\nSources: FAA-H-8083-32 (Powerplant), ch. 5 \"Engine Starting Systems\".\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "Jet engine khud se start kyun nahi ho sakta? Jawab ek chakkar mein hai ✈️ #aviation #airplane #engine #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Un motor de turbina de gas se arranca haciendo girar su compresor de alta presión con un arrancador.",
+   "source": "FAA-H-8083-32, cap. 5, 'Gas Turbine Engine Starters' ('Gas turbine engines are started by rotating the high-pressure compressor.')"
+  },
+  {
+   "claim": "En los motores grandes, el arrancador habitual es de turbina de aire: aire comprimido mueve una pequeña turbina conectada al motor mediante engranajes reductores.",
+   "source": "FAA-H-8083-32, cap. 5, 'Air Turbine Starters' ('an axial flow turbine that turns a drive coupling through a reduction gear train…') e 'Introduction' ('Air turbine starters are driven by compressed air through a turbine wheel')"
+  },
+  {
+   "claim": "Ese aire llega de la APU, de un equipo de aire en tierra o de otro motor que ya está funcionando (arranque cruzado).",
+   "source": "FAA-H-8083-32, cap. 5, 'Air Turbine Starters' ('supplied from either a ground-operated air cart, the APU, or a cross-bleed start from an engine already operating')"
+  },
+  {
+   "claim": "La APU es una unidad compacta de turbina de gas, instalada en la cola de la mayoría de los aviones, y con su aire a presión puede arrancar los motores principales.",
+   "source": "D. Scholz, HAW Hamburg, 'Airborne Auxiliary Power (ATA 49)', 15.2 ('The APU is installed in the tail cone of most airplanes'; 'When running, the APU is able to start the main engines with its pneumatic power supply.')"
+  },
+  {
+   "claim": "El arrancador debe acelerar el compresor para que dé aire suficiente para la combustión; luego se dan el encendido y el combustible.",
+   "source": "FAA-H-8083-32, cap. 5 ('accelerate the compressor to provide sufficient air to support combustion in the combustion section, or burners'; 'the ignition is turned on followed by the fuel')"
+  },
+  {
+   "claim": "En un motor de turbina de gas, la turbina toma energía de los gases calientes de la combustión y con ella hace girar el compresor, unidos por un eje.",
+   "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, 'Power Turbine' ('to extract energy from the hot flow and turn the compressor')"
+  },
+  {
+   "claim": "La turbina, movida por los gases de la combustión, es la que hace girar el compresor; a baja velocidad el motor no produce energía suficiente para seguir girando o acelerar por sí mismo.",
+   "source": "FAA-H-8083-32, cap. 5, 'Gas Turbine Engine Starters' ('At low engine cranking speeds, the fuel flow rate is not sufficient to enable the engine to accelerate'; el motor no puede producir energía suficiente para sostener el giro en la fase inicial del arranque)"
+  },
+  {
+   "claim": "El arrancador sigue ayudando hasta que el motor alcanza una velocidad a la que se sostiene solo; si se desconectara antes, el motor podría no acelerar o incluso frenarse.",
+   "source": "FAA-H-8083-32, cap. 5 ('the starter must continue to assist the engine until the engine reaches a self-sustaining speed'; 'the engine would either fail to accelerate to idle speed or might even decelerate')"
+  },
+  {
+   "claim": "El Boeing 787 arranca sus motores con generadores eléctricos que hacen de arrancador, no con aire.",
+   "source": "FlightGlobal, '787 special: Electric dream' ('two 250kVA generators mounted to each engine, which also act as starter units'); AviationPros, 'Electrification and E-Flight Part 4' (arquitectura sin sangrado de aire del 787)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-32, Aviation Maintenance Technician Handbook – Powerplant, Chapter 5: Engine Starting Systems",
+  "FlightGlobal, 787 special: Electric dream (2006)",
+  "AviationPros, Electrification and E-Flight Part 4: Boeing Is on the Way to a (More) Electric Future (2018)",
+  "D. Scholz, HAW Hamburg, Airborne Auxiliary Power (ATA 49), apuntes",
+  "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Power Turbine"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-32 Aviation Maintenance Technician Handbook – Powerplant, cap. 5: Engine Starting Systems",
+    "url": "https://www.faa.gov/sites/faa.gov/files/07_amtp_ch5.pdf"
+   },
+   {
+    "title": "FlightGlobal: 787 special: Electric dream",
+    "url": "https://www.flightglobal.com/787-special-electric-dream/69721.article"
+   },
+   {
+    "title": "AviationPros: Electrification and E-Flight Part 4: Boeing Is on the Way to a (More) Electric Future",
+    "url": "https://www.aviationpros.com/article/12414609/electrification-and-e-flight-part-4-boeing-is-on-the-way-to-a-more-electric-future"
+   },
+   {
+    "title": "D. Scholz (HAW Hamburg): Airborne Auxiliary Power (ATA 49)",
+    "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA49.pdf"
+   },
+   {
+    "title": "NASA Glenn, Beginner's Guide to Aeronautics: Power Turbine",
+    "url": "https://www.grc.nasa.gov/www/K-12/airplane/powturb.html"
+   }
+  ]
+ },
+ "id": "ep-20261227-0712",
+ "flags": []
+}

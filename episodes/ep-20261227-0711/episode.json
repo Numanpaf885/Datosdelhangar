@@ -1,0 +1,280 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "channel": "ur",
+ "source_episode": "ep-20261227-0706",
+ "topic": "Southwest 1380 (2018): fan blade mein fatigue crack",
+ "title": "Engine ka yeh blade hawa mein kyun toot gaya?",
+ "lines": [
+  {
+   "src": "¿Por qué esta pala del motor se rompió en vuelo?",
+   "text": "Engine ka yeh blade hawa mein kyun toot gaya?",
+   "say": "इंजन का यह ब्लेड हवा में क्यों टूट गया?",
+   "map": [
+    6,
+    6,
+    2,
+    3,
+    1,
+    0,
+    7,
+    7,
+    5,
+    4
+   ]
+  },
+  {
+   "src": "2018: un Boeing 737 sale de Nueva York.",
+   "text": "2018: Boeing 737 New York se udta hai.",
+   "say": "दो हज़ार अठारह: बोइंग सेवन थ्री सेवन न्यू यॉर्क से उड़ता है।",
+   "map": [
+    0,
+    1,
+    1,
+    2,
+    6,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "src": "Subiendo, el motor izquierdo pierde una pala.",
+   "text": "Climb mein, left engine ek blade kho deta hai.",
+   "say": "क्लाइंब में, लेफ़्ट इंजन एक ब्लेड खो देता है।",
+   "map": [
+    0,
+    3,
+    3,
+    2,
+    6,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "Un trozo del capó del motor hace saltar una ventanilla.",
+   "text": "Engine cowling ka tukda ek khidki ukhaad deta hai.",
+   "say": "इंजन काउलिंग का टुकड़ा एक खिड़की उखाड़ देता है।",
+   "map": [
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    7,
+    6,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "Aterrizan en Filadelfia; una pasajera pierde la vida.",
+   "text": "Philadelphia mein landing; ek mahila passenger ki jaan jaati hai.",
+   "say": "फ़िलाडेल्फ़िया में लैंडिंग; एक महिला पैसेंजर की जान जाती है।",
+   "map": [
+    2,
+    1,
+    2,
+    3,
+    5,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Ahora viene lo que nadie vio…",
+   "text": "Ab woh jo kisi ne nahi dekha…",
+   "say": "अब वो जो किसी ने नहीं देखा…",
+   "map": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "src": "Por una grieta escondida en su raíz, dentro del disco.",
+   "text": "Chhupe hue crack se, jad mein, disk ke andar.",
+   "say": "छुपे हुए क्रैक से, जड़ में, डिस्क के अंदर।",
+   "map": [
+    3,
+    2,
+    2,
+    0,
+    5,
+    4,
+    4,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Creció vuelo a vuelo, por fatiga, y las revisiones no la detectaron.",
+   "text": "Har flight ke saath bada, fatigue se; inspection mein nahi pakda gaya.",
+   "say": "हर फ़्लाइट के साथ बड़ा, फ़टीग से; इंस्पेक्शन में नहीं पकड़ा गया।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    5,
+    7,
+    7,
+    7,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "src": "Desde entonces, esas palas se revisan con ultrasonidos una y otra vez.",
+   "text": "Tab se blades ki ultrasound se baar baar jaanch hoti hai.",
+   "say": "तब से ब्लेड्स की अल्ट्रासाउंड से बार बार जाँच होती है।",
+   "map": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    5,
+    4,
+    6,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿POR QUÉ": "KYUN",
+  "SE ROMPIÓ?": "TOOT GAYA?",
+  "CASO": "ASLI",
+  "REAL": "KISSA",
+  "EN PLENO": "FLIGHT",
+  "VUELO": "MEIN",
+  "EMERGENCIA": "EMERGENCY",
+  "ESPERA…": "RUKIYE…",
+  "UNA": "EK",
+  "GRIETA": "CRACK",
+  "VUELO A": "HAR FLIGHT",
+  "HOY:": "AB:",
+  "ULTRASONIDOS": "ULTRASOUND",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "2018": "2018",
+  "IZQUIERDO": "LEFT",
+  "CAPÓ": "COWLING",
+  "RAÍZ": "JAD",
+  "DISCO": "DISK",
+  "FATIGA": "FATIGUE",
+  "?": "?"
+ },
+ "loop": {
+  "open": "engine ka blade hawa mein kyun toot gaya",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "Engine ka yeh blade hawa mein kyun toot gaya? Southwest 1380 ✈️",
+  "description": "17 April 2018 ko Southwest Airlines ki flight 1380, ek Boeing 737-700, 144 passengers aur 5 crew ke saath New York (LaGuardia) se Dallas ja rahi thi. Lagbhag 32,000 feet tak climb karte hue left engine (CFM56-7B) ke fan ka ek blade jad se toot gaya. Engine cowling ke tukde fuselage se takraye, ek khidki nikal gayi aur cabin ka pressure achanak gir gaya. Crew ne lagbhag 17 minute baad Philadelphia mein landing ki; ek mahila passenger ki jaan gayi aur 8 passengers ko halki chot aayi. NTSB ke mutabik wajah blade ki jad (dovetail, jo fan disk ke slot mein fit hoti hai) mein low-cycle fatigue crack tha. Crack lagbhag 20,000 cycles mein bada hua; 2012 ke overhaul aur baad ki visual inspections mein woh nahi pakda gaya, aur NTSB ke hisaab se us waqt shayad pakda ja hi nahi sakta tha. Is ke baad CFM, FAA aur EASA ne in blades ki jad ki ultrasound inspection zaroori kar di, aur use baar baar dohrana hota hai: pehle har 3,000 cycles, phir 1,600.\n\nVideo ke liye simple kiya gaya: NTSB report yeh bhi batati hai ki blade ki takkar se cowling ke hisse kyun alag hue, aur directives eddy current inspection ko bhi ijazat deti hain. Interval har engine aur directive par depend karta hai; manual hamesha pehle.\nSources: NTSB report AAR-19/03 (Southwest Airlines 1380, Boeing 737-7H4 N772SW, 17 April 2018); FAA Airworthiness Directives 2018-09-51, 2018-09-10, 2018-18-01; EASA Emergency AD 2018-0093-E.",
+  "instagram": "Engine ka yeh blade hawa mein kyun toot gaya? ✈️\n\n📅 2018: Boeing 737 New York se Dallas ke liye udta hai\n⚠️ Climb mein left engine ek blade kho deta hai\n🪟 Cowling ka tukda ek khidki ukhaad deta hai\n🔍 Lekin asli raaz woh hai jo kisi ne nahi dekha…\n\nAapke hisaab se blade kyun toota? 👇\n\nVideo ke liye simple kiya gaya: final report mein aur bhi factors hain; yahan main baat hai. Manual hamesha pehle.\nSources: NTSB AAR-19/03 (Southwest 1380); FAA ADs 2018-09-51, 2018-09-10, 2018-18-01; EASA AD 2018-0093-E.\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "Engine ka yeh blade hawa mein kyun toot gaya? Southwest 1380 (2018) ✈️ #aviation #airplane #engine #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 17 de abril de 2018, el vuelo 1380 de Southwest Airlines, un Boeing 737-7H4 (737-700, N772SW), salió de LaGuardia (Nueva York) hacia Dallas Love Field con 144 pasajeros y 5 tripulantes.",
+   "source": "NTSB AAR-19/03, Executive Summary, p. viii ('Of the 144 passengers and 5 crewmembers aboard the airplane'; destino 'Dallas Love Field, Dallas, Texas')"
+  },
+  {
+   "claim": "Subiendo a través del nivel de vuelo 320 (unos 32.000 pies), el motor izquierdo (n.º 1, un CFM56-7B24) perdió la pala del fan n.º 13.",
+   "source": "NTSB AAR-19/03, p. viii ('while climbing through flight level 320 en route to the flight's assigned cruise altitude') y causa probable, p. ix ('fan blade No. 13')"
+  },
+  {
+   "claim": "La pala golpeó la carcasa del fan en un punto crítico; se desprendieron partes del capó del motor y una golpeó el fuselaje junto a una ventanilla, que se desprendió; la cabina se despresurizó rápidamente.",
+   "source": "NTSB AAR-19/03, causa probable, pp. ix–x ('impacting the engine fan case at a location that was critical…', 'which struck the fuselage near a cabin window and caused the window to depart from the airplane, the cabin to rapidly depressurize, and the passenger fatality')"
+  },
+  {
+   "claim": "El avión aterrizó en Filadelfia unos 17 minutos después; una pasajera murió y 8 pasajeros sufrieron heridas leves.",
+   "source": "NTSB AAR-19/03, p. viii ('1 passenger received fatal injuries, and 8 passengers received minor injuries'; aterrizaje en Philadelphia International); Good Morning America/ABC News, 20-11-2019 (la víctima fue una mujer)"
+  },
+  {
+   "claim": "La causa probable fue una grieta por fatiga de bajo ciclo en la cola de milano (parte de la raíz de la pala), que quedó dentro de una ranura del disco del fan.",
+   "source": "NTSB AAR-19/03, causa probable, p. ix ('a low-cycle fatigue crack in the dovetail of fan blade No. 13') y p. viii (la cola de milano es 'part of the blade root'; la fractura 'remained within a slot of the fan disk')"
+  },
+  {
+   "claim": "La grieta creció durante unos 20.000 ciclos y no se detectó en la última revisión general (2012, con líquidos penetrantes fluorescentes) ni en las inspecciones visuales posteriores; la NTSB concluyó que probablemente aún no era detectable en esa revisión.",
+   "source": "NTSB AAR-19/03, p. 49 ('about 20,000 cycles'), p. viii ('the crack was not detected for unknown reasons') y hallazgos, p. xi ('was most likely not detectable during the fluorescent penetrant inspection at the time of the fan blade set's last overhaul')"
+  },
+  {
+   "claim": "Tras el accidente se exigió inspeccionar con ultrasonidos la raíz (cola de milano) de las palas del fan de los CFM56-7B y repetir la inspección: cada 3.000 ciclos, intervalo reducido después a 1.600 (con corrientes inducidas como alternativa).",
+   "source": "FAA AD 2018-09-51 (emergencia, 20-4-2018, inspección por ultrasonidos en 20 días para motores con 30.000 ciclos o más); FAA AD 2018-09-10 ('no later than 3,000 cycles since the last inspection'); FAA AD 2018-18-01 ('no later than 1,600 cycles since the last inspection'); EASA AD 2018-0093-E; NTSB AAR-19/03, tabla 7"
+  }
+ ],
+ "sources": [
+  "NTSB Aircraft Accident Report AAR-19/03: Left Engine Failure and Subsequent Depressurization, Southwest Airlines Flight 1380, Boeing 737-7H4, N772SW, Philadelphia, Pennsylvania, April 17, 2018",
+  "FAA Airworthiness Directive 2018-09-51 (83 FR 23794)",
+  "FAA Airworthiness Directive 2018-09-10 (83 FR 19176)",
+  "FAA Airworthiness Directive 2018-18-01 (83 FR 49272)",
+  "EASA Emergency Airworthiness Directive 2018-0093-E"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB AAR-19/03, Southwest Airlines Flight 1380, Boeing 737-7H4 N772SW (informe final)",
+    "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf"
+   },
+   {
+    "title": "FAA AD 2018-09-51, CFM56-7B, Federal Register 2018-11027",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2018-05-23/pdf/2018-11027.pdf"
+   },
+   {
+    "title": "FAA AD 2018-09-10, CFM56-7B, Federal Register 2018-09338",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2018-05-02/pdf/2018-09338.pdf"
+   },
+   {
+    "title": "FAA AD 2018-18-01, CFM56-7B, Federal Register 2018-21245",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2018-10-01/html/2018-21245.htm"
+   },
+   {
+    "title": "EASA Emergency AD 2018-0093-E, CFM56-7B fan blades",
+    "url": "https://ad.easa.europa.eu/blob/EASA_AD_2018_0093_E.pdf/EAD_2018-0093-E_1"
+   },
+   {
+    "title": "Good Morning America / ABC News: NTSB calls for redesign of Boeing 737 NG part after woman killed by Southwest engine explosion",
+    "url": "https://www.goodmorningamerica.com/news/story/ntsb-calls-redesign-boeing-737-ng-part-woman-67143076"
+   }
+  ]
+ },
+ "id": "ep-20261227-0711",
+ "flags": []
+}
