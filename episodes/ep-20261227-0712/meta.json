@@ -1,11 +1,18 @@
 {
  "id": "ep-20261227-0712",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-27T07:11:31Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t038",
  "topic": "¿Por qué un motor a reacción necesita aire para arrancar?",
  "title": "Yeh jet engine khud se start kyun nahi ho sakta?",
  "channel": "ur",
- "source_episode": "ep-20261227-0707"
+ "source_episode": "ep-20261227-0707",
+ "build_started": "2026-12-27T07:21:39Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 31.4,
+ "rendered": "2026-12-27T07:26:42Z",
+ "approved_at": "2026-12-27T07:26:45Z",
+ "approved_via": "auto"
 }

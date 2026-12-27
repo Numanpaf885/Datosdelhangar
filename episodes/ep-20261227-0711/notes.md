@@ -1,0 +1,7 @@
+**Engine ka yeh blade hawa mein kyun toot gaya?**
+
+17 April 2018 ko Southwest Airlines ki flight 1380, ek Boeing 737-700, 144 passengers aur 5 crew ke saath New York (LaGuardia) se Dallas ja rahi thi. Lagbhag 32,000 feet tak climb karte hue left engine (CFM56-7B) ke fan ka ek blade jad se toot gaya. Engine cowling ke tukde fuselage se takraye, ek khidki nikal gayi aur cabin ka pressure achanak gir gaya. Crew ne lagbhag 17 minute baad Philadelphia mein landing ki; ek mahila passenger ki jaan gayi aur 8 passengers ko halki chot aayi. NTSB ke mutabik wajah blade ki jad (dovetail, jo fan disk ke slot mein fit hoti hai) mein low-cycle fatigue crack tha. Crack lagbhag 20,000 cycles mein bada hua; 2012 ke overhaul aur baad ki visual inspections mein woh nahi pakda gaya, aur NTSB ke hisaab se us waqt shayad pakda ja hi nahi sakta tha. Is ke baad CFM, FAA aur EASA ne in blades ki jad ki ultrasound inspection zaroori kar di, aur use baar baar dohrana hota hai: pehle har 3,000 cycles, phir 1,600.
+
+Video ke liye simple kiya gaya: NTSB report yeh bhi batati hai ki blade ki takkar se cowling ke hisse kyun alag hue, aur directives eddy current inspection ko bhi ijazat deti hain. Interval har engine aur directive par depend karta hai; manual hamesha pehle.
+Sources: NTSB report AAR-19/03 (Southwest Airlines 1380, Boeing 737-7H4 N772SW, 17 April 2018); FAA Airworthiness Directives 2018-09-51, 2018-09-10, 2018-18-01; EASA Emergency AD 2018-0093-E.
+

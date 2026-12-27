@@ -1,0 +1,7 @@
+**Yeh jet engine khud se start kyun nahi ho sakta?**
+
+Jet engine ek chakkar mein chalta hai: compressor hawa andar le kar dabata hai, combustion chamber mein fuel jalta hai, aur woh garam gas turbine ko ghumati hai, jo phir compressor ko ghumati hai. Ruke hue engine mein yeh chakkar khud shuru nahi ho sakta: bina ghume fuel jalane ke liye kaafi hawa nahi hoti, aur bina aag ke turbine compressor ko nahi ghumati. Isliye pehle ek starter engine ko ghumata hai; jab kaafi hawa aane lagti hai to spark aur fuel shuru hote hain, aur starter tab tak madad karta hai jab tak engine us speed tak na pahunch jaye jahan woh khud chal sake. Pehle chhod diya to engine shayad speed na pakde ya dheema bhi ho jaye. Zyada tar airliners mein starter ek chhoti turbine hai jo dabav wali hawa se chalti hai: yeh hawa APU (bahut se jahazon ki tail mein lagi chhoti turbine), ground ki air unit ya pehle se chal rahe doosre engine se aati hai.
+
+Video ke liye simple kiya gaya: Boeing 787 aur bahut se chhote jet hawa ki jagah electric starter use karte hain, lekin idea wahi hai: engine ko tab tak ghumana jab tak woh khud na chal sake. Har jahaz ka start procedure alag hai; manual hamesha pehle.
+Sources: FAA-H-8083-32, Aviation Maintenance Technician Handbook – Powerplant, ch. 5 "Engine Starting Systems"; D. Scholz, HAW Hamburg, "Airborne Auxiliary Power (ATA 49)"; NASA Glenn, "Power Turbine"; FlightGlobal, "787 special: Electric dream"; AviationPros, "Electrification and E-Flight Part 4".
+

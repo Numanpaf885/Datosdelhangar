@@ -1,11 +1,18 @@
 {
  "id": "ep-20261227-0711",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-27T07:11:22Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t037",
  "topic": "Southwest 1380 (2018): un álabe del fan con una grieta por fatiga",
  "title": "Engine ka yeh blade hawa mein kyun toot gaya?",
  "channel": "ur",
- "source_episode": "ep-20261227-0706"
+ "source_episode": "ep-20261227-0706",
+ "build_started": "2026-12-27T07:16:07Z",
+ "format": "caso_real",
+ "flags": [],
+ "seconds": 33.5,
+ "rendered": "2026-12-27T07:21:32Z",
+ "approved_at": "2026-12-27T07:21:38Z",
+ "approved_via": "auto"
 }
