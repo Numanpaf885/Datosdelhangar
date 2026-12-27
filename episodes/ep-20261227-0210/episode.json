@@ -1,0 +1,120 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "topic": "Una luz de navegación fundida antes de un vuelo de noche",
+ "title": "Esta luz del ala no se enciende. ¿Despega de noche?",
+ "lines": [
+  {
+   "text": "Esta luz del ala no se enciende. ¿Despega de noche?"
+  },
+  {
+   "text": "Es una luz de navegación: roja a la izquierda, verde a la derecha."
+  },
+  {
+   "text": "Y blanca atrás: así otros pilotos saben hacia dónde vas."
+  },
+  {
+   "text": "Pero un avión puede volar con algo averiado."
+  },
+  {
+   "text": "La lista de equipo mínimo, la MEL, dice qué averías se permiten.",
+   "say": "La lista de equipo mínimo, la mel, dice qué averías se permiten."
+  },
+  {
+   "text": "El técnico busca esta luz en la lista de su avión."
+  },
+  {
+   "text": "¿De día? Puede despegar, con la luz marcada como inoperativa."
+  },
+  {
+   "text": "¿De noche? No despega hasta repararla."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "si el avión despega de noche con una luz de navegación que no se enciende",
+  "rehook": 4,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "Esta luz del ala no se enciende. ¿Despega de noche? ✈️",
+  "description": "¿Despega o no? Dilo en los comentarios 👇\n\nLas luces de navegación (o de posición) van así: roja en la punta del ala izquierda, verde en la derecha y blanca en la cola. Con ellas, otro piloto puede saber de noche hacia dónde se mueve un avión. Un avión puede salir con algunos equipos averiados si su lista de equipo mínimo (MEL) lo permite, y con las condiciones que fija. Para estas luces, la lista genérica de EASA permite volar con ellas inoperativas solo de día, y las reglas del aire exigen llevarlas encendidas de noche (en EE. UU., 14 CFR 91.209; en Europa, SERA.3215).\n\nSimplificado para el video: las condiciones exactas, el plazo para repararla y quién decide los fija la MEL de cada avión y su operador; los aviones pequeños sin MEL siguen otras reglas (en EE. UU., 14 CFR 91.213(d)), y en todos los casos la luz averiada se anota y se marca como INOPERATIVA. Si un avión lleva más luces de las exigidas, una de sobra puede faltar también de noche.\nFuentes: EASA CS-GEN-MMEL, ítem 33-41-1; 14 CFR 91.209 y 91.213; Reglamento (UE) 923/2012, SERA.3215; FAA Airplane Flying Handbook (FAA-H-8083-3C), cap. 11; 14 CFR 25.1385.",
+  "instagram": "Esta luz del ala no se enciende. ¿Despega de noche? ✈️\n\n🔴 Roja en el ala izquierda\n🟢 Verde en la derecha\n⚪ Blanca en la cola\n📋 La lista de equipo mínimo (MEL) dice qué averías se permiten…\n\n¿Tú qué dices: despega o no? 👇\n\nSimplificado para el video: manda la MEL de cada avión; sin MEL hay otras reglas.\nFuentes: EASA CS-GEN-MMEL 33-41-1; 14 CFR 91.209 y 91.213; SERA.3215; FAA-H-8083-3C.\n\n#aviones #aviacion #avgeek #datoscuriosos #pilotos",
+  "tiktok": "Esta luz del ala no se enciende. ¿Despega de noche? ✈️ #aviones #aviacion #avgeek #pilotos",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#datoscuriosos",
+   "#pilotos"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Luces de navegación: roja en la punta del ala izquierda, verde en la derecha y blanca en la cola.",
+   "source": "FAA-H-8083-3C Airplane Flying Handbook, cap. 11, p. 11-6 ('A red light is positioned on the left wingtip, a green light on the right wingtip, and a white light on the tail'); 14 CFR 25.1385(b)(c)"
+  },
+  {
+   "claim": "Con esa disposición, otro piloto puede saber hacia dónde se mueve un avión.",
+   "source": "FAA-H-8083-3C, p. 11-6 ('provides a means to determine the general direction of movement of other airplanes in flight'); SERA.3215(a)(2) ('navigation lights intended to indicate the relative path of the aircraft to an observer')"
+  },
+  {
+   "claim": "Un avión puede despegar con equipos inoperativos si lo permite una lista de equipo mínimo aprobada (MEL), con sus condiciones.",
+   "source": "14 CFR 91.213(a); EASA CS-GEN-MMEL, CS GEN.MMEL.110 y definiciones de MMEL/MEL (Appendix III(e))"
+  },
+  {
+   "claim": "La lista genérica de EASA permite volar de día con las luces de navegación inoperativas.",
+   "source": "EASA CS-GEN-MMEL Issue 2, ítem 33-41-1A (ALL): 'One or more may be inoperative for daylight operations.'"
+  },
+  {
+   "claim": "De noche, el avión debe llevar encendidas las luces de navegación exigidas: no despega hasta repararla.",
+   "source": "14 CFR 91.209(a) ('No person may, during the period from sunset to sunrise, operate an aircraft unless it has lighted position lights'); SERA.3215(a)(2); CS-GEN-MMEL 33-41-1B (solo las que exceden lo exigido pueden faltar de noche)"
+  },
+  {
+   "claim": "El equipo inoperativo se marca con un cartel 'Inoperative' (INOPERATIVO).",
+   "source": "14 CFR 91.213(d)(3)(ii) ('Deactivated and placarded \"Inoperative\"')"
+  }
+ ],
+ "sources": [
+  "EASA Easy Access Rules for Generic Master Minimum Equipment List (CS-GEN-MMEL), Issue 2 (2024), ítem 33-41-1",
+  "14 CFR 91.209 Aircraft lights",
+  "14 CFR 91.213 Inoperative instruments and equipment",
+  "Reglamento (UE) 923/2012, SERA.3215 Lights to be displayed by aircraft",
+  "FAA-H-8083-3C Airplane Flying Handbook, cap. 11 Night Operations",
+  "14 CFR 25.1385 Position light system installation"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "EASA Easy Access Rules for Generic MMEL (CS-GEN-MMEL), Issue 2",
+    "url": "https://www.easa.europa.eu/en/downloads/139848/en"
+   },
+   {
+    "title": "14 CFR 91.209 Aircraft lights",
+    "url": "https://www.rotatepilot.com/regulations/14-cfr-91-209"
+   },
+   {
+    "title": "14 CFR 91.213 Inoperative instruments and equipment (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/91.213"
+   },
+   {
+    "title": "SERA.3215 Lights to be displayed by aircraft (UK CAA Regulatory Library)",
+    "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/00880_SERA3215_Lights_to_be_displayed_by_aircraft.htm"
+   },
+   {
+    "title": "FAA Airplane Flying Handbook FAA-H-8083-3C, Chapter 11 Night Operations",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/12_afh_ch11.pdf"
+   },
+   {
+    "title": "14 CFR 25.1385 Position light system installation (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.1385"
+   }
+  ]
+ },
+ "id": "ep-20261227-0210",
+ "flags": []
+}

@@ -38,8 +38,8 @@ t031,asi_se_hace,Cómo se inspecciona una rueda con corrientes inducidas,Buscar 
 t032,caso_real,Eastern 855 (1983): detectores de partículas sin sus juntas tóricas,Tres motores perdiendo aceite a la vez por la misma tarea,used,ep-20261225-0703
 t033,por_que,¿Por qué la unidad de potencia auxiliar (APU) va en la cola?,"Ruido, gases, seguridad y para qué sirve en tierra",used,ep-20261226-0706
 t034,pieza_pequena,El cable de puesta a tierra al repostar,"Electricidad estática, chispas y vapores de combustible",used,ep-20261226-0707
-t035,apto_no_apto,Una luz de navegación fundida antes de un vuelo de noche,Lista de equipo mínimo (MEL): qué permite y qué no,todo,
-t036,asi_se_hace,Cómo se revisa una hélice después de tocar el suelo,"Golpe de hélice: inspección del motor, cigüeñal y palas",todo,
+t035,apto_no_apto,Una luz de navegación fundida antes de un vuelo de noche,Lista de equipo mínimo (MEL): qué permite y qué no,used,ep-20261227-0210
+t036,asi_se_hace,Cómo se revisa una hélice después de tocar el suelo,"Golpe de hélice: inspección del motor, cigüeñal y palas",used,ep-20261227-0211
 t037,caso_real,Southwest 1380 (2018): un álabe del fan con una grieta por fatiga,Inspecciones por ultrasonidos de los álabes tras el suceso,todo,
 t038,por_que,¿Por qué un motor a reacción necesita aire para arrancar?,"Arrancador neumático, APU o carro de aire",todo,
 t039,cada_cuanto,Cómo se mantiene una caja negra,"Baliza de localización subacuática, su batería y descarga de datos",todo,

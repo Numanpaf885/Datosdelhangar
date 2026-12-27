@@ -1,0 +1,109 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "topic": "Cómo se revisa una hélice después de tocar el suelo",
+ "title": "Esta hélice tocó el suelo. ¿Basta con cambiarla?",
+ "lines": [
+  {
+   "text": "Esta hélice tocó el suelo. ¿Basta con cambiarla?"
+  },
+  {
+   "text": "Primero, el técnico revisa cada pala: golpes, grietas, puntas dobladas."
+  },
+  {
+   "text": "Luego pasa cada punta junto a un bloque fijo: deben coincidir."
+  },
+  {
+   "text": "Si está dañada, la hélice va a un taller especializado."
+  },
+  {
+   "text": "Pero el daño más peligroso puede no verse."
+  },
+  {
+   "text": "El impacto frena de repente el motor y su eje, el cigüeñal."
+  },
+  {
+   "text": "Puede doblarlo o agrietar engranajes, sin que se note desde fuera."
+  },
+  {
+   "text": "Así que no basta: el fabricante recomienda abrir el motor antes de volar."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "si basta con cambiar una hélice que tocó el suelo",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Esta hélice tocó el suelo. ¿Basta con cambiarla? 🛩️",
+  "description": "Cuando la hélice de una avioneta toca el suelo, el técnico revisa cada pala (golpes, grietas, puntas dobladas) y comprueba el «tracking»: con una referencia fija delante, pasa cada punta junto a ella y todas deben pasar por el mismo sitio. Si la hélice está dañada, va a un taller especializado; una pala doblada nunca se endereza en el campo. Pero el golpe también llega al motor: puede doblar la brida del cigüeñal o agrietar engranajes, y ese daño puede no verse al principio. Por eso fabricantes como Lycoming recomiendan, antes de volver a volar, desmontar el motor e inspeccionarlo por dentro.\n\nSimplificado para el video: hablamos de motores de pistón de avioneta. Qué cuenta como golpe de hélice y qué inspección se hace lo fijan los manuales del fabricante del motor (por ejemplo, Lycoming SB 533D o Continental SB96-11B), de la hélice y del avión; la decisión de devolver el motor al servicio es de quien firma el mantenimiento.\nFuentes: FAA AC 20-37E, Aircraft Propeller Maintenance; Lycoming Service Bulletin 533D (2026); CASA Airworthiness Bulletin 61-011, Propeller Strike Guidelines; FAA SAIB NE-11-54.",
+  "instagram": "Esta hélice tocó el suelo. ¿Basta con cambiarla? 🛩️\n\n🔍 Se revisa cada pala: golpes, grietas, puntas dobladas\n📏 Todas las puntas deben pasar por el mismo sitio\n🔧 Si está dañada, va a un taller especializado\n⚠️ Pero el daño más peligroso puede no verse…\n\n¿Tú la habrías cambiado y listo? 👇\n\nSimplificado para el video: motores de pistón; mandan los manuales del motor, la hélice y el avión.\nFuentes: FAA AC 20-37E; Lycoming SB 533D; CASA AWB 61-011; FAA SAIB NE-11-54.\n\n#aviones #aviacion #avgeek #datoscuriosos #mecanica",
+  "tiktok": "Esta hélice tocó el suelo. ¿Basta con cambiarla? 🛩️ #aviones #aviacion #avgeek #mecanica",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#datoscuriosos",
+   "#mecanica"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Tras un golpe de la hélice contra el suelo, se inspecciona antes de volar; una pala doblada, puntas dañadas, grietas o golpes son motivo para mandarla a un taller.",
+   "source": "FAA AC 20-37E, par. 203.a ('known or suspected static or rotating impact with relatively solid objects (e.g., the ground...)'; indicaciones (1) bent or twisted blade, (5) tip damage, (7) nicks, gouges, corrosion, or cracks → 'removed and sent to an appropriately rated repair station')"
+  },
+  {
+   "claim": "El tracking: con un bloque fijo delante de la hélice se pasa cada punta junto a él; todas deben pasar por el mismo plano, y una diferencia puede indicar una pala deformada.",
+   "source": "FAA AC 20-37E, par. 203.b(1) ('placing a block on the ground in front of the aircraft in the propeller arc'; 'Pull all the blades past the drawn datum'); 203.b(2) ('Blade-to-blade tracking differences could indicate a deformed blade')"
+  },
+  {
+   "claim": "Una hélice dañada no se endereza fuera de un taller especializado.",
+   "source": "FAA AC 20-37E, par. 206.b(2) ('Never straighten a damaged propeller') y 205.b"
+  },
+  {
+   "claim": "El daño del golpe en el motor puede estar escondido al principio.",
+   "source": "Lycoming SB 533D ('The initial damage can be hidden but could become progressively worse with time and wear'); CASA AWB 61-011 ('the full extent of any damage may not become immediately apparent')"
+  },
+  {
+   "claim": "El impacto frena el motor de repente y carga el cigüeñal: puede doblar su brida o agrietar engranajes internos.",
+   "source": "Lycoming SB 533D (sudden stoppage: 'severe side loading on the crankshaft propeller flange'; 'Sudden RPM drop on impact'); CASA AWB 61-011 ('Impact forces tend to bend the crankshaft flange'; 'Inertial forces tend to crack internal gears and drive shafts')"
+  },
+  {
+   "claim": "El fabricante del motor recomienda desmontarlo e inspeccionarlo antes de volver a volar.",
+   "source": "Lycoming SB 533D, Time of compliance 'BEFORE FURTHER FLIGHT' ('Lycoming Engines can only recommend BEFORE FURTHER FLIGHT...'; paso 4: 'Disassemble the engine - remove the crankshaft...'); FAA SAIB NE-11-54 (Continental: inspecciones de SB96-11B y del manual de revisión general antes de devolver el motor al servicio)"
+  }
+ ],
+ "sources": [
+  "FAA AC 20-37E, Aircraft Propeller Maintenance (2005)",
+  "Lycoming Service Bulletin 533D, Recommended Action for Sudden Engine Stoppage, Propeller/Rotor Strike or Loss of Propeller/Rotor Blade or Tip (10 Feb 2026)",
+  "CASA Airworthiness Bulletin AWB 61-011, Propeller Strike Guidelines (2014)",
+  "FAA SAIB NE-11-54, Propeller System (2011)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 20-37E Aircraft Propeller Maintenance",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-37E_Ed_Upd.pdf"
+   },
+   {
+    "title": "Lycoming Service Bulletin 533D: Prop Strike",
+    "url": "https://www.lycoming.com/sites/default/files/file/2026-02/SB533D%20Prop%20Strike.pdf"
+   },
+   {
+    "title": "CASA Airworthiness Bulletin: Propeller strike guidelines",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/propeller-strike-guidelines"
+   },
+   {
+    "title": "FAA SAIB NE-11-54 Propeller System (Continental Motors)",
+    "url": "https://ad.easa.europa.eu/blob/NM1154.pdf/SIB_NE-11-54_1"
+   }
+  ]
+ },
+ "id": "ep-20261227-0211",
+ "flags": []
+}
