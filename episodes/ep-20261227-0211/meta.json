@@ -1,10 +1,17 @@
 {
  "id": "ep-20261227-0211",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-27T02:10:50Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t036",
  "topic": "Cómo se revisa una hélice después de tocar el suelo",
  "title": "Esta hélice tocó el suelo. ¿Basta con cambiarla?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-27T02:36:39Z",
+ "format": "asi_se_hace",
+ "flags": [],
+ "seconds": 29.9,
+ "rendered": "2026-12-27T02:41:04Z",
+ "approved_at": "2026-12-27T02:41:11Z",
+ "approved_via": "auto"
 }

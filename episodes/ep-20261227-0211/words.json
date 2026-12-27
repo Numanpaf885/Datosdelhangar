@@ -1,0 +1,539 @@
+{
+ "duration": 29.25,
+ "words": [
+  {
+   "text": "Esta",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "text": "hélice",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.62
+  },
+  {
+   "text": "tocó",
+   "line": 0,
+   "start": 0.62,
+   "end": 0.96
+  },
+  {
+   "text": "el",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.06
+  },
+  {
+   "text": "suelo.",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.34
+  },
+  {
+   "text": "¿Basta",
+   "line": 0,
+   "start": 1.68,
+   "end": 1.88
+  },
+  {
+   "text": "con",
+   "line": 0,
+   "start": 1.88,
+   "end": 2.1
+  },
+  {
+   "text": "cambiarla?",
+   "line": 0,
+   "start": 2.1,
+   "end": 2.56
+  },
+  {
+   "text": "Primero,",
+   "line": 1,
+   "start": 2.82,
+   "end": 3.22
+  },
+  {
+   "text": "el",
+   "line": 1,
+   "start": 3.52,
+   "end": 3.62
+  },
+  {
+   "text": "técnico",
+   "line": 1,
+   "start": 3.62,
+   "end": 4.02
+  },
+  {
+   "text": "revisa",
+   "line": 1,
+   "start": 4.02,
+   "end": 4.42
+  },
+  {
+   "text": "cada",
+   "line": 1,
+   "start": 4.42,
+   "end": 4.66
+  },
+  {
+   "text": "pala:",
+   "line": 1,
+   "start": 4.66,
+   "end": 5.1
+  },
+  {
+   "text": "golpes,",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.68
+  },
+  {
+   "text": "grietas,",
+   "line": 1,
+   "start": 6.08,
+   "end": 6.48
+  },
+  {
+   "text": "puntas",
+   "line": 1,
+   "start": 6.78,
+   "end": 7.06
+  },
+  {
+   "text": "dobladas.",
+   "line": 1,
+   "start": 7.06,
+   "end": 7.44
+  },
+  {
+   "text": "Luego",
+   "line": 2,
+   "start": 7.82,
+   "end": 8.0
+  },
+  {
+   "text": "pasa",
+   "line": 2,
+   "start": 8.0,
+   "end": 8.36
+  },
+  {
+   "text": "cada",
+   "line": 2,
+   "start": 8.36,
+   "end": 8.56
+  },
+  {
+   "text": "punta",
+   "line": 2,
+   "start": 8.56,
+   "end": 8.94
+  },
+  {
+   "text": "junto",
+   "line": 2,
+   "start": 8.94,
+   "end": 9.14
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 9.14,
+   "end": 9.36
+  },
+  {
+   "text": "un",
+   "line": 2,
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "text": "bloque",
+   "line": 2,
+   "start": 9.44,
+   "end": 9.64
+  },
+  {
+   "text": "fijo:",
+   "line": 2,
+   "start": 9.64,
+   "end": 10.02
+  },
+  {
+   "text": "deben",
+   "line": 2,
+   "start": 10.3,
+   "end": 10.5
+  },
+  {
+   "text": "coincidir.",
+   "line": 2,
+   "start": 10.5,
+   "end": 11.04
+  },
+  {
+   "text": "Si",
+   "line": 3,
+   "start": 11.34,
+   "end": 11.48
+  },
+  {
+   "text": "está",
+   "line": 3,
+   "start": 11.48,
+   "end": 11.72
+  },
+  {
+   "text": "dañada,",
+   "line": 3,
+   "start": 11.72,
+   "end": 12.1
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 12.44,
+   "end": 12.56
+  },
+  {
+   "text": "hélice",
+   "line": 3,
+   "start": 12.56,
+   "end": 12.88
+  },
+  {
+   "text": "va",
+   "line": 3,
+   "start": 12.88,
+   "end": 13.08
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 13.08,
+   "end": 13.16
+  },
+  {
+   "text": "un",
+   "line": 3,
+   "start": 13.16,
+   "end": 13.26
+  },
+  {
+   "text": "taller",
+   "line": 3,
+   "start": 13.26,
+   "end": 13.46
+  },
+  {
+   "text": "especializado.",
+   "line": 3,
+   "start": 13.46,
+   "end": 14.2
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 14.48,
+   "end": 14.64
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 14.64,
+   "end": 14.78
+  },
+  {
+   "text": "daño",
+   "line": 4,
+   "start": 14.78,
+   "end": 14.98
+  },
+  {
+   "text": "más",
+   "line": 4,
+   "start": 14.98,
+   "end": 15.18
+  },
+  {
+   "text": "peligroso",
+   "line": 4,
+   "start": 15.18,
+   "end": 15.78
+  },
+  {
+   "text": "puede",
+   "line": 4,
+   "start": 15.78,
+   "end": 16.0
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 16.0,
+   "end": 16.2
+  },
+  {
+   "text": "verse.",
+   "line": 4,
+   "start": 16.2,
+   "end": 16.44
+  },
+  {
+   "text": "El",
+   "line": 5,
+   "start": 16.82,
+   "end": 16.94
+  },
+  {
+   "text": "impacto",
+   "line": 5,
+   "start": 16.94,
+   "end": 17.24
+  },
+  {
+   "text": "frena",
+   "line": 5,
+   "start": 17.24,
+   "end": 17.64
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 17.64,
+   "end": 17.76
+  },
+  {
+   "text": "repente",
+   "line": 5,
+   "start": 17.76,
+   "end": 18.02
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 18.02,
+   "end": 18.26
+  },
+  {
+   "text": "motor",
+   "line": 5,
+   "start": 18.26,
+   "end": 18.5
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 18.5,
+   "end": 18.66
+  },
+  {
+   "text": "su",
+   "line": 5,
+   "start": 18.66,
+   "end": 18.8
+  },
+  {
+   "text": "eje,",
+   "line": 5,
+   "start": 18.8,
+   "end": 19.0
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 19.34,
+   "end": 19.48
+  },
+  {
+   "text": "cigüeñal.",
+   "line": 5,
+   "start": 19.48,
+   "end": 19.98
+  },
+  {
+   "text": "Puede",
+   "line": 6,
+   "start": 20.2,
+   "end": 20.4
+  },
+  {
+   "text": "doblarlo",
+   "line": 6,
+   "start": 20.4,
+   "end": 20.9
+  },
+  {
+   "text": "o",
+   "line": 6,
+   "start": 20.9,
+   "end": 21.04
+  },
+  {
+   "text": "agrietar",
+   "line": 6,
+   "start": 21.04,
+   "end": 21.4
+  },
+  {
+   "text": "engranajes,",
+   "line": 6,
+   "start": 21.4,
+   "end": 22.0
+  },
+  {
+   "text": "sin",
+   "line": 6,
+   "start": 22.3,
+   "end": 22.52
+  },
+  {
+   "text": "que",
+   "line": 6,
+   "start": 22.52,
+   "end": 22.64
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 22.64,
+   "end": 22.8
+  },
+  {
+   "text": "note",
+   "line": 6,
+   "start": 22.8,
+   "end": 22.96
+  },
+  {
+   "text": "desde",
+   "line": 6,
+   "start": 22.96,
+   "end": 23.16
+  },
+  {
+   "text": "fuera.",
+   "line": 6,
+   "start": 23.16,
+   "end": 23.46
+  },
+  {
+   "text": "Así",
+   "line": 7,
+   "start": 23.76,
+   "end": 23.96
+  },
+  {
+   "text": "que",
+   "line": 7,
+   "start": 23.96,
+   "end": 24.16
+  },
+  {
+   "text": "no",
+   "line": 7,
+   "start": 24.16,
+   "end": 24.26
+  },
+  {
+   "text": "basta:",
+   "line": 7,
+   "start": 24.26,
+   "end": 24.5
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 24.86,
+   "end": 25.0
+  },
+  {
+   "text": "fabricante",
+   "line": 7,
+   "start": 25.0,
+   "end": 25.5
+  },
+  {
+   "text": "recomienda",
+   "line": 7,
+   "start": 25.5,
+   "end": 26.08
+  },
+  {
+   "text": "abrir",
+   "line": 7,
+   "start": 26.08,
+   "end": 26.3
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 26.3,
+   "end": 26.46
+  },
+  {
+   "text": "motor",
+   "line": 7,
+   "start": 26.46,
+   "end": 26.72
+  },
+  {
+   "text": "antes",
+   "line": 7,
+   "start": 26.72,
+   "end": 26.96
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 26.96,
+   "end": 27.14
+  },
+  {
+   "text": "volar.",
+   "line": 7,
+   "start": 27.14,
+   "end": 27.46
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 27.7,
+   "end": 27.94
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 27.94,
+   "end": 28.2
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 28.2,
+   "end": 28.32
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 28.32,
+   "end": 28.5
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 28.5,
+   "end": 28.64
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 28.64,
+   "end": 28.84
+  }
+ ]
+}
