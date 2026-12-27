@@ -1,0 +1,266 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "claims": [
+  {
+   "claim": "Luces de navegación: roja en la punta del ala izquierda, verde en la derecha y blanca en la cola.",
+   "source": "FAA-H-8083-3C Airplane Flying Handbook, cap. 11, p. 11-6 ('A red light is positioned on the left wingtip, a green light on the right wingtip, and a white light on the tail'); 14 CFR 25.1385(b)(c)"
+  },
+  {
+   "claim": "Con esa disposición, otro piloto puede saber hacia dónde se mueve un avión.",
+   "source": "FAA-H-8083-3C, p. 11-6 ('provides a means to determine the general direction of movement of other airplanes in flight'); SERA.3215(a)(2) ('navigation lights intended to indicate the relative path of the aircraft to an observer')"
+  },
+  {
+   "claim": "Un avión puede despegar con equipos inoperativos si lo permite una lista de equipo mínimo aprobada (MEL), con sus condiciones.",
+   "source": "14 CFR 91.213(a); EASA CS-GEN-MMEL, CS GEN.MMEL.110 y definiciones de MMEL/MEL (Appendix III(e))"
+  },
+  {
+   "claim": "La lista genérica de EASA permite volar de día con las luces de navegación inoperativas.",
+   "source": "EASA CS-GEN-MMEL Issue 2, ítem 33-41-1A (ALL): 'One or more may be inoperative for daylight operations.'"
+  },
+  {
+   "claim": "De noche, el avión debe llevar encendidas las luces de navegación exigidas: no despega hasta repararla.",
+   "source": "14 CFR 91.209(a) ('No person may, during the period from sunset to sunrise, operate an aircraft unless it has lighted position lights'); SERA.3215(a)(2); CS-GEN-MMEL 33-41-1B (solo las que exceden lo exigido pueden faltar de noche)"
+  },
+  {
+   "claim": "El equipo inoperativo se marca con un cartel 'Inoperative' (INOPERATIVO).",
+   "source": "14 CFR 91.213(d)(3)(ii) ('Deactivated and placarded \"Inoperative\"')"
+  }
+ ],
+ "sources": [
+  "EASA Easy Access Rules for Generic Master Minimum Equipment List (CS-GEN-MMEL), Issue 2 (2024), ítem 33-41-1",
+  "14 CFR 91.209 Aircraft lights",
+  "14 CFR 91.213 Inoperative instruments and equipment",
+  "Reglamento (UE) 923/2012, SERA.3215 Lights to be displayed by aircraft",
+  "FAA-H-8083-3C Airplane Flying Handbook, cap. 11 Night Operations",
+  "14 CFR 25.1385 Position light system installation"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "EASA Easy Access Rules for Generic MMEL (CS-GEN-MMEL), Issue 2",
+    "url": "https://www.easa.europa.eu/en/downloads/139848/en"
+   },
+   {
+    "title": "14 CFR 91.209 Aircraft lights",
+    "url": "https://www.rotatepilot.com/regulations/14-cfr-91-209"
+   },
+   {
+    "title": "14 CFR 91.213 Inoperative instruments and equipment (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/91.213"
+   },
+   {
+    "title": "SERA.3215 Lights to be displayed by aircraft (UK CAA Regulatory Library)",
+    "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/00880_SERA3215_Lights_to_be_displayed_by_aircraft.htm"
+   },
+   {
+    "title": "FAA Airplane Flying Handbook FAA-H-8083-3C, Chapter 11 Night Operations",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/12_afh_ch11.pdf"
+   },
+   {
+    "title": "14 CFR 25.1385 Position light system installation (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.1385"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261227-0210",
+ "topic": "Raat ki flight se pehle navigation light kharab",
+ "title": "Wing ki yeh light jal nahi rahi. Kya raat ko udega?",
+ "lines": [
+  {
+   "src": "Esta luz del ala no se enciende. ¿Despega de noche?",
+   "text": "Wing ki yeh light jal nahi rahi. Kya raat ko udega?",
+   "say": "विंग की यह लाइट जल नहीं रही। क्या रात को उड़ेगा?",
+   "map": [
+    2,
+    3,
+    1,
+    0,
+    5,
+    4,
+    6,
+    10,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Es una luz de navegación: roja a la izquierda, verde a la derecha.",
+   "text": "Yeh navigation light hai: left par laal, right par hari.",
+   "say": "यह नेविगेशन लाइट है: लेफ़्ट पर लाल, राइट पर हरी।",
+   "map": [
+    0,
+    0,
+    2,
+    1,
+    1,
+    6,
+    5,
+    4,
+    4,
+    9,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Y blanca atrás: así otros pilotos saben hacia dónde vas.",
+   "text": "Peeche safed: doosre pilot samajhte hain aap kidhar ja rahe hain.",
+   "say": "पीछे सफ़ेद: दूसरे पायलट समझते हैं आप किधर जा रहे हैं।",
+   "map": [
+    0,
+    1,
+    0,
+    2,
+    2,
+    3,
+    4,
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Pero un avión puede volar con algo averiado.",
+   "text": "Lekin jahaz kharabi ke saath bhi ud sakta hai.",
+   "say": "लेकिन जहाज़ ख़राबी के साथ भी उड़ सकता है।",
+   "map": [
+    0,
+    1,
+    1,
+    7,
+    6,
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "src": "La lista de equipo mínimo, la MEL, dice qué averías se permiten.",
+   "text": "Minimum equipment list, yaani MEL, batati hai kaun si kharabi chalegi.",
+   "say": "मिनिमम इक्विपमेंट लिस्ट, यानी एमईएल, बताती है कौन सी ख़राबी चलेगी।",
+   "map": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "src": "El técnico busca esta luz en la lista de su avión.",
+   "text": "Technician apne jahaz ki list mein yeh light dhoondta hai.",
+   "say": "टेक्नीशियन अपने जहाज़ की लिस्ट में यह लाइट ढूँढता है।",
+   "map": [
+    0,
+    0,
+    4,
+    6,
+    7,
+    5,
+    4,
+    4,
+    3,
+    1,
+    9
+   ]
+  },
+  {
+   "src": "¿De día? Puede despegar, con la luz marcada como inoperativa.",
+   "text": "Din mein? Ud sakta hai, light ko inoperative mark kar ke.",
+   "say": "दिन में? उड़ सकता है, लाइट को इनऑपरेटिव मार्क कर के।",
+   "map": [
+    0,
+    0,
+    3,
+    2,
+    6,
+    5,
+    5,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "¿De noche? No despega hasta repararla.",
+   "text": "Raat ko? Nahi udega, jab tak theek na ho.",
+   "say": "रात को? नहीं उड़ेगा, जब तक ठीक न हो।",
+   "map": [
+    0,
+    0,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿DESPEGA?": "UDEGA?",
+  "¿TÚ QUÉ DICES?": "AAPKA JAWAB?",
+  "LUCES DE": "NAVIGATION",
+  "NAVEGACIÓN": "LIGHTS",
+  "ESPERA…": "RUKIYE…",
+  "LA LISTA": "LIST",
+  "MEL": "MEL",
+  "¿QUÉ": "KYA",
+  "DICE?": "LIKHA HAI?",
+  "DE DÍA,": "DIN MEIN,",
+  "DESPEGA": "UDEGA",
+  "DE NOCHE,": "RAAT KO,",
+  "NO": "NAHI",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "ROJA": "LAAL",
+  "VERDE": "HARI",
+  "BLANCA": "SAFED",
+  "INOP": "INOP",
+  "NAV": "NAV",
+  "?": "?"
+ },
+ "captions": {
+  "youtube_title": "Wing ki yeh light jal nahi rahi. Kya raat ko udega? ✈️",
+  "description": "Udega ya nahi? Comment mein batayein 👇\n\nNavigation (position) lights aise lagi hoti hain: left wing ki tip par laal, right par hari aur tail par safed. In se doosra pilot raat mein samajh sakta hai ki jahaz kis taraf ja raha hai. Jahaz kuch kharab equipment ke saath bhi ud sakta hai, agar uski minimum equipment list (MEL) iski ijazat de, aur uski shartein poori hon. In lights ke liye EASA ki generic list sirf din mein unke bina udne deti hai, aur hawa ke rules kehte hain ki raat ko yeh jalti honi chahiye (America mein 14 CFR 91.209; Europe mein SERA.3215).\n\nVideo ke liye simple kiya gaya: shartein, light theek karne ki muddat aur faisla kaun karega, yeh har jahaz ki MEL aur uska operator tay karte hain; bina MEL wale chhote jahaz ke liye alag rules hain (America mein 14 CFR 91.213(d)), aur har haal mein kharab light likhi jaati hai aur INOPERATIVE mark hoti hai. Agar jahaz mein zaroorat se zyada lights hon, to ek extra light raat ko bhi kharab ho sakti hai.\nSources: EASA CS-GEN-MMEL, item 33-41-1; 14 CFR 91.209 aur 91.213; Regulation (EU) 923/2012, SERA.3215; FAA Airplane Flying Handbook (FAA-H-8083-3C), chapter 11; 14 CFR 25.1385.",
+  "instagram": "Wing ki yeh light jal nahi rahi. Kya raat ko udega? ✈️\n\n🔴 Left wing par laal\n🟢 Right par hari\n⚪ Tail par safed\n📋 Minimum equipment list (MEL) batati hai kaun si kharabi chalegi…\n\nAapka jawab: udega ya nahi? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ki apni MEL hoti hai; bina MEL alag rules.\nSources: EASA CS-GEN-MMEL 33-41-1; 14 CFR 91.209 aur 91.213; SERA.3215; FAA-H-8083-3C.\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Wing ki yeh light jal nahi rahi. Kya raat ko udega? ✈️ #aviation #airplane #pilot #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "loop": {
+  "open": "kya wing ki kharab light ke saath jahaz raat ko udega",
+  "rehook": 4,
+  "payoff": 7
+ },
+ "id": "ep-20261227-0215",
+ "flags": []
+}

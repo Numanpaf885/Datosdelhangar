@@ -1,0 +1,261 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "claims": [
+  {
+   "claim": "Tras un golpe de la hélice contra el suelo, se inspecciona antes de volar; una pala doblada, puntas dañadas, grietas o golpes son motivo para mandarla a un taller.",
+   "source": "FAA AC 20-37E, par. 203.a ('known or suspected static or rotating impact with relatively solid objects (e.g., the ground...)'; indicaciones (1) bent or twisted blade, (5) tip damage, (7) nicks, gouges, corrosion, or cracks → 'removed and sent to an appropriately rated repair station')"
+  },
+  {
+   "claim": "El tracking: con un bloque fijo delante de la hélice se pasa cada punta junto a él; todas deben pasar por el mismo plano, y una diferencia puede indicar una pala deformada.",
+   "source": "FAA AC 20-37E, par. 203.b(1) ('placing a block on the ground in front of the aircraft in the propeller arc'; 'Pull all the blades past the drawn datum'); 203.b(2) ('Blade-to-blade tracking differences could indicate a deformed blade')"
+  },
+  {
+   "claim": "Una hélice dañada no se endereza fuera de un taller especializado.",
+   "source": "FAA AC 20-37E, par. 206.b(2) ('Never straighten a damaged propeller') y 205.b"
+  },
+  {
+   "claim": "El daño del golpe en el motor puede estar escondido al principio.",
+   "source": "Lycoming SB 533D ('The initial damage can be hidden but could become progressively worse with time and wear'); CASA AWB 61-011 ('the full extent of any damage may not become immediately apparent')"
+  },
+  {
+   "claim": "El impacto frena el motor de repente y carga el cigüeñal: puede doblar su brida o agrietar engranajes internos.",
+   "source": "Lycoming SB 533D (sudden stoppage: 'severe side loading on the crankshaft propeller flange'; 'Sudden RPM drop on impact'); CASA AWB 61-011 ('Impact forces tend to bend the crankshaft flange'; 'Inertial forces tend to crack internal gears and drive shafts')"
+  },
+  {
+   "claim": "El fabricante del motor recomienda desmontarlo e inspeccionarlo antes de volver a volar.",
+   "source": "Lycoming SB 533D, Time of compliance 'BEFORE FURTHER FLIGHT' ('Lycoming Engines can only recommend BEFORE FURTHER FLIGHT...'; paso 4: 'Disassemble the engine - remove the crankshaft...'); FAA SAIB NE-11-54 (Continental: inspecciones de SB96-11B y del manual de revisión general antes de devolver el motor al servicio)"
+  }
+ ],
+ "sources": [
+  "FAA AC 20-37E, Aircraft Propeller Maintenance (2005)",
+  "Lycoming Service Bulletin 533D, Recommended Action for Sudden Engine Stoppage, Propeller/Rotor Strike or Loss of Propeller/Rotor Blade or Tip (10 Feb 2026)",
+  "CASA Airworthiness Bulletin AWB 61-011, Propeller Strike Guidelines (2014)",
+  "FAA SAIB NE-11-54, Propeller System (2011)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 20-37E Aircraft Propeller Maintenance",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-37E_Ed_Upd.pdf"
+   },
+   {
+    "title": "Lycoming Service Bulletin 533D: Prop Strike",
+    "url": "https://www.lycoming.com/sites/default/files/file/2026-02/SB533D%20Prop%20Strike.pdf"
+   },
+   {
+    "title": "CASA Airworthiness Bulletin: Propeller strike guidelines",
+    "url": "https://www.casa.gov.au/index.php/aircraft/airworthiness/airworthiness-bulletins/propeller-strike-guidelines"
+   },
+   {
+    "title": "FAA SAIB NE-11-54 Propeller System (Continental Motors)",
+    "url": "https://ad.easa.europa.eu/blob/NM1154.pdf/SIB_NE-11-54_1"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261227-0211",
+ "topic": "Zameen se takrane ke baad propeller ki jaanch",
+ "title": "Propeller zameen ko chhu gaya. Kya ise badalna kaafi hai?",
+ "lines": [
+  {
+   "src": "Esta hélice tocó el suelo. ¿Basta con cambiarla?",
+   "text": "Propeller zameen ko chhu gaya. Kya ise badalna kaafi hai?",
+   "say": "प्रोपेलर ज़मीन को छू गया। क्या इसे बदलना काफ़ी है?",
+   "map": [
+    0,
+    0,
+    3,
+    1,
+    1,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Primero, el técnico revisa cada pala: golpes, grietas, puntas dobladas.",
+   "text": "Pehle technician har blade dekhta hai: chot, crack, mudi tip.",
+   "say": "पहले टेक्नीशियन हर ब्लेड देखता है: चोट, क्रैक, मुड़ी टिप।",
+   "map": [
+    0,
+    1,
+    1,
+    4,
+    2,
+    3,
+    6,
+    7,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Luego pasa cada punta junto a un bloque fijo: deben coincidir.",
+   "text": "Phir har tip ko fixed block se milate hain: sab barabar hon.",
+   "say": "फिर हर टिप को फ़िक्स्ड ब्लॉक से मिलाते हैं: सब बराबर हों।",
+   "map": [
+    0,
+    1,
+    1,
+    2,
+    6,
+    6,
+    4,
+    5,
+    4,
+    11,
+    10
+   ]
+  },
+  {
+   "src": "Si está dañada, la hélice va a un taller especializado.",
+   "text": "Kharab ho to propeller special workshop jaata hai.",
+   "say": "ख़राब हो तो प्रोपेलर स्पेशल वर्कशॉप जाता है।",
+   "map": [
+    0,
+    1,
+    0,
+    3,
+    3,
+    6,
+    6,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "src": "Pero el daño más peligroso puede no verse.",
+   "text": "Lekin asli khatra shayad dikhe hi nahi.",
+   "say": "लेकिन असली ख़तरा शायद दिखे ही नहीं।",
+   "map": [
+    0,
+    2,
+    2,
+    1,
+    1,
+    3,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "El impacto frena de repente el motor y su eje, el cigüeñal.",
+   "text": "Takkar engine aur uske shaft, crankshaft, ko achanak rok deti hai.",
+   "say": "टक्कर इंजन और उसके शाफ़्ट, क्रैंकशाफ़्ट, को अचानक रोक देती है।",
+   "map": [
+    0,
+    0,
+    8,
+    7,
+    7,
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Puede doblarlo o agrietar engranajes, sin que se note desde fuera.",
+   "text": "Shaft mud sakta hai, gear crack ho sakte hain, bina dikhe.",
+   "say": "शाफ़्ट मुड़ सकता है, गियर क्रैक हो सकते हैं, बिना दिखे।",
+   "map": [
+    2,
+    1,
+    4,
+    5,
+    4,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "src": "Así que no basta: el fabricante recomienda abrir el motor antes de volar.",
+   "text": "Kaafi nahi: manufacturer engine kholne ki salah deta hai, udne se pehle.",
+   "say": "काफ़ी नहीं: मैन्युफ़ैक्चरर इंजन खोलने की सलाह देता है, उड़ने से पहले।",
+   "map": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    2,
+    6,
+    4,
+    3,
+    3,
+    11,
+    10,
+    9
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿BASTA CON": "BADALNA",
+  "CAMBIARLA?": "KAAFI?",
+  "REVISAR": "BLADE",
+  "PALAS": "CHECK",
+  "¿PUNTAS": "TIPS",
+  "IGUALES?": "BARABAR?",
+  "AL": "SEEDHA",
+  "TALLER": "WORKSHOP",
+  "OJO": "DHYAN DEIN",
+  "EL GOLPE": "TAKKAR",
+  "LLEGA DENTRO": "ANDAR TAK",
+  "NO": "KAAFI",
+  "BASTA": "NAHI",
+  "SE ABRE": "ENGINE",
+  "EL MOTOR": "KHULEGA",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "GOLPE": "CHOT",
+  "GRIETA": "CRACK",
+  "PUNTA": "TIP",
+  "CIGÜEÑAL": "CRANKSHAFT",
+  "ENGRANAJE": "GEAR",
+  "?": "?"
+ },
+ "captions": {
+  "youtube_title": "Propeller zameen ko chhu gaya. Kya ise badalna kaafi hai? 🛩️",
+  "description": "Jab chhote jahaz ka propeller zameen ko chhu jaye, to technician har blade check karta hai (chot, crack, mudi hui tip) aur tracking dekhta hai: saamne ek fixed block rakh kar har tip ko uske paas se guzarta hai, aur sab tips ek hi jagah se guzarni chahiye. Agar propeller kharab hai, to woh special workshop jaata hai; mudi blade ko kabhi bhi wahin seedha nahi kiya jata. Lekin takkar engine tak bhi pahunchti hai: crankshaft ka flange mud sakta hai ya andar ke gear crack ho sakte hain, aur shuru mein yeh nuksan shayad dikhe hi nahi. Isliye Lycoming jaise manufacturer salah dete hain ki dobara udne se pehle engine khol kar andar se check kiya jaye.\n\nVideo ke liye simple kiya gaya: yeh piston engine wale chhote jahaz ki baat hai. Propeller strike kise kehte hain aur kaun si inspection hogi, yeh engine (jaise Lycoming SB 533D ya Continental SB96-11B), propeller aur jahaz ke manufacturer ke manual tay karte hain; engine ko dobara service mein lene ka faisla maintenance sign karne wale ka hota hai.\nSources: FAA AC 20-37E, Aircraft Propeller Maintenance; Lycoming Service Bulletin 533D (2026); CASA Airworthiness Bulletin 61-011, Propeller Strike Guidelines; FAA SAIB NE-11-54.",
+  "instagram": "Propeller zameen ko chhu gaya. Kya ise badalna kaafi hai? 🛩️\n\n🔍 Har blade check: chot, crack, mudi tip\n📏 Sab tips ek hi jagah se guzarni chahiye\n🔧 Kharab ho to special workshop\n⚠️ Lekin asli khatra shayad dikhe hi nahi…\n\nAap sirf propeller badal dete? 👇\n\nVideo ke liye simple kiya gaya: piston engine; engine, propeller aur jahaz ke manual hamesha pehle.\nSources: FAA AC 20-37E; Lycoming SB 533D; CASA AWB 61-011; FAA SAIB NE-11-54.\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "Propeller zameen ko chhu gaya. Kya ise badalna kaafi hai? 🛩️ #aviation #airplane #engine #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "loop": {
+  "open": "kya zameen ko chhune wala propeller sirf badalna kaafi hai",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "id": "ep-20261227-0216",
+ "flags": []
+}
