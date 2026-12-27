@@ -305,7 +305,7 @@ def last_owner_tap():
     for eid in os.listdir(EP) if os.path.isdir(EP) else []:
         m = meta(eid)
         for k in ("approved_at", "skipped_at"):
-            if m.get(k.replace("_at", "_via")) == "web":  # done on the calendar website: not a WhatsApp message
+            if m.get(k.replace("_at", "_via")) in ("web", "auto"):  # website or automatic: not a WhatsApp message
                 continue
             if m.get(k) and (last is None or m[k] > last):
                 last = m[k]
@@ -334,6 +334,44 @@ def cmd_notify(args):
         print(f"::warning::{args.id}: the WhatsApp template could not be sent and your last tap is older than 24 h, "
               "so this approval message will probably NOT arrive. Write anything to the bot's number, then resend "
               "it (calendar page -> Resend, or Actions -> Approve and publish -> notify).", flush=True)
+
+
+def auto_approve_block(eid, cfg=None):
+    """Why a freshly built video must wait for your ✅/❌ tap, or "" when publish.auto_approve may approve it:
+    only a "pending" video with no warnings (flags) whose fact-check verdict is "ok"."""
+    cfg = cfg or config.load()
+    if not cfg["publish"].get("auto_approve"):
+        return "auto_approve is off"
+    m = meta(eid)
+    if m.get("status") != "pending":
+        return f"status {m.get('status')}"
+    if m.get("flags"):
+        return f"{len(m['flags'])} warning(s)"
+    fc = (load_json(os.path.join(ep_dir(eid), "episode.json"), {}) or {}).get("fact_check") or {}
+    if fc.get("verdict") != "ok":
+        return f"fact-check verdict {fc.get('verdict') or 'missing'}"
+    return ""
+
+
+def cmd_autoapprove(args):
+    """Approve a freshly built video without a WhatsApp tap (config publish.auto_approve); it then goes out at its
+    channel's next publishing slot. Exits 1 when it must wait for your tap (the workflow then sends the usual message)."""
+    cfg = config.load()
+    why = auto_approve_block(args.id, cfg)
+    if why:
+        log(f"{args.id}: not approved automatically ({why}); it waits for your ✅/❌")
+        raise SystemExit(1)
+    m = meta(args.id)
+    m.update(status="approved", approved_at=now(), approved_via="auto")
+    save_meta(args.id, m)
+    log(f"{args.id}: approved automatically; it goes out at the next publishing slot")
+    try:
+        from .whatsapp import WA
+        label = chan_label(ep_chan(args.id), cfg)
+        WA().text((label + " · " if label else "") + f"✅ Aprobado automáticamente: {m.get('title', args.id)}. "
+                  "Sale en el próximo horario de publicación.")
+    except (Exception, SystemExit) as e:  # noqa: BLE001  (a note only: the approval stands)
+        log(f"WhatsApp note not sent: {e}")
 
 
 # ------------------------------------------------------------------ approve / publish
@@ -932,7 +970,8 @@ def main(argv=None):
     s.add_argument("--stage", default=None, help="B5 episodes: the stage.cjs animation")
     s.set_defaults(f=cmd_add)
     sub.add_parser("queued").set_defaults(f=cmd_queued)
-    for name, f in [("notify", cmd_notify), ("publish", cmd_publish), ("render", cmd_render), ("build", cmd_build)]:
+    for name, f in [("notify", cmd_notify), ("autoapprove", cmd_autoapprove), ("publish", cmd_publish),
+                    ("render", cmd_render), ("build", cmd_build)]:
         s = sub.add_parser(name)
         s.add_argument("id")
         if name == "build":

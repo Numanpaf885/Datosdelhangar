@@ -382,6 +382,38 @@ def test_whatsapp_window():
     assert sent == ["interactive", "template"]
 
 
+def test_auto_approve():
+    """publish.auto_approve approves only a pending video with no warnings and a fact-check "ok"; an automatic
+    approval is not a WhatsApp tap, so it never opens the 24 h window."""
+    saved = main_mod.EP
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            def put(eid, verdict="ok", **m):
+                os.makedirs(os.path.join(tmp, eid))
+                with open(os.path.join(tmp, eid, "meta.json"), "w", encoding="utf-8") as f:
+                    json.dump(m, f)
+                with open(os.path.join(tmp, eid, "episode.json"), "w", encoding="utf-8") as f:
+                    json.dump({"fact_check": {"verdict": verdict}} if verdict else {}, f)
+            main_mod.EP = tmp
+            cfg = config.load()
+            put("ep-1", status="pending", flags=[])
+            put("ep-2", status="pending", flags=["line 3: speech check 0.40"])
+            put("ep-3", status="pending", flags=[], verdict="fix")
+            put("ep-4", status="pending", flags=[], verdict=None)
+            put("ep-5", status="skipped", flags=[])
+            assert main_mod.auto_approve_block("ep-1", cfg) == ""
+            assert "warning" in main_mod.auto_approve_block("ep-2", cfg)
+            assert "fix" in main_mod.auto_approve_block("ep-3", cfg)
+            assert "missing" in main_mod.auto_approve_block("ep-4", cfg)
+            assert "skipped" in main_mod.auto_approve_block("ep-5", cfg)
+            off = {**cfg, "publish": {**cfg["publish"], "auto_approve": False}}
+            assert main_mod.auto_approve_block("ep-1", off) == "auto_approve is off"
+            put("ep-6", status="approved", approved_at="2026-12-27T07:15:00Z", approved_via="auto")
+            assert main_mod.last_owner_tap() is None
+        finally:
+            main_mod.EP = saved
+
+
 def test_natural_pauses():
     import numpy as np
     from hangar.voice import trim_pauses

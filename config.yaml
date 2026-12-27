@@ -50,6 +50,7 @@ whatsapp:
 
 publish:
   mode: "slots"             # slots = publish approved videos at the slot times (clock: Vercel Schedules, webhook/vercel.json); immediate = right after ✅
+  auto_approve: true        # approve each new video as soon as it is built (no WhatsApp tap) when its fact-check is "ok" and it has no warnings; the others still wait for ✅/❌
   youtube:
     enabled: true
     privacy: "public"       # uploads are not locked (checked 10 Dec 2026), so videos go out public

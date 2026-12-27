@@ -1,6 +1,6 @@
 # Daily task: write today's two Datos del Hangar scripts
 
-You are running as a Claude scheduled task on the owner's Claude plan. Your job is the part that needs Claude: pick today's topics, write two short video scripts, fact-check them on the web, **write each video's animation (stage.cjs)**, check it on stills, and queue them in this repo. When you push, GitHub Actions records the voice (Alvaro, one take, pauses cut), renders the B5 video and sends it to the owner on WhatsApp for approval. Nothing is published without his OK.
+You are running as a Claude scheduled task on the owner's Claude plan. Your job is the part that needs Claude: pick today's topics, write two short video scripts, fact-check them on the web, **write each video's animation (stage.cjs)**, check it on stills, and queue them in this repo. When you push, GitHub Actions records the voice (Alvaro, one take, pauses cut) and renders the B5 video. Then, if your fact-check verdict is `"ok"` and the build raised no warnings, the video is **approved automatically** (config.yaml → `publish.auto_approve`) and goes out at its channel's next publishing slot with no human review. A video with verdict `"fix"` or any warning waits for the owner's ✅/❌ on WhatsApp.
 
 Work unattended: do not ask questions, make the reasonable choice and say what you chose in the final summary.
 
@@ -23,6 +23,7 @@ Work unattended: do not ask questions, make the reasonable choice and say what y
 - Read `prompts/factcheck.md` and apply it to your own script as a strict, separate reviewer.
 - Use web search and open the pages for every number, date, aircraft type, regulation, procedure and accident detail. Prefer primary sources: FAA handbooks and advisory circulars (FAA-H-8083-30/31/32, AC 43.13-1B), EASA regulations, manufacturer publications, and final accident reports (NTSB, AAIB, BEA, CIAIAC, ATSB…).
 - Fix every problem in the script. A procedure is never presented as universal: the aircraft manual always wins.
+- `"verdict": "ok"` means the video is published automatically, with nobody checking it after you. Be that strict.
 - Add to the script JSON a `"fact_check"` object:
   `{"verdict": "ok", "issues": [], "sources": [{"title": "...", "url": "..."}]}`
   listing the pages you actually opened. Use `"verdict": "fix"` only if a doubt remains that you could not resolve; list it in `issues` and the owner will see it on WhatsApp.
@@ -42,13 +43,13 @@ Work unattended: do not ask questions, make the reasonable choice and say what y
 - `git add episodes topics.csv`
 - `git commit -m "Guiones: <title 1> / <title 2>"`
 - `git push` (if it is rejected, `git pull --rebase` and push again).
-- The push starts the GitHub Actions workflow "Produce video", which records the voice, builds both videos (a few minutes each) and sends them to WhatsApp.
+- The push starts the GitHub Actions workflow "Produce video", which records the voice, builds both videos (a few minutes each) and approves each one whose verdict is "ok" with no warnings; the others are sent to WhatsApp for approval.
 
 ## 8. Urdu/Hindi versions (second channel)
 Only after the Spanish push above, so a problem here never holds up the Spanish videos.
 - Run `python -m hangar channels`. If `ur` is missing or `"enabled": false`, skip this step.
 - Read `prompts/translate-ur.md` completely and follow it for each of today's two Spanish episodes (the ids `hangar add` printed in step 6), using the same topic id.
-- `git add episodes`, `git commit -m "Urdu: <title 1> / <title 2>"`, `git push` (if rejected, `git pull --rebase` and push again). The push builds them the same way and sends them to WhatsApp, marked with the channel.
+- `git add episodes`, `git commit -m "Urdu: <title 1> / <title 2>"`, `git push` (if rejected, `git pull --rebase` and push again). The push builds and approves them the same way (they copy the Spanish fact-check).
 - If one translation keeps failing its checks, leave it out and say so in the summary.
 
 ## Rules

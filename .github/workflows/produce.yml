@@ -103,7 +103,9 @@ jobs:
               gh release create "$ID" "episodes/$ID/final.mp4" "episodes/$ID/preview.mp4" \
                 --title "$ID" --notes-file "episodes/$ID/notes.md" --prerelease \
                 || gh release upload "$ID" "episodes/$ID/final.mp4" "episodes/$ID/preview.mp4" --clobber
-              python -m hangar notify "$ID" || echo "::warning::WhatsApp message for $ID not sent"
+              # config publish.auto_approve: approved at once when the fact-check is "ok" and there are no warnings;
+              # otherwise the usual WhatsApp message with ✅/❌ goes out
+              python -m hangar autoapprove "$ID" || python -m hangar notify "$ID" || echo "::warning::WhatsApp message for $ID not sent"
             else
               FAILED="$FAILED $ID"
             fi
