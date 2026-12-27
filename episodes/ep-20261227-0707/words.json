@@ -1,0 +1,539 @@
+{
+ "duration": 24.72,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.28
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "text": "motor",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.74
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 0.74,
+   "end": 0.84
+  },
+  {
+   "text": "reacción",
+   "line": 0,
+   "start": 0.84,
+   "end": 1.24
+  },
+  {
+   "text": "no",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.46
+  },
+  {
+   "text": "puede",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "text": "arrancar",
+   "line": 0,
+   "start": 1.7,
+   "end": 2.12
+  },
+  {
+   "text": "solo?",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.38
+  },
+  {
+   "text": "Primero",
+   "line": 1,
+   "start": 2.64,
+   "end": 3.0
+  },
+  {
+   "text": "hay",
+   "line": 1,
+   "start": 3.0,
+   "end": 3.14
+  },
+  {
+   "text": "que",
+   "line": 1,
+   "start": 3.14,
+   "end": 3.26
+  },
+  {
+   "text": "girarlo",
+   "line": 1,
+   "start": 3.26,
+   "end": 3.66
+  },
+  {
+   "text": "con",
+   "line": 1,
+   "start": 3.66,
+   "end": 3.86
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 3.86,
+   "end": 4.0
+  },
+  {
+   "text": "arrancador",
+   "line": 1,
+   "start": 4.0,
+   "end": 4.46
+  },
+  {
+   "text": "movido",
+   "line": 1,
+   "start": 4.46,
+   "end": 4.82
+  },
+  {
+   "text": "por",
+   "line": 1,
+   "start": 4.82,
+   "end": 5.0
+  },
+  {
+   "text": "aire.",
+   "line": 1,
+   "start": 5.0,
+   "end": 5.22
+  },
+  {
+   "text": "Ese",
+   "line": 2,
+   "start": 5.5,
+   "end": 5.745
+  },
+  {
+   "text": "aire",
+   "line": 2,
+   "start": 5.745,
+   "end": 5.991
+  },
+  {
+   "text": "viene",
+   "line": 2,
+   "start": 5.991,
+   "end": 6.236
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 6.236,
+   "end": 6.482
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 6.482,
+   "end": 6.727
+  },
+  {
+   "text": "APU,",
+   "line": 2,
+   "start": 6.727,
+   "end": 6.973
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 6.973,
+   "end": 7.218
+  },
+  {
+   "text": "motorcito",
+   "line": 2,
+   "start": 7.218,
+   "end": 7.464
+  },
+  {
+   "text": "de",
+   "line": 2,
+   "start": 7.464,
+   "end": 7.709
+  },
+  {
+   "text": "la",
+   "line": 2,
+   "start": 7.709,
+   "end": 7.955
+  },
+  {
+   "text": "cola…",
+   "line": 2,
+   "start": 7.955,
+   "end": 8.2
+  },
+  {
+   "text": "O",
+   "line": 3,
+   "start": 8.52,
+   "end": 8.6
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 8.6,
+   "end": 8.72
+  },
+  {
+   "text": "un",
+   "line": 3,
+   "start": 8.72,
+   "end": 8.84
+  },
+  {
+   "text": "equipo",
+   "line": 3,
+   "start": 8.84,
+   "end": 9.1
+  },
+  {
+   "text": "en",
+   "line": 3,
+   "start": 9.1,
+   "end": 9.3
+  },
+  {
+   "text": "tierra,",
+   "line": 3,
+   "start": 9.3,
+   "end": 9.54
+  },
+  {
+   "text": "o",
+   "line": 3,
+   "start": 9.98,
+   "end": 10.06
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 10.06,
+   "end": 10.16
+  },
+  {
+   "text": "otro",
+   "line": 3,
+   "start": 10.16,
+   "end": 10.32
+  },
+  {
+   "text": "motor",
+   "line": 3,
+   "start": 10.32,
+   "end": 10.62
+  },
+  {
+   "text": "encendido.",
+   "line": 3,
+   "start": 10.62,
+   "end": 11.18
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 11.42,
+   "end": 11.58
+  },
+  {
+   "text": "¿por",
+   "line": 4,
+   "start": 11.58,
+   "end": 11.74
+  },
+  {
+   "text": "qué",
+   "line": 4,
+   "start": 11.74,
+   "end": 11.9
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 11.9,
+   "end": 12.0
+  },
+  {
+   "text": "basta",
+   "line": 4,
+   "start": 12.0,
+   "end": 12.2
+  },
+  {
+   "text": "con",
+   "line": 4,
+   "start": 12.2,
+   "end": 12.44
+  },
+  {
+   "text": "una",
+   "line": 4,
+   "start": 12.44,
+   "end": 12.58
+  },
+  {
+   "text": "chispa?",
+   "line": 4,
+   "start": 12.58,
+   "end": 12.98
+  },
+  {
+   "text": "Para",
+   "line": 5,
+   "start": 13.16,
+   "end": 13.34
+  },
+  {
+   "text": "quemar",
+   "line": 5,
+   "start": 13.34,
+   "end": 13.62
+  },
+  {
+   "text": "combustible",
+   "line": 5,
+   "start": 13.62,
+   "end": 14.22
+  },
+  {
+   "text": "necesita",
+   "line": 5,
+   "start": 14.22,
+   "end": 14.5
+  },
+  {
+   "text": "mucho",
+   "line": 5,
+   "start": 14.5,
+   "end": 14.94
+  },
+  {
+   "text": "aire,",
+   "line": 5,
+   "start": 14.94,
+   "end": 15.28
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 15.56,
+   "end": 15.68
+  },
+  {
+   "text": "lo",
+   "line": 5,
+   "start": 15.68,
+   "end": 15.78
+  },
+  {
+   "text": "mete",
+   "line": 5,
+   "start": 15.78,
+   "end": 15.96
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 15.96,
+   "end": 16.1
+  },
+  {
+   "text": "compresor.",
+   "line": 5,
+   "start": 16.1,
+   "end": 16.64
+  },
+  {
+   "text": "Y",
+   "line": 6,
+   "start": 16.82,
+   "end": 16.92
+  },
+  {
+   "text": "al",
+   "line": 6,
+   "start": 16.92,
+   "end": 17.02
+  },
+  {
+   "text": "compresor",
+   "line": 6,
+   "start": 17.02,
+   "end": 17.54
+  },
+  {
+   "text": "lo",
+   "line": 6,
+   "start": 17.54,
+   "end": 17.66
+  },
+  {
+   "text": "mueve",
+   "line": 6,
+   "start": 17.66,
+   "end": 17.9
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 17.9,
+   "end": 18.0
+  },
+  {
+   "text": "turbina,",
+   "line": 6,
+   "start": 18.0,
+   "end": 18.44
+  },
+  {
+   "text": "que",
+   "line": 6,
+   "start": 18.74,
+   "end": 18.8
+  },
+  {
+   "text": "necesita",
+   "line": 6,
+   "start": 18.8,
+   "end": 19.24
+  },
+  {
+   "text": "ese",
+   "line": 6,
+   "start": 19.24,
+   "end": 19.52
+  },
+  {
+   "text": "fuego.",
+   "line": 6,
+   "start": 19.52,
+   "end": 19.8
+  },
+  {
+   "text": "Por",
+   "line": 7,
+   "start": 20.1,
+   "end": 20.26
+  },
+  {
+   "text": "eso",
+   "line": 7,
+   "start": 20.26,
+   "end": 20.44
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 20.44,
+   "end": 20.6
+  },
+  {
+   "text": "arrancador",
+   "line": 7,
+   "start": 20.6,
+   "end": 21.1
+  },
+  {
+   "text": "lo",
+   "line": 7,
+   "start": 21.1,
+   "end": 21.28
+  },
+  {
+   "text": "gira",
+   "line": 7,
+   "start": 21.28,
+   "end": 21.54
+  },
+  {
+   "text": "hasta",
+   "line": 7,
+   "start": 21.54,
+   "end": 21.76
+  },
+  {
+   "text": "que",
+   "line": 7,
+   "start": 21.76,
+   "end": 21.98
+  },
+  {
+   "text": "puede",
+   "line": 7,
+   "start": 21.98,
+   "end": 22.2
+  },
+  {
+   "text": "seguir",
+   "line": 7,
+   "start": 22.2,
+   "end": 22.46
+  },
+  {
+   "text": "solo.",
+   "line": 7,
+   "start": 22.46,
+   "end": 22.84
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 23.12,
+   "end": 23.42
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 23.42,
+   "end": 23.66
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 23.66,
+   "end": 23.8
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 23.8,
+   "end": 23.98
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 23.98,
+   "end": 24.12
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 24.12,
+   "end": 24.32
+  }
+ ]
+}

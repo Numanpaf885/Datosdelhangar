@@ -1,10 +1,17 @@
 {
  "id": "ep-20261227-0707",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-27T07:06:10Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t038",
  "topic": "¿Por qué un motor a reacción necesita aire para arrancar?",
  "title": "¿Por qué este motor a reacción no puede arrancar solo?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-27T07:11:38Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 25.4,
+ "rendered": "2026-12-27T07:14:23Z",
+ "approved_at": "2026-12-27T07:14:26Z",
+ "approved_via": "auto"
 }
