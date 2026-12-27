@@ -1,11 +1,18 @@
 {
  "id": "ep-20261227-0216",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-27T02:15:55Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t036",
  "topic": "Cómo se revisa una hélice después de tocar el suelo",
  "title": "Propeller zameen ko chhu gaya. Kya ise badalna kaafi hai?",
  "channel": "ur",
- "source_episode": "ep-20261227-0211"
+ "source_episode": "ep-20261227-0211",
+ "build_started": "2026-12-27T02:48:20Z",
+ "format": "asi_se_hace",
+ "flags": [],
+ "seconds": 34.5,
+ "rendered": "2026-12-27T02:53:38Z",
+ "approved_at": "2026-12-27T02:53:43Z",
+ "approved_via": "auto"
 }
