@@ -1,0 +1,126 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "Southwest 1380 (2018): un álabe del fan con una grieta por fatiga",
+ "title": "¿Por qué esta pala del motor se rompió en vuelo?",
+ "lines": [
+  {
+   "text": "¿Por qué esta pala del motor se rompió en vuelo?"
+  },
+  {
+   "text": "2018: un Boeing 737 sale de Nueva York.",
+   "say": "Dos mil dieciocho: un Boeing siete tres siete sale de Nueva York."
+  },
+  {
+   "text": "Subiendo, el motor izquierdo pierde una pala."
+  },
+  {
+   "text": "Un trozo del capó del motor hace saltar una ventanilla."
+  },
+  {
+   "text": "Aterrizan en Filadelfia; una pasajera pierde la vida."
+  },
+  {
+   "text": "Ahora viene lo que nadie vio…"
+  },
+  {
+   "text": "Por una grieta escondida en su raíz, dentro del disco."
+  },
+  {
+   "text": "Creció vuelo a vuelo, por fatiga, y las revisiones no la detectaron."
+  },
+  {
+   "text": "Desde entonces, esas palas se revisan con ultrasonidos una y otra vez."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué se rompió en pleno vuelo una pala del motor",
+  "rehook": 6,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "¿Por qué esta pala del motor se rompió en vuelo? Southwest 1380 ✈️",
+  "description": "El 17 de abril de 2018, el vuelo 1380 de Southwest Airlines, un Boeing 737-700 con 144 pasajeros y 5 tripulantes, iba de LaGuardia (Nueva York) a Dallas Love Field. Subiendo a unos 32.000 pies, una pala del fan (el gran ventilador de delante) del motor izquierdo, un CFM56-7B, se rompió por la raíz. Al salir despedida golpeó la carcasa del fan en un punto crítico y se desprendieron partes del capó del motor; una de ellas golpeó el fuselaje junto a una ventanilla, la ventanilla se desprendió y la cabina se despresurizó de golpe. La tripulación aterrizó en Filadelfia unos 17 minutos después. Una pasajera murió y otros ocho pasajeros sufrieron heridas leves. Según la NTSB, la causa fue una grieta por fatiga de bajo ciclo en la cola de milano de la pala: la raíz que encaja en una ranura del disco del fan. La grieta creció durante unos 20.000 ciclos; no se detectó en la última revisión general de 2012 (con líquidos penetrantes fluorescentes) ni en las inspecciones visuales posteriores, y la NTSB concluyó que entonces probablemente aún no era detectable. Tras el accidente, CFM y las autoridades (FAA y EASA) exigieron inspeccionar con ultrasonidos la raíz de estas palas, y repetir la inspección cada cierto número de ciclos: primero cada 3.000; después el intervalo se redujo a 1.600.\n\nSimplificado para el video: el informe de la NTSB analiza también por qué el impacto de la pala hizo que se soltaran partes del capó, y las directivas permiten como alternativa la inspección por corrientes inducidas. Los intervalos dependen de cada motor y de cada directiva; manda siempre el manual.\nFuentes: NTSB, informe AAR-19/03 (Southwest Airlines 1380, Boeing 737-7H4 N772SW, 17 de abril de 2018); FAA, directivas de aeronavegabilidad 2018-09-51, 2018-09-10 y 2018-18-01; EASA, directiva de emergencia 2018-0093-E.",
+  "instagram": "¿Por qué esta pala del motor se rompió en vuelo? ✈️\n\n📅 2018: un Boeing 737 sale de Nueva York hacia Dallas\n⚠️ Subiendo, el motor izquierdo pierde una pala\n🪟 Un trozo del capó del motor hace saltar una ventanilla\n🔍 Pero lo importante es lo que nadie vio…\n\n¿Qué crees que la rompió? 👇\n\nSimplificado para el video: el informe final describe más factores; aquí va el hilo principal. Manda siempre el manual.\nFuentes: NTSB, informe AAR-19/03 (Southwest 1380); directivas FAA 2018-09-51, 2018-09-10 y 2018-18-01; EASA 2018-0093-E.\n\n#aviones #aviacion #avgeek #seguridadaerea #motores",
+  "tiktok": "¿Por qué esta pala del motor se rompió en pleno vuelo? El caso Southwest 1380 (2018) ✈️ #aviones #aviacion #avgeek #motores",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#seguridadaerea",
+   "#motores"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 17 de abril de 2018, el vuelo 1380 de Southwest Airlines, un Boeing 737-7H4 (737-700, N772SW), salió de LaGuardia (Nueva York) hacia Dallas Love Field con 144 pasajeros y 5 tripulantes.",
+   "source": "NTSB AAR-19/03, Executive Summary, p. viii ('Of the 144 passengers and 5 crewmembers aboard the airplane'; destino 'Dallas Love Field, Dallas, Texas')"
+  },
+  {
+   "claim": "Subiendo a través del nivel de vuelo 320 (unos 32.000 pies), el motor izquierdo (n.º 1, un CFM56-7B24) perdió la pala del fan n.º 13.",
+   "source": "NTSB AAR-19/03, p. viii ('while climbing through flight level 320 en route to the flight's assigned cruise altitude') y causa probable, p. ix ('fan blade No. 13')"
+  },
+  {
+   "claim": "La pala golpeó la carcasa del fan en un punto crítico; se desprendieron partes del capó del motor y una golpeó el fuselaje junto a una ventanilla, que se desprendió; la cabina se despresurizó rápidamente.",
+   "source": "NTSB AAR-19/03, causa probable, pp. ix–x ('impacting the engine fan case at a location that was critical…', 'which struck the fuselage near a cabin window and caused the window to depart from the airplane, the cabin to rapidly depressurize, and the passenger fatality')"
+  },
+  {
+   "claim": "El avión aterrizó en Filadelfia unos 17 minutos después; una pasajera murió y 8 pasajeros sufrieron heridas leves.",
+   "source": "NTSB AAR-19/03, p. viii ('1 passenger received fatal injuries, and 8 passengers received minor injuries'; aterrizaje en Philadelphia International); Good Morning America/ABC News, 20-11-2019 (la víctima fue una mujer)"
+  },
+  {
+   "claim": "La causa probable fue una grieta por fatiga de bajo ciclo en la cola de milano (parte de la raíz de la pala), que quedó dentro de una ranura del disco del fan.",
+   "source": "NTSB AAR-19/03, causa probable, p. ix ('a low-cycle fatigue crack in the dovetail of fan blade No. 13') y p. viii (la cola de milano es 'part of the blade root'; la fractura 'remained within a slot of the fan disk')"
+  },
+  {
+   "claim": "La grieta creció durante unos 20.000 ciclos y no se detectó en la última revisión general (2012, con líquidos penetrantes fluorescentes) ni en las inspecciones visuales posteriores; la NTSB concluyó que probablemente aún no era detectable en esa revisión.",
+   "source": "NTSB AAR-19/03, p. 49 ('about 20,000 cycles'), p. viii ('the crack was not detected for unknown reasons') y hallazgos, p. xi ('was most likely not detectable during the fluorescent penetrant inspection at the time of the fan blade set's last overhaul')"
+  },
+  {
+   "claim": "Tras el accidente se exigió inspeccionar con ultrasonidos la raíz (cola de milano) de las palas del fan de los CFM56-7B y repetir la inspección: cada 3.000 ciclos, intervalo reducido después a 1.600 (con corrientes inducidas como alternativa).",
+   "source": "FAA AD 2018-09-51 (emergencia, 20-4-2018, inspección por ultrasonidos en 20 días para motores con 30.000 ciclos o más); FAA AD 2018-09-10 ('no later than 3,000 cycles since the last inspection'); FAA AD 2018-18-01 ('no later than 1,600 cycles since the last inspection'); EASA AD 2018-0093-E; NTSB AAR-19/03, tabla 7"
+  }
+ ],
+ "sources": [
+  "NTSB Aircraft Accident Report AAR-19/03: Left Engine Failure and Subsequent Depressurization, Southwest Airlines Flight 1380, Boeing 737-7H4, N772SW, Philadelphia, Pennsylvania, April 17, 2018",
+  "FAA Airworthiness Directive 2018-09-51 (83 FR 23794)",
+  "FAA Airworthiness Directive 2018-09-10 (83 FR 19176)",
+  "FAA Airworthiness Directive 2018-18-01 (83 FR 49272)",
+  "EASA Emergency Airworthiness Directive 2018-0093-E"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB AAR-19/03, Southwest Airlines Flight 1380, Boeing 737-7H4 N772SW (informe final)",
+    "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf"
+   },
+   {
+    "title": "FAA AD 2018-09-51, CFM56-7B, Federal Register 2018-11027",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2018-05-23/pdf/2018-11027.pdf"
+   },
+   {
+    "title": "FAA AD 2018-09-10, CFM56-7B, Federal Register 2018-09338",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2018-05-02/pdf/2018-09338.pdf"
+   },
+   {
+    "title": "FAA AD 2018-18-01, CFM56-7B, Federal Register 2018-21245",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2018-10-01/html/2018-21245.htm"
+   },
+   {
+    "title": "EASA Emergency AD 2018-0093-E, CFM56-7B fan blades",
+    "url": "https://ad.easa.europa.eu/blob/EASA_AD_2018_0093_E.pdf/EAD_2018-0093-E_1"
+   },
+   {
+    "title": "Good Morning America / ABC News: NTSB calls for redesign of Boeing 737 NG part after woman killed by Southwest engine explosion",
+    "url": "https://www.goodmorningamerica.com/news/story/ntsb-calls-redesign-boeing-737-ng-part-woman-67143076"
+   }
+  ]
+ },
+ "id": "ep-20261227-0706",
+ "flags": []
+}

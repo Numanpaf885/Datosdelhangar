@@ -1,0 +1,127 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "¿Por qué un motor a reacción necesita aire para arrancar?",
+ "title": "¿Por qué este motor a reacción no puede arrancar solo?",
+ "lines": [
+  {
+   "text": "¿Por qué este motor a reacción no puede arrancar solo?"
+  },
+  {
+   "text": "Primero hay que girarlo con un arrancador movido por aire."
+  },
+  {
+   "text": "Ese aire viene de la APU, el motorcito de la cola…",
+   "say": "Ese aire viene de la a pe u, el motorcito de la cola…"
+  },
+  {
+   "text": "O de un equipo en tierra, o de otro motor encendido."
+  },
+  {
+   "text": "Pero ¿por qué no basta con una chispa?"
+  },
+  {
+   "text": "Para quemar combustible necesita mucho aire, y lo mete el compresor."
+  },
+  {
+   "text": "Y al compresor lo mueve la turbina, que necesita ese fuego."
+  },
+  {
+   "text": "Por eso el arrancador lo gira hasta que puede seguir solo."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué un motor a reacción no puede arrancar solo",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Por qué un motor a reacción no puede arrancar solo? ✈️",
+  "description": "Un motor a reacción funciona en círculo: el compresor mete y comprime el aire, en la cámara de combustión se quema el combustible, y esos gases calientes mueven la turbina, que a su vez hace girar el compresor. Con el motor parado, ese círculo no puede empezar solo: sin giro no hay aire suficiente para quemar el combustible, y sin combustión la turbina no mueve el compresor. Por eso primero un arrancador hace girar el motor; cuando ya pasa suficiente aire, se encienden la chispa y el combustible, y el arrancador sigue ayudando hasta que el motor alcanza una velocidad a la que se sostiene solo. Si lo soltara antes, el motor podría no acelerar o incluso frenarse. En la mayoría de los reactores de línea, el arrancador es una pequeña turbina movida por aire a presión, que llega de la APU (la unidad de potencia auxiliar, en la cola de muchos aviones), de un equipo neumático en tierra o de otro motor que ya está en marcha.\n\nSimplificado para el video: el Boeing 787 y muchos reactores pequeños usan arrancadores eléctricos en lugar de aire, pero la idea es la misma: girar el motor hasta que pueda seguir solo. Cada avión tiene su propio procedimiento de arranque; manda siempre el manual.\nFuentes: FAA-H-8083-32, Aviation Maintenance Technician Handbook – Powerplant, cap. 5 «Engine Starting Systems»; D. Scholz, HAW Hamburg, «Airborne Auxiliary Power (ATA 49)»; NASA Glenn, «Power Turbine»; FlightGlobal, «787 special: Electric dream»; AviationPros, «Electrification and E-Flight Part 4: Boeing Is on the Way to a (More) Electric Future».",
+  "instagram": "¿Por qué este motor a reacción no puede arrancar solo? ✈️\n\n🌀 Primero hay que girarlo con un arrancador movido por aire\n💨 Ese aire llega de la APU, el motorcito de la cola…\n🚚 …de un equipo en tierra o de otro motor encendido\n⚡ Pero ¿por qué no basta con una chispa?\n\n¿Tú qué dices? 👇\n\nSimplificado para el video: así arrancan la mayoría de los reactores de línea; el Boeing 787 y muchos reactores pequeños usan arrancadores eléctricos. Manda siempre el manual.\nFuentes: FAA-H-8083-32 (Powerplant), cap. 5 «Engine Starting Systems».\n\n#aviones #aviacion #avgeek #curiosidades #motores",
+  "tiktok": "¿Por qué un motor a reacción no puede arrancar solo? La respuesta está en un círculo ✈️ #aviones #aviacion #avgeek #motores",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#curiosidades",
+   "#motores"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Un motor de turbina de gas se arranca haciendo girar su compresor de alta presión con un arrancador.",
+   "source": "FAA-H-8083-32, cap. 5, 'Gas Turbine Engine Starters' ('Gas turbine engines are started by rotating the high-pressure compressor.')"
+  },
+  {
+   "claim": "En los motores grandes, el arrancador habitual es de turbina de aire: aire comprimido mueve una pequeña turbina conectada al motor mediante engranajes reductores.",
+   "source": "FAA-H-8083-32, cap. 5, 'Air Turbine Starters' ('an axial flow turbine that turns a drive coupling through a reduction gear train…') e 'Introduction' ('Air turbine starters are driven by compressed air through a turbine wheel')"
+  },
+  {
+   "claim": "Ese aire llega de la APU, de un equipo de aire en tierra o de otro motor que ya está funcionando (arranque cruzado).",
+   "source": "FAA-H-8083-32, cap. 5, 'Air Turbine Starters' ('supplied from either a ground-operated air cart, the APU, or a cross-bleed start from an engine already operating')"
+  },
+  {
+   "claim": "La APU es una unidad compacta de turbina de gas, instalada en la cola de la mayoría de los aviones, y con su aire a presión puede arrancar los motores principales.",
+   "source": "D. Scholz, HAW Hamburg, 'Airborne Auxiliary Power (ATA 49)', 15.2 ('The APU is installed in the tail cone of most airplanes'; 'When running, the APU is able to start the main engines with its pneumatic power supply.')"
+  },
+  {
+   "claim": "El arrancador debe acelerar el compresor para que dé aire suficiente para la combustión; luego se dan el encendido y el combustible.",
+   "source": "FAA-H-8083-32, cap. 5 ('accelerate the compressor to provide sufficient air to support combustion in the combustion section, or burners'; 'the ignition is turned on followed by the fuel')"
+  },
+  {
+   "claim": "En un motor de turbina de gas, la turbina toma energía de los gases calientes de la combustión y con ella hace girar el compresor, unidos por un eje.",
+   "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, 'Power Turbine' ('to extract energy from the hot flow and turn the compressor')"
+  },
+  {
+   "claim": "La turbina, movida por los gases de la combustión, es la que hace girar el compresor; a baja velocidad el motor no produce energía suficiente para seguir girando o acelerar por sí mismo.",
+   "source": "FAA-H-8083-32, cap. 5, 'Gas Turbine Engine Starters' ('At low engine cranking speeds, the fuel flow rate is not sufficient to enable the engine to accelerate'; el motor no puede producir energía suficiente para sostener el giro en la fase inicial del arranque)"
+  },
+  {
+   "claim": "El arrancador sigue ayudando hasta que el motor alcanza una velocidad a la que se sostiene solo; si se desconectara antes, el motor podría no acelerar o incluso frenarse.",
+   "source": "FAA-H-8083-32, cap. 5 ('the starter must continue to assist the engine until the engine reaches a self-sustaining speed'; 'the engine would either fail to accelerate to idle speed or might even decelerate')"
+  },
+  {
+   "claim": "El Boeing 787 arranca sus motores con generadores eléctricos que hacen de arrancador, no con aire.",
+   "source": "FlightGlobal, '787 special: Electric dream' ('two 250kVA generators mounted to each engine, which also act as starter units'); AviationPros, 'Electrification and E-Flight Part 4' (arquitectura sin sangrado de aire del 787)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-32, Aviation Maintenance Technician Handbook – Powerplant, Chapter 5: Engine Starting Systems",
+  "FlightGlobal, 787 special: Electric dream (2006)",
+  "AviationPros, Electrification and E-Flight Part 4: Boeing Is on the Way to a (More) Electric Future (2018)",
+  "D. Scholz, HAW Hamburg, Airborne Auxiliary Power (ATA 49), apuntes",
+  "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Power Turbine"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-32 Aviation Maintenance Technician Handbook – Powerplant, cap. 5: Engine Starting Systems",
+    "url": "https://www.faa.gov/sites/faa.gov/files/07_amtp_ch5.pdf"
+   },
+   {
+    "title": "FlightGlobal: 787 special: Electric dream",
+    "url": "https://www.flightglobal.com/787-special-electric-dream/69721.article"
+   },
+   {
+    "title": "AviationPros: Electrification and E-Flight Part 4: Boeing Is on the Way to a (More) Electric Future",
+    "url": "https://www.aviationpros.com/article/12414609/electrification-and-e-flight-part-4-boeing-is-on-the-way-to-a-more-electric-future"
+   },
+   {
+    "title": "D. Scholz (HAW Hamburg): Airborne Auxiliary Power (ATA 49)",
+    "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA49.pdf"
+   },
+   {
+    "title": "NASA Glenn, Beginner's Guide to Aeronautics: Power Turbine",
+    "url": "https://www.grc.nasa.gov/www/K-12/airplane/powturb.html"
+   }
+  ]
+ },
+ "id": "ep-20261227-0707",
+ "flags": []
+}
