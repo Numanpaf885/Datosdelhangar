@@ -1,0 +1,521 @@
+{
+ "duration": 25.68,
+ "words": [
+  {
+   "text": "¿Cómo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "text": "encuentran",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.64
+  },
+  {
+   "text": "la",
+   "line": 0,
+   "start": 0.64,
+   "end": 0.78
+  },
+  {
+   "text": "caja",
+   "line": 0,
+   "start": 0.78,
+   "end": 1.08
+  },
+  {
+   "text": "negra",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.4
+  },
+  {
+   "text": "en",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.48
+  },
+  {
+   "text": "el",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.6
+  },
+  {
+   "text": "fondo",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.8
+  },
+  {
+   "text": "del",
+   "line": 0,
+   "start": 1.8,
+   "end": 2.04
+  },
+  {
+   "text": "mar?",
+   "line": 0,
+   "start": 2.04,
+   "end": 2.22
+  },
+  {
+   "text": "No",
+   "line": 1,
+   "start": 2.44,
+   "end": 2.62
+  },
+  {
+   "text": "es",
+   "line": 1,
+   "start": 2.62,
+   "end": 2.74
+  },
+  {
+   "text": "negra:",
+   "line": 1,
+   "start": 2.74,
+   "end": 3.12
+  },
+  {
+   "text": "es",
+   "line": 1,
+   "start": 3.34,
+   "end": 3.48
+  },
+  {
+   "text": "naranja,",
+   "line": 1,
+   "start": 3.48,
+   "end": 3.94
+  },
+  {
+   "text": "para",
+   "line": 1,
+   "start": 4.24,
+   "end": 4.4
+  },
+  {
+   "text": "encontrarla",
+   "line": 1,
+   "start": 4.4,
+   "end": 5.0
+  },
+  {
+   "text": "entre",
+   "line": 1,
+   "start": 5.0,
+   "end": 5.16
+  },
+  {
+   "text": "los",
+   "line": 1,
+   "start": 5.16,
+   "end": 5.32
+  },
+  {
+   "text": "restos.",
+   "line": 1,
+   "start": 5.32,
+   "end": 5.84
+  },
+  {
+   "text": "Pero",
+   "line": 2,
+   "start": 6.04,
+   "end": 6.18
+  },
+  {
+   "text": "en",
+   "line": 2,
+   "start": 6.18,
+   "end": 6.3
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 6.3,
+   "end": 6.4
+  },
+  {
+   "text": "fondo",
+   "line": 2,
+   "start": 6.4,
+   "end": 6.6
+  },
+  {
+   "text": "del",
+   "line": 2,
+   "start": 6.6,
+   "end": 6.82
+  },
+  {
+   "text": "mar,",
+   "line": 2,
+   "start": 6.82,
+   "end": 7.02
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 7.24,
+   "end": 7.36
+  },
+  {
+   "text": "oscuras,",
+   "line": 2,
+   "start": 7.36,
+   "end": 7.76
+  },
+  {
+   "text": "no",
+   "line": 2,
+   "start": 8.1,
+   "end": 8.24
+  },
+  {
+   "text": "basta.",
+   "line": 2,
+   "start": 8.24,
+   "end": 8.48
+  },
+  {
+   "text": "La",
+   "line": 3,
+   "start": 8.82,
+   "end": 8.96
+  },
+  {
+   "text": "clave",
+   "line": 3,
+   "start": 8.96,
+   "end": 9.22
+  },
+  {
+   "text": "empieza",
+   "line": 3,
+   "start": 9.22,
+   "end": 9.58
+  },
+  {
+   "text": "en",
+   "line": 3,
+   "start": 9.58,
+   "end": 9.74
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 9.74,
+   "end": 9.84
+  },
+  {
+   "text": "hangar,",
+   "line": 3,
+   "start": 9.84,
+   "end": 10.22
+  },
+  {
+   "text": "mucho",
+   "line": 3,
+   "start": 10.36,
+   "end": 10.66
+  },
+  {
+   "text": "antes.",
+   "line": 3,
+   "start": 10.66,
+   "end": 10.96
+  },
+  {
+   "text": "Allí",
+   "line": 4,
+   "start": 11.36,
+   "end": 11.64
+  },
+  {
+   "text": "se",
+   "line": 4,
+   "start": 11.64,
+   "end": 11.72
+  },
+  {
+   "text": "descargan",
+   "line": 4,
+   "start": 11.72,
+   "end": 12.22
+  },
+  {
+   "text": "sus",
+   "line": 4,
+   "start": 12.22,
+   "end": 12.4
+  },
+  {
+   "text": "datos",
+   "line": 4,
+   "start": 12.4,
+   "end": 12.68
+  },
+  {
+   "text": "para",
+   "line": 4,
+   "start": 12.68,
+   "end": 12.98
+  },
+  {
+   "text": "ver",
+   "line": 4,
+   "start": 12.98,
+   "end": 13.18
+  },
+  {
+   "text": "que",
+   "line": 4,
+   "start": 13.18,
+   "end": 13.34
+  },
+  {
+   "text": "graba",
+   "line": 4,
+   "start": 13.34,
+   "end": 13.62
+  },
+  {
+   "text": "bien.",
+   "line": 4,
+   "start": 13.62,
+   "end": 13.8
+  },
+  {
+   "text": "Y",
+   "line": 5,
+   "start": 14.1,
+   "end": 14.2
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 14.2,
+   "end": 14.32
+  },
+  {
+   "text": "pila",
+   "line": 5,
+   "start": 14.32,
+   "end": 14.6
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 14.6,
+   "end": 14.7
+  },
+  {
+   "text": "este",
+   "line": 5,
+   "start": 14.7,
+   "end": 14.86
+  },
+  {
+   "text": "cilindro",
+   "line": 5,
+   "start": 14.86,
+   "end": 15.36
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 15.36,
+   "end": 15.52
+  },
+  {
+   "text": "cambia",
+   "line": 5,
+   "start": 15.52,
+   "end": 15.9
+  },
+  {
+   "text": "antes",
+   "line": 5,
+   "start": 15.9,
+   "end": 16.12
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 16.12,
+   "end": 16.3
+  },
+  {
+   "text": "caducar.",
+   "line": 5,
+   "start": 16.3,
+   "end": 16.76
+  },
+  {
+   "text": "Porque",
+   "line": 6,
+   "start": 16.92,
+   "end": 17.1
+  },
+  {
+   "text": "al",
+   "line": 6,
+   "start": 17.1,
+   "end": 17.26
+  },
+  {
+   "text": "mojarse,",
+   "line": 6,
+   "start": 17.26,
+   "end": 17.8
+  },
+  {
+   "text": "ese",
+   "line": 6,
+   "start": 18.02,
+   "end": 18.22
+  },
+  {
+   "text": "cilindro",
+   "line": 6,
+   "start": 18.22,
+   "end": 18.68
+  },
+  {
+   "text": "pita",
+   "line": 6,
+   "start": 18.68,
+   "end": 18.94
+  },
+  {
+   "text": "una",
+   "line": 6,
+   "start": 18.94,
+   "end": 19.08
+  },
+  {
+   "text": "vez",
+   "line": 6,
+   "start": 19.08,
+   "end": 19.26
+  },
+  {
+   "text": "por",
+   "line": 6,
+   "start": 19.26,
+   "end": 19.48
+  },
+  {
+   "text": "segundo…",
+   "line": 6,
+   "start": 19.48,
+   "end": 19.9
+  },
+  {
+   "text": "…durante",
+   "line": 7,
+   "start": 20.14,
+   "end": 20.34
+  },
+  {
+   "text": "90",
+   "line": 7,
+   "start": 20.34,
+   "end": 20.9
+  },
+  {
+   "text": "días,",
+   "line": 7,
+   "start": 20.9,
+   "end": 21.1
+  },
+  {
+   "text": "y",
+   "line": 7,
+   "start": 21.46,
+   "end": 21.54
+  },
+  {
+   "text": "los",
+   "line": 7,
+   "start": 21.54,
+   "end": 21.7
+  },
+  {
+   "text": "barcos",
+   "line": 7,
+   "start": 21.7,
+   "end": 22.02
+  },
+  {
+   "text": "lo",
+   "line": 7,
+   "start": 22.02,
+   "end": 22.22
+  },
+  {
+   "text": "oyen",
+   "line": 7,
+   "start": 22.22,
+   "end": 22.5
+  },
+  {
+   "text": "con",
+   "line": 7,
+   "start": 22.5,
+   "end": 22.64
+  },
+  {
+   "text": "micrófonos",
+   "line": 7,
+   "start": 22.64,
+   "end": 23.24
+  },
+  {
+   "text": "submarinos.",
+   "line": 7,
+   "start": 23.24,
+   "end": 23.76
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 24.06,
+   "end": 24.38
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 24.38,
+   "end": 24.62
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 24.62,
+   "end": 24.74
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 24.74,
+   "end": 24.94
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 24.94,
+   "end": 25.08
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 25.08,
+   "end": 25.28
+  }
+ ]
+}

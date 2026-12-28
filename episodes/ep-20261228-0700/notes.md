@@ -1,0 +1,7 @@
+**¿Cómo encuentran la caja negra en el fondo del mar?**
+
+Las «cajas negras» (el registrador de datos de vuelo y el de voces de cabina) son en realidad naranjas, para encontrarlas más fácil entre los restos. Pero si el avión cae al mar, lo que permite hallarlas es la baliza submarina, el pequeño cilindro sujeto a cada registrador: al mojarse se activa y emite un pulso de ultrasonido de 37,5 kHz una vez por segundo durante al menos 90 días. Los barcos lo buscan remolcando un localizador con un hidrófono, un micrófono submarino. Por eso, en mantenimiento, se revisa lo grabado para comprobar que el registrador funciona bien y la pila de la baliza se cambia antes de que llegue a su vida límite (en algunos modelos, cada seis años).
+
+Simplificado para el video: en realidad son dos registradores, cada uno con su baliza; las balizas antiguas emitían durante 30 días y las actuales, al menos 90; el pitido es ultrasonido y el oído humano no lo oye. Los intervalos de revisión (en la norma de registradores de Singapur, por ejemplo, cada año, ampliable a dos) y de cambio de pila los fijan la autoridad, el programa de mantenimiento y el manual del fabricante.
+Fuentes: CAAS AS-2 Flight Recorders (Singapur); BST/TSB de Canadá, ficha sobre los registradores de vuelo; AAIB del Reino Unido, «Getting to the bottom of aircraft accidents»; SKYbrary, Underwater Locator Beacon; Acron Aviation, baliza submarina de 90 días; EASA SIB 2009-28R1.
+

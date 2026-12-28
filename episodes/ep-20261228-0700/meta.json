@@ -1,10 +1,17 @@
 {
  "id": "ep-20261228-0700",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-28T07:00:33Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t039",
  "topic": "Cómo se mantiene una caja negra",
  "title": "¿Cómo encuentran la caja negra en el fondo del mar?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-28T07:02:41Z",
+ "format": "cada_cuanto",
+ "flags": [],
+ "seconds": 26.4,
+ "rendered": "2026-12-28T07:06:03Z",
+ "approved_at": "2026-12-28T07:06:07Z",
+ "approved_via": "auto"
 }
