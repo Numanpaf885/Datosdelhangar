@@ -1,11 +1,18 @@
 {
  "id": "ep-20261228-0706",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-28T07:05:28Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t040",
  "topic": "La válvula de salida de aire de la cabina",
  "title": "Jahaz cabin ki hawa bahar kyun nikalne deta hai?",
  "channel": "ur",
- "source_episode": "ep-20261228-0701"
+ "source_episode": "ep-20261228-0701",
+ "build_started": "2026-12-28T07:15:59Z",
+ "format": "pieza_pequena",
+ "flags": [],
+ "seconds": 33.8,
+ "rendered": "2026-12-28T07:21:35Z",
+ "approved_at": "2026-12-28T07:21:38Z",
+ "approved_via": "auto"
 }
