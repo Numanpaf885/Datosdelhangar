@@ -1,0 +1,141 @@
+{
+ "style": "b5",
+ "format": "cada_cuanto",
+ "topic": "Cómo se mantiene una caja negra",
+ "title": "¿Cómo encuentran la caja negra en el fondo del mar?",
+ "lines": [
+  {
+   "text": "¿Cómo encuentran la caja negra en el fondo del mar?"
+  },
+  {
+   "text": "No es negra: es naranja, para encontrarla entre los restos."
+  },
+  {
+   "text": "Pero en el fondo del mar, a oscuras, no basta."
+  },
+  {
+   "text": "La clave empieza en el hangar, mucho antes."
+  },
+  {
+   "text": "Allí se descargan sus datos para ver que graba bien."
+  },
+  {
+   "text": "Y la pila de este cilindro se cambia antes de caducar."
+  },
+  {
+   "text": "Porque al mojarse, ese cilindro pita una vez por segundo…"
+  },
+  {
+   "text": "…durante 90 días, y los barcos lo oyen con micrófonos submarinos.",
+   "say": "…durante noventa días, y los barcos lo oyen con micrófonos submarinos."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "cómo encuentran la caja negra si el avión cae al mar",
+  "rehook": 4,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "¿Cómo encuentran la caja negra en el fondo del mar? 🌊",
+  "description": "Las «cajas negras» (el registrador de datos de vuelo y el de voces de cabina) son en realidad naranjas, para encontrarlas más fácil entre los restos. Pero si el avión cae al mar, lo que permite hallarlas es la baliza submarina, el pequeño cilindro sujeto a cada registrador: al mojarse se activa y emite un pulso de ultrasonido de 37,5 kHz una vez por segundo durante al menos 90 días. Los barcos lo buscan remolcando un localizador con un hidrófono, un micrófono submarino. Por eso, en mantenimiento, se revisa lo grabado para comprobar que el registrador funciona bien y la pila de la baliza se cambia antes de que llegue a su vida límite (en algunos modelos, cada seis años).\n\nSimplificado para el video: en realidad son dos registradores, cada uno con su baliza; las balizas antiguas emitían durante 30 días y las actuales, al menos 90; el pitido es ultrasonido y el oído humano no lo oye. Los intervalos de revisión (en la norma de registradores de Singapur, por ejemplo, cada año, ampliable a dos) y de cambio de pila los fijan la autoridad, el programa de mantenimiento y el manual del fabricante.\nFuentes: CAAS AS-2 Flight Recorders (Singapur); BST/TSB de Canadá, ficha sobre los registradores de vuelo; AAIB del Reino Unido, «Getting to the bottom of aircraft accidents»; SKYbrary, Underwater Locator Beacon; Acron Aviation, baliza submarina de 90 días; EASA SIB 2009-28R1.",
+  "instagram": "¿Cómo encuentran la caja negra en el fondo del mar? 🌊\n\n🟧 No es negra: es naranja, para verla entre los restos\n🌑 Pero bajo el agua, a oscuras, el color no basta\n🔧 La clave empieza en el hangar: se revisa lo que graba…\n🔋 …y se cambia la pila de su baliza antes de que caduque\n📡 Al mojarse, la baliza pita una vez por segundo durante 90 días\n\n¿Sabías que no es negra? 👇\n\nSimplificado para el video: son dos registradores, cada uno con su baliza; las antiguas emitían 30 días; el pitido es ultrasonido. Mandan la autoridad y el manual del fabricante.\nFuentes: CAAS AS-2 (Singapur), BST/TSB de Canadá, AAIB, SKYbrary, Acron Aviation.\n\n#aviones #aviacion #curiosidades #avgeek #cajanegra",
+  "tiktok": "¿Cómo encuentran la caja negra en el fondo del mar? 🌊 La clave empieza en el hangar #aviones #aviacion #cajanegra #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#avgeek",
+   "#cajanegra"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Los registradores de vuelo («cajas negras») son de color naranja, lo que facilita encontrarlos en el lugar del accidente.",
+   "source": "BST/TSB de Canadá, Backgrounder: Flight recorders ('they are actually orange, which makes them easier to find at a crash site'); CAAS AS-2 Rev 2, 3.1 ('painted a distinctive orange colour')"
+  },
+  {
+   "claim": "Cada registrador lleva sujeta una baliza submarina de activación automática.",
+   "source": "CAAS AS-2 Rev 2, 3.2(b) ('securely attached an automatically activated underwater locating device'); BST/TSB ('Each flight recorder must have an underwater locator beacon')"
+  },
+  {
+   "claim": "En las revisiones de los registradores se analiza lo grabado para comprobar que el registrador funciona correctamente (intervalo de un año, ampliable a dos con aprobación, en la norma de Singapur).",
+   "source": "CAAS AS-2 Rev 2, 4.1 y 4.2(a) ('an analysis of the recorded data from the flight recorders shall ensure that the recorder operates correctly'); EASA SIB 2009-28R1 (fallos latentes, comprobaciones de las grabaciones)"
+  },
+  {
+   "claim": "La pila de la baliza tiene una vida límite y se reemplaza periódicamente (cada seis años en la baliza de 90 días de Acron).",
+   "source": "Acron Aviation, 90-Day Beacon ('Its long-life battery should be replaced every six years'); SKYbrary, ULB (el programa de mantenimiento debe cubrir 'any life limits on the battery')"
+  },
+  {
+   "claim": "La baliza se activa al sumergirse en agua dulce o salada.",
+   "source": "Acron Aviation ('activated when the water switch is immersed in either fresh or salt water'); BST/TSB ('activates when the recorder is immersed in water')"
+  },
+  {
+   "claim": "Emite un pulso de 37,5 kHz una vez por segundo durante al menos 90 días (las balizas antiguas, 30 días).",
+   "source": "AAIB, Getting to the bottom of aircraft accidents ('ping a short pulse of 37.5 kHz acoustic energy every second for at least 90 days'); SKYbrary (30 días, ampliado a 90 en la UE desde el 1 de enero de 2020); Acron (TSO-C121b, mínimo 90 días)"
+  },
+  {
+   "claim": "Los barcos localizan la baliza con un localizador remolcado que lleva un hidrófono y escucha los pulsos.",
+   "source": "AAIB ('the towfish detects all acoustic sounds in the frequency ranges of interest'); Wikipedia, Towed pinger locator ('connected by winch behind a surface vessel'); ATSB, The Operational Search for MH370 (towed pinger locator con hidrófono)"
+  }
+ ],
+ "sources": [
+  "CAAS AS-2 Rev 2, Flight Recorders (Civil Aviation Authority of Singapore, 2020)",
+  "BST/TSB de Canadá: Backgrounder, Flight recorders (2020)",
+  "AAIB (Reino Unido): Getting to the bottom of aircraft accidents",
+  "SKYbrary: Underwater Locator Beacon (ULB)",
+  "Acron Aviation: 90-Day Beacon Underwater Locator Device",
+  "EASA SIB 2009-28R1: FDR/CVR dormant failures",
+  "ATSB: The Operational Search for MH370 (2017)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "CAAS AS-2 Rev 2: Flight Recorders (orange colour, ULD 37.5 kHz 90 days, inspection intervals 4.1–4.2)",
+    "url": "https://www.caas.gov.sg/docs/default-source/docs---spp/as2-(rev2)-flight-recorders_3nov20.pdf"
+   },
+   {
+    "title": "TSB Canada: Backgrounder – Flight recorders",
+    "url": "https://bst-tsb.gc.ca/eng/medias-media/fiches-facts/a20f0002/enregistreurs-recorders/20200309.html"
+   },
+   {
+    "title": "SKYbrary: Underwater Locator Beacon (ULB)",
+    "url": "https://skybrary.aero/articles/underwater-locator-beacon-ulb"
+   },
+   {
+    "title": "EASA ETSO-C121b: Underwater Locating Devices",
+    "url": "https://www.easa.europa.eu/download/etso/ETSO-C121b_CS-ETSO_8.pdf"
+   },
+   {
+    "title": "Acron Aviation: 90-Day Beacon Underwater Locator Device",
+    "url": "https://acronaviation.com/avionics/recorders/90-day-beacon-underwater-locator-device/"
+   },
+   {
+    "title": "EASA SIB 2009-28R1: FDR and CVR dormant failures",
+    "url": "https://ad.easa.europa.eu/blob/SIB_200928R1_FDR_CVR_Dormant_Failures.pdf/SIB_2009-28R1_1"
+   },
+   {
+    "title": "AAIB (gov.uk): Getting to the bottom of aircraft accidents",
+    "url": "https://www.gov.uk/government/publications/getting-to-the-bottom-of-aircraft-accidents/getting-to-the-bottom-of-aircraft-accidents"
+   },
+   {
+    "title": "Wikipedia: Towed pinger locator",
+    "url": "https://en.wikipedia.org/wiki/Towed_pinger_locator"
+   },
+   {
+    "title": "Wikipedia: Underwater locator beacon",
+    "url": "https://en.wikipedia.org/wiki/Underwater_locator_beacon"
+   },
+   {
+    "title": "ATSB: The Operational Search for MH370 (2017)",
+    "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261228-0700",
+ "flags": []
+}

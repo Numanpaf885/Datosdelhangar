@@ -1,0 +1,127 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "La válvula de salida de aire de la cabina",
+ "title": "¿Por qué el avión deja escapar aire de la cabina?",
+ "lines": [
+  {
+   "text": "¿Por qué el avión deja escapar aire de la cabina?"
+  },
+  {
+   "text": "En vuelo, entra aire de fuera sin parar, tomado de los motores."
+  },
+  {
+   "text": "Y sale por esta compuerta del fuselaje: la válvula de salida."
+  },
+  {
+   "text": "Así se renueva el aire y se van los olores."
+  },
+  {
+   "text": "Pero la razón principal es otra…"
+  },
+  {
+   "text": "Volando alto, fuera hay tan poca presión que te faltaría oxígeno."
+  },
+  {
+   "text": "La válvula deja escapar solo lo justo, y la presión se queda dentro…"
+  },
+  {
+   "text": "…y respiras como a 2.400 metros, como mucho.",
+   "say": "…y respiras como a dos mil cuatrocientos metros, como mucho."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué el avión deja escapar aire de la cabina en pleno vuelo",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "¿Por qué el avión deja escapar aire de la cabina? ✈️",
+  "description": "En vuelo entra aire en la cabina de forma continua (en la mayoría de los reactores, aire tomado de los compresores de los motores) y sale por la válvula de salida, en inglés outflow valve. Ese intercambio renueva el aire y elimina los olores, pero su función principal es la presurización: al regular cuánto aire sale, la válvula mantiene la presión dentro de la cabina, que protege a los ocupantes de la hipoxia. Las normas de certificación piden que, en condiciones normales, la cabina no supere una altitud de presión de 8.000 pies, unos 2.400 metros. Además hay una válvula de seguridad: se abre si la diferencia de presión supera un límite y deja entrar aire si fuera hay más presión que dentro.\n\nSimplificado para el video: la válvula la mueve un controlador de presión; el número, la forma y la posición de las válvulas cambian con cada avión, y el Boeing 787 toma el aire con compresores eléctricos en lugar de sangrarlo de los motores. Manda el manual de cada avión.\nFuentes: FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, cap. 7 (Pressurized Aircraft); 14 CFR 25.841 (Pressurized cabins); FAA AC 61-107B (hipoxia); SKYbrary, Aircraft Pressurisation Systems.",
+  "instagram": "¿Por qué el avión deja escapar aire de la cabina? ✈️\n\n🌬️ En vuelo entra aire sin parar, tomado de los motores\n🚪 Y sale por una compuerta del fuselaje: la válvula de salida\n👃 Así se renueva el aire y se van los olores\n🎈 Pero lo principal: dejando salir solo lo justo, mantiene la presión dentro\n🏔️ Por eso respiras como a 2.400 metros, como mucho\n\n¿Se te tapan los oídos al despegar? 👇\n\nSimplificado para el video: cada avión tiene sus válvulas y su controlador de presión; el 787 usa compresores eléctricos. Manda el manual.\nFuentes: FAA Pilot's Handbook of Aeronautical Knowledge (cap. 7), 14 CFR 25.841, FAA AC 61-107B, SKYbrary.\n\n#aviones #aviacion #curiosidades #avgeek #datoscuriosos",
+  "tiktok": "¿Por qué el avión deja escapar aire de la cabina en pleno vuelo? ✈️ #aviones #aviacion #avgeek #curiosidades",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#avgeek",
+   "#datoscuriosos"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En los aviones de turbina, el aire que presuriza la cabina se toma del compresor de los motores (aire de sangrado); el Boeing 787 usa compresores eléctricos.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-34 ('bleed air from the engine compressor section is used to pressurize the cabin'); Airways Magazine, The Boeing 787 bleedless air system ('electric compressors driven by generators installed on the engines')"
+  },
+  {
+   "claim": "El aire sale del fuselaje por la válvula de salida; al regular esa salida, permite una entrada constante de aire en la zona presurizada.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('Air is released from the fuselage by a device called an outflow valve. By regulating the air exit, the outflow valve allows for a constant inflow of air')"
+  },
+  {
+   "claim": "Ese intercambio de aire elimina los olores y el aire viciado.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('a reasonably fast exchange of air from the inside to the outside of the cabin. This is necessary to eliminate odors and to remove stale air')"
+  },
+  {
+   "claim": "La presurización protege a los ocupantes de la hipoxia a gran altitud.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('Pressurization of the aircraft cabin is necessary in order to protect occupants against hypoxia'); FAA AC 61-107B, fig. 2-3 (tiempo de conciencia útil a 35.000 pies: 30 s a 1 min)"
+  },
+  {
+   "claim": "El regulador de presión, la válvula de salida y la válvula de seguridad controlan la presión de la cabina.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('A cabin pressure regulator, an outflow valve, and a safety valve are used to accomplish these functions'); SKYbrary ('to manage the flow of air through the outflow valve, the pressure within the aircraft can be increased or decreased')"
+  },
+  {
+   "claim": "En condiciones normales, la cabina no debe superar una altitud de presión de 8.000 pies (unos 2.400 m).",
+   "source": "14 CFR 25.841(a) ('a cabin pressure altitude of not more than 8,000 feet under normal operating conditions'); FAA-H-8083-25, cap. 7, p. 7-35 ('approximately 8,000 feet at the maximum designed cruising altitude')"
+  },
+  {
+   "claim": "La válvula de seguridad combina alivio de sobrepresión, alivio de vacío y descarga.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-36 ('a combination pressure relief, vacuum relief, and dump valve'); 14 CFR 25.841(b)(1)-(2)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, chapter 7 (Aircraft Systems: Pressurized Aircraft)",
+  "14 CFR 25.841 Pressurized cabins",
+  "FAA AC 61-107B CHG 1, Aircraft Operations at Altitudes Above 25,000 Feet MSL",
+  "SKYbrary: Aircraft Pressurisation Systems",
+  "Airways Magazine: The Boeing 787 bleedless air system"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA Pilot's Handbook of Aeronautical Knowledge, ch. 7 Aircraft Systems (Pressurized Aircraft, pp. 7-34 to 7-37)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+   },
+   {
+    "title": "14 CFR 25.841 Pressurized cabins",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.841"
+   },
+   {
+    "title": "FAA AC 61-107B CHG 1 (hypoxia, times of useful consciousness)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1.pdf"
+   },
+   {
+    "title": "SKYbrary: Aircraft Pressurisation Systems",
+    "url": "https://www.skybrary.aero/index.php/Aircraft_Pressurisation_Systems"
+   },
+   {
+    "title": "The Airliner Cabin Environment and the Health of Passengers and Crew (National Academies, 2002), Appendix C",
+    "url": "https://www.nationalacademies.org/read/10238/chapter/13"
+   },
+   {
+    "title": "PolyU AAE Virtual Lab: Cabin pressure",
+    "url": "https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/applied-labs/cabin-pressure.html"
+   },
+   {
+    "title": "Airways Magazine: The Boeing 787 bleedless air system",
+    "url": "https://www.airwaysmag.com/new-post/the-boeing-787-bleedless-air-system"
+   }
+  ]
+ },
+ "id": "ep-20261228-0701",
+ "flags": []
+}
