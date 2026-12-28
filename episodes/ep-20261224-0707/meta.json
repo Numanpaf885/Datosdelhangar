@@ -1,6 +1,6 @@
 {
  "id": "ep-20261224-0707",
- "status": "approved",
+ "status": "published",
  "created": "2026-12-24T07:06:20Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t030",
@@ -14,5 +14,18 @@
  "seconds": 31.1,
  "rendered": "2026-12-24T07:23:57Z",
  "notified": "2026-12-24T07:24:05Z",
- "approved_at": "2026-12-25T21:05:42Z"
+ "approved_at": "2026-12-25T21:05:42Z",
+ "published": {
+  "youtube": {
+   "id": "nUNh7PuJ81Y",
+   "url": "https://youtube.com/shorts/nUNh7PuJ81Y",
+   "privacy": "public",
+   "channel": "Hangar Ke Raaz"
+  },
+  "instagram": {
+   "id": "18132771733918557",
+   "url": "https://www.instagram.com/reel/DhfrlwjhMcb/"
+  }
+ },
+ "published_at": "2026-12-28T14:09:30Z"
 }
