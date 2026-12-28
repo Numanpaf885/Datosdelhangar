@@ -1,0 +1,276 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "channel": "ur",
+ "source_episode": "ep-20261228-0701",
+ "topic": "Cabin ka outflow valve",
+ "title": "Jahaz cabin ki hawa bahar kyun nikalne deta hai?",
+ "lines": [
+  {
+   "src": "¿Por qué el avión deja escapar aire de la cabina?",
+   "text": "Jahaz cabin ki hawa bahar kyun nikalne deta hai?",
+   "say": "जहाज़ केबिन की हवा बाहर क्यों निकलने देता है?",
+   "map": [
+    5,
+    5,
+    0,
+    0,
+    7,
+    6,
+    3,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "src": "En vuelo, entra aire de fuera sin parar, tomado de los motores.",
+   "text": "Udaan mein bahar ki hawa andar aati hai, lagataar, engines se.",
+   "say": "उड़ान में बाहर की हवा अंदर आती है, लगातार, इंजन्स से।",
+   "map": [
+    1,
+    0,
+    5,
+    4,
+    3,
+    2,
+    8,
+    8,
+    10,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Y sale por esta compuerta del fuselaje: la válvula de salida.",
+   "text": "Aur fuselage ke is darwaze se nikalti hai: outflow valve.",
+   "say": "और फ़्यूज़लाज के इस दरवाज़े से निकलती है: आउटफ़्लो वाल्व।",
+   "map": [
+    0,
+    6,
+    5,
+    3,
+    4,
+    2,
+    1,
+    8,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Así se renueva el aire y se van los olores.",
+   "text": "Is se hawa taaza rehti hai, badbu nikal jaati hai.",
+   "say": "इस से हवा ताज़ा रहती है, बदबू निकल जाती है।",
+   "map": [
+    0,
+    1,
+    3,
+    2,
+    2,
+    6,
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Pero la razón principal es otra…",
+   "text": "Lekin asal wajah kuch aur hai…",
+   "say": "लेकिन असल वजह कुछ और है…",
+   "map": [
+    0,
+    2,
+    2,
+    1,
+    5,
+    4
+   ]
+  },
+  {
+   "src": "Volando alto, fuera hay tan poca presión que te faltaría oxígeno.",
+   "text": "Bahut upar, bahar pressure itna kam hai ke oxygen kam pad jaye.",
+   "say": "बहुत ऊपर, बाहर प्रेशर इतना कम है कि ऑक्सीजन कम पड़ जाए।",
+   "map": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    5,
+    3,
+    7,
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "src": "La válvula deja escapar solo lo justo, y la presión se queda dentro…",
+   "text": "Valve sirf zaroorat bhar hawa nikalne deta hai, pressure andar rehta hai…",
+   "say": "वाल्व सिर्फ़ ज़रूरत भर हवा निकलने देता है, प्रेशर अंदर रहता है…",
+   "map": [
+    0,
+    0,
+    6,
+    5,
+    1,
+    2,
+    3,
+    8,
+    8,
+    8,
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "src": "…y respiras como a 2.400 metros, como mucho.",
+   "text": "…aur aap saans lete hain jaise 2,400 meter par, zyada se zyada.",
+   "say": "…और आप साँस लेते हैं जैसे दो हज़ार चार सौ मीटर पर, ज़्यादा से ज़्यादा।",
+   "map": [
+    0,
+    2,
+    5,
+    8,
+    6,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "jahaz udaan mein cabin ki hawa bahar kyun nikalne deta hai",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "labels": {
+  "¿POR QUÉ": "HAWA",
+  "SUELTA AIRE?": "KYUN NIKLE?",
+  "ENTRA": "HAWA",
+  "AIRE": "ANDAR",
+  "Y SALE": "YAHAN SE",
+  "POR AQUÍ": "BAHAR",
+  "SE": "TAAZA",
+  "RENUEVA": "HAWA",
+  "OJO": "LEKIN…",
+  "POCA": "KAM",
+  "PRESIÓN": "PRESSURE",
+  "¡LA": "YEHI",
+  "PRESIÓN!": "PRESSURE!",
+  "RESPIRAS": "SAANS",
+  "BIEN": "AARAAM SE",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "MOTOR": "ENGINE",
+  "VÁLVULA": "VALVE",
+  "AIRE NUEVO": "TAAZA HAWA",
+  "OXÍGENO": "OXYGEN",
+  "2.400 m": "2,400 m",
+  "MÁX.": "MAX."
+ },
+ "captions": {
+  "youtube_title": "Jahaz cabin ki hawa bahar kyun nikalne deta hai? ✈️",
+  "description": "Udaan mein cabin mein lagataar hawa aati hai (zyada tar jet jahazon mein engines ke compressor se li gayi hawa) aur outflow valve se bahar nikalti hai. Is se hawa taaza rehti hai aur badbu nikal jaati hai, lekin asal kaam pressurization hai: kitni hawa bahar jaye, yeh control karke valve cabin ke andar pressure banaye rakhta hai, jo logon ko oxygen ki kami (hypoxia) se bachata hai. Certification ke rules kehte hain ke normal haalat mein cabin altitude 8,000 feet, yaani lagbhag 2,400 meter, se zyada na ho. Iske alawa ek safety valve bhi hota hai: pressure ka farq ek had se zyada ho to khul jata hai, aur agar bahar ka pressure andar se zyada ho to hawa andar aane deta hai.\n\nVideo ke liye simple kiya gaya: valve ko pressure controller chalata hai; valves ki ginti, shakal aur jagah har jahaz mein alag hai, aur Boeing 787 engines se bleed air lene ke bajaye electric compressors istemal karta hai. Hamesha jahaz ka manual follow hota hai.\nSources: FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, ch. 7 (Pressurized Aircraft); 14 CFR 25.841; FAA AC 61-107B; SKYbrary, Aircraft Pressurisation Systems.",
+  "instagram": "Jahaz cabin ki hawa bahar kyun nikalne deta hai? ✈️\n\n🌬️ Udaan mein hawa lagataar andar aati hai, engines se\n🚪 Aur fuselage ke ek chhote darwaze se nikalti hai: outflow valve\n👃 Is se hawa taaza rehti hai, badbu nikal jaati hai\n🎈 Lekin asal kaam: sirf zaroorat bhar hawa nikalne dena, taake pressure andar rahe\n🏔️ Is liye aap saans lete hain jaise 2,400 meter par, zyada se zyada\n\nTake-off par aapke kaan band hote hain? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ke apne valves aur pressure controller hain; 787 electric compressors use karta hai. Manual hamesha pehle.\nSources: FAA Pilot's Handbook of Aeronautical Knowledge (ch. 7), 14 CFR 25.841, FAA AC 61-107B, SKYbrary.\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Jahaz udaan mein cabin ki hawa bahar kyun nikalne deta hai? ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "En los aviones de turbina, el aire que presuriza la cabina se toma del compresor de los motores (aire de sangrado); el Boeing 787 usa compresores eléctricos.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-34 ('bleed air from the engine compressor section is used to pressurize the cabin'); Airways Magazine, The Boeing 787 bleedless air system ('electric compressors driven by generators installed on the engines')"
+  },
+  {
+   "claim": "El aire sale del fuselaje por la válvula de salida; al regular esa salida, permite una entrada constante de aire en la zona presurizada.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('Air is released from the fuselage by a device called an outflow valve. By regulating the air exit, the outflow valve allows for a constant inflow of air')"
+  },
+  {
+   "claim": "Ese intercambio de aire elimina los olores y el aire viciado.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('a reasonably fast exchange of air from the inside to the outside of the cabin. This is necessary to eliminate odors and to remove stale air')"
+  },
+  {
+   "claim": "La presurización protege a los ocupantes de la hipoxia a gran altitud.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('Pressurization of the aircraft cabin is necessary in order to protect occupants against hypoxia'); FAA AC 61-107B, fig. 2-3 (tiempo de conciencia útil a 35.000 pies: 30 s a 1 min)"
+  },
+  {
+   "claim": "El regulador de presión, la válvula de salida y la válvula de seguridad controlan la presión de la cabina.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-35 ('A cabin pressure regulator, an outflow valve, and a safety valve are used to accomplish these functions'); SKYbrary ('to manage the flow of air through the outflow valve, the pressure within the aircraft can be increased or decreased')"
+  },
+  {
+   "claim": "En condiciones normales, la cabina no debe superar una altitud de presión de 8.000 pies (unos 2.400 m).",
+   "source": "14 CFR 25.841(a) ('a cabin pressure altitude of not more than 8,000 feet under normal operating conditions'); FAA-H-8083-25, cap. 7, p. 7-35 ('approximately 8,000 feet at the maximum designed cruising altitude')"
+  },
+  {
+   "claim": "La válvula de seguridad combina alivio de sobrepresión, alivio de vacío y descarga.",
+   "source": "FAA-H-8083-25, cap. 7, p. 7-36 ('a combination pressure relief, vacuum relief, and dump valve'); 14 CFR 25.841(b)(1)-(2)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-25, Pilot's Handbook of Aeronautical Knowledge, chapter 7 (Aircraft Systems: Pressurized Aircraft)",
+  "14 CFR 25.841 Pressurized cabins",
+  "FAA AC 61-107B CHG 1, Aircraft Operations at Altitudes Above 25,000 Feet MSL",
+  "SKYbrary: Aircraft Pressurisation Systems",
+  "Airways Magazine: The Boeing 787 bleedless air system"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA Pilot's Handbook of Aeronautical Knowledge, ch. 7 Aircraft Systems (Pressurized Aircraft, pp. 7-34 to 7-37)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+   },
+   {
+    "title": "14 CFR 25.841 Pressurized cabins",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.841"
+   },
+   {
+    "title": "FAA AC 61-107B CHG 1 (hypoxia, times of useful consciousness)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1.pdf"
+   },
+   {
+    "title": "SKYbrary: Aircraft Pressurisation Systems",
+    "url": "https://www.skybrary.aero/index.php/Aircraft_Pressurisation_Systems"
+   },
+   {
+    "title": "The Airliner Cabin Environment and the Health of Passengers and Crew (National Academies, 2002), Appendix C",
+    "url": "https://www.nationalacademies.org/read/10238/chapter/13"
+   },
+   {
+    "title": "PolyU AAE Virtual Lab: Cabin pressure",
+    "url": "https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/applied-labs/cabin-pressure.html"
+   },
+   {
+    "title": "Airways Magazine: The Boeing 787 bleedless air system",
+    "url": "https://www.airwaysmag.com/new-post/the-boeing-787-bleedless-air-system"
+   }
+  ]
+ },
+ "id": "ep-20261228-0706",
+ "flags": []
+}

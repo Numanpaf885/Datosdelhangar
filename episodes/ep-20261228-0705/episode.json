@@ -1,0 +1,291 @@
+{
+ "style": "b5",
+ "format": "cada_cuanto",
+ "channel": "ur",
+ "source_episode": "ep-20261228-0700",
+ "topic": "Black box ki maintenance kaise hoti hai",
+ "title": "Samundar ki tah mein black box kaise milta hai?",
+ "lines": [
+  {
+   "src": "¿Cómo encuentran la caja negra en el fondo del mar?",
+   "text": "Samundar ki tah mein black box kaise milta hai?",
+   "say": "समुंदर की तह में ब्लैक बॉक्स कैसे मिलता है?",
+   "map": [
+    6,
+    7,
+    4,
+    5,
+    4,
+    3,
+    2,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "src": "No es negra: es naranja, para encontrarla entre los restos.",
+   "text": "Yeh black nahi, orange hai, taake malbe mein aasani se mile.",
+   "say": "यह ब्लैक नहीं, ऑरेंज है, ताकि मलबे में आसानी से मिले।",
+   "map": [
+    2,
+    0,
+    1,
+    4,
+    3,
+    5,
+    10,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Pero en el fondo del mar, a oscuras, no basta.",
+   "text": "Lekin gehre samundar ke andhere mein, rang kaafi nahi.",
+   "say": "लेकिन गहरे समुंदर के अंधेरे में, रंग काफ़ी नहीं।",
+   "map": [
+    0,
+    5,
+    1,
+    1,
+    3,
+    2,
+    5,
+    4,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "La clave empieza en el hangar, mucho antes.",
+   "text": "Asal raaz hangar mein, bahut pehle shuru hota hai.",
+   "say": "असल राज़ हैंगर में, बहुत पहले शुरू होता है।",
+   "map": [
+    0,
+    1,
+    6,
+    3,
+    2,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "Allí se descargan sus datos para ver que graba bien.",
+   "text": "Wahan data download karke dekhte hain ke sahi record hota hai.",
+   "say": "वहाँ डेटा डाउनलोड करके देखते हैं कि सही रिकॉर्ड होता है।",
+   "map": [
+    0,
+    2,
+    2,
+    1,
+    1,
+    4,
+    4,
+    6,
+    8,
+    7
+   ]
+  },
+  {
+   "src": "Y la pila de este cilindro se cambia antes de caducar.",
+   "text": "Aur is cylinder ki battery badalte hain, expire hone se pehle.",
+   "say": "और इस सिलेंडर की बैटरी बदलते हैं, एक्सपायर होने से पहले।",
+   "map": [
+    0,
+    4,
+    4,
+    3,
+    1,
+    2,
+    5,
+    5,
+    10,
+    9,
+    7
+   ]
+  },
+  {
+   "src": "Porque al mojarse, ese cilindro pita una vez por segundo…",
+   "text": "Kyunki paani lagte hi cylinder har second beep karta hai…",
+   "say": "क्योंकि पानी लगते ही सिलेंडर हर सेकंड बीप करता है…",
+   "map": [
+    0,
+    2,
+    1,
+    4,
+    4,
+    7,
+    5,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "…durante 90 días, y los barcos lo oyen con micrófonos submarinos.",
+   "text": "…90 din tak, aur ships use sunte hain underwater mic se.",
+   "say": "…नब्बे दिन तक, और शिप्स उसे सुनते हैं अंडरवॉटर माइक से।",
+   "map": [
+    2,
+    0,
+    1,
+    3,
+    4,
+    4,
+    5,
+    6,
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "samundar ki tah mein black box kaise milta hai",
+  "rehook": 4,
+  "payoff": 7
+ },
+ "labels": {
+  "¿CÓMO LA": "KAISE",
+  "ENCUENTRAN?": "MILTA HAI?",
+  "NO ES": "YEH",
+  "NEGRA": "BLACK?",
+  "ES": "YEH",
+  "NARANJA": "ORANGE",
+  "A": "GEHRA",
+  "OSCURAS": "ANDHERA",
+  "ESPERA…": "RUKIYE…",
+  "¿GRABA": "SAHI",
+  "BIEN?": "RECORD?",
+  "LA": "ISKI",
+  "PILA": "BATTERY",
+  "¡PITA!": "BEEP!",
+  "Y LOS BARCOS": "AUR SHIPS",
+  "LO OYEN": "SUNTE HAIN",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "HANGAR": "HANGAR",
+  "ANTES": "PEHLE",
+  "DATOS": "DATA",
+  "REC": "REC",
+  "PIP": "BEEP",
+  "90 DÍAS": "90 DIN",
+  "MICRÓFONO": "MIC"
+ },
+ "captions": {
+  "youtube_title": "Samundar ki tah mein black box kaise milta hai? 🌊",
+  "description": "Black box (flight data recorder aur cockpit voice recorder) asal mein orange hote hain, taake malbe mein aasani se milein. Lekin agar jahaz samundar mein gir jaye, to inhein dhoondne ka tareeqa underwater beacon hai: har recorder par laga chhota sa cylinder. Paani lagte hi yeh on ho jata hai aur kam se kam 90 din tak har second 37.5 kHz ki ultrasonic pulse bhejta hai. Ships ise ek towed locator se dhoondte hain jis mein hydrophone, yaani underwater mic, hota hai. Is liye maintenance mein recording check ki jaati hai ke recorder sahi kaam kar raha hai, aur beacon ki battery uski life limit se pehle badli jaati hai (kuch models mein har chhe saal).\n\nVideo ke liye simple kiya gaya: asal mein do recorder hote hain, har ek ka apna beacon; purane beacon 30 din tak signal dete the, naye kam se kam 90 din; yeh beep ultrasound hai, insaan ke kaan ise nahi sun sakte. Inspection kitne arse baad ho (misaal ke taur par Singapore ke recorder standard mein har saal, jo do saal tak badh sakta hai) aur battery kab badle, yeh authority, maintenance programme aur manufacturer ka manual tay karte hain.\nSources: CAAS AS-2 Flight Recorders (Singapore); TSB Canada, flight recorders backgrounder; UK AAIB, \"Getting to the bottom of aircraft accidents\"; SKYbrary, Underwater Locator Beacon; Acron Aviation, 90-day beacon; EASA SIB 2009-28R1.",
+  "instagram": "Samundar ki tah mein black box kaise milta hai? 🌊\n\n🟧 Yeh black nahi, orange hota hai, taake malbe mein nazar aaye\n🌑 Lekin gehre paani ke andhere mein rang kaafi nahi\n🔧 Asal raaz hangar mein hai: recording check hoti hai…\n🔋 …aur beacon ki battery expire hone se pehle badli jaati hai\n📡 Paani lagte hi beacon har second beep karta hai, 90 din tak\n\nKya aapko pata tha ke yeh black nahi hota? 👇\n\nVideo ke liye simple kiya gaya: do recorder hote hain, har ek ka apna beacon; purane 30 din chalte the; beep ultrasound hai. Authority aur manufacturer ka manual pehle.\nSources: CAAS AS-2 (Singapore), TSB Canada, AAIB, SKYbrary, Acron Aviation.\n\n#aviation #airplane #facts #blackbox #hindi",
+  "tiktok": "Samundar ki tah mein black box kaise milta hai? 🌊 Asal raaz hangar mein hai #aviation #airplane #blackbox #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#blackbox",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Los registradores de vuelo («cajas negras») son de color naranja, lo que facilita encontrarlos en el lugar del accidente.",
+   "source": "BST/TSB de Canadá, Backgrounder: Flight recorders ('they are actually orange, which makes them easier to find at a crash site'); CAAS AS-2 Rev 2, 3.1 ('painted a distinctive orange colour')"
+  },
+  {
+   "claim": "Cada registrador lleva sujeta una baliza submarina de activación automática.",
+   "source": "CAAS AS-2 Rev 2, 3.2(b) ('securely attached an automatically activated underwater locating device'); BST/TSB ('Each flight recorder must have an underwater locator beacon')"
+  },
+  {
+   "claim": "En las revisiones de los registradores se analiza lo grabado para comprobar que el registrador funciona correctamente (intervalo de un año, ampliable a dos con aprobación, en la norma de Singapur).",
+   "source": "CAAS AS-2 Rev 2, 4.1 y 4.2(a) ('an analysis of the recorded data from the flight recorders shall ensure that the recorder operates correctly'); EASA SIB 2009-28R1 (fallos latentes, comprobaciones de las grabaciones)"
+  },
+  {
+   "claim": "La pila de la baliza tiene una vida límite y se reemplaza periódicamente (cada seis años en la baliza de 90 días de Acron).",
+   "source": "Acron Aviation, 90-Day Beacon ('Its long-life battery should be replaced every six years'); SKYbrary, ULB (el programa de mantenimiento debe cubrir 'any life limits on the battery')"
+  },
+  {
+   "claim": "La baliza se activa al sumergirse en agua dulce o salada.",
+   "source": "Acron Aviation ('activated when the water switch is immersed in either fresh or salt water'); BST/TSB ('activates when the recorder is immersed in water')"
+  },
+  {
+   "claim": "Emite un pulso de 37,5 kHz una vez por segundo durante al menos 90 días (las balizas antiguas, 30 días).",
+   "source": "AAIB, Getting to the bottom of aircraft accidents ('ping a short pulse of 37.5 kHz acoustic energy every second for at least 90 days'); SKYbrary (30 días, ampliado a 90 en la UE desde el 1 de enero de 2020); Acron (TSO-C121b, mínimo 90 días)"
+  },
+  {
+   "claim": "Los barcos localizan la baliza con un localizador remolcado que lleva un hidrófono y escucha los pulsos.",
+   "source": "AAIB ('the towfish detects all acoustic sounds in the frequency ranges of interest'); Wikipedia, Towed pinger locator ('connected by winch behind a surface vessel'); ATSB, The Operational Search for MH370 (towed pinger locator con hidrófono)"
+  }
+ ],
+ "sources": [
+  "CAAS AS-2 Rev 2, Flight Recorders (Civil Aviation Authority of Singapore, 2020)",
+  "BST/TSB de Canadá: Backgrounder, Flight recorders (2020)",
+  "AAIB (Reino Unido): Getting to the bottom of aircraft accidents",
+  "SKYbrary: Underwater Locator Beacon (ULB)",
+  "Acron Aviation: 90-Day Beacon Underwater Locator Device",
+  "EASA SIB 2009-28R1: FDR/CVR dormant failures",
+  "ATSB: The Operational Search for MH370 (2017)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "CAAS AS-2 Rev 2: Flight Recorders (orange colour, ULD 37.5 kHz 90 days, inspection intervals 4.1–4.2)",
+    "url": "https://www.caas.gov.sg/docs/default-source/docs---spp/as2-(rev2)-flight-recorders_3nov20.pdf"
+   },
+   {
+    "title": "TSB Canada: Backgrounder – Flight recorders",
+    "url": "https://bst-tsb.gc.ca/eng/medias-media/fiches-facts/a20f0002/enregistreurs-recorders/20200309.html"
+   },
+   {
+    "title": "SKYbrary: Underwater Locator Beacon (ULB)",
+    "url": "https://skybrary.aero/articles/underwater-locator-beacon-ulb"
+   },
+   {
+    "title": "EASA ETSO-C121b: Underwater Locating Devices",
+    "url": "https://www.easa.europa.eu/download/etso/ETSO-C121b_CS-ETSO_8.pdf"
+   },
+   {
+    "title": "Acron Aviation: 90-Day Beacon Underwater Locator Device",
+    "url": "https://acronaviation.com/avionics/recorders/90-day-beacon-underwater-locator-device/"
+   },
+   {
+    "title": "EASA SIB 2009-28R1: FDR and CVR dormant failures",
+    "url": "https://ad.easa.europa.eu/blob/SIB_200928R1_FDR_CVR_Dormant_Failures.pdf/SIB_2009-28R1_1"
+   },
+   {
+    "title": "AAIB (gov.uk): Getting to the bottom of aircraft accidents",
+    "url": "https://www.gov.uk/government/publications/getting-to-the-bottom-of-aircraft-accidents/getting-to-the-bottom-of-aircraft-accidents"
+   },
+   {
+    "title": "Wikipedia: Towed pinger locator",
+    "url": "https://en.wikipedia.org/wiki/Towed_pinger_locator"
+   },
+   {
+    "title": "Wikipedia: Underwater locator beacon",
+    "url": "https://en.wikipedia.org/wiki/Underwater_locator_beacon"
+   },
+   {
+    "title": "ATSB: The Operational Search for MH370 (2017)",
+    "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261228-0705",
+ "flags": []
+}
