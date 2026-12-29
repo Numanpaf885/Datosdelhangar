@@ -1,0 +1,521 @@
+{
+ "duration": 27.32,
+ "words": [
+  {
+   "text": "Esta",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "text": "pala",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.7
+  },
+  {
+   "text": "hélice",
+   "line": 0,
+   "start": 0.7,
+   "end": 0.98
+  },
+  {
+   "text": "tiene",
+   "line": 0,
+   "start": 0.98,
+   "end": 1.24
+  },
+  {
+   "text": "corrosión.",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.8
+  },
+  {
+   "text": "¿Despega?",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.56
+  },
+  {
+   "text": "Mira",
+   "line": 1,
+   "start": 2.78,
+   "end": 3.0
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 3.0,
+   "end": 3.16
+  },
+  {
+   "text": "cerca:",
+   "line": 1,
+   "start": 3.16,
+   "end": 3.42
+  },
+  {
+   "text": "son",
+   "line": 1,
+   "start": 3.78,
+   "end": 3.98
+  },
+  {
+   "text": "picaduras,",
+   "line": 1,
+   "start": 3.98,
+   "end": 4.54
+  },
+  {
+   "text": "cráteres",
+   "line": 1,
+   "start": 4.8,
+   "end": 5.22
+  },
+  {
+   "text": "diminutos",
+   "line": 1,
+   "start": 5.22,
+   "end": 5.7
+  },
+  {
+   "text": "en",
+   "line": 1,
+   "start": 5.7,
+   "end": 5.84
+  },
+  {
+   "text": "el",
+   "line": 1,
+   "start": 5.84,
+   "end": 5.94
+  },
+  {
+   "text": "aluminio.",
+   "line": 1,
+   "start": 5.94,
+   "end": 6.42
+  },
+  {
+   "text": "Cada",
+   "line": 2,
+   "start": 6.58,
+   "end": 6.76
+  },
+  {
+   "text": "picadura",
+   "line": 2,
+   "start": 6.76,
+   "end": 7.22
+  },
+  {
+   "text": "es",
+   "line": 2,
+   "start": 7.22,
+   "end": 7.44
+  },
+  {
+   "text": "un",
+   "line": 2,
+   "start": 7.44,
+   "end": 7.58
+  },
+  {
+   "text": "punto",
+   "line": 2,
+   "start": 7.58,
+   "end": 7.84
+  },
+  {
+   "text": "débil:",
+   "line": 2,
+   "start": 7.84,
+   "end": 8.2
+  },
+  {
+   "text": "ahí",
+   "line": 2,
+   "start": 8.46,
+   "end": 8.58
+  },
+  {
+   "text": "puede",
+   "line": 2,
+   "start": 8.58,
+   "end": 8.9
+  },
+  {
+   "text": "nacer",
+   "line": 2,
+   "start": 8.9,
+   "end": 9.16
+  },
+  {
+   "text": "una",
+   "line": 2,
+   "start": 9.16,
+   "end": 9.36
+  },
+  {
+   "text": "grieta.",
+   "line": 2,
+   "start": 9.36,
+   "end": 9.74
+  },
+  {
+   "text": "Y",
+   "line": 3,
+   "start": 10.02,
+   "end": 10.12
+  },
+  {
+   "text": "esa",
+   "line": 3,
+   "start": 10.12,
+   "end": 10.3
+  },
+  {
+   "text": "grieta",
+   "line": 3,
+   "start": 10.3,
+   "end": 10.68
+  },
+  {
+   "text": "puede",
+   "line": 3,
+   "start": 10.68,
+   "end": 10.92
+  },
+  {
+   "text": "crecer",
+   "line": 3,
+   "start": 10.92,
+   "end": 11.34
+  },
+  {
+   "text": "hasta",
+   "line": 3,
+   "start": 11.34,
+   "end": 11.52
+  },
+  {
+   "text": "romper",
+   "line": 3,
+   "start": 11.52,
+   "end": 11.94
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 11.94,
+   "end": 12.1
+  },
+  {
+   "text": "pala.",
+   "line": 3,
+   "start": 12.1,
+   "end": 12.46
+  },
+  {
+   "text": "Pero",
+   "line": 4,
+   "start": 12.62,
+   "end": 12.76
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "text": "técnico",
+   "line": 4,
+   "start": 12.88,
+   "end": 13.3
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 13.3,
+   "end": 13.44
+  },
+  {
+   "text": "decide",
+   "line": 4,
+   "start": 13.44,
+   "end": 13.72
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 13.72,
+   "end": 13.94
+  },
+  {
+   "text": "ojo.",
+   "line": 4,
+   "start": 13.94,
+   "end": 14.18
+  },
+  {
+   "text": "Mide",
+   "line": 5,
+   "start": 14.44,
+   "end": 14.66
+  },
+  {
+   "text": "su",
+   "line": 5,
+   "start": 14.66,
+   "end": 14.8
+  },
+  {
+   "text": "profundidad",
+   "line": 5,
+   "start": 14.8,
+   "end": 15.36
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 15.36,
+   "end": 15.46
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 15.46,
+   "end": 15.54
+  },
+  {
+   "text": "compara",
+   "line": 5,
+   "start": 15.54,
+   "end": 15.94
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 15.94,
+   "end": 16.08
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 16.08,
+   "end": 16.22
+  },
+  {
+   "text": "manual",
+   "line": 5,
+   "start": 16.22,
+   "end": 16.5
+  },
+  {
+   "text": "de",
+   "line": 5,
+   "start": 16.5,
+   "end": 16.68
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 16.68,
+   "end": 16.78
+  },
+  {
+   "text": "hélice.",
+   "line": 5,
+   "start": 16.78,
+   "end": 17.14
+  },
+  {
+   "text": "¿Dentro",
+   "line": 6,
+   "start": 17.4,
+   "end": 17.74
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 17.74,
+   "end": 17.8
+  },
+  {
+   "text": "límites?",
+   "line": 6,
+   "start": 17.8,
+   "end": 18.2
+  },
+  {
+   "text": "Se",
+   "line": 6,
+   "start": 18.54,
+   "end": 18.68
+  },
+  {
+   "text": "lima,",
+   "line": 6,
+   "start": 18.68,
+   "end": 19.04
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 19.22,
+   "end": 19.4
+  },
+  {
+   "text": "pule,",
+   "line": 6,
+   "start": 19.4,
+   "end": 19.66
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 19.88,
+   "end": 20.06
+  },
+  {
+   "text": "protege…",
+   "line": 6,
+   "start": 20.06,
+   "end": 20.8
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 20.8,
+   "end": 20.92
+  },
+  {
+   "text": "despega.",
+   "line": 6,
+   "start": 20.92,
+   "end": 21.4
+  },
+  {
+   "text": "¿Fuera",
+   "line": 7,
+   "start": 21.6,
+   "end": 21.86
+  },
+  {
+   "text": "de",
+   "line": 7,
+   "start": 21.86,
+   "end": 22.0
+  },
+  {
+   "text": "límites",
+   "line": 7,
+   "start": 22.0,
+   "end": 22.36
+  },
+  {
+   "text": "o",
+   "line": 7,
+   "start": 22.36,
+   "end": 22.54
+  },
+  {
+   "text": "con",
+   "line": 7,
+   "start": 22.54,
+   "end": 22.7
+  },
+  {
+   "text": "una",
+   "line": 7,
+   "start": 22.7,
+   "end": 22.82
+  },
+  {
+   "text": "grieta?",
+   "line": 7,
+   "start": 22.82,
+   "end": 23.22
+  },
+  {
+   "text": "No",
+   "line": 7,
+   "start": 23.44,
+   "end": 23.6
+  },
+  {
+   "text": "despega:",
+   "line": 7,
+   "start": 23.6,
+   "end": 24.12
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 24.34,
+   "end": 24.5
+  },
+  {
+   "text": "hélice",
+   "line": 7,
+   "start": 24.5,
+   "end": 24.84
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 24.84,
+   "end": 24.96
+  },
+  {
+   "text": "desmonta.",
+   "line": 7,
+   "start": 24.96,
+   "end": 25.52
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 25.72,
+   "end": 26.02
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 26.02,
+   "end": 26.26
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 26.26,
+   "end": 26.4
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 26.4,
+   "end": 26.58
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 26.58,
+   "end": 26.72
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 26.72,
+   "end": 26.9
+  }
+ ]
+}
