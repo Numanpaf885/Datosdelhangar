@@ -44,8 +44,8 @@ t037,caso_real,Southwest 1380 (2018): un álabe del fan con una grieta por fatig
 t038,por_que,¿Por qué un motor a reacción necesita aire para arrancar?,"Arrancador neumático, APU o carro de aire",used,ep-20261227-0707
 t039,cada_cuanto,Cómo se mantiene una caja negra,"Baliza de localización subacuática, su batería y descarga de datos",used,ep-20261228-0700
 t040,pieza_pequena,La válvula de salida de aire de la cabina,Cómo controla la presurización y por qué tiene válvulas de seguridad,used,ep-20261228-0701
-t041,apto_no_apto,Corrosión en una pala de hélice,"Picaduras, limado dentro de límites y cuándo se retira",todo,
-t042,caso_real,Qantas 32 (2010): una tubería de aceite fabricada fuera de medida,Fallo del motor en un A380 y la importancia de la calidad en fabricación,todo,
+t041,apto_no_apto,Corrosión en una pala de hélice,"Picaduras, limado dentro de límites y cuándo se retira",used,ep-20261229-0701
+t042,caso_real,Qantas 32 (2010): una tubería de aceite fabricada fuera de medida,Fallo del motor en un A380 y la importancia de la calidad en fabricación,used,ep-20261229-0702
 t043,asi_se_hace,Cómo se repara un panel de material compuesto,"Lijado en escalón, capas nuevas y curado",todo,
 t044,por_que,¿Por qué se usa titanio en unas piezas y aluminio en otras?,"Temperatura, peso, resistencia y coste",todo,
 t045,caso_real,American 191 (1979): un atajo para desmontar un motor,Un procedimiento no aprobado dañó el soporte del motor,todo,
