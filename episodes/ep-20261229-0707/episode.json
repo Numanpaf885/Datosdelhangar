@@ -1,0 +1,274 @@
+{
+ "style": "b5",
+ "format": "apto_no_apto",
+ "claims": [
+  {
+   "claim": "En las palas de aluminio, la corrosión puede formar picaduras; aunque parezcan pequeñas (unas centésimas de pulgada), pueden ser el inicio de grietas.",
+   "source": "FAA AC 20-37E, par. 101(b) ('corrosion that forms pits and other defects in the blade surface') y 102(a)(2) ('the pits could be a precursor to the initiation of cracks')"
+  },
+  {
+   "claim": "Un defecto en la superficie de la pala concentra tensiones; la grieta que nace ahí puede crecer y romper la pala.",
+   "source": "FAA AC 20-37E, par. 101(a) ('an additional unintended stress concentration is imposed') y 101(b) ('The growing crack may result in blade failure')"
+  },
+  {
+   "claim": "La NTSB ha investigado roturas en vuelo de palas de aluminio por grietas de fatiga que nacieron en picaduras de corrosión no detectadas.",
+   "source": "NTSB Safety Alert SA-090 (2024), caso de Romeoville, Illinois (CEN23LA218): 'fatigue cracking initiating from corrosion pits'"
+  },
+  {
+   "claim": "Las picaduras de corrosión se eliminan (limado/blending) quitando todos los productos de corrosión, y se comprueba que el espesor no queda por debajo de los límites del manual del fabricante.",
+   "source": "FAA AC 20-37E, par. 204 ('an appropriately rated mechanic should blend it out'; 'remove all corrosion products and determine that the section thickness has not been reduced below allowable limits'; límites del 'manufacturer's maintenance manual')"
+  },
+  {
+   "claim": "La reparación en campo se hace con limas finas y tela abrasiva, se pule, y la zona reparada recibe un recubrimiento de conversión química y pintura para protegerla de la corrosión; cada reparación tiene una profundidad máxima.",
+   "source": "McCauley Service Letter SL1995-4C, secciones 2, 4 y 5"
+  },
+  {
+   "claim": "Si el daño de la pala supera lo permitido para una reparación en campo, la pala se retira o va a un taller autorizado para evaluarla antes de volver a volar; una grieta obliga a desmontar la hélice de inmediato.",
+   "source": "FAA AC 20-37E, par. 203(e) y 102(f) ('cracks are cause for its immediate removal and detailed inspection'); McCauley SL1995-4C ('Any verified flaw indications are rejectable')"
+  },
+  {
+   "claim": "Un mecánico con habilitación de motores puede hacer reparaciones menores (pequeñas mellas y zonas de corrosión superficial); las reparaciones mayores solo las hace un taller de hélices autorizado.",
+   "source": "FAA AC 20-37E, par. 100 y 200"
+  }
+ ],
+ "sources": [
+  "FAA AC 20-37E, Aircraft Propeller Maintenance",
+  "NTSB Safety Alert SA-090, Aluminum Propeller Blades: Prevent Fractures with Proper Inspections and Maintenance (2024)",
+  "McCauley Service Letter SL1995-4C, Field Inspection and Repair of Propeller Blades"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA AC 20-37E, Aircraft Propeller Maintenance (faa.gov)",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-37E_Ed_Upd.pdf"
+   },
+   {
+    "title": "FAA AC 20-37E, Aircraft Propeller Maintenance (FAASafety copy)",
+    "url": "https://www.faasafety.gov/files/events/GL/GL11/2017/GL1176303/AC_20-37e.pdf"
+   },
+   {
+    "title": "NTSB Safety Alert SA-090: Aluminum Propeller Blades: Prevent Fractures with Proper Inspections and Maintenance",
+    "url": "https://www.ntsb.gov/advocacy/safety-alerts/Pages/SA-090.aspx"
+   },
+   {
+    "title": "McCauley Service Letter SL1995-4C: Field Inspection and Repair of Propeller Blades",
+    "url": "https://mccauley.txtav.com/-/media/mccauley/files/letters/sl1995_4c.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261229-0701",
+ "topic": "Propeller blade par corrosion",
+ "title": "Propeller ke is blade par corrosion hai. Kya udega?",
+ "lines": [
+  {
+   "src": "Esta pala de hélice tiene corrosión. ¿Despega?",
+   "text": "Propeller ke is blade par corrosion hai. Kya udega?",
+   "say": "प्रोपेलर के इस ब्लेड पर कोरोज़न है। क्या उड़ेगा?",
+   "map": [
+    2,
+    3,
+    1,
+    0,
+    6,
+    5,
+    8
+   ]
+  },
+  {
+   "src": "Mira de cerca: son picaduras, cráteres diminutos en el aluminio.",
+   "text": "Paas se dekhiye: yeh pitting hai, aluminium mein chhote chhote gaddhe.",
+   "say": "पास से देखिए: यह पिटिंग है, एल्युमिनियम में छोटे छोटे गड्ढे।",
+   "map": [
+    0,
+    1,
+    2,
+    5,
+    4,
+    10,
+    8,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "src": "Cada picadura es un punto débil: ahí puede nacer una grieta.",
+   "text": "Har gaddha ek kamzor jagah hai: wahan crack shuru ho sakta hai.",
+   "say": "हर गड्ढा एक कमज़ोर जगह है: वहाँ क्रैक शुरू हो सकता है।",
+   "map": [
+    0,
+    1,
+    5,
+    2,
+    4,
+    3,
+    6,
+    10,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Y esa grieta puede crecer hasta romper la pala.",
+   "text": "Aur yeh crack badh kar blade ko tod sakta hai.",
+   "say": "और यह क्रैक बढ़ कर ब्लेड को तोड़ सकता है।",
+   "map": [
+    0,
+    1,
+    2,
+    8,
+    3,
+    4,
+    7,
+    6,
+    5
+   ]
+  },
+  {
+   "src": "Pero el técnico no decide a ojo.",
+   "text": "Lekin technician sirf dekh kar faisla nahi karta.",
+   "say": "लेकिन टेक्नीशियन सिर्फ़ देख कर फ़ैसला नहीं करता।",
+   "map": [
+    0,
+    1,
+    1,
+    6,
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "src": "Mide su profundidad y la compara con el manual de la hélice.",
+   "text": "Woh gehrai naapta hai aur propeller ke manual se milata hai.",
+   "say": "वो गहराई नापता है और प्रोपेलर के मैनुअल से मिलाता है।",
+   "map": [
+    0,
+    1,
+    1,
+    4,
+    4,
+    4,
+    8,
+    7,
+    7,
+    6,
+    5,
+    9
+   ]
+  },
+  {
+   "src": "¿Dentro de límites? Se lima, se pule, se protege… y despega.",
+   "text": "Limit ke andar? File se ghisai, polish, coating… aur udega.",
+   "say": "लिमिट के अंदर? फ़ाइल से घिसाई, पॉलिश, कोटिंग… और उड़ेगा।",
+   "map": [
+    2,
+    1,
+    0,
+    3,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "¿Fuera de límites o con una grieta? No despega: la hélice se desmonta.",
+   "text": "Limit se bahar, ya crack? Nahi udega: propeller utaarte hain.",
+   "say": "लिमिट से बाहर, या क्रैक? नहीं उड़ेगा: प्रोपेलर उतारते हैं।",
+   "map": [
+    2,
+    1,
+    0,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6,
+    7,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿DESPEGA": "KYA",
+  "ASÍ?": "UDEGA?",
+  "MIRA DE": "PAAS SE",
+  "CERCA": "DEKHIYE",
+  "PUNTO": "KAMZOR",
+  "DÉBIL": "JAGAH",
+  "RIESGO:": "KHATRA:",
+  "ROTURA": "TOOTNA",
+  "NO A": "DEKH KAR",
+  "OJO": "NAHI",
+  "MEDIR Y": "NAAPNA AUR",
+  "COMPARAR": "MILANA",
+  "DENTRO DE": "WITHIN",
+  "LÍMITES": "LIMIT",
+  "¡DESPEGA!": "UDEGA!",
+  "FUERA DE": "OUT OF",
+  "NO": "NAHI",
+  "DESPEGA": "UDEGA",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "¿TÚ QUÉ DICES?": "AAPKA JAWAB?",
+  "PICADURAS": "PITTING",
+  "ALUMINIO": "ALUMINIUM",
+  "PUNTO DÉBIL": "KAMZOR JAGAH",
+  "GRIETA": "CRACK",
+  "A OJO": "ANDAZE SE",
+  "DENTRO": "ANDAR",
+  "FUERA": "BAHAR",
+  "MANUAL": "MANUAL",
+  "DE LA HÉLICE": "PROPELLER",
+  "?": "?",
+  "LIMAR": "GHISAI",
+  "PULIR": "POLISH",
+  "PROTEGER": "COATING",
+  "1/2": "1/2",
+  "2/2": "2/2"
+ },
+ "loop": {
+  "open": "kya corrosion wale propeller blade ke saath jahaz udega",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "Propeller ke is blade par corrosion hai. Kya udega? ✈️",
+  "description": "Udega ya nahi? Comment mein batayein 👇\n\nAluminium blades par corrosion aksar pitting ki shakal mein hota hai: chhote chhote gaddhe jo dekhne mein maamooli lagte hain, lekin stress ko ek jagah jama karte hain aur fatigue crack ki shuruaat ban sakte hain. Yeh crack har flight ke saath badh kar blade tod sakta hai; NTSB ne aise blade toote hue dekhe hain jinka crack corrosion pits se shuru hua tha. Is liye corrosion ko chhoda nahi jata: technician use file aur polish se hatata hai, check karta hai ki blade propeller manufacturer ke manual ki limits ke andar hai, aur phir se protection lagata hai (chemical conversion coating aur paint). Agar damage jahaz par theek ho sakne wali had se zyada ho, ya crack mile, to propeller utaara jata hai: blade authorized propeller shop mein jaanch ke liye jata hai ya hamesha ke liye retire hota hai.\n\nVideo ke liye simple kiya gaya: limits (jaise repair ki zyada se zyada gehrai), tareeqa, baad ki inspections aur kaun sa repair kaun kar sakta hai, yeh har propeller aur har mulk ke rules par depend karta hai; major repair sirf authorized shop karti hai. Propeller manufacturer ka manual hamesha pehle.\nSources: FAA AC 20-37E «Aircraft Propeller Maintenance» (par. 101, 102, 200, 203, 204); NTSB Safety Alert SA-090 «Aluminum Propeller Blades: Prevent Fractures with Proper Inspections and Maintenance» (2024); McCauley Service Letter SL1995-4C.",
+  "instagram": "Propeller ke is blade par corrosion hai. Kya udega? ✈️\n\n🔍 Yeh pitting hai: aluminium mein chhote chhote gaddhe\n⚠️ Har gaddhe mein fatigue crack shuru ho sakta hai\n💥 Aur yeh crack blade tod sakta hai\n📏 Technician sirf dekh kar faisla nahi karta: naapta hai aur manual se milata hai\n\nAap technician hote to kya ise udne dete? 👇\n\nVideo ke liye simple kiya gaya: har propeller ki apni limits aur steps hain; uska manual hamesha pehle.\nSources: FAA AC 20-37E; NTSB SA-090; McCauley SL1995-4C.\n\n#aviation #airplane #facts #propeller #hindi",
+  "tiktok": "Propeller ke is blade par corrosion hai. Kya udega ya zameen par rahega? 🔍 #aviation #airplane #propeller #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#propeller",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261229-0707",
+ "flags": []
+}

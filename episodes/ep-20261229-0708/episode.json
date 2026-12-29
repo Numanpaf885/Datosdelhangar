@@ -1,0 +1,275 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "claims": [
+  {
+   "claim": "El 4 de noviembre de 2010, el Airbus A380-842 VH-OQA (vuelo QF32) despegó de Changi (Singapur) hacia Sídney con 440 pasajeros y 29 tripulantes (469 personas).",
+   "source": "ATSB AO-2010-089, informe preliminar e informe final (página de la investigación)"
+  },
+  {
+   "claim": "Unos 4 minutos después del despegue, subiendo a unos 7.000 pies, el motor n.º 2 (Rolls-Royce Trent 900) sufrió una rotura no contenida del disco de la turbina de presión intermedia.",
+   "source": "ATSB AO-2010-089, resumen ejecutivo ('About 4 minutes after take-off, while the aircraft was climbing through about 7,000 ft') y página de la investigación ('uncontained failure of the Intermediate Pressure (IP) turbine disc')"
+  },
+  {
+   "claim": "Un trozo grande del disco atravesó el borde de ataque del ala izquierda y entró en el tanque de combustible interior izquierdo; los trozos cortaron haces de cables.",
+   "source": "ATSB AO-2010-089, resumen ejecutivo ('penetrated the left wing leading edge before passing through the front spar into the left inner fuel tank'; 'severed wiring looms')"
+  },
+  {
+   "claim": "Varios tubos de alimentación de aceite (stub pipes) se fabricaron con zonas de pared más finas que las especificaciones de diseño, por un contrataladrado desalineado durante el mecanizado.",
+   "source": "ATSB AO-2010-089 ('manufactured with thin wall sections that did not conform to the design specifications') y AO-2010-089-SI-01 ('critically reduced wall thickness')"
+  },
+  {
+   "claim": "En el tubo se formó una grieta por fatiga que soltó aceite en vuelo; el aceite causó un incendio interno, el disco de la turbina se separó de su eje, se aceleró por encima de su capacidad estructural y reventó.",
+   "source": "ATSB AO-2010-089 ('a fatigue crack developed, ultimately releasing oil during the flight that resulted in an internal oil fire'; 'accelerated to a speed in excess of its structural capacity and burst')"
+  },
+  {
+   "claim": "La tripulación aterrizó el avión sin problemas en Changi; no hubo heridos entre pasajeros ni tripulantes (se informó de dos heridos leves en tierra, en la isla de Batam).",
+   "source": "ATSB AO-2010-089, resumen ejecutivo e informe preliminar"
+  },
+  {
+   "claim": "Tras el suceso se fijó un espesor mínimo de pared aceptable para los tubos, 40 motores salieron de servicio, y Rolls-Royce añadió un software que apaga el Trent 900 antes de que el disco se embale y cambió su sistema de calidad.",
+   "source": "ATSB AO-2010-089-SI-03; ATSB, ficha informativa del A380 de Qantas; ATSB AO-2010-089-SI-01"
+  }
+ ],
+ "sources": [
+  "ATSB Transport Safety Report AO-2010-089: In-flight uncontained engine failure, Airbus A380-842, VH-OQA, overhead Batam Island, Indonesia, 4 November 2010 (final, 27 June 2013)",
+  "ATSB safety issues AO-2010-089-SI-01 and AO-2010-089-SI-03",
+  "ATSB fact sheet: Qantas A380 investigation"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "ATSB AO-2010-089: In-flight uncontained engine failure Airbus A380-842, VH-OQA, overhead Batam Island, Indonesia, 4 November 2010",
+    "url": "https://www.atsb.gov.au/node/5214"
+   },
+   {
+    "title": "ATSB AO-2010-089 final report (copy hosted by the FAA)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/QantasA380_Accident_Report.pdf"
+   },
+   {
+    "title": "ATSB safety issue AO-2010-089-SI-01 (oil feed stub pipe wall thickness)",
+    "url": "https://www.atsb.gov.au/safety-issues/AO-2010-089-SI-01"
+   },
+   {
+    "title": "ATSB safety issue AO-2010-089-SI-03: Release of non-conforming oil feed stub pipes into service",
+    "url": "https://atsb.gov.au/safety-issues/AO-2010-089-SI-03"
+   },
+   {
+    "title": "ATSB fact sheet: Qantas A380",
+    "url": "https://atsb.gov.au/sites/default/files/media/4212117/QantasA380FactSheet.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261229-0702",
+ "topic": "Qantas 32 (2010): oil ki pipe jo naap se hat kar bani",
+ "title": "A380 ka yeh engine kyun phat gaya?",
+ "lines": [
+  {
+   "src": "¿Por qué reventó este motor de un A380?",
+   "text": "A380 ka yeh engine kyun phat gaya?",
+   "say": "ए थ्री एट्टी का यह इंजन क्यों फट गया?",
+   "map": [
+    4,
+    4,
+    5,
+    2,
+    3,
+    1,
+    0,
+    6
+   ]
+  },
+  {
+   "src": "2010: el mayor avión de pasajeros despega de Singapur.",
+   "text": "2010: sabse bada passenger jahaz Singapore se udta hai.",
+   "say": "दो हज़ार दस: सबसे बड़ा पैसेंजर जहाज़ सिंगापुर से उड़ता है।",
+   "map": [
+    0,
+    1,
+    2,
+    4,
+    3,
+    3,
+    7,
+    6,
+    8
+   ]
+  },
+  {
+   "src": "Cuatro minutos después, un disco de la turbina revienta.",
+   "text": "Chaar minute baad, turbine ki ek disk phat jaati hai.",
+   "say": "चार मिनट बाद, टरबाइन की एक डिस्क फट जाती है।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    4,
+    4,
+    3,
+    7
+   ]
+  },
+  {
+   "src": "Sus trozos perforan el ala y un tanque de combustible, y cortan cables.",
+   "text": "Tukde wing aur fuel tank ko ched dete hain, aur cables kaat dete hain.",
+   "say": "टुकड़े विंग और फ़्यूल टैंक को छेद देते हैं, और केबल्स काट देते हैं।",
+   "map": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    3,
+    4,
+    3,
+    3,
+    9,
+    11,
+    10
+   ]
+  },
+  {
+   "src": "Pero el culpable era mucho más pequeño.",
+   "text": "Lekin asli mujrim kahin zyada chhota tha.",
+   "say": "लेकिन असली मुजरिम कहीं ज़्यादा छोटा था।",
+   "map": [
+    0,
+    1,
+    2,
+    6,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "src": "Un tubito de aceite, fabricado con la pared más fina de lo debido.",
+   "text": "Oil ki chhoti pipe: banate waqt deewar zaroorat se patli reh gayi.",
+   "say": "ऑयल की छोटी पाइप: बनाते वक़्त दीवार ज़रूरत से पतली रह गई।",
+   "map": [
+    2,
+    2,
+    1,
+    3,
+    4,
+    5,
+    6,
+    6,
+    8,
+    9,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Se agrietó, el aceite ardió y el disco, suelto, se aceleró hasta reventar.",
+   "text": "Crack aaya, oil mein aag lagi, disk alag hui, tez ghoomi, phat gayi.",
+   "say": "क्रैक आया, ऑयल में आग लगी, डिस्क अलग हुई, तेज़ घूमी, फट गई।",
+   "map": [
+    0,
+    0,
+    2,
+    2,
+    4,
+    5,
+    6,
+    6,
+    7,
+    9,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "src": "El avión volvió a Singapur, y nadie a bordo salió herido.",
+   "text": "Jahaz Singapore wapas aaya; andar kisi ko chot nahi aayi.",
+   "say": "जहाज़ सिंगापुर वापस आया; अंदर किसी को चोट नहीं आई।",
+   "map": [
+    0,
+    0,
+    2,
+    2,
+    3,
+    4,
+    5,
+    4,
+    4,
+    9,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿POR QUÉ": "KYUN",
+  "REVENTÓ?": "PHAT GAYA?",
+  "CASO": "ASLI",
+  "REAL": "KISSA",
+  "EN PLENO": "FLIGHT",
+  "VUELO": "MEIN",
+  "DAÑOS": "WING",
+  "EN EL ALA": "DAMAGE",
+  "ESPERA…": "RUKIYE…",
+  "UN": "CHHOTI",
+  "TUBITO": "PIPE",
+  "PARED": "DEEWAR",
+  "MUY FINA": "BAHUT PATLI",
+  "FUGA Y": "LEAK AUR",
+  "FUEGO": "AAG",
+  "A BORDO,": "ANDAR",
+  "SIN HERIDOS": "KOI CHOT NAHI",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "?": "?",
+  "2010": "2010",
+  "EL MAYOR": "SABSE BADA",
+  "SINGAPUR": "SINGAPORE",
+  "4 MIN": "4 MIN",
+  "TURBINA": "TURBINE",
+  "ALA": "WING",
+  "COMBUSTIBLE": "FUEL",
+  "CABLES": "CABLES",
+  "ACEITE": "OIL",
+  "SUELTO": "ALAG"
+ },
+ "loop": {
+  "open": "A380 ka engine hawa mein kyun phat gaya",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "A380 ka yeh engine kyun phat gaya? Qantas 32 ✈️",
+  "description": "4 November 2010 ko Qantas ki flight 32, ek Airbus A380, 440 passengers aur 29 crew ke saath Singapore se Sydney ke liye udi. Lagbhag 4 minute baad, Batam island (Indonesia) ke upar lagbhag 7,000 feet par climb karte hue, number 2 engine (Rolls-Royce Trent 900) ki intermediate pressure turbine disk phat gayi: ek bada tukda left wing ke leading edge se ghus kar ek fuel tank mein gaya, aur doosre tukdon ne wiring ke bundles kaat diye. Crew Singapore wapas aaya aur landing ki; jahaz mein kisi ko chot nahi aayi. ATSB (Australia) ki final report ke mutabik shuruaat oil ki ek chhoti feed pipe se hui, jiski deewar ek jagah zaroorat se patli thi, kyunki andar ki machining apni jagah se khisak gayi thi. Pipe mein fatigue crack aaya, oil engine ke andar jal utha, disk apne shaft se alag hui, apni taaqat se zyada tez ghoomi aur phat gayi. Factory ki measuring machine ne yeh fark record kiya tha, lekin inspection staff ne use pakda nahi ya report nahi kiya. Is ke baad Rolls-Royce ne Trent 900 engines ki pipes check kin (40 engines service se hataye gaye), apna quality system badla aur aisa software joda jo disk ke bekaboo tez hone se pehle engine band kar deta hai.\n\nVideo ke liye simple kiya gaya: final report mein aur bhi bahut kuch hai (disk kaise alag hui, jahaz ke systems ka nuksaan, crew ka kaam, aur number 1 engine jo landing ke lagbhag 3 ghante baad tak band nahi ho saka); yahan sirf main kahani hai. Zameen par, Batam island mein, do logon ko halki chot ki report thi.\nSources: ATSB final report AO-2010-089 (Airbus A380-842 VH-OQA, 4 November 2010) aur safety issues AO-2010-089-SI-01 aur SI-03; ATSB Qantas A380 fact sheet.",
+  "instagram": "A380 ka yeh engine kyun phat gaya? ✈️\n\n📅 2010: Qantas ka A380 Singapore se Sydney ke liye udta hai\n💥 4 minute baad turbine ki ek disk phat jaati hai\n⛽ Tukde wing aur fuel tank mein ched kar dete hain\n🔍 Lekin asli mujrim kahin zyada chhota tha…\n\nAapke hisaab se wajah kya thi? 👇\n\nVideo ke liye simple kiya gaya: final report mein aur factors bhi hain; yahan main kahani hai.\nSources: ATSB final report AO-2010-089 (Qantas 32).\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "A380 ka yeh engine hawa mein kyun phat gaya? Qantas 32 ka asli kissa (2010) ✈️ #aviation #airplane #engine #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "id": "ep-20261229-0708",
+ "flags": []
+}
