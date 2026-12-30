@@ -1,0 +1,261 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "claims": [
+  {
+   "claim": "Un material compuesto avanzado está hecho de fibras embebidas en una matriz de resina, normalmente en capas (láminas).",
+   "source": "FAA-H-8083-31B, cap. 7 ('An advanced composite material is made of a fibrous material embedded in a resin matrix, generally laminated with fibers oriented in alternating directions')"
+  },
+  {
+   "claim": "La inspección visual no encuentra defectos internos como las delaminaciones; los compuestos tienden a recuperar la forma y disimular el daño de un impacto.",
+   "source": "FAA-H-8083-31B, cap. 7 ('Visual inspection cannot find internal flaws in the composite, such as delaminations'); AC 43-214A, 9.1 ('Due to the tendency of composites to rebound and mask any impact damage…')"
+  },
+  {
+   "claim": "La prueba de golpeteo usa una moneda o un martillito: un sonido claro indica estructura bien pegada; un sonido apagado indica un hueco o delaminación. Sirve para pieles delgadas y daños cerca de la superficie.",
+   "source": "AC 43-214A, 10.1.2 ('a clear, sharp ringing sound is indicative of a well-bonded solid structure, while a dull sound or thud indicates a void or delamination'); FAA-H-8083-31B, cap. 7 (tap test: 'not reliable for structures with more than four plies'; 'less reliable the deeper the delamination')"
+  },
+  {
+   "claim": "Una vez delimitado el daño, se quita el laminado dañado y los bordes de laminado sano se lijan en una pendiente suave (scarf), o en escalones.",
+   "source": "FAA-H-8083-31B, cap. 7, reparación scarf, Step 2 ('the damaged laminate must be removed. The edges of the sound laminate are then tapered back to a shallow angle'); 'This can be alleviated by approximating the scarf with a series of small steps'"
+  },
+  {
+   "claim": "Para mantener una pendiente pequeña hay que quitar mucho material sano.",
+   "source": "FAA-H-8083-31B, cap. 7 ('to maintain a small taper angle, a large quantity of sound material must be removed')"
+  },
+  {
+   "claim": "La pendiente es pequeña para que la carga entre poco a poco en la unión y para reducir las deformaciones a lo largo de la línea de pegado; equivale a relaciones espesor/longitud de 1:10 a 1:70.",
+   "source": "FAA-H-8083-31B, cap. 7 ('The scarf angles are usually small to ease the load into the joint… thickness-to-length ratios of 1:10 to 1:70'; 'to minimize the shear strains along the bond line')"
+  },
+  {
+   "claim": "Las capas nuevas son del mismo material de refuerzo y con la misma orientación de fibras que las originales.",
+   "source": "FAA-H-8083-31B, cap. 7, Step 5 Laminating ('the fiber orientation of the reinforcing layers within the repair laminate should match those of the original part laminate'); AC 43-214A, 9.3.6"
+  },
+  {
+   "claim": "Una bolsa de vacío quita el aire y aprieta la reparación durante el curado de la resina, que a menudo se hace con calor (mantas térmicas).",
+   "source": "FAA-H-8083-31B, cap. 7 ('vacuum bagging is used to remove air and to pressurize the repair for curing'; 'Heat blankets are a common method of applying heat for repairs on the aircraft'); AC 43-214A, 9.3.7"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, Chapter 7: Advanced Composite Material",
+  "FAA AC 43-214A, Repairs and Alterations to Composite and Bonded Aircraft Structure (2016)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe (cap. 7, Advanced Composite Material)",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf"
+   },
+   {
+    "title": "FAA AC 43-214A: Repairs and Alterations to Composite and Bonded Aircraft Structure",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-214A.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261230-0708",
+ "title": "Yeh chhota sa dent itni bari repair kyun ban jaata hai?",
+ "topic": "Composite panel ki repair kaise hoti hai",
+ "lines": [
+  {
+   "src": "¿Por qué este golpecito acaba en una reparación tan grande?",
+   "text": "Chhota sa dent itni bari repair kyun ban jaata hai?",
+   "say": "छोटा सा डेंट इतनी बड़ी रिपेयर क्यों बन जाता है?",
+   "map": [
+    6,
+    6,
+    0,
+    2,
+    7,
+    7,
+    5,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "src": "El panel es de capas de fibra unidas con resina.",
+   "text": "Panel layers ka bana hai: fiber aur resin.",
+   "say": "पैनल लेयर्स का बना है: फ़ाइबर और रेज़िन।",
+   "map": [
+    0,
+    0,
+    3,
+    2,
+    1,
+    5,
+    5,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "src": "Primero lo golpean con una moneda y escuchan.",
+   "text": "Pehle isko thokte hain, ek sikke se, aur sunte hain.",
+   "say": "पहले इसको ठोकते हैं, एक सिक्के से, और सुनते हैं।",
+   "map": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Donde suena apagado, las capas se despegaron por dentro.",
+   "text": "Jahan awaaz dabi aaye, wahan andar layers alag hain.",
+   "say": "जहाँ आवाज़ दबी आए, वहाँ अंदर लेयर्स अलग हैं।",
+   "map": [
+    0,
+    1,
+    2,
+    6,
+    6,
+    7,
+    7,
+    5,
+    8
+   ]
+  },
+  {
+   "src": "Cortan lo dañado… y luego hacen algo raro: lijan fibra sana.",
+   "text": "Kharab hissa kaatte hain… phir ajeeb kaam: sahi fiber bhi ghiste hain.",
+   "say": "ख़राब हिस्सा काटते हैं… फिर अजीब काम: सही फ़ाइबर भी घिसते हैं।",
+   "map": [
+    2,
+    1,
+    3,
+    4,
+    4,
+    6,
+    5,
+    5,
+    10,
+    8,
+    11
+   ]
+  },
+  {
+   "src": "Dejan una rampa suave y la cubren con capas nuevas.",
+   "text": "Halki dhalaan banti hai, aur us par nayi layers lagti hain.",
+   "say": "हल्की ढलान बनती है, और उस पर नई लेयर्स लगती हैं।",
+   "map": [
+    0,
+    0,
+    1,
+    0,
+    4,
+    5,
+    6,
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "src": "Una bolsa de vacío las aprieta mientras la resina se endurece.",
+   "text": "Vacuum bag inhein dabata hai, jab tak resin sakht na ho.",
+   "say": "वैक्यूम बैग इन्हें दबाता है, जब तक रेज़िन सख़्त न हो।",
+   "map": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    3,
+    5,
+    7,
+    7,
+    8,
+    10
+   ]
+  },
+  {
+   "src": "Es tan grande por esa rampa: la carga entra poco a poco al parche.",
+   "text": "Itni bari is dhalaan ki wajah se: load dheere dheere patch mein jaata hai.",
+   "say": "इतनी बड़ी इस ढलान की वजह से: लोड धीरे धीरे पैच में जाता है।",
+   "map": [
+    6,
+    0,
+    1,
+    5,
+    2,
+    3,
+    7,
+    7,
+    12,
+    8,
+    8,
+    9,
+    11,
+    10
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿TAN": "ITNI",
+  "GRANDE?": "BARI?",
+  "CAPAS DE": "FIBER KI",
+  "FIBRA": "LAYERS",
+  "PRIMERO,": "PEHLE,",
+  "ESCUCHAR": "SUNNA",
+  "DAÑO": "DAMAGE",
+  "ESCONDIDO": "ANDAR",
+  "FUERA": "KHARAB HISSA",
+  "LO DAÑADO": "BAHAR",
+  "ESPERA…": "RUKIYE…",
+  "UNA": "EK",
+  "RAMPA": "DHALAAN",
+  "BOLSA DE": "VACUUM",
+  "VACÍO": "BAG",
+  "POR LA": "WAJAH:",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "RESINA": "RESIN",
+  "TIN": "TINN",
+  "TOC": "THAK",
+  "SANA": "SAHI",
+  "SUAVE": "HALKI",
+  "NUEVAS": "NAYI",
+  "CARGA": "LOAD"
+ },
+ "captions": {
+  "youtube_title": "Jahaz ka chhota sa dent itni bari repair kyun ban jaata hai? ✈️",
+  "description": "Aaj kal ke jahazon ke bahut se hisse composite ke bane hote hain: fiber (carbon, glass ya aramid) ki layers, resin se judi hui. Ek chot bahar se chhota sa nishaan chhod sakti hai, lekin andar layers alag ho sakti hain (delamination), jo aankh se nahi dikhti; is liye pehle damage ki hadd dhoondhi jaati hai, jaise sikke ya chhote hathode se halka thok kar: jahan awaaz dabi si aaye, wahan layers alag hoti hain. Phir kharab hissa nikal kar aas paas bahut halki dhalaan ghisi jaati hai (ya steps mein), sahi material bhi nikalta hai: is se nayi layers ek chaudi jagah par chipakti hain aur load dheere dheere patch mein jaata hai. Nayi layers ke fiber purani layers ki disha mein lagte hain, aur vacuum bag unhein dabata hai jab tak resin cure ho, aksar garmi ke saath.\n\nVideo ke liye simple kiya gaya: sikke wala test sirf patli skin aur upar ke damage ke liye hai; mote hisson mein ultrasound jaise test hote hain. Asli dhalaan drawing se kahin zyada halki hoti hai (FAA ke mutabiq iski lambai laminate ki motai ki lagbhag 10 se 70 guna hoti hai), aur repair ka tareeqa, layers, material aur cure har jahaz ka structural repair manual (SRM) tay karta hai; kuch chhote damage alag tareeqe se theek hote hain ya limits ke andar hote hain. Hamesha manual follow hota hai.\nSources: FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, ch. 7 \"Advanced Composite Material\"; FAA AC 43-214A, \"Repairs and Alterations to Composite and Bonded Aircraft Structure\".",
+  "instagram": "Jahaz ka chhota sa dent itni bari repair kyun ban jaata hai? ✈️\n\n🧵 Panel fiber aur resin ki layers ka bana hai\n🪙 Pehle sikke se thok kar sunte hain\n🔇 Jahan awaaz dabi si aaye, andar layers alag hain\n✂️ Kharab hissa kaatte hain… phir sahi fiber bhi ghiste hain\n\nAapko pata tha ek chhota dent itna chhupa sakta hai? 👇\n\nVideo ke liye simple kiya gaya: sikke wala test patli skin ke liye hai; mote hisson mein ultrasound. Har repair jahaz ka repair manual tay karta hai.\nSources: FAA-H-8083-31B (Airframe), ch. 7; FAA AC 43-214A.\n\n#aviation #airplane #facts #hindi #carbonfiber",
+  "tiktok": "Jahaz ka chhota sa dent itni bari repair kyun ban jaata hai? ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#hindi",
+   "#carbonfiber"
+  ]
+ },
+ "loop": {
+  "open": "chhota sa dent itni bari repair kyun ban jaata hai",
+  "rehook": 5,
+  "payoff": 8
+ },
+ "id": "ep-20261230-0713",
+ "flags": []
+}

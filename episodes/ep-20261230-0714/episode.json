@@ -1,0 +1,262 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "claims": [
+  {
+   "claim": "El titanio es ligero, fuerte y resistente a la corrosión; aguanta mejor la temperatura que el aluminio (su resistencia a temperatura elevada está entre la del aluminio y la del acero inoxidable).",
+   "source": "FAA-H-8083-30B, cap. 7, Titanium ('It is light, strong, and resistant to stress corrosion cracking'; 'falls between aluminum and stainless steel in terms of elasticity, density, and elevated temperature strength'); Boyer (2010), 'Corrosion is not a factor for titanium in an aerospace environment'"
+  },
+  {
+   "claim": "El titanio se usa cuando la temperatura de trabajo supera unos 135 °C, el máximo normal para el aluminio, como en la góndola del motor, la zona de la APU o el antihielo del ala; también en cortafuegos y carenados del motor.",
+   "source": "National Research Council (1996), cap. 3, Titanium Alloys ('Titanium is most commonly used when the operating temperature exceeds about 135°C (275°F), the normal maximum operating temperature for aluminum'; 'exist in the nacelle, auxiliary power unit area, and wing anti-icing systems'); FAA-H-8083-30B ('fuselage skins, engine shrouds, firewalls…')"
+  },
+  {
+   "claim": "El titanio es galvánicamente más compatible con la fibra de carbono que el aluminio; el aluminio en contacto con grafito y humedad se corroe. La aleación Ti-6Al-4V es la más común para sujetadores en estructuras de fibra de carbono.",
+   "source": "National Research Council (1996) ('titanium is more galvanically compatible with carbon fibers than aluminum'); Boyer (2010), 'Composites Compatibility' ('There is high galvanic potential between aluminum and graphite'); FAA-H-8083-31B, cap. 7 ('Titanium alloy Ti-6Al-4V is the most common alloy for fasteners used with carbon fiber reinforced composite structures')"
+  },
+  {
+   "claim": "El titanio es aproximadamente un 60 % más pesado que el aluminio (a igual volumen).",
+   "source": "FAA-H-8083-30B, cap. 7 ('Titanium is approximately 60 percent heavier than aluminum and about 50 percent lighter than stainless steel')"
+  },
+  {
+   "claim": "El uso del titanio está muy limitado por su coste, mayor que el del aluminio y el acero; la materia prima cuesta de 3 a 10 veces más que la de aluminio o acero.",
+   "source": "National Research Council (1996), cap. 3 ('Titanium use is, however, strongly limited by its higher cost relative to competing materials, namely aluminum alloys and steels'; 'raw product costs (from 3–10 times that of aluminum or steel)'); Boyer (2010), 'High cost of titanium'"
+  },
+  {
+   "claim": "Mecanizar titanio es mucho más lento y caro que mecanizar aluminio (del orden de 10 a 100 veces más lento).",
+   "source": "Boyer (2010) ('Machining is also very high cost, on the order of 10–100 times slower than the machining of aluminum alloys'); National Research Council (1996) ('titanium is more difficult to machine than aluminum or steel')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-30B, Aviation Maintenance Technician Handbook – General (2023), Chapter 7: Aircraft Materials",
+  "FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, Chapter 7: Advanced Composite Material",
+  "National Research Council (1996), New Materials for Next-Generation Commercial Transports, Chapter 3: Metallic Materials and Processes",
+  "R. R. Boyer (2010), Attributes, Characteristics, and Applications of Titanium and Its Alloys, JOM 62(5)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-30B Aviation Maintenance Technician Handbook – General (cap. 7, Titanium; Aluminum)",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf"
+   },
+   {
+    "title": "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe (cap. 7, fastener materials for carbon fiber)",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf"
+   },
+   {
+    "title": "National Research Council (1996): New Materials for Next-Generation Commercial Transports, cap. 3",
+    "url": "https://www.nationalacademies.org/read/5070/chapter/5"
+   },
+   {
+    "title": "R. R. Boyer (2010), JOM: Attributes, Characteristics, and Applications of Titanium and Its Alloys",
+    "url": "https://tms.org/pubs/journals/JOM/1005/boyer-1005.html"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261230-0709",
+ "title": "Saare jahaz titanium ke kyun nahi bante?",
+ "topic": "Kuch hisse titanium ke aur kuch aluminium ke kyun hote hain?",
+ "lines": [
+  {
+   "src": "¿Por qué los aviones no son todos de titanio?",
+   "text": "Saare jahaz titanium ke kyun nahi bante?",
+   "say": "सारे जहाज़ टाइटेनियम के क्यों नहीं बनते?",
+   "map": [
+    4,
+    4,
+    0,
+    1,
+    5,
+    6,
+    0,
+    3,
+    2
+   ]
+  },
+  {
+   "src": "Es fuerte, aguanta el calor y casi no se corroe.",
+   "text": "Mazboot hai, garmi seh leta hai, corrosion na ke barabar.",
+   "say": "मज़बूत है, गर्मी सह लेता है, कोरोज़न न के बराबर।",
+   "map": [
+    0,
+    1,
+    4,
+    2,
+    2,
+    6,
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Va junto a los motores, donde el aluminio se debilita.",
+   "text": "Engine ke paas lagta hai, jahan aluminium kamzor hota hai.",
+   "say": "इंजन के पास लगता है, जहाँ एल्युमिनियम कमज़ोर होता है।",
+   "map": [
+    0,
+    2,
+    2,
+    1,
+    2,
+    5,
+    6,
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Y junto a la fibra de carbono, que corroería el aluminio.",
+   "text": "Aur carbon fiber ke paas bhi, jo aluminium ko corrode kar deta.",
+   "say": "और कार्बन फ़ाइबर के पास भी, जो एल्युमिनियम को कोरोड कर देता।",
+   "map": [
+    0,
+    4,
+    4,
+    3,
+    0,
+    1,
+    1,
+    6,
+    9,
+    7,
+    11
+   ]
+  },
+  {
+   "src": "Si es tan bueno, ¿por qué no todo el avión?",
+   "text": "Agar itna achha hai, to poora jahaz isi ka kyun nahi?",
+   "say": "अगर इतना अच्छा है, तो पूरा जहाज़ इसी का क्यों नहीं?",
+   "map": [
+    0,
+    3,
+    1,
+    2,
+    9,
+    9,
+    10,
+    5,
+    6,
+    10
+   ]
+  },
+  {
+   "src": "A igual tamaño, pesa un 60% más que el aluminio.",
+   "text": "Ek jaise size mein, yeh bhaari hai: aluminium se 60% zyada.",
+   "say": "एक जैसे साइज़ में, यह भारी है: एल्युमिनियम से साठ प्रतिशत ज़्यादा।",
+   "map": [
+    0,
+    1,
+    2,
+    5,
+    9,
+    9,
+    10,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Pero lo que más pesa es el precio: cuesta varias veces más.",
+   "text": "Lekin sabse bhaari baat hai keemat: yeh kai guna mehenga hai.",
+   "say": "लेकिन सबसे भारी बात है क़ीमत: यह कई गुना महंगा है।",
+   "map": [
+    0,
+    3,
+    3,
+    1,
+    2,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "src": "Y mecanizarlo es lentísimo. Por eso, solo donde hace falta.",
+   "text": "Aur iski machining bahut dheemi hai. Is liye, sirf jahan zaroori ho.",
+   "say": "और इसकी मशीनिंग बहुत धीमी है। इस लिए, सिर्फ़ जहाँ ज़रूरी हो।",
+   "map": [
+    0,
+    2,
+    5,
+    4,
+    6,
+    6,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": {
+  "¿TODO DE": "SAB KUCH",
+  "TITANIO?": "TITANIUM?",
+  "EL": "YEH",
+  "TITANIO": "TITANIUM",
+  "JUNTO AL": "YAHAN:",
+  "MOTOR": "ENGINE",
+  "CARBONO": "CARBON",
+  "¿Y POR QUÉ": "TO KYUN",
+  "NO TODO?": "SAB NAHI?",
+  "MISMO": "EK JAISA",
+  "TAMAÑO": "SIZE",
+  "PESA": "ZYADA",
+  "MÁS": "BHAARI",
+  "PRECIO": "KEEMAT",
+  "Y MUY": "AUR BAHUT",
+  "LENTO": "DHEEMA",
+  "SOLO DONDE": "SIRF JAHAN",
+  "HACE FALTA": "ZAROORI",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "FUERTE": "MAZBOOT",
+  "CALOR": "GARMI",
+  "CORROSIÓN": "CORROSION",
+  "ALUMINIO": "ALUMINIUM",
+  "+60%": "+60%"
+ },
+ "captions": {
+  "youtube_title": "Saare jahaz titanium ke kyun nahi bante? ✈️",
+  "description": "Titanium steel se kaafi halka hai, bahut mazboot hai, aluminium se zyada garmi seh leta hai aur us par corrosion na ke barabar hota hai. Is liye yeh wahan lagta hai jahan aluminium kaafi nahi: engine aur APU ke paas, landing gear ke kuch beams mein jahan utna hi mazboot aluminium ka beam wing mein fit nahi hota, engine ke andar (compressor ke disc aur blade) aur carbon fiber ko chhoone wale bolts aur hisson mein, kyunki nami aur contact ho to carbon aluminium ko corrode kar deta hai. Lekin ek jaise size mein yeh aluminium se lagbhag 60% bhaari hai, aur sabse bari baat, yeh bahut mehenga hai: raw material kai guna mehenga, aur iski machining bahut dheemi. Is liye bahut se jahazon ka zyada structure aluminium ka hota hai, ya naye jahazon mein carbon fiber ka.\n\nVideo ke liye simple kiya gaya: 60% density ka lagbhag farq hai (FAA ke mutabiq); titanium zyada mazboot hai, is liye kabhi kabhi uska hissa patla ho sakta hai, lekin zyada tar hisson mein aluminium kaafi hai aur halka aur sasta padta hai. Lagbhag 135 °C aluminium ka aam maximum working temperature hai; engine ke sabse garam hisse titanium ke nahi, nickel alloy ke hote hain. Har jahaz ka material alag hai; hamesha manufacturer ka manual follow hota hai.\nSources: FAA-H-8083-30B, Aviation Maintenance Technician Handbook – General, ch. 7; FAA-H-8083-31B (Airframe), ch. 7; National Research Council (1996), \"New Materials for Next-Generation Commercial Transports\", ch. 3; R. R. Boyer (2010), \"Attributes, Characteristics, and Applications of Titanium and Its Alloys\", JOM.",
+  "instagram": "Saare jahaz titanium ke kyun nahi bante? ✈️\n\n💪 Mazboot, garmi seh leta hai, corrosion na ke barabar\n🔥 Is liye engine ke paas lagta hai\n🖤 Aur carbon fiber ke paas bhi\n⚖️ Lekin ek jaise size mein aluminium se bhaari… aur yeh sabse bari baat nahi\n\nAapke hisaab se asli wajah kya hai? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ka material alag hai; hamesha manufacturer ka manual.\nSources: FAA-H-8083-30B (General), ch. 7; National Research Council (1996); R. R. Boyer, JOM (2010).\n\n#aviation #airplane #facts #hindi #titanium",
+  "tiktok": "Saare jahaz titanium ke kyun nahi bante? ✈️ #aviation #airplane #facts #hindi #titanium",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#hindi",
+   "#titanium"
+  ]
+ },
+ "loop": {
+  "open": "saare jahaz titanium ke kyun nahi bante, jab woh itna achha hai",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "id": "ep-20261230-0714",
+ "flags": []
+}
