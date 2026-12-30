@@ -1,11 +1,18 @@
 {
  "id": "ep-20261230-0713",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-30T07:13:51Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t043",
  "topic": "Cómo se repara un panel de material compuesto",
  "title": "Yeh chhota sa dent itni bari repair kyun ban jaata hai?",
  "channel": "ur",
- "source_episode": "ep-20261230-0708"
+ "source_episode": "ep-20261230-0708",
+ "build_started": "2026-12-30T07:19:41Z",
+ "format": "asi_se_hace",
+ "flags": [],
+ "seconds": 33,
+ "rendered": "2026-12-30T07:23:54Z",
+ "approved_at": "2026-12-30T07:23:57Z",
+ "approved_via": "auto"
 }

@@ -1,0 +1,7 @@
+**Yeh chhota sa dent itni bari repair kyun ban jaata hai?**
+
+Aaj kal ke jahazon ke bahut se hisse composite ke bane hote hain: fiber (carbon, glass ya aramid) ki layers, resin se judi hui. Ek chot bahar se chhota sa nishaan chhod sakti hai, lekin andar layers alag ho sakti hain (delamination), jo aankh se nahi dikhti; is liye pehle damage ki hadd dhoondhi jaati hai, jaise sikke ya chhote hathode se halka thok kar: jahan awaaz dabi si aaye, wahan layers alag hoti hain. Phir kharab hissa nikal kar aas paas bahut halki dhalaan ghisi jaati hai (ya steps mein), sahi material bhi nikalta hai: is se nayi layers ek chaudi jagah par chipakti hain aur load dheere dheere patch mein jaata hai. Nayi layers ke fiber purani layers ki disha mein lagte hain, aur vacuum bag unhein dabata hai jab tak resin cure ho, aksar garmi ke saath.
+
+Video ke liye simple kiya gaya: sikke wala test sirf patli skin aur upar ke damage ke liye hai; mote hisson mein ultrasound jaise test hote hain. Asli dhalaan drawing se kahin zyada halki hoti hai (FAA ke mutabiq iski lambai laminate ki motai ki lagbhag 10 se 70 guna hoti hai), aur repair ka tareeqa, layers, material aur cure har jahaz ka structural repair manual (SRM) tay karta hai; kuch chhote damage alag tareeqe se theek hote hain ya limits ke andar hote hain. Hamesha manual follow hota hai.
+Sources: FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, ch. 7 "Advanced Composite Material"; FAA AC 43-214A, "Repairs and Alterations to Composite and Bonded Aircraft Structure".
+
