@@ -1,0 +1,539 @@
+{
+ "duration": 26.27,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.3
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.5
+  },
+  {
+   "text": "golpecito",
+   "line": 0,
+   "start": 0.5,
+   "end": 1.02
+  },
+  {
+   "text": "acaba",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.3
+  },
+  {
+   "text": "en",
+   "line": 0,
+   "start": 1.3,
+   "end": 1.52
+  },
+  {
+   "text": "una",
+   "line": 0,
+   "start": 1.52,
+   "end": 1.66
+  },
+  {
+   "text": "reparación",
+   "line": 0,
+   "start": 1.66,
+   "end": 2.18
+  },
+  {
+   "text": "tan",
+   "line": 0,
+   "start": 2.18,
+   "end": 2.38
+  },
+  {
+   "text": "grande?",
+   "line": 0,
+   "start": 2.38,
+   "end": 2.68
+  },
+  {
+   "text": "El",
+   "line": 1,
+   "start": 2.96,
+   "end": 3.08
+  },
+  {
+   "text": "panel",
+   "line": 1,
+   "start": 3.08,
+   "end": 3.3
+  },
+  {
+   "text": "es",
+   "line": 1,
+   "start": 3.3,
+   "end": 3.48
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "text": "capas",
+   "line": 1,
+   "start": 3.6,
+   "end": 3.92
+  },
+  {
+   "text": "de",
+   "line": 1,
+   "start": 3.92,
+   "end": 4.04
+  },
+  {
+   "text": "fibra",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.32
+  },
+  {
+   "text": "unidas",
+   "line": 1,
+   "start": 4.32,
+   "end": 4.62
+  },
+  {
+   "text": "con",
+   "line": 1,
+   "start": 4.62,
+   "end": 4.84
+  },
+  {
+   "text": "resina.",
+   "line": 1,
+   "start": 4.84,
+   "end": 5.28
+  },
+  {
+   "text": "Primero",
+   "line": 2,
+   "start": 5.48,
+   "end": 5.84
+  },
+  {
+   "text": "lo",
+   "line": 2,
+   "start": 5.84,
+   "end": 5.96
+  },
+  {
+   "text": "golpean",
+   "line": 2,
+   "start": 5.96,
+   "end": 6.4
+  },
+  {
+   "text": "con",
+   "line": 2,
+   "start": 6.4,
+   "end": 6.58
+  },
+  {
+   "text": "una",
+   "line": 2,
+   "start": 6.58,
+   "end": 6.74
+  },
+  {
+   "text": "moneda",
+   "line": 2,
+   "start": 6.74,
+   "end": 7.1
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 7.1,
+   "end": 7.22
+  },
+  {
+   "text": "escuchan.",
+   "line": 2,
+   "start": 7.22,
+   "end": 7.76
+  },
+  {
+   "text": "Donde",
+   "line": 3,
+   "start": 8.02,
+   "end": 8.22
+  },
+  {
+   "text": "suena",
+   "line": 3,
+   "start": 8.22,
+   "end": 8.54
+  },
+  {
+   "text": "apagado,",
+   "line": 3,
+   "start": 8.54,
+   "end": 9.02
+  },
+  {
+   "text": "las",
+   "line": 3,
+   "start": 9.28,
+   "end": 9.42
+  },
+  {
+   "text": "capas",
+   "line": 3,
+   "start": 9.42,
+   "end": 9.8
+  },
+  {
+   "text": "se",
+   "line": 3,
+   "start": 9.8,
+   "end": 9.9
+  },
+  {
+   "text": "despegaron",
+   "line": 3,
+   "start": 9.9,
+   "end": 10.44
+  },
+  {
+   "text": "por",
+   "line": 3,
+   "start": 10.44,
+   "end": 10.58
+  },
+  {
+   "text": "dentro.",
+   "line": 3,
+   "start": 10.58,
+   "end": 10.88
+  },
+  {
+   "text": "Cortan",
+   "line": 4,
+   "start": 11.16,
+   "end": 11.5
+  },
+  {
+   "text": "lo",
+   "line": 4,
+   "start": 11.5,
+   "end": 11.58
+  },
+  {
+   "text": "dañado…",
+   "line": 4,
+   "start": 11.58,
+   "end": 12.24
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 12.24,
+   "end": 12.32
+  },
+  {
+   "text": "luego",
+   "line": 4,
+   "start": 12.32,
+   "end": 12.52
+  },
+  {
+   "text": "hacen",
+   "line": 4,
+   "start": 12.52,
+   "end": 12.8
+  },
+  {
+   "text": "algo",
+   "line": 4,
+   "start": 12.8,
+   "end": 13.02
+  },
+  {
+   "text": "raro:",
+   "line": 4,
+   "start": 13.02,
+   "end": 13.38
+  },
+  {
+   "text": "lijan",
+   "line": 4,
+   "start": 13.64,
+   "end": 13.98
+  },
+  {
+   "text": "fibra",
+   "line": 4,
+   "start": 13.98,
+   "end": 14.32
+  },
+  {
+   "text": "sana.",
+   "line": 4,
+   "start": 14.32,
+   "end": 14.54
+  },
+  {
+   "text": "Dejan",
+   "line": 5,
+   "start": 14.9,
+   "end": 15.18
+  },
+  {
+   "text": "una",
+   "line": 5,
+   "start": 15.18,
+   "end": 15.38
+  },
+  {
+   "text": "rampa",
+   "line": 5,
+   "start": 15.38,
+   "end": 15.76
+  },
+  {
+   "text": "suave",
+   "line": 5,
+   "start": 15.76,
+   "end": 16.08
+  },
+  {
+   "text": "y",
+   "line": 5,
+   "start": 16.08,
+   "end": 16.2
+  },
+  {
+   "text": "la",
+   "line": 5,
+   "start": 16.2,
+   "end": 16.28
+  },
+  {
+   "text": "cubren",
+   "line": 5,
+   "start": 16.28,
+   "end": 16.6
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 16.6,
+   "end": 16.76
+  },
+  {
+   "text": "capas",
+   "line": 5,
+   "start": 16.76,
+   "end": 17.16
+  },
+  {
+   "text": "nuevas.",
+   "line": 5,
+   "start": 17.16,
+   "end": 17.36
+  },
+  {
+   "text": "Una",
+   "line": 6,
+   "start": 17.82,
+   "end": 17.98
+  },
+  {
+   "text": "bolsa",
+   "line": 6,
+   "start": 17.98,
+   "end": 18.32
+  },
+  {
+   "text": "de",
+   "line": 6,
+   "start": 18.32,
+   "end": 18.42
+  },
+  {
+   "text": "vacío",
+   "line": 6,
+   "start": 18.42,
+   "end": 18.76
+  },
+  {
+   "text": "las",
+   "line": 6,
+   "start": 18.76,
+   "end": 18.92
+  },
+  {
+   "text": "aprieta",
+   "line": 6,
+   "start": 18.92,
+   "end": 19.36
+  },
+  {
+   "text": "mientras",
+   "line": 6,
+   "start": 19.36,
+   "end": 19.52
+  },
+  {
+   "text": "la",
+   "line": 6,
+   "start": 19.52,
+   "end": 19.84
+  },
+  {
+   "text": "resina",
+   "line": 6,
+   "start": 19.84,
+   "end": 20.24
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 20.24,
+   "end": 20.38
+  },
+  {
+   "text": "endurece.",
+   "line": 6,
+   "start": 20.38,
+   "end": 20.86
+  },
+  {
+   "text": "Es",
+   "line": 7,
+   "start": 21.08,
+   "end": 21.28
+  },
+  {
+   "text": "tan",
+   "line": 7,
+   "start": 21.28,
+   "end": 21.42
+  },
+  {
+   "text": "grande",
+   "line": 7,
+   "start": 21.42,
+   "end": 21.64
+  },
+  {
+   "text": "por",
+   "line": 7,
+   "start": 21.64,
+   "end": 21.86
+  },
+  {
+   "text": "esa",
+   "line": 7,
+   "start": 21.86,
+   "end": 22.04
+  },
+  {
+   "text": "rampa:",
+   "line": 7,
+   "start": 22.04,
+   "end": 22.46
+  },
+  {
+   "text": "la",
+   "line": 7,
+   "start": 22.68,
+   "end": 22.86
+  },
+  {
+   "text": "carga",
+   "line": 7,
+   "start": 22.86,
+   "end": 23.08
+  },
+  {
+   "text": "entra",
+   "line": 7,
+   "start": 23.08,
+   "end": 23.32
+  },
+  {
+   "text": "poco",
+   "line": 7,
+   "start": 23.32,
+   "end": 23.6
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 23.6,
+   "end": 23.76
+  },
+  {
+   "text": "poco",
+   "line": 7,
+   "start": 23.76,
+   "end": 23.92
+  },
+  {
+   "text": "al",
+   "line": 7,
+   "start": 23.92,
+   "end": 24.1
+  },
+  {
+   "text": "parche.",
+   "line": 7,
+   "start": 24.1,
+   "end": 24.48
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 24.68,
+   "end": 24.98
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 24.98,
+   "end": 25.22
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 25.22,
+   "end": 25.34
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 25.34,
+   "end": 25.54
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 25.54,
+   "end": 25.68
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 25.68,
+   "end": 25.86
+  }
+ ]
+}

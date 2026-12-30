@@ -1,10 +1,17 @@
 {
  "id": "ep-20261230-0709",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-30T07:08:58Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t044",
  "topic": "¿Por qué se usa titanio en unas piezas y aluminio en otras?",
  "title": "¿Por qué los aviones no son todos de titanio?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-30T07:14:16Z",
+ "format": "por_que",
+ "flags": [],
+ "seconds": 25.8,
+ "rendered": "2026-12-30T07:18:03Z",
+ "approved_at": "2026-12-30T07:18:06Z",
+ "approved_via": "auto"
 }

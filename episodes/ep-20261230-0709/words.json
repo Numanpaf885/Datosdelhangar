@@ -1,0 +1,533 @@
+{
+ "duration": 25.08,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.12,
+   "end": 0.26
+  },
+  {
+   "text": "los",
+   "line": 0,
+   "start": 0.26,
+   "end": 0.4
+  },
+  {
+   "text": "aviones",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.74
+  },
+  {
+   "text": "no",
+   "line": 0,
+   "start": 0.74,
+   "end": 0.96
+  },
+  {
+   "text": "son",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.14
+  },
+  {
+   "text": "todos",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "text": "de",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.54
+  },
+  {
+   "text": "titanio?",
+   "line": 0,
+   "start": 1.54,
+   "end": 2.0
+  },
+  {
+   "text": "Es",
+   "line": 1,
+   "start": 2.18,
+   "end": 2.32
+  },
+  {
+   "text": "fuerte,",
+   "line": 1,
+   "start": 2.32,
+   "end": 2.64
+  },
+  {
+   "text": "aguanta",
+   "line": 1,
+   "start": 3.0,
+   "end": 3.34
+  },
+  {
+   "text": "el",
+   "line": 1,
+   "start": 3.34,
+   "end": 3.44
+  },
+  {
+   "text": "calor",
+   "line": 1,
+   "start": 3.44,
+   "end": 3.68
+  },
+  {
+   "text": "y",
+   "line": 1,
+   "start": 3.68,
+   "end": 3.82
+  },
+  {
+   "text": "casi",
+   "line": 1,
+   "start": 3.82,
+   "end": 4.0
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 4.0,
+   "end": 4.22
+  },
+  {
+   "text": "se",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.36
+  },
+  {
+   "text": "corroe.",
+   "line": 1,
+   "start": 4.36,
+   "end": 4.8
+  },
+  {
+   "text": "Va",
+   "line": 2,
+   "start": 5.0,
+   "end": 5.12
+  },
+  {
+   "text": "junto",
+   "line": 2,
+   "start": 5.12,
+   "end": 5.34
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "text": "los",
+   "line": 2,
+   "start": 5.52,
+   "end": 5.64
+  },
+  {
+   "text": "motores,",
+   "line": 2,
+   "start": 5.64,
+   "end": 6.1
+  },
+  {
+   "text": "donde",
+   "line": 2,
+   "start": 6.3,
+   "end": 6.54
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 6.54,
+   "end": 6.7
+  },
+  {
+   "text": "aluminio",
+   "line": 2,
+   "start": 6.7,
+   "end": 7.1
+  },
+  {
+   "text": "se",
+   "line": 2,
+   "start": 7.1,
+   "end": 7.24
+  },
+  {
+   "text": "debilita.",
+   "line": 2,
+   "start": 7.24,
+   "end": 7.7
+  },
+  {
+   "text": "Y",
+   "line": 3,
+   "start": 7.94,
+   "end": 8.06
+  },
+  {
+   "text": "junto",
+   "line": 3,
+   "start": 8.06,
+   "end": 8.26
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 8.26,
+   "end": 8.44
+  },
+  {
+   "text": "la",
+   "line": 3,
+   "start": 8.44,
+   "end": 8.48
+  },
+  {
+   "text": "fibra",
+   "line": 3,
+   "start": 8.48,
+   "end": 8.8
+  },
+  {
+   "text": "de",
+   "line": 3,
+   "start": 8.8,
+   "end": 8.9
+  },
+  {
+   "text": "carbono,",
+   "line": 3,
+   "start": 8.9,
+   "end": 9.28
+  },
+  {
+   "text": "que",
+   "line": 3,
+   "start": 9.58,
+   "end": 9.66
+  },
+  {
+   "text": "corroería",
+   "line": 3,
+   "start": 9.66,
+   "end": 10.22
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 10.22,
+   "end": 10.3
+  },
+  {
+   "text": "aluminio.",
+   "line": 3,
+   "start": 10.3,
+   "end": 10.82
+  },
+  {
+   "text": "Si",
+   "line": 4,
+   "start": 11.0,
+   "end": 11.2
+  },
+  {
+   "text": "es",
+   "line": 4,
+   "start": 11.2,
+   "end": 11.34
+  },
+  {
+   "text": "tan",
+   "line": 4,
+   "start": 11.34,
+   "end": 11.52
+  },
+  {
+   "text": "bueno,",
+   "line": 4,
+   "start": 11.52,
+   "end": 11.68
+  },
+  {
+   "text": "¿por",
+   "line": 4,
+   "start": 12.02,
+   "end": 12.12
+  },
+  {
+   "text": "qué",
+   "line": 4,
+   "start": 12.12,
+   "end": 12.28
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 12.28,
+   "end": 12.4
+  },
+  {
+   "text": "todo",
+   "line": 4,
+   "start": 12.4,
+   "end": 12.58
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 12.58,
+   "end": 12.74
+  },
+  {
+   "text": "avión?",
+   "line": 4,
+   "start": 12.74,
+   "end": 13.04
+  },
+  {
+   "text": "A",
+   "line": 5,
+   "start": 13.22,
+   "end": 13.552
+  },
+  {
+   "text": "igual",
+   "line": 5,
+   "start": 13.552,
+   "end": 13.884
+  },
+  {
+   "text": "tamaño,",
+   "line": 5,
+   "start": 13.884,
+   "end": 14.216
+  },
+  {
+   "text": "pesa",
+   "line": 5,
+   "start": 14.216,
+   "end": 14.548
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 14.548,
+   "end": 14.88
+  },
+  {
+   "text": "60%",
+   "line": 5,
+   "start": 14.88,
+   "end": 15.212
+  },
+  {
+   "text": "más",
+   "line": 5,
+   "start": 15.212,
+   "end": 15.544
+  },
+  {
+   "text": "que",
+   "line": 5,
+   "start": 15.544,
+   "end": 15.876
+  },
+  {
+   "text": "el",
+   "line": 5,
+   "start": 15.876,
+   "end": 16.208
+  },
+  {
+   "text": "aluminio.",
+   "line": 5,
+   "start": 16.208,
+   "end": 16.54
+  },
+  {
+   "text": "Pero",
+   "line": 6,
+   "start": 16.66,
+   "end": 16.84
+  },
+  {
+   "text": "lo",
+   "line": 6,
+   "start": 16.84,
+   "end": 16.98
+  },
+  {
+   "text": "que",
+   "line": 6,
+   "start": 16.98,
+   "end": 17.08
+  },
+  {
+   "text": "más",
+   "line": 6,
+   "start": 17.08,
+   "end": 17.24
+  },
+  {
+   "text": "pesa",
+   "line": 6,
+   "start": 17.24,
+   "end": 17.62
+  },
+  {
+   "text": "es",
+   "line": 6,
+   "start": 17.62,
+   "end": 17.74
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 17.74,
+   "end": 17.86
+  },
+  {
+   "text": "precio:",
+   "line": 6,
+   "start": 17.86,
+   "end": 18.16
+  },
+  {
+   "text": "cuesta",
+   "line": 6,
+   "start": 18.46,
+   "end": 18.72
+  },
+  {
+   "text": "varias",
+   "line": 6,
+   "start": 18.72,
+   "end": 18.94
+  },
+  {
+   "text": "veces",
+   "line": 6,
+   "start": 18.94,
+   "end": 19.3
+  },
+  {
+   "text": "más.",
+   "line": 6,
+   "start": 19.3,
+   "end": 19.54
+  },
+  {
+   "text": "Y",
+   "line": 7,
+   "start": 19.9,
+   "end": 19.98
+  },
+  {
+   "text": "mecanizarlo",
+   "line": 7,
+   "start": 19.98,
+   "end": 20.6
+  },
+  {
+   "text": "es",
+   "line": 7,
+   "start": 20.6,
+   "end": 20.72
+  },
+  {
+   "text": "lentísimo.",
+   "line": 7,
+   "start": 20.72,
+   "end": 21.2
+  },
+  {
+   "text": "Por",
+   "line": 7,
+   "start": 21.48,
+   "end": 21.64
+  },
+  {
+   "text": "eso,",
+   "line": 7,
+   "start": 21.64,
+   "end": 21.84
+  },
+  {
+   "text": "solo",
+   "line": 7,
+   "start": 22.18,
+   "end": 22.36
+  },
+  {
+   "text": "donde",
+   "line": 7,
+   "start": 22.36,
+   "end": 22.6
+  },
+  {
+   "text": "hace",
+   "line": 7,
+   "start": 22.6,
+   "end": 22.84
+  },
+  {
+   "text": "falta.",
+   "line": 7,
+   "start": 22.84,
+   "end": 23.16
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 23.48,
+   "end": 23.8
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 23.8,
+   "end": 24.04
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 24.04,
+   "end": 24.16
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 24.16,
+   "end": 24.34
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 24.34,
+   "end": 24.48
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 24.48,
+   "end": 24.7
+  }
+ ]
+}

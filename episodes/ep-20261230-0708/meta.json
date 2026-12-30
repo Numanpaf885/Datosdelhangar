@@ -1,10 +1,17 @@
 {
  "id": "ep-20261230-0708",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-30T07:08:49Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t043",
  "topic": "Cómo se repara un panel de material compuesto",
  "title": "¿Por qué este golpecito acaba en una reparación tan grande?",
- "channel": "es"
+ "channel": "es",
+ "build_started": "2026-12-30T07:10:26Z",
+ "format": "asi_se_hace",
+ "flags": [],
+ "seconds": 27.0,
+ "rendered": "2026-12-30T07:14:10Z",
+ "approved_at": "2026-12-30T07:14:15Z",
+ "approved_via": "auto"
 }
