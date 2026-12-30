@@ -1,0 +1,110 @@
+{
+ "style": "b5",
+ "format": "por_que",
+ "topic": "¿Por qué se usa titanio en unas piezas y aluminio en otras?",
+ "title": "¿Por qué los aviones no son todos de titanio?",
+ "lines": [
+  {
+   "text": "¿Por qué los aviones no son todos de titanio?"
+  },
+  {
+   "text": "Es fuerte, aguanta el calor y casi no se corroe."
+  },
+  {
+   "text": "Va junto a los motores, donde el aluminio se debilita."
+  },
+  {
+   "text": "Y junto a la fibra de carbono, que corroería el aluminio."
+  },
+  {
+   "text": "Si es tan bueno, ¿por qué no todo el avión?"
+  },
+  {
+   "text": "A igual tamaño, pesa un 60% más que el aluminio.",
+   "say": "A igual tamaño, pesa un sesenta por ciento más que el aluminio."
+  },
+  {
+   "text": "Pero lo que más pesa es el precio: cuesta varias veces más."
+  },
+  {
+   "text": "Y mecanizarlo es lentísimo. Por eso, solo donde hace falta."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué los aviones no se hacen todos de titanio si es tan bueno",
+  "rehook": 5,
+  "payoff": 7
+ },
+ "captions": {
+  "youtube_title": "¿Por qué los aviones no son todos de titanio? ✈️",
+  "description": "El titanio pesa bastante menos que el acero, es muy resistente, aguanta mejor el calor que el aluminio y casi no se corroe. Por eso se usa donde el aluminio no basta: cerca de los motores y de la APU, en vigas del tren de aterrizaje donde una de aluminio igual de resistente no cabría en el ala, dentro de los motores (discos y álabes del compresor) y en tornillos y piezas que tocan la fibra de carbono, porque el carbono corroe el aluminio si hay contacto y humedad. Pero, a igual tamaño, pesa alrededor de un 60 % más que el aluminio, y sobre todo cuesta mucho más: la materia prima varias veces más y mecanizarlo es mucho más lento. Por eso gran parte de la estructura de muchos aviones es de aluminio o, en los más nuevos, de fibra de carbono.\n\nSimplificado para el video: el 60 % es la diferencia aproximada de densidad según la FAA; como el titanio es más resistente, a veces una pieza de titanio puede ser más fina, pero en la mayoría de las piezas el aluminio basta y sale más ligero y barato. Unos 135 °C es la temperatura máxima normal de trabajo del aluminio; las partes más calientes del motor no son de titanio sino de aleaciones de níquel. Los materiales cambian con cada avión; manda siempre el manual del fabricante.\nFuentes: FAA-H-8083-30B, Aviation Maintenance Technician Handbook – General, cap. 7; FAA-H-8083-31B (Airframe), cap. 7; National Research Council (1996), «New Materials for Next-Generation Commercial Transports», cap. 3; R. R. Boyer (2010), «Attributes, Characteristics, and Applications of Titanium and Its Alloys», JOM.",
+  "instagram": "¿Por qué los aviones no son todos de titanio? ✈️\n\n💪 Es fuerte, aguanta el calor y casi no se corroe\n🔥 Por eso va junto a los motores\n🖤 Y junto a la fibra de carbono\n⚖️ Pero a igual tamaño pesa más que el aluminio… y no es lo peor\n\n¿Cuál crees que es la razón principal? 👇\n\nSimplificado para el video: los materiales cambian con cada avión; manda siempre el manual del fabricante.\nFuentes: FAA-H-8083-30B (General), cap. 7; National Research Council (1996); R. R. Boyer, JOM (2010).\n\n#aviones #aviacion #avgeek #curiosidades #titanio",
+  "tiktok": "¿Por qué los aviones no son todos de titanio? ✈️ #aviones #aviacion #avgeek #titanio",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#curiosidades",
+   "#titanio"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El titanio es ligero, fuerte y resistente a la corrosión; aguanta mejor la temperatura que el aluminio (su resistencia a temperatura elevada está entre la del aluminio y la del acero inoxidable).",
+   "source": "FAA-H-8083-30B, cap. 7, Titanium ('It is light, strong, and resistant to stress corrosion cracking'; 'falls between aluminum and stainless steel in terms of elasticity, density, and elevated temperature strength'); Boyer (2010), 'Corrosion is not a factor for titanium in an aerospace environment'"
+  },
+  {
+   "claim": "El titanio se usa cuando la temperatura de trabajo supera unos 135 °C, el máximo normal para el aluminio, como en la góndola del motor, la zona de la APU o el antihielo del ala; también en cortafuegos y carenados del motor.",
+   "source": "National Research Council (1996), cap. 3, Titanium Alloys ('Titanium is most commonly used when the operating temperature exceeds about 135°C (275°F), the normal maximum operating temperature for aluminum'; 'exist in the nacelle, auxiliary power unit area, and wing anti-icing systems'); FAA-H-8083-30B ('fuselage skins, engine shrouds, firewalls…')"
+  },
+  {
+   "claim": "El titanio es galvánicamente más compatible con la fibra de carbono que el aluminio; el aluminio en contacto con grafito y humedad se corroe. La aleación Ti-6Al-4V es la más común para sujetadores en estructuras de fibra de carbono.",
+   "source": "National Research Council (1996) ('titanium is more galvanically compatible with carbon fibers than aluminum'); Boyer (2010), 'Composites Compatibility' ('There is high galvanic potential between aluminum and graphite'); FAA-H-8083-31B, cap. 7 ('Titanium alloy Ti-6Al-4V is the most common alloy for fasteners used with carbon fiber reinforced composite structures')"
+  },
+  {
+   "claim": "El titanio es aproximadamente un 60 % más pesado que el aluminio (a igual volumen).",
+   "source": "FAA-H-8083-30B, cap. 7 ('Titanium is approximately 60 percent heavier than aluminum and about 50 percent lighter than stainless steel')"
+  },
+  {
+   "claim": "El uso del titanio está muy limitado por su coste, mayor que el del aluminio y el acero; la materia prima cuesta de 3 a 10 veces más que la de aluminio o acero.",
+   "source": "National Research Council (1996), cap. 3 ('Titanium use is, however, strongly limited by its higher cost relative to competing materials, namely aluminum alloys and steels'; 'raw product costs (from 3–10 times that of aluminum or steel)'); Boyer (2010), 'High cost of titanium'"
+  },
+  {
+   "claim": "Mecanizar titanio es mucho más lento y caro que mecanizar aluminio (del orden de 10 a 100 veces más lento).",
+   "source": "Boyer (2010) ('Machining is also very high cost, on the order of 10–100 times slower than the machining of aluminum alloys'); National Research Council (1996) ('titanium is more difficult to machine than aluminum or steel')"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-30B, Aviation Maintenance Technician Handbook – General (2023), Chapter 7: Aircraft Materials",
+  "FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, Chapter 7: Advanced Composite Material",
+  "National Research Council (1996), New Materials for Next-Generation Commercial Transports, Chapter 3: Metallic Materials and Processes",
+  "R. R. Boyer (2010), Attributes, Characteristics, and Applications of Titanium and Its Alloys, JOM 62(5)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-30B Aviation Maintenance Technician Handbook – General (cap. 7, Titanium; Aluminum)",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf"
+   },
+   {
+    "title": "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe (cap. 7, fastener materials for carbon fiber)",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf"
+   },
+   {
+    "title": "National Research Council (1996): New Materials for Next-Generation Commercial Transports, cap. 3",
+    "url": "https://www.nationalacademies.org/read/5070/chapter/5"
+   },
+   {
+    "title": "R. R. Boyer (2010), JOM: Attributes, Characteristics, and Applications of Titanium and Its Alloys",
+    "url": "https://tms.org/pubs/journals/JOM/1005/boyer-1005.html"
+   }
+  ]
+ },
+ "id": "ep-20261230-0709",
+ "flags": []
+}

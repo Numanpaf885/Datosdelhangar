@@ -1,0 +1,107 @@
+{
+ "style": "b5",
+ "format": "asi_se_hace",
+ "topic": "Cómo se repara un panel de material compuesto",
+ "title": "¿Por qué este golpecito acaba en una reparación tan grande?",
+ "lines": [
+  {
+   "text": "¿Por qué este golpecito acaba en una reparación tan grande?"
+  },
+  {
+   "text": "El panel es de capas de fibra unidas con resina."
+  },
+  {
+   "text": "Primero lo golpean con una moneda y escuchan."
+  },
+  {
+   "text": "Donde suena apagado, las capas se despegaron por dentro."
+  },
+  {
+   "text": "Cortan lo dañado… y luego hacen algo raro: lijan fibra sana."
+  },
+  {
+   "text": "Dejan una rampa suave y la cubren con capas nuevas."
+  },
+  {
+   "text": "Una bolsa de vacío las aprieta mientras la resina se endurece."
+  },
+  {
+   "text": "Es tan grande por esa rampa: la carga entra poco a poco al parche."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué un golpe pequeño en un panel de fibra acaba en una reparación tan grande",
+  "rehook": 5,
+  "payoff": 8
+ },
+ "captions": {
+  "youtube_title": "¿Por qué un golpecito en el avión acaba en una reparación tan grande?",
+  "description": "Muchas piezas de los aviones modernos son de material compuesto: capas de fibra (de carbono, de vidrio o de aramida) unidas con resina. Un golpe puede dejar una marca pequeña por fuera y, por dentro, capas despegadas (delaminaciones) que la vista no detecta; por eso primero se busca hasta dónde llega el daño, por ejemplo golpeando suave con una moneda o un martillito: donde suena apagado, hay capas despegadas. Después se quita lo dañado y se lija alrededor una rampa muy suave (o en escalones), quitando también material sano: así las capas nuevas se pegan sobre una superficie ancha y la carga entra poco a poco en el parche. Las capas nuevas van con las fibras en la misma dirección que las originales, y una bolsa de vacío las aprieta mientras la resina se cura, a menudo con calor.\n\nSimplificado para el video: la prueba de la moneda solo sirve para pieles delgadas y daños cerca de la superficie; en piezas más gruesas se usan ultrasonidos u otros ensayos. La rampa real es mucho más suave que en el dibujo (su largo es de unas 10 a 70 veces el espesor del laminado, según la FAA), y el tipo de reparación, las capas, los materiales y el curado los fija el manual de reparaciones estructurales (SRM) de cada avión; algunos daños pequeños se reparan de otra forma o están dentro de límites. Manda siempre el manual.\nFuentes: FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, cap. 7 «Advanced Composite Material»; FAA AC 43-214A, «Repairs and Alterations to Composite and Bonded Aircraft Structure».",
+  "instagram": "¿Por qué este golpecito acaba en una reparación tan grande? ✈️\n\n🧵 El panel es de capas de fibra unidas con resina\n🪙 Primero lo golpean con una moneda y escuchan\n🔇 Donde suena apagado, las capas se despegaron por dentro\n✂️ Cortan lo dañado… y luego lijan fibra sana, a propósito\n\n¿Sabías que un golpe pequeño puede esconder tanto? 👇\n\nSimplificado para el video: la moneda sirve para pieles delgadas; en piezas gruesas se usan ultrasonidos. Cada reparación la fija el manual de reparaciones del avión.\nFuentes: FAA-H-8083-31B (Airframe), cap. 7; FAA AC 43-214A.\n\n#aviones #aviacion #avgeek #curiosidades #fibradecarbono",
+  "tiktok": "¿Por qué este golpecito en el avión acaba en una reparación tan grande? ✈️ #aviones #aviacion #avgeek #fibradecarbono",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#curiosidades",
+   "#fibradecarbono"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Un material compuesto avanzado está hecho de fibras embebidas en una matriz de resina, normalmente en capas (láminas).",
+   "source": "FAA-H-8083-31B, cap. 7 ('An advanced composite material is made of a fibrous material embedded in a resin matrix, generally laminated with fibers oriented in alternating directions')"
+  },
+  {
+   "claim": "La inspección visual no encuentra defectos internos como las delaminaciones; los compuestos tienden a recuperar la forma y disimular el daño de un impacto.",
+   "source": "FAA-H-8083-31B, cap. 7 ('Visual inspection cannot find internal flaws in the composite, such as delaminations'); AC 43-214A, 9.1 ('Due to the tendency of composites to rebound and mask any impact damage…')"
+  },
+  {
+   "claim": "La prueba de golpeteo usa una moneda o un martillito: un sonido claro indica estructura bien pegada; un sonido apagado indica un hueco o delaminación. Sirve para pieles delgadas y daños cerca de la superficie.",
+   "source": "AC 43-214A, 10.1.2 ('a clear, sharp ringing sound is indicative of a well-bonded solid structure, while a dull sound or thud indicates a void or delamination'); FAA-H-8083-31B, cap. 7 (tap test: 'not reliable for structures with more than four plies'; 'less reliable the deeper the delamination')"
+  },
+  {
+   "claim": "Una vez delimitado el daño, se quita el laminado dañado y los bordes de laminado sano se lijan en una pendiente suave (scarf), o en escalones.",
+   "source": "FAA-H-8083-31B, cap. 7, reparación scarf, Step 2 ('the damaged laminate must be removed. The edges of the sound laminate are then tapered back to a shallow angle'); 'This can be alleviated by approximating the scarf with a series of small steps'"
+  },
+  {
+   "claim": "Para mantener una pendiente pequeña hay que quitar mucho material sano.",
+   "source": "FAA-H-8083-31B, cap. 7 ('to maintain a small taper angle, a large quantity of sound material must be removed')"
+  },
+  {
+   "claim": "La pendiente es pequeña para que la carga entre poco a poco en la unión y para reducir las deformaciones a lo largo de la línea de pegado; equivale a relaciones espesor/longitud de 1:10 a 1:70.",
+   "source": "FAA-H-8083-31B, cap. 7 ('The scarf angles are usually small to ease the load into the joint… thickness-to-length ratios of 1:10 to 1:70'; 'to minimize the shear strains along the bond line')"
+  },
+  {
+   "claim": "Las capas nuevas son del mismo material de refuerzo y con la misma orientación de fibras que las originales.",
+   "source": "FAA-H-8083-31B, cap. 7, Step 5 Laminating ('the fiber orientation of the reinforcing layers within the repair laminate should match those of the original part laminate'); AC 43-214A, 9.3.6"
+  },
+  {
+   "claim": "Una bolsa de vacío quita el aire y aprieta la reparación durante el curado de la resina, que a menudo se hace con calor (mantas térmicas).",
+   "source": "FAA-H-8083-31B, cap. 7 ('vacuum bagging is used to remove air and to pressurize the repair for curing'; 'Heat blankets are a common method of applying heat for repairs on the aircraft'); AC 43-214A, 9.3.7"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-31B, Aviation Maintenance Technician Handbook – Airframe, Chapter 7: Advanced Composite Material",
+  "FAA AC 43-214A, Repairs and Alterations to Composite and Bonded Aircraft Structure (2016)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-31B Aviation Maintenance Technician Handbook – Airframe (cap. 7, Advanced Composite Material)",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf"
+   },
+   {
+    "title": "FAA AC 43-214A: Repairs and Alterations to Composite and Bonded Aircraft Structure",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-214A.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261230-0708",
+ "flags": []
+}
