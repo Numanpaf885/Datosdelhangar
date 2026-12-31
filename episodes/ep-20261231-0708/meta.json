@@ -1,11 +1,18 @@
 {
  "id": "ep-20261231-0708",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-31T07:08:48Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t045",
  "topic": "American 191 (1979): un atajo para desmontar un motor",
  "title": "Takeoff par yeh engine kyun alag ho gaya?",
  "channel": "ur",
- "source_episode": "ep-20261231-0704"
+ "source_episode": "ep-20261231-0704",
+ "build_started": "2026-12-31T07:19:20Z",
+ "format": "caso_real",
+ "flags": [],
+ "seconds": 35.5,
+ "rendered": "2026-12-31T07:23:42Z",
+ "approved_at": "2026-12-31T07:23:47Z",
+ "approved_via": "auto"
 }

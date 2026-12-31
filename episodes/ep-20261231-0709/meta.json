@@ -1,11 +1,18 @@
 {
  "id": "ep-20261231-0709",
- "status": "scripted",
+ "status": "approved",
  "created": "2026-12-31T07:08:54Z",
  "written_by": "claude-scheduled-task",
  "topic_id": "t046",
  "topic": "El sensor de ángulo de ataque",
  "title": "Nose ki yeh chhoti patti kis khatre ki warning deti hai?",
  "channel": "ur",
- "source_episode": "ep-20261231-0705"
+ "source_episode": "ep-20261231-0705",
+ "build_started": "2026-12-31T07:23:48Z",
+ "format": "pieza_pequena",
+ "flags": [],
+ "seconds": 29.0,
+ "rendered": "2026-12-31T07:27:19Z",
+ "approved_at": "2026-12-31T07:27:30Z",
+ "approved_via": "auto"
 }

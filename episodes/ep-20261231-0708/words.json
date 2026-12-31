@@ -1,0 +1,539 @@
+{
+ "duration": 34.653,
+ "words": [
+  {
+   "text": "Takeoff",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "text": "par",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "text": "yeh",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.64
+  },
+  {
+   "text": "engine",
+   "line": 0,
+   "start": 0.64,
+   "end": 1.02
+  },
+  {
+   "text": "kyun",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.38
+  },
+  {
+   "text": "alag",
+   "line": 0,
+   "start": 1.38,
+   "end": 1.68
+  },
+  {
+   "text": "ho",
+   "line": 0,
+   "start": 1.68,
+   "end": 1.816
+  },
+  {
+   "text": "gaya?",
+   "line": 0,
+   "start": 1.816,
+   "end": 2.02
+  },
+  {
+   "text": "Chicago,",
+   "line": 1,
+   "start": 2.34,
+   "end": 3.169
+  },
+  {
+   "text": "1979:",
+   "line": 1,
+   "start": 3.169,
+   "end": 3.643
+  },
+  {
+   "text": "ek",
+   "line": 1,
+   "start": 3.643,
+   "end": 3.879
+  },
+  {
+   "text": "DC-10",
+   "line": 1,
+   "start": 3.879,
+   "end": 4.353
+  },
+  {
+   "text": "runway",
+   "line": 1,
+   "start": 4.353,
+   "end": 5.064
+  },
+  {
+   "text": "par",
+   "line": 1,
+   "start": 5.064,
+   "end": 5.419
+  },
+  {
+   "text": "tez",
+   "line": 1,
+   "start": 5.419,
+   "end": 5.774
+  },
+  {
+   "text": "daudta",
+   "line": 1,
+   "start": 5.774,
+   "end": 6.485
+  },
+  {
+   "text": "hai.",
+   "line": 1,
+   "start": 6.485,
+   "end": 6.84
+  },
+  {
+   "text": "Nose",
+   "line": 2,
+   "start": 6.84,
+   "end": 7.48
+  },
+  {
+   "text": "uthte",
+   "line": 2,
+   "start": 7.48,
+   "end": 7.94
+  },
+  {
+   "text": "hi",
+   "line": 2,
+   "start": 7.94,
+   "end": 8.12
+  },
+  {
+   "text": "left",
+   "line": 2,
+   "start": 8.12,
+   "end": 8.54
+  },
+  {
+   "text": "engine",
+   "line": 2,
+   "start": 8.54,
+   "end": 8.96
+  },
+  {
+   "text": "support",
+   "line": 2,
+   "start": 8.96,
+   "end": 9.74
+  },
+  {
+   "text": "samet",
+   "line": 2,
+   "start": 9.74,
+   "end": 10.08
+  },
+  {
+   "text": "alag",
+   "line": 2,
+   "start": 10.08,
+   "end": 10.54
+  },
+  {
+   "text": "hokar",
+   "line": 2,
+   "start": 10.54,
+   "end": 10.84
+  },
+  {
+   "text": "gir",
+   "line": 2,
+   "start": 10.84,
+   "end": 11.04
+  },
+  {
+   "text": "jaata",
+   "line": 2,
+   "start": 11.04,
+   "end": 11.38
+  },
+  {
+   "text": "hai.",
+   "line": 2,
+   "start": 11.38,
+   "end": 11.48
+  },
+  {
+   "text": "Lekin",
+   "line": 3,
+   "start": 11.48,
+   "end": 12.2
+  },
+  {
+   "text": "kharabi",
+   "line": 3,
+   "start": 12.2,
+   "end": 12.68
+  },
+  {
+   "text": "hafton",
+   "line": 3,
+   "start": 12.68,
+   "end": 13.0
+  },
+  {
+   "text": "pehle",
+   "line": 3,
+   "start": 13.0,
+   "end": 13.4
+  },
+  {
+   "text": "hangar",
+   "line": 3,
+   "start": 13.4,
+   "end": 13.74
+  },
+  {
+   "text": "mein",
+   "line": 3,
+   "start": 13.74,
+   "end": 13.94
+  },
+  {
+   "text": "shuru",
+   "line": 3,
+   "start": 13.94,
+   "end": 14.18
+  },
+  {
+   "text": "ho",
+   "line": 3,
+   "start": 14.18,
+   "end": 14.34
+  },
+  {
+   "text": "chuki",
+   "line": 3,
+   "start": 14.34,
+   "end": 14.58
+  },
+  {
+   "text": "thi.",
+   "line": 3,
+   "start": 14.58,
+   "end": 14.92
+  },
+  {
+   "text": "Manual",
+   "line": 4,
+   "start": 14.92,
+   "end": 15.62
+  },
+  {
+   "text": "kehta",
+   "line": 4,
+   "start": 15.62,
+   "end": 16.0
+  },
+  {
+   "text": "tha:",
+   "line": 4,
+   "start": 16.0,
+   "end": 16.22
+  },
+  {
+   "text": "pehle",
+   "line": 4,
+   "start": 16.58,
+   "end": 16.96
+  },
+  {
+   "text": "engine",
+   "line": 4,
+   "start": 16.96,
+   "end": 17.36
+  },
+  {
+   "text": "utaro,",
+   "line": 4,
+   "start": 17.36,
+   "end": 17.8
+  },
+  {
+   "text": "phir",
+   "line": 4,
+   "start": 18.18,
+   "end": 18.32
+  },
+  {
+   "text": "support.",
+   "line": 4,
+   "start": 18.32,
+   "end": 18.78
+  },
+  {
+   "text": "Kaam",
+   "line": 5,
+   "start": 18.78,
+   "end": 19.5
+  },
+  {
+   "text": "bachane",
+   "line": 5,
+   "start": 19.5,
+   "end": 19.9
+  },
+  {
+   "text": "ke",
+   "line": 5,
+   "start": 19.9,
+   "end": 19.995
+  },
+  {
+   "text": "liye,",
+   "line": 5,
+   "start": 19.995,
+   "end": 20.28
+  },
+  {
+   "text": "dono",
+   "line": 5,
+   "start": 20.6,
+   "end": 21.02
+  },
+  {
+   "text": "ko",
+   "line": 5,
+   "start": 21.02,
+   "end": 21.2
+  },
+  {
+   "text": "ek",
+   "line": 5,
+   "start": 21.2,
+   "end": 21.44
+  },
+  {
+   "text": "saath",
+   "line": 5,
+   "start": 21.44,
+   "end": 21.8
+  },
+  {
+   "text": "forklift",
+   "line": 5,
+   "start": 21.8,
+   "end": 22.56
+  },
+  {
+   "text": "se",
+   "line": 5,
+   "start": 22.56,
+   "end": 22.7
+  },
+  {
+   "text": "utaara.",
+   "line": 5,
+   "start": 22.7,
+   "end": 23.06
+  },
+  {
+   "text": "Support",
+   "line": 6,
+   "start": 23.06,
+   "end": 23.98
+  },
+  {
+   "text": "mein",
+   "line": 6,
+   "start": 23.98,
+   "end": 24.16
+  },
+  {
+   "text": "crack",
+   "line": 6,
+   "start": 24.16,
+   "end": 24.5
+  },
+  {
+   "text": "aaya,",
+   "line": 6,
+   "start": 24.5,
+   "end": 24.88
+  },
+  {
+   "text": "aur",
+   "line": 6,
+   "start": 25.02,
+   "end": 25.32
+  },
+  {
+   "text": "aath",
+   "line": 6,
+   "start": 25.32,
+   "end": 25.58
+  },
+  {
+   "text": "hafte",
+   "line": 6,
+   "start": 25.58,
+   "end": 25.9
+  },
+  {
+   "text": "baad",
+   "line": 6,
+   "start": 25.9,
+   "end": 26.22
+  },
+  {
+   "text": "woh",
+   "line": 6,
+   "start": 26.48,
+   "end": 26.6
+  },
+  {
+   "text": "toot",
+   "line": 6,
+   "start": 26.6,
+   "end": 26.94
+  },
+  {
+   "text": "gaya.",
+   "line": 6,
+   "start": 26.94,
+   "end": 27.28
+  },
+  {
+   "text": "Wing",
+   "line": 7,
+   "start": 27.28,
+   "end": 27.707
+  },
+  {
+   "text": "ko",
+   "line": 7,
+   "start": 27.707,
+   "end": 27.921
+  },
+  {
+   "text": "nuksaan",
+   "line": 7,
+   "start": 27.921,
+   "end": 28.669
+  },
+  {
+   "text": "tha,",
+   "line": 7,
+   "start": 28.669,
+   "end": 28.989
+  },
+  {
+   "text": "jahaz",
+   "line": 7,
+   "start": 28.989,
+   "end": 29.523
+  },
+  {
+   "text": "crash",
+   "line": 7,
+   "start": 29.523,
+   "end": 30.057
+  },
+  {
+   "text": "hua:",
+   "line": 7,
+   "start": 30.057,
+   "end": 30.377
+  },
+  {
+   "text": "273",
+   "line": 7,
+   "start": 30.377,
+   "end": 30.698
+  },
+  {
+   "text": "logon",
+   "line": 7,
+   "start": 30.698,
+   "end": 31.232
+  },
+  {
+   "text": "ki",
+   "line": 7,
+   "start": 31.232,
+   "end": 31.446
+  },
+  {
+   "text": "jaan",
+   "line": 7,
+   "start": 31.446,
+   "end": 31.873
+  },
+  {
+   "text": "gayi.",
+   "line": 7,
+   "start": 31.873,
+   "end": 32.3
+  },
+  {
+   "text": "Kal",
+   "line": 8,
+   "start": 32.3,
+   "end": 32.84
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 32.84,
+   "end": 33.04
+  },
+  {
+   "text": "naye",
+   "line": 8,
+   "start": 33.04,
+   "end": 33.34
+  },
+  {
+   "text": "fact",
+   "line": 8,
+   "start": 33.34,
+   "end": 33.58
+  },
+  {
+   "text": "ke",
+   "line": 8,
+   "start": 33.58,
+   "end": 33.72
+  },
+  {
+   "text": "liye",
+   "line": 8,
+   "start": 33.72,
+   "end": 33.88
+  },
+  {
+   "text": "follow",
+   "line": 8,
+   "start": 33.96,
+   "end": 34.24
+  },
+  {
+   "text": "karein.",
+   "line": 8,
+   "start": 34.24,
+   "end": 34.44
+  }
+ ]
+}
