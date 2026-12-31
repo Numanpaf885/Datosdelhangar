@@ -1,0 +1,113 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "El sensor de ángulo de ataque",
+ "title": "¿De qué avisa esta aletita en el morro del avión?",
+ "lines": [
+  {
+   "text": "¿De qué avisa esta aletita en el morro del avión?"
+  },
+  {
+   "text": "Gira libre, como una veleta, y se alinea con el aire."
+  },
+  {
+   "text": "Así mide con qué ángulo llega el aire: el ángulo de ataque."
+  },
+  {
+   "text": "Al lavar el avión, se tapa: el agua dentro podría congelarse."
+  },
+  {
+   "text": "Pero su gran trabajo llega en vuelo."
+  },
+  {
+   "text": "Si ese ángulo crece demasiado, el ala pierde sustentación: entra en pérdida."
+  },
+  {
+   "text": "Ella avisa antes: activa la alarma de pérdida para los pilotos."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "de qué peligro avisa la aletita del morro del avión",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿De qué avisa esta aletita en el morro del avión? ✈️",
+  "description": "A los lados del morro, cerca de la cabina de los pilotos, muchos aviones llevan una o varias aletas pequeñas: los sensores de ángulo de ataque. La aleta, una veleta, gira libre y se orienta con el aire que llega; así el sensor mide el ángulo entre ese aire y el avión, el ángulo de ataque. Si ese ángulo pasa de un valor crítico, el aire ya no fluye bien sobre el ala, la sustentación cae de golpe y el ala entra en pérdida. Con la medida de estos sensores, los sistemas del avión activan el aviso de pérdida para los pilotos antes de llegar a ella (y en algunos aviones, también protecciones automáticas).\n\nEn tierra se cuidan: en el Airbus A320, por ejemplo, el procedimiento de limpieza del fabricante pide proteger los sensores de ángulo de ataque antes de lavar el avión, porque si les entra agua puede congelarse en vuelo y bloquearlos. Es lo que encontró la investigación francesa (BEA) tras el accidente de un A320 frente a Perpiñán (Francia) en 2008, en un vuelo de comprobación: tres días antes se había aclarado el avión con agua sin proteger los sensores, y dos de ellos se bloquearon por el hielo durante el vuelo.\n\nSimplificado para el video: el número, la forma y la posición de los sensores, cómo se genera el aviso (aviso sonoro, vibración de los mandos…) y cómo se protegen al lavar o pintar dependen de cada avión; manda siempre su manual.\nFuentes: FAA-H-8083-31A, Aviation Maintenance Technician Handbook – Airframe, vol. 2, cap. 10 (Stall Warning and Angle of Attack Indicators) y cap. 15 (deshielo en tierra); BEA, informe final del accidente del Airbus A320 D-AXLA (27 de noviembre de 2008); Airbus, póster de seguridad «Particular care during aircraft cleaning».",
+  "instagram": "¿De qué avisa esta aletita en el morro del avión? ✈️\n\n🌬️ Gira libre, como una veleta\n📐 Mide con qué ángulo llega el aire: el ángulo de ataque\n🧽 Al lavar el avión se tapa: el agua dentro podría congelarse\n\n¿Te habías fijado en ella al subir al avión? 👇\n\nSimplificado para el video: cada avión tiene sus sensores y sus procedimientos; manda su manual.\nFuentes: FAA-H-8083-31A (vol. 2, cap. 10); BEA, informe final del A320 D-AXLA (2008).\n\n#aviones #aviacion #curiosidades #avgeek #pilotos",
+  "tiktok": "¿De qué avisa la aletita que hay junto a la cabina del avión? ✈️ #aviones #aviacion #curiosidades #avgeek",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#curiosidades",
+   "#avgeek",
+   "#pilotos"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El ángulo de ataque es el ángulo entre la cuerda del ala y el viento relativo; a cierto ángulo, el aire sobre el ala no genera sustentación suficiente y se produce la pérdida. Un instrumento que vigila el ángulo de ataque permite al piloto evitarla.",
+   "source": "FAA-H-8083-31A, Airframe vol. 2, cap. 10, p. 10-33 (Stall Warning and Angle of Attack (AOA) Indicators)"
+  },
+  {
+   "claim": "Un tipo común de sensor de ángulo de ataque es una veleta (alpha vane) montada por fuera del fuselaje, normalmente en la parte delantera, que gira libre con el viento; mide la diferencia angular entre el viento relativo y el fuselaje, y puede enviar la información a otros sistemas.",
+   "source": "FAA-H-8083-31A, vol. 2, cap. 10, pp. 10-34 y 10-35; BEA, informe final D-AXLA, p. 40 ('This rotates freely and positions itself in the relative wind')"
+  },
+  {
+   "claim": "En el A320, los computadores de aviso usan los valores de ángulo de ataque de los sensores para generar el aviso de pérdida (y otras funciones de protección).",
+   "source": "BEA, informe final D-AXLA, secciones 1.6.8 a 1.6.10 ('The FWC use the maximum value of the valid angles of attack to generate the stall warning')"
+  },
+  {
+   "claim": "Las normas de certificación exigen un aviso de pérdida claro, con margen suficiente para evitar entrar en pérdida sin querer.",
+   "source": "14 CFR 25.207, citado en NTSB AAR-79-17, sección 1.17 ('Stall warning with sufficient margin to prevent inadvertent stalling…')"
+  },
+  {
+   "claim": "En el A320, antes de lavar el avión hay que proteger los sensores (temperatura total, pitot, ángulo de ataque) y las tomas estáticas; Airbus advirtió que el agua que entra en un sensor de ángulo de ataque puede aumentar el riesgo de congelación en vuelo.",
+   "source": "BEA, informe final D-AXLA, sección 1.17 (procedimiento de limpieza AMM 12-21-11 y SIL 34-074, pp. 55-56)"
+  },
+  {
+   "claim": "En el accidente del A320 D-AXLA (2008), el avión se aclaró con agua tres días antes sin proteger los sensores de ángulo de ataque; el agua entró en los sensores 1 y 2, se congeló durante el ascenso y los bloqueó.",
+   "source": "BEA, informe final D-AXLA, pp. 89, 95 y 98"
+  },
+  {
+   "claim": "Los líquidos de deshielo no deben dirigirse directamente a los sensores de ángulo de ataque.",
+   "source": "FAA-H-8083-31A, vol. 2, cap. 15 (deshielo en tierra, fig. 15-39 y lista de precauciones)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-31A Aviation Maintenance Technician Handbook – Airframe, Volume 2, chapter 10 (Aircraft Instrument Systems: Stall Warning and Angle of Attack Indicators) and chapter 15 (Ice and Rain Protection)",
+  "BEA, Final report on the accident on 27 November 2008 off the coast of Canet-Plage (France) to the Airbus A320-232 D-AXLA operated by XL Airways Germany",
+  "Airbus D10X safety poster: Particular care during aircraft cleaning"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-31A Aviation Maintenance Technician Handbook – Airframe, Volume 2",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-06/amt_airframe_hb_vol_2.pdf"
+   },
+   {
+    "title": "BEA final report, Airbus A320-232 D-AXLA, 27 November 2008 (English)",
+    "url": "https://bea.aero/fileadmin/documents/docspa/2008/d-la081127.en/pdf/d-la081127.en.pdf"
+   },
+   {
+    "title": "SKYbrary: A320, vicinity Perpignan France, 2008",
+    "url": "https://skybrary.aero/accidents-and-incidents/a320-vicinity-perpignan-france-2008"
+   },
+   {
+    "title": "Airbus D10X poster: Particular care during aircraft cleaning",
+    "url": "https://d10x.airbus.com/wp-content/uploads/2025/10/Airbus-D10X-Poster-Particular-care-during-cleaning.pdf"
+   },
+   {
+    "title": "NTSB AAR-79-17 (quotes 14 CFR 25.207 on stall warning margin)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AAR79-17.pdf"
+   }
+  ]
+ },
+ "id": "ep-20261231-0705",
+ "flags": []
+}

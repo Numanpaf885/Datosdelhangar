@@ -1,0 +1,113 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "American 191 (1979): un atajo para desmontar un motor",
+ "title": "¿Por qué se soltó este motor al despegar?",
+ "lines": [
+  {
+   "text": "¿Por qué se soltó este motor al despegar?"
+  },
+  {
+   "text": "Chicago, 1979: un DC-10 acelera por la pista.",
+   "say": "Chicago, mil novecientos setenta y nueve: un de ce diez acelera por la pista."
+  },
+  {
+   "text": "Al elevar el morro, el motor izquierdo se suelta con su soporte y cae."
+  },
+  {
+   "text": "Pero el fallo había empezado semanas antes, en el hangar."
+  },
+  {
+   "text": "El manual pedía desmontar primero el motor y luego el soporte."
+  },
+  {
+   "text": "Para ahorrar trabajo, los bajaron juntos con un montacargas."
+  },
+  {
+   "text": "Eso agrietó el soporte, y ocho semanas después se partió."
+  },
+  {
+   "text": "Con el ala dañada, el avión se estrelló: murieron 273 personas.",
+   "say": "Con el ala dañada, el avión se estrelló: murieron doscientas setenta y tres personas."
+  },
+  {
+   "text": "Sigue para el dato de mañana."
+  }
+ ],
+ "loop": {
+  "open": "por qué se soltó en pleno despegue el motor de un DC-10",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "¿Por qué se soltó este motor al despegar? American 191 (1979)",
+  "description": "El 25 de mayo de 1979, el vuelo 191 de American Airlines, un McDonnell Douglas DC-10-10 con 271 personas a bordo, despegaba de Chicago-O'Hare hacia Los Ángeles. Durante la rotación, el motor izquierdo (n.º 1) y su pilón, el soporte que lo une al ala, se separaron del avión, pasaron por encima del ala y cayeron a la pista. Al soltarse cortaron tuberías hidráulicas y dejaron sin corriente el aviso de pérdida: los slats (las aletas del borde de ataque) exteriores del ala izquierda se retrajeron, esa ala entró en pérdida y el avión, tras subir unos 325 pies (unos 100 m), se inclinó a la izquierda y se estrelló a unos 1.400 m del final de la pista. Murieron las 271 personas a bordo y 2 personas en tierra.\n\nSegún el informe final de la NTSB, el pilón falló por daños causados durante el mantenimiento. Para cambiar unos cojinetes esféricos de los anclajes del pilón (boletines de servicio 54-48 y 54-59), el manual de mantenimiento del DC-10 indicaba quitar primero el motor y luego el pilón. American Airlines decidió bajar el motor y el pilón juntos, como una sola pieza, sostenidos por un montacargas: así se ahorraban unas 200 horas de trabajo por avión y se pasaba de 79 a 27 desconexiones (tuberías, cables). En este avión se hizo el 29 y 30 de marzo de 1979 en Tulsa: al mover el conjunto, la pestaña superior del mamparo trasero del pilón chocó con su anclaje en el ala y se fracturó. Con esa fractura y el uso posterior, unas ocho semanas después la pieza falló por completo en el despegue. Tras el accidente se encontraron daños parecidos en otros DC-10 en los que se había usado un montacargas, y la FAA suspendió el certificado de tipo del DC-10 durante 37 días.\n\nSimplificado para el video: perder un motor en el despegue es una emergencia para la que el avión está preparado; lo que hizo caer al avión fue la retracción de los slats del ala izquierda y la pérdida de los avisos. El informe también señala como factores contribuyentes el diseño de los anclajes del pilón y de los slats, fallos en la supervisión de la FAA y en la comunicación entre aerolíneas, fabricante y FAA sobre daños anteriores. Todo trabajo de mantenimiento se hace como indica el manual aprobado.\nFuentes: NTSB, informe AAR-79-17 (American Airlines 191, McDonnell Douglas DC-10-10 N110AA, Chicago, 25 de mayo de 1979); FAA, Lessons Learned: McDonnell Douglas DC-10-10 N110AA.",
+  "instagram": "¿Por qué se soltó este motor al despegar?\n\n📅 Chicago, 1979: un DC-10 acelera por la pista\n💥 Al elevar el morro, el motor izquierdo se suelta con su soporte\n🔧 Pero el fallo había empezado semanas antes, en el hangar\n📘 El manual decía: primero el motor, luego el soporte\n\n¿Conocías este caso? 👇\n\nSimplificado para el video: el informe final de la NTSB describe más factores; aquí va el hilo principal.\nFuentes: NTSB, informe AAR-79-17; FAA, Lessons Learned (DC-10 N110AA).\n\n#aviones #aviacion #avgeek #seguridadaerea #mantenimiento",
+  "tiktok": "¿Por qué se soltó el motor de este DC-10 al despegar? Chicago, 1979 #aviones #aviacion #avgeek #seguridadaerea",
+  "hashtags": [
+   "#aviones",
+   "#aviacion",
+   "#avgeek",
+   "#seguridadaerea",
+   "#mantenimiento"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 25 de mayo de 1979, el vuelo 191 de American Airlines, un McDonnell Douglas DC-10-10 (N110AA), despegaba de la pista 32R de Chicago-O'Hare hacia Los Ángeles con 258 pasajeros y 13 tripulantes.",
+   "source": "NTSB AAR-79-17, resumen y sección 1.1"
+  },
+  {
+   "claim": "Durante la rotación del despegue, el conjunto del motor izquierdo (n.º 1) y su pilón, con unos 3 pies del borde de ataque del ala, se separó, pasó por encima del ala y cayó a la pista.",
+   "source": "NTSB AAR-79-17, resumen; FAA Lessons Learned N110AA ('went over the top of the wing, and fell to the runway')"
+  },
+  {
+   "claim": "Al separarse se cortaron tuberías hidráulicas cerca del pilón, se retrajeron los slats exteriores del ala izquierda y se perdió la corriente del aviso de pérdida y del aviso de desacuerdo de slats; la retracción de los slats causó una pérdida asimétrica. El avión subió unos 325 pies, rodó a la izquierda y se estrelló unos 4.600 pies al noroeste del final de la pista.",
+   "source": "NTSB AAR-79-17, resumen y hallazgos 6, 8 y 22; FAA Lessons Learned N110AA ('four hydraulic lines in the vicinity of the engine pylon were severed')"
+  },
+  {
+   "claim": "Murieron las 271 personas a bordo y 2 personas en tierra (273 en total); otras 2 personas en tierra resultaron heridas.",
+   "source": "NTSB AAR-79-17, resumen"
+  },
+  {
+   "claim": "Los boletines de servicio 54-48 y 54-59 pedían cambiar cojinetes esféricos de los anclajes del pilón; el boletín remitía al capítulo 54-00-00 del manual de mantenimiento del DC-10, que indicaba quitar primero el motor y luego el pilón.",
+   "source": "NTSB AAR-79-17, sección 1.17 (Air Carrier Maintenance Procedures, p. 26: 'Chapter 54-00-00 called for, first, removal of the engine and then removal of the pylon'); FAA Lessons Learned N110AA"
+  },
+  {
+   "claim": "American Airlines desarrolló un procedimiento para quitar el motor y el pilón como una sola unidad, sostenida, bajada y subida con un montacargas; ahorraba unas 200 horas-hombre por avión y reducía las desconexiones de 79 a 27. No era un procedimiento aprobado del manual de mantenimiento y se hizo sin el visto bueno de McDonnell Douglas.",
+   "source": "NTSB AAR-79-17, sección 1.17 y hallazgo 13; FAA Lessons Learned N110AA ('removal of the engines and pylons as a unit was not an approved Maintenance Manual procedure'; 'without concurrence from McDonnell Douglas')"
+  },
+  {
+   "claim": "La pestaña superior del mamparo trasero del pilón del avión accidentado se dañó durante el mantenimiento hecho en Tulsa el 29 y 30 de marzo de 1979 (unas ocho semanas antes del accidente); el pilón se separó por el fallo completo de esa pestaña después de que la fractura y el servicio posterior redujeran críticamente su resistencia.",
+   "source": "NTSB AAR-79-17, hallazgos 3, 4 y 11"
+  },
+  {
+   "claim": "La causa probable según la NTSB incluye daños por procedimientos de mantenimiento inadecuados que llevaron al fallo de la estructura del pilón; como factores contribuyentes, el diseño de los anclajes del pilón y de los slats, deficiencias de supervisión de la FAA y de comunicación entre operadores, fabricante y FAA.",
+   "source": "NTSB AAR-79-17, sección 3.2 (Probable Cause)"
+  },
+  {
+   "claim": "Se encontraron grietas en los anclajes de otros DC-10 en los que el conjunto se había apoyado en un montacargas, y la FAA suspendió el certificado de tipo del DC-10 durante 37 días.",
+   "source": "NTSB AAR-79-17, hallazgo 18 y sección 1.17.10; FAA Lessons Learned N110AA"
+  }
+ ],
+ "sources": [
+  "NTSB Aircraft Accident Report AAR-79-17: American Airlines, Inc., DC-10-10, N110AA, Chicago-O'Hare International Airport, Chicago, Illinois, May 25, 1979",
+  "FAA Lessons Learned: McDonnell Douglas DC-10-10, N110AA (American Airlines Flight 191)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB AAR-79-17, American Airlines DC-10-10 N110AA, Chicago-O'Hare, 25 May 1979 (copy hosted by the FAA)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AAR79-17.pdf"
+   },
+   {
+    "title": "FAA Lessons Learned: McDonnell Douglas DC-10-10, N110AA",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N110AA"
+   }
+  ]
+ },
+ "id": "ep-20261231-0704",
+ "flags": []
+}
