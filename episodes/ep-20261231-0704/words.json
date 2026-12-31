@@ -1,0 +1,527 @@
+{
+ "duration": 29.56,
+ "words": [
+  {
+   "text": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.28
+  },
+  {
+   "text": "se",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "text": "soltó",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.72
+  },
+  {
+   "text": "este",
+   "line": 0,
+   "start": 0.72,
+   "end": 0.94
+  },
+  {
+   "text": "motor",
+   "line": 0,
+   "start": 0.94,
+   "end": 1.2
+  },
+  {
+   "text": "al",
+   "line": 0,
+   "start": 1.2,
+   "end": 1.36
+  },
+  {
+   "text": "despegar?",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.82
+  },
+  {
+   "text": "Chicago,",
+   "line": 1,
+   "start": 2.02,
+   "end": 2.471
+  },
+  {
+   "text": "1979:",
+   "line": 1,
+   "start": 2.471,
+   "end": 3.597
+  },
+  {
+   "text": "un",
+   "line": 1,
+   "start": 3.597,
+   "end": 4.047
+  },
+  {
+   "text": "DC-10",
+   "line": 1,
+   "start": 4.047,
+   "end": 4.498
+  },
+  {
+   "text": "acelera",
+   "line": 1,
+   "start": 4.498,
+   "end": 4.948
+  },
+  {
+   "text": "por",
+   "line": 1,
+   "start": 4.948,
+   "end": 5.399
+  },
+  {
+   "text": "la",
+   "line": 1,
+   "start": 5.399,
+   "end": 5.849
+  },
+  {
+   "text": "pista.",
+   "line": 1,
+   "start": 5.849,
+   "end": 6.3
+  },
+  {
+   "text": "Al",
+   "line": 2,
+   "start": 6.62,
+   "end": 6.76
+  },
+  {
+   "text": "elevar",
+   "line": 2,
+   "start": 6.76,
+   "end": 7.04
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 7.04,
+   "end": 7.14
+  },
+  {
+   "text": "morro,",
+   "line": 2,
+   "start": 7.14,
+   "end": 7.44
+  },
+  {
+   "text": "el",
+   "line": 2,
+   "start": 7.74,
+   "end": 7.84
+  },
+  {
+   "text": "motor",
+   "line": 2,
+   "start": 7.84,
+   "end": 8.08
+  },
+  {
+   "text": "izquierdo",
+   "line": 2,
+   "start": 8.08,
+   "end": 8.52
+  },
+  {
+   "text": "se",
+   "line": 2,
+   "start": 8.52,
+   "end": 8.68
+  },
+  {
+   "text": "suelta",
+   "line": 2,
+   "start": 8.68,
+   "end": 9.02
+  },
+  {
+   "text": "con",
+   "line": 2,
+   "start": 9.02,
+   "end": 9.2
+  },
+  {
+   "text": "su",
+   "line": 2,
+   "start": 9.2,
+   "end": 9.38
+  },
+  {
+   "text": "soporte",
+   "line": 2,
+   "start": 9.38,
+   "end": 9.76
+  },
+  {
+   "text": "y",
+   "line": 2,
+   "start": 9.76,
+   "end": 9.92
+  },
+  {
+   "text": "cae.",
+   "line": 2,
+   "start": 9.92,
+   "end": 10.22
+  },
+  {
+   "text": "Pero",
+   "line": 3,
+   "start": 10.38,
+   "end": 10.52
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 10.52,
+   "end": 10.66
+  },
+  {
+   "text": "fallo",
+   "line": 3,
+   "start": 10.66,
+   "end": 10.94
+  },
+  {
+   "text": "había",
+   "line": 3,
+   "start": 10.94,
+   "end": 11.1
+  },
+  {
+   "text": "empezado",
+   "line": 3,
+   "start": 11.1,
+   "end": 11.58
+  },
+  {
+   "text": "semanas",
+   "line": 3,
+   "start": 11.58,
+   "end": 11.86
+  },
+  {
+   "text": "antes,",
+   "line": 3,
+   "start": 11.86,
+   "end": 12.32
+  },
+  {
+   "text": "en",
+   "line": 3,
+   "start": 12.7,
+   "end": 12.82
+  },
+  {
+   "text": "el",
+   "line": 3,
+   "start": 12.82,
+   "end": 12.94
+  },
+  {
+   "text": "hangar.",
+   "line": 3,
+   "start": 12.94,
+   "end": 13.22
+  },
+  {
+   "text": "El",
+   "line": 4,
+   "start": 13.46,
+   "end": 13.58
+  },
+  {
+   "text": "manual",
+   "line": 4,
+   "start": 13.58,
+   "end": 13.82
+  },
+  {
+   "text": "pedía",
+   "line": 4,
+   "start": 13.82,
+   "end": 14.22
+  },
+  {
+   "text": "desmontar",
+   "line": 4,
+   "start": 14.22,
+   "end": 14.72
+  },
+  {
+   "text": "primero",
+   "line": 4,
+   "start": 14.72,
+   "end": 15.0
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 15.0,
+   "end": 15.22
+  },
+  {
+   "text": "motor",
+   "line": 4,
+   "start": 15.22,
+   "end": 15.48
+  },
+  {
+   "text": "y",
+   "line": 4,
+   "start": 15.48,
+   "end": 15.64
+  },
+  {
+   "text": "luego",
+   "line": 4,
+   "start": 15.64,
+   "end": 15.8
+  },
+  {
+   "text": "el",
+   "line": 4,
+   "start": 15.8,
+   "end": 15.98
+  },
+  {
+   "text": "soporte.",
+   "line": 4,
+   "start": 15.98,
+   "end": 16.36
+  },
+  {
+   "text": "Para",
+   "line": 5,
+   "start": 16.66,
+   "end": 16.78
+  },
+  {
+   "text": "ahorrar",
+   "line": 5,
+   "start": 16.78,
+   "end": 17.1
+  },
+  {
+   "text": "trabajo,",
+   "line": 5,
+   "start": 17.1,
+   "end": 17.52
+  },
+  {
+   "text": "los",
+   "line": 5,
+   "start": 17.9,
+   "end": 17.98
+  },
+  {
+   "text": "bajaron",
+   "line": 5,
+   "start": 17.98,
+   "end": 18.36
+  },
+  {
+   "text": "juntos",
+   "line": 5,
+   "start": 18.36,
+   "end": 18.7
+  },
+  {
+   "text": "con",
+   "line": 5,
+   "start": 18.7,
+   "end": 18.98
+  },
+  {
+   "text": "un",
+   "line": 5,
+   "start": 18.98,
+   "end": 19.08
+  },
+  {
+   "text": "montacargas.",
+   "line": 5,
+   "start": 19.08,
+   "end": 19.68
+  },
+  {
+   "text": "Eso",
+   "line": 6,
+   "start": 20.02,
+   "end": 20.22
+  },
+  {
+   "text": "agrietó",
+   "line": 6,
+   "start": 20.22,
+   "end": 20.64
+  },
+  {
+   "text": "el",
+   "line": 6,
+   "start": 20.64,
+   "end": 20.74
+  },
+  {
+   "text": "soporte,",
+   "line": 6,
+   "start": 20.74,
+   "end": 21.14
+  },
+  {
+   "text": "y",
+   "line": 6,
+   "start": 21.48,
+   "end": 21.6
+  },
+  {
+   "text": "ocho",
+   "line": 6,
+   "start": 21.6,
+   "end": 21.82
+  },
+  {
+   "text": "semanas",
+   "line": 6,
+   "start": 21.82,
+   "end": 22.08
+  },
+  {
+   "text": "después",
+   "line": 6,
+   "start": 22.08,
+   "end": 22.46
+  },
+  {
+   "text": "se",
+   "line": 6,
+   "start": 22.46,
+   "end": 22.72
+  },
+  {
+   "text": "partió.",
+   "line": 6,
+   "start": 22.72,
+   "end": 23.04
+  },
+  {
+   "text": "Con",
+   "line": 7,
+   "start": 23.28,
+   "end": 23.638
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 23.638,
+   "end": 23.997
+  },
+  {
+   "text": "ala",
+   "line": 7,
+   "start": 23.997,
+   "end": 24.355
+  },
+  {
+   "text": "dañada,",
+   "line": 7,
+   "start": 24.355,
+   "end": 24.713
+  },
+  {
+   "text": "el",
+   "line": 7,
+   "start": 24.713,
+   "end": 25.072
+  },
+  {
+   "text": "avión",
+   "line": 7,
+   "start": 25.072,
+   "end": 25.43
+  },
+  {
+   "text": "se",
+   "line": 7,
+   "start": 25.43,
+   "end": 25.788
+  },
+  {
+   "text": "estrelló:",
+   "line": 7,
+   "start": 25.788,
+   "end": 26.147
+  },
+  {
+   "text": "murieron",
+   "line": 7,
+   "start": 26.147,
+   "end": 26.505
+  },
+  {
+   "text": "273",
+   "line": 7,
+   "start": 26.505,
+   "end": 27.222
+  },
+  {
+   "text": "personas.",
+   "line": 7,
+   "start": 27.222,
+   "end": 27.58
+  },
+  {
+   "text": "Sigue",
+   "line": 8,
+   "start": 27.96,
+   "end": 28.26
+  },
+  {
+   "text": "para",
+   "line": 8,
+   "start": 28.26,
+   "end": 28.5
+  },
+  {
+   "text": "el",
+   "line": 8,
+   "start": 28.5,
+   "end": 28.64
+  },
+  {
+   "text": "dato",
+   "line": 8,
+   "start": 28.64,
+   "end": 28.82
+  },
+  {
+   "text": "de",
+   "line": 8,
+   "start": 28.82,
+   "end": 28.96
+  },
+  {
+   "text": "mañana.",
+   "line": 8,
+   "start": 28.96,
+   "end": 29.14
+  }
+ ]
+}
