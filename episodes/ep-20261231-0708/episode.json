@@ -1,0 +1,264 @@
+{
+ "style": "b5",
+ "format": "caso_real",
+ "topic": "American 191 (1979): engine utaarne ka ek short cut",
+ "title": "Takeoff par yeh engine kyun alag ho gaya?",
+ "lines": [
+  {
+   "src": "¿Por qué se soltó este motor al despegar?",
+   "text": "Takeoff par yeh engine kyun alag ho gaya?",
+   "say": "टेकऑफ़ पर यह इंजन क्यों अलग हो गया?",
+   "map": [
+    4,
+    4,
+    5,
+    5,
+    2,
+    3,
+    1,
+    7
+   ]
+  },
+  {
+   "src": "Chicago, 1979: un DC-10 acelera por la pista.",
+   "text": "Chicago, 1979: ek DC-10 runway par tez daudta hai.",
+   "say": "शिकागो, उन्नीस सौ उन्यासी: एक डी सी टेन रनवे पर तेज़ दौड़ता है।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "Al elevar el morro, el motor izquierdo se suelta con su soporte y cae.",
+   "text": "Nose uthte hi left engine support samet alag hokar gir jaata hai.",
+   "say": "नोज़ उठते ही लेफ़्ट इंजन सपोर्ट समेत अलग होकर गिर जाता है।",
+   "map": [
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    3,
+    7,
+    7,
+    6,
+    5,
+    5,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Pero el fallo había empezado semanas antes, en el hangar.",
+   "text": "Lekin kharabi hafton pehle hangar mein shuru ho chuki thi.",
+   "say": "लेकिन ख़राबी हफ़्तों पहले हैंगर में शुरू हो चुकी थी।",
+   "map": [
+    0,
+    1,
+    1,
+    8,
+    6,
+    2,
+    3,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "src": "El manual pedía desmontar primero el motor y luego el soporte.",
+   "text": "Manual kehta tha: pehle engine utaro, phir support.",
+   "say": "मैनुअल कहता था: पहले इंजन उतारो, फिर सपोर्ट।",
+   "map": [
+    0,
+    0,
+    1,
+    5,
+    3,
+    4,
+    4,
+    6,
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "src": "Para ahorrar trabajo, los bajaron juntos con un montacargas.",
+   "text": "Kaam bachane ke liye, dono ko ek saath forklift se utaara.",
+   "say": "काम बचाने के लिए, दोनों को एक साथ फ़ोर्कलिफ़्ट से उतारा।",
+   "map": [
+    0,
+    1,
+    0,
+    4,
+    4,
+    7,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "src": "Eso agrietó el soporte, y ocho semanas después se partió.",
+   "text": "Support mein crack aaya, aur aath hafte baad woh toot gaya.",
+   "say": "सपोर्ट में क्रैक आया, और आठ हफ़्ते बाद वह टूट गया।",
+   "map": [
+    0,
+    2,
+    0,
+    0,
+    4,
+    5,
+    6,
+    7,
+    9,
+    9
+   ]
+  },
+  {
+   "src": "Con el ala dañada, el avión se estrelló: murieron 273 personas.",
+   "text": "Wing ko nuksaan tha, jahaz crash hua: 273 logon ki jaan gayi.",
+   "say": "विंग को नुक़सान था, जहाज़ क्रैश हुआ: दो सौ तिहत्तर लोगों की जान गई।",
+   "map": [
+    0,
+    0,
+    0,
+    2,
+    4,
+    4,
+    5,
+    5,
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "takeoff par DC-10 ka engine kyun alag ho gaya",
+  "rehook": 4,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Takeoff par yeh engine kyun alag ho gaya? American 191 (1979)",
+  "description": "25 May 1979 ko American Airlines ki flight 191, ek McDonnell Douglas DC-10-10, 271 logon ke saath Chicago O'Hare se Los Angeles ke liye takeoff kar rahi thi. Rotation ke waqt left engine (number 1) apne pylon, yaani wing se jodne wale support, ke saath alag ho gaya, wing ke upar se guzra aur runway par gir gaya. Alag hote waqt hydraulic lines kat gayin aur stall warning ki bijli chali gayi: left wing ke bahar wale slats (leading edge ke flaps) andar chale gaye, woh wing stall ho gayi, aur jahaz lagbhag 325 feet (lagbhag 100 m) upar ja kar left jhuka aur runway ke end se lagbhag 1,400 m door crash ho gaya. Jahaz mein sawar sabhi 271 log aur zameen par 2 log maare gaye.\n\nNTSB ki final report ke mutabik pylon maintenance mein hue nuksaan ki wajah se fail hua. Pylon ke attachments ke spherical bearings badalne ke liye (service bulletins 54-48 aur 54-59) DC-10 ka maintenance manual kehta tha: pehle engine utaro, phir pylon. American Airlines ne engine aur pylon ko ek hi unit ki tarah, forklift par rakh kar, ek saath utaarne ka tareeka banaya: is se har jahaz par lagbhag 200 ghante ka kaam bachta tha aur disconnections 79 se 27 ho jaate the. Is jahaz par yeh kaam 29 aur 30 March 1979 ko Tulsa mein hua: unit hilate waqt pylon ke peeche wale bulkhead ki upar wali flange wing ke fitting se takrayi aur us mein crack aa gaya. Is crack aur baad ki flights ke saath, lagbhag aath hafte baad takeoff mein woh poori tarah fail ho gayi. Accident ke baad doosre DC-10 jahazon mein bhi aisa nuksaan mila jahan forklift use hua tha, aur FAA ne DC-10 ka type certificate 37 din ke liye suspend kar diya.\n\nVideo ke liye simple kiya gaya: takeoff par ek engine kho dena aisi emergency hai jiske liye jahaz tayyar hota hai; jahaz ko giraane wali cheez left wing ke slats ka andar jaana aur warnings ka band hona thi. Report design (pylon attachments aur slats), FAA ki nigrani mein kami, aur airlines, manufacturer aur FAA ke beech pehle ke nuksaan ki jaankari na pahunchne ko bhi contributing factors maanti hai. Har maintenance ka kaam approved manual ke mutabik hi hota hai.\nSources: NTSB, report AAR-79-17 (American Airlines 191, McDonnell Douglas DC-10-10 N110AA, Chicago, 25 May 1979); FAA, Lessons Learned: McDonnell Douglas DC-10-10 N110AA.",
+  "instagram": "Takeoff par yeh engine kyun alag ho gaya?\n\n📅 Chicago, 1979: ek DC-10 runway par tez daudta hai\n💥 Nose uthte hi left engine support samet alag ho jaata hai\n🔧 Lekin kharabi hafton pehle hangar mein shuru ho chuki thi\n📘 Manual kehta tha: pehle engine, phir support\n\nKya aap is kisse ke baare mein jaante the? 👇\n\nVideo ke liye simple kiya gaya: NTSB ki final report mein aur factors bhi hain; yahan main kahani hai.\nSources: NTSB report AAR-79-17; FAA Lessons Learned (DC-10 N110AA).\n\n#aviation #airplane #facts #engine #hindi",
+  "tiktok": "Takeoff par is DC-10 ka engine kyun alag ho gaya? Chicago, 1979 #aviation #airplane #engine #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#engine",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El 25 de mayo de 1979, el vuelo 191 de American Airlines, un McDonnell Douglas DC-10-10 (N110AA), despegaba de la pista 32R de Chicago-O'Hare hacia Los Ángeles con 258 pasajeros y 13 tripulantes.",
+   "source": "NTSB AAR-79-17, resumen y sección 1.1"
+  },
+  {
+   "claim": "Durante la rotación del despegue, el conjunto del motor izquierdo (n.º 1) y su pilón, con unos 3 pies del borde de ataque del ala, se separó, pasó por encima del ala y cayó a la pista.",
+   "source": "NTSB AAR-79-17, resumen; FAA Lessons Learned N110AA ('went over the top of the wing, and fell to the runway')"
+  },
+  {
+   "claim": "Al separarse se cortaron tuberías hidráulicas cerca del pilón, se retrajeron los slats exteriores del ala izquierda y se perdió la corriente del aviso de pérdida y del aviso de desacuerdo de slats; la retracción de los slats causó una pérdida asimétrica. El avión subió unos 325 pies, rodó a la izquierda y se estrelló unos 4.600 pies al noroeste del final de la pista.",
+   "source": "NTSB AAR-79-17, resumen y hallazgos 6, 8 y 22; FAA Lessons Learned N110AA ('four hydraulic lines in the vicinity of the engine pylon were severed')"
+  },
+  {
+   "claim": "Murieron las 271 personas a bordo y 2 personas en tierra (273 en total); otras 2 personas en tierra resultaron heridas.",
+   "source": "NTSB AAR-79-17, resumen"
+  },
+  {
+   "claim": "Los boletines de servicio 54-48 y 54-59 pedían cambiar cojinetes esféricos de los anclajes del pilón; el boletín remitía al capítulo 54-00-00 del manual de mantenimiento del DC-10, que indicaba quitar primero el motor y luego el pilón.",
+   "source": "NTSB AAR-79-17, sección 1.17 (Air Carrier Maintenance Procedures, p. 26: 'Chapter 54-00-00 called for, first, removal of the engine and then removal of the pylon'); FAA Lessons Learned N110AA"
+  },
+  {
+   "claim": "American Airlines desarrolló un procedimiento para quitar el motor y el pilón como una sola unidad, sostenida, bajada y subida con un montacargas; ahorraba unas 200 horas-hombre por avión y reducía las desconexiones de 79 a 27. No era un procedimiento aprobado del manual de mantenimiento y se hizo sin el visto bueno de McDonnell Douglas.",
+   "source": "NTSB AAR-79-17, sección 1.17 y hallazgo 13; FAA Lessons Learned N110AA ('removal of the engines and pylons as a unit was not an approved Maintenance Manual procedure'; 'without concurrence from McDonnell Douglas')"
+  },
+  {
+   "claim": "La pestaña superior del mamparo trasero del pilón del avión accidentado se dañó durante el mantenimiento hecho en Tulsa el 29 y 30 de marzo de 1979 (unas ocho semanas antes del accidente); el pilón se separó por el fallo completo de esa pestaña después de que la fractura y el servicio posterior redujeran críticamente su resistencia.",
+   "source": "NTSB AAR-79-17, hallazgos 3, 4 y 11"
+  },
+  {
+   "claim": "La causa probable según la NTSB incluye daños por procedimientos de mantenimiento inadecuados que llevaron al fallo de la estructura del pilón; como factores contribuyentes, el diseño de los anclajes del pilón y de los slats, deficiencias de supervisión de la FAA y de comunicación entre operadores, fabricante y FAA.",
+   "source": "NTSB AAR-79-17, sección 3.2 (Probable Cause)"
+  },
+  {
+   "claim": "Se encontraron grietas en los anclajes de otros DC-10 en los que el conjunto se había apoyado en un montacargas, y la FAA suspendió el certificado de tipo del DC-10 durante 37 días.",
+   "source": "NTSB AAR-79-17, hallazgo 18 y sección 1.17.10; FAA Lessons Learned N110AA"
+  }
+ ],
+ "sources": [
+  "NTSB Aircraft Accident Report AAR-79-17: American Airlines, Inc., DC-10-10, N110AA, Chicago-O'Hare International Airport, Chicago, Illinois, May 25, 1979",
+  "FAA Lessons Learned: McDonnell Douglas DC-10-10, N110AA (American Airlines Flight 191)"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "NTSB AAR-79-17, American Airlines DC-10-10 N110AA, Chicago-O'Hare, 25 May 1979 (copy hosted by the FAA)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AAR79-17.pdf"
+   },
+   {
+    "title": "FAA Lessons Learned: McDonnell Douglas DC-10-10, N110AA",
+    "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N110AA"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261231-0704",
+ "labels": {
+  "¿POR QUÉ": "KYUN",
+  "SE SOLTÓ?": "ALAG HUA?",
+  "CHICAGO,": "CHICAGO,",
+  "1979": "1979",
+  "EN PLENO": "TAKEOFF",
+  "DESPEGUE": "KE WAQT",
+  "ESPERA…": "RUKIYE…",
+  "EL MANUAL:": "MANUAL:",
+  "UNO A UNO": "EK EK KARKE",
+  "EL": "SHORT",
+  "ATAJO": "CUT",
+  "UNA": "EK",
+  "GRIETA": "CRACK",
+  "EL ALA,": "WING,",
+  "DAÑADA": "NUKSAAN",
+  "273": "273",
+  "PERSONAS": "LOG",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "?": "?",
+  "CHICAGO": "CHICAGO",
+  "MANUAL": "MANUAL",
+  "DC-10": "DC-10",
+  "JUNTOS": "EK SAATH",
+  "1": "1",
+  "2": "2"
+ },
+ "id": "ep-20261231-0708",
+ "flags": []
+}

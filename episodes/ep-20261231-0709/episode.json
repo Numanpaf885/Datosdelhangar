@@ -1,0 +1,247 @@
+{
+ "style": "b5",
+ "format": "pieza_pequena",
+ "topic": "Angle of attack sensor: nose par lagi chhoti patti",
+ "title": "Nose ki yeh chhoti patti kis khatre ki warning deti hai?",
+ "lines": [
+  {
+   "src": "¿De qué avisa esta aletita en el morro del avión?",
+   "text": "Nose ki yeh chhoti patti kis khatre ki warning deti hai?",
+   "say": "नोज़ की यह छोटी पट्टी किस ख़तरे की वॉर्निंग देती है?",
+   "map": [
+    5,
+    5,
+    8,
+    2,
+    4,
+    1,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "src": "Gira libre, como una veleta, y se alinea con el aire.",
+   "text": "Yeh azaad ghoomti hai, aur hawa ki seedh mein aa jaati hai.",
+   "say": "यह आज़ाद घूमती है, और हवा की सीध में आ जाती है।",
+   "map": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    7,
+    7,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "src": "Así mide con qué ángulo llega el aire: el ángulo de ataque.",
+   "text": "Yeh naapti hai hawa kis angle se aati hai: angle of attack.",
+   "say": "यह नापती है हवा किस एंगल से आती है: एंगल ऑफ़ अटैक।",
+   "map": [
+    0,
+    1,
+    4,
+    4,
+    5,
+    7,
+    3,
+    3,
+    9,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "src": "Al lavar el avión, se tapa: el agua dentro podría congelarse.",
+   "text": "Jahaz dhote waqt ise dhak dete hain: andar paani jam sakta hai.",
+   "say": "जहाज़ धोते वक़्त इसे ढक देते हैं: अंदर पानी जम सकता है।",
+   "map": [
+    1,
+    1,
+    0,
+    0,
+    4,
+    4,
+    8,
+    7,
+    8,
+    10,
+    9
+   ]
+  },
+  {
+   "src": "Pero su gran trabajo llega en vuelo.",
+   "text": "Lekin iska asli kaam flight mein hota hai.",
+   "say": "लेकिन इसका असली काम फ़्लाइट में होता है।",
+   "map": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "src": "Si ese ángulo crece demasiado, el ala pierde sustentación: entra en pérdida.",
+   "text": "Agar angle hadd se zyada badhe, wing lift kho deti hai: stall.",
+   "say": "अगर एंगल हद से ज़्यादा बढ़े, विंग लिफ़्ट खो देती है: स्टॉल।",
+   "map": [
+    0,
+    1,
+    1,
+    1,
+    4,
+    6,
+    6,
+    7,
+    8,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "src": "Ella avisa antes: activa la alarma de pérdida para los pilotos.",
+   "text": "Yeh pehle hi khabar deti hai: cockpit mein stall alarm bajta hai.",
+   "say": "यह पहले ही ख़बर देती है: कॉकपिट में स्टॉल अलार्म बजता है।",
+   "map": [
+    0,
+    1,
+    3,
+    10,
+    9,
+    9,
+    8,
+    8,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "src": "Sigue para el dato de mañana.",
+   "text": "Kal ke naye fact ke liye follow karein.",
+   "say": "कल के नए फ़ैक्ट के लिए फ़ॉलो करें।",
+   "map": [
+    6,
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": {
+  "open": "nose ki chhoti patti kis khatre ki warning deti hai",
+  "rehook": 5,
+  "payoff": 6
+ },
+ "captions": {
+  "youtube_title": "Jahaz ki nose par yeh chhoti patti kis khatre ki warning deti hai? ✈️",
+  "description": "Bahut se jahazon mein nose ke dono taraf, pilots ke cockpit ke paas, ek ya zyada chhoti pattiyan hoti hain: angle of attack sensors. Yeh patti (vane) azaad ghoomti hai aur saamne se aati hawa ki seedh mein aa jaati hai; is tarah sensor hawa aur jahaz ke beech ka angle naapta hai, yaani angle of attack. Agar yeh angle ek critical hadd se zyada ho jaye, to wing ke upar hawa theek se nahi behti, lift achanak gir jaati hai aur wing stall ho jaati hai. In sensors ke naap se jahaz ke systems stall tak pahunchne se pehle hi pilots ke liye stall warning chala dete hain (aur kuch jahazon mein automatic protections bhi).\n\nZameen par inka khayal rakha jaata hai: misaal ke taur par Airbus A320 mein, manufacturer ki cleaning procedure kehti hai ki jahaz dhone se pehle angle of attack sensors ko cover kiya jaye, kyunki agar un mein paani chala jaye to flight mein jam kar unhe block kar sakta hai. French investigation agency (BEA) ne 2008 mein Perpignan (France) ke paas ek A320 ke accident ke baad yahi paaya, ek check flight mein: teen din pehle jahaz ko sensors cover kiye bina paani se dhoya gaya tha, aur un mein se do sensors flight ke dauran barf se block ho gaye.\n\nVideo ke liye simple kiya gaya: sensors ki ginti, shakal aur jagah, warning kaise banti hai (awaaz, controls ka hilna…) aur dhote ya paint karte waqt unhe kaise bachaya jaata hai, yeh har jahaz mein alag hai; hamesha us jahaz ka manual hi maana jaata hai.\nSources: FAA-H-8083-31A, Aviation Maintenance Technician Handbook – Airframe, vol. 2, ch. 10 (Stall Warning and Angle of Attack Indicators) aur ch. 15 (ground de-icing); BEA, Airbus A320 D-AXLA accident ki final report (27 November 2008); Airbus safety poster «Particular care during aircraft cleaning».",
+  "instagram": "Nose ki yeh chhoti patti kis khatre ki warning deti hai? ✈️\n\n🌬️ Yeh azaad ghoomti hai, hawa ki seedh mein aa jaati hai\n📐 Naapti hai hawa kis angle se aati hai: angle of attack\n🧽 Jahaz dhote waqt ise dhak dete hain: andar paani jam sakta hai\n\nKya aapne jahaz mein chadhte waqt ise dekha hai? 👇\n\nVideo ke liye simple kiya gaya: har jahaz ke sensors aur procedures alag hain; manual hi maana jaata hai.\nSources: FAA-H-8083-31A (vol. 2, ch. 10); BEA, A320 D-AXLA final report (2008).\n\n#aviation #airplane #facts #pilot #hindi",
+  "tiktok": "Jahaz ki nose par lagi chhoti patti kis khatre ki warning deti hai? ✈️ #aviation #airplane #facts #hindi",
+  "hashtags": [
+   "#aviation",
+   "#airplane",
+   "#facts",
+   "#pilot",
+   "#hindi"
+  ]
+ },
+ "claims": [
+  {
+   "claim": "El ángulo de ataque es el ángulo entre la cuerda del ala y el viento relativo; a cierto ángulo, el aire sobre el ala no genera sustentación suficiente y se produce la pérdida. Un instrumento que vigila el ángulo de ataque permite al piloto evitarla.",
+   "source": "FAA-H-8083-31A, Airframe vol. 2, cap. 10, p. 10-33 (Stall Warning and Angle of Attack (AOA) Indicators)"
+  },
+  {
+   "claim": "Un tipo común de sensor de ángulo de ataque es una veleta (alpha vane) montada por fuera del fuselaje, normalmente en la parte delantera, que gira libre con el viento; mide la diferencia angular entre el viento relativo y el fuselaje, y puede enviar la información a otros sistemas.",
+   "source": "FAA-H-8083-31A, vol. 2, cap. 10, pp. 10-34 y 10-35; BEA, informe final D-AXLA, p. 40 ('This rotates freely and positions itself in the relative wind')"
+  },
+  {
+   "claim": "En el A320, los computadores de aviso usan los valores de ángulo de ataque de los sensores para generar el aviso de pérdida (y otras funciones de protección).",
+   "source": "BEA, informe final D-AXLA, secciones 1.6.8 a 1.6.10 ('The FWC use the maximum value of the valid angles of attack to generate the stall warning')"
+  },
+  {
+   "claim": "Las normas de certificación exigen un aviso de pérdida claro, con margen suficiente para evitar entrar en pérdida sin querer.",
+   "source": "14 CFR 25.207, citado en NTSB AAR-79-17, sección 1.17 ('Stall warning with sufficient margin to prevent inadvertent stalling…')"
+  },
+  {
+   "claim": "En el A320, antes de lavar el avión hay que proteger los sensores (temperatura total, pitot, ángulo de ataque) y las tomas estáticas; Airbus advirtió que el agua que entra en un sensor de ángulo de ataque puede aumentar el riesgo de congelación en vuelo.",
+   "source": "BEA, informe final D-AXLA, sección 1.17 (procedimiento de limpieza AMM 12-21-11 y SIL 34-074, pp. 55-56)"
+  },
+  {
+   "claim": "En el accidente del A320 D-AXLA (2008), el avión se aclaró con agua tres días antes sin proteger los sensores de ángulo de ataque; el agua entró en los sensores 1 y 2, se congeló durante el ascenso y los bloqueó.",
+   "source": "BEA, informe final D-AXLA, pp. 89, 95 y 98"
+  },
+  {
+   "claim": "Los líquidos de deshielo no deben dirigirse directamente a los sensores de ángulo de ataque.",
+   "source": "FAA-H-8083-31A, vol. 2, cap. 15 (deshielo en tierra, fig. 15-39 y lista de precauciones)"
+  }
+ ],
+ "sources": [
+  "FAA-H-8083-31A Aviation Maintenance Technician Handbook – Airframe, Volume 2, chapter 10 (Aircraft Instrument Systems: Stall Warning and Angle of Attack Indicators) and chapter 15 (Ice and Rain Protection)",
+  "BEA, Final report on the accident on 27 November 2008 off the coast of Canet-Plage (France) to the Airbus A320-232 D-AXLA operated by XL Airways Germany",
+  "Airbus D10X safety poster: Particular care during aircraft cleaning"
+ ],
+ "fact_check": {
+  "verdict": "ok",
+  "issues": [],
+  "sources": [
+   {
+    "title": "FAA-H-8083-31A Aviation Maintenance Technician Handbook – Airframe, Volume 2",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-06/amt_airframe_hb_vol_2.pdf"
+   },
+   {
+    "title": "BEA final report, Airbus A320-232 D-AXLA, 27 November 2008 (English)",
+    "url": "https://bea.aero/fileadmin/documents/docspa/2008/d-la081127.en/pdf/d-la081127.en.pdf"
+   },
+   {
+    "title": "SKYbrary: A320, vicinity Perpignan France, 2008",
+    "url": "https://skybrary.aero/accidents-and-incidents/a320-vicinity-perpignan-france-2008"
+   },
+   {
+    "title": "Airbus D10X poster: Particular care during aircraft cleaning",
+    "url": "https://d10x.airbus.com/wp-content/uploads/2025/10/Airbus-D10X-Poster-Particular-care-during-cleaning.pdf"
+   },
+   {
+    "title": "NTSB AAR-79-17 (quotes 14 CFR 25.207 on stall warning margin)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AAR79-17.pdf"
+   }
+  ]
+ },
+ "channel": "ur",
+ "source_episode": "ep-20261231-0705",
+ "labels": {
+  "¿DE QUÉ": "KIS KHATRE",
+  "AVISA?": "KI WARNING?",
+  "UNA": "AZAAD",
+  "VELETA": "GHOOMTI",
+  "MIDE EL": "NAAPTI HAI",
+  "ÁNGULO": "ANGLE",
+  "AL LAVAR,": "DHOTE WAQT",
+  "SE TAPA": "DHAK DO",
+  "OJO…": "DHYAN SE…",
+  "¿Y SI": "AGAR",
+  "CRECE?": "BADHE?",
+  "¡PÉRDIDA!": "STALL!",
+  "AVISA": "WARNING",
+  "ANTES": "PEHLE",
+  "MAÑANA,": "KAL,",
+  "OTRO DATO": "NAYA FACT",
+  "?": "?",
+  "PÉRDIDA": "STALL"
+ },
+ "id": "ep-20261231-0709",
+ "flags": []
+}
